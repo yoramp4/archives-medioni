@@ -8067,6 +8067,129 @@ const DOCS=[
    "far",
    "ich"
   ]
+ },
+ {
+  "id": "d216",
+  "kind": "military",
+  "conf": "documented",
+  "date": "1918-09-24",
+  "act": "Mort pour la France, fiche 5570824",
+  "place": {
+   "he": "Glennes",
+   "en": "Glennes",
+   "fr": "Glennes"
+  },
+  "pid": "glennes",
+  "repo": {
+   "he": "Mémoire des hommes, משרד הצבא של צרפת",
+   "en": "Mémoire des hommes, the French ministry of the armed forces",
+   "fr": "Mémoire des hommes, ministère des Armées"
+  },
+  "url": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/morts-pour-la-france-de-la-premiere-guerre-mondiale/faire-une-recherche?detail=5570824",
+  "img": [
+   "scans/mdh-1918-isaac-medioni-fiche.jpg"
+  ],
+  "credit": "Mémoire des hommes, ministère des Armées (France)",
+  "title": {
+   "he": "כרטיס \"מת למען צרפת\": Isaac Medioni, 1918",
+   "en": "The \"Mort pour la France\" card: Isaac Medioni, 1918",
+   "fr": "La fiche « Mort pour la France » : Isaac Médioni, 1918"
+  },
+  "transcript": {
+   "he": "MÉDIONI Isaac, טוראי שני, 3e bis de Zouaves, מספר 15503 בגדוד, מחזור 1915/1914, מספר 3194 בלשכת הגיוס של אוראן. \"מת למען צרפת ב-24 בספטמבר 1918 ב-Glennes (Marne)\". סיבת המוות: \"tué à l’ennemi\", נהרג בידי האויב. \"נולד ב-24 בספטמבר 1895 ב-Ben Helis Lourmel, מחוז אוראן\". התעודה הועתקה ב-31 בדצמבר 1919 בקומונה המעורבת של Misserghin.",
+   "en": "MÉDIONI Isaac, a second-class soldier, 3e bis de Zouaves, number 15503 in the regiment, class 1915/1914, number 3194 at the Oran recruiting office. \"Died for France on 24 September 1918 at Glennes (Marne)\". Cause of death: \"tué à l’ennemi\", killed by the enemy. \"Born on 24 September 1895 at Ben Helis Lourmel, Oran department\". The record was copied on 31 December 1919 at the commune mixte of Misserghin.",
+   "fr": "MÉDIONI Isaac, soldat de 2e classe, 3e bis de zouaves, n° 15503 au corps, classe 1915/1914, matricule 3194 au recrutement d’Oran. « Mort pour la France le 24 septembre 1918 à Glennes (Marne) ». Genre de mort : « tué à l’ennemi ». « Né le 24 septembre 1895 à Ben Helis Lourmel, département d’Oran ». Acte transcrit le 31 décembre 1919 à la commune mixte de Misserghin."
+  },
+  "note": {
+   "he": "הכרטיס סוגר שתי שאלות פתוחות. התאריך הוא 24 בספטמבר 1918, כמו בפנקס של Misserghin ובפנקס בית הקברות, ולא נובמבר. המקום הוא Glennes: הפקיד כתב בסוגריים Marne, אך מסד הנתונים של הצבא מציב את Glennes ב-Aisne, מחוז 02, והיא אכן שם, כשלושים קילומטרים מ-Cormicy שבה הוא קבור. תאריך הלידה שבכרטיס, 24 בספטמבר 1895, חוזר על יום מותו; תעודת הלידה שלו נותנת 23 בנובמבר 1895. צילום: Mémoire des hommes, משרד ההגנה של צרפת.",
+   "en": "The card closes two open questions. The date is 24 September 1918, as in the Misserghin register and the cemetery register, and not November. The place is Glennes: the clerk wrote Marne in brackets, but the army’s database places Glennes in the Aisne, department 02, and that is where it is, some thirty kilometres from Cormicy where he lies. The birth date on the card, 24 September 1895, repeats the day of his death; his birth record gives 23 November 1895. Image: Mémoire des hommes, the French ministry of defence.",
+   "fr": "La fiche referme deux questions ouvertes. La date est le 24 septembre 1918, comme dans le registre de Misserghin et celui du cimetière, et non novembre. Le lieu est Glennes : le clerc a écrit Marne entre parenthèses, mais la base de l’armée place Glennes dans l’Aisne, département 02, et c’est bien là qu’elle se trouve, à une trentaine de kilomètres de Cormicy où il repose. La date de naissance de la fiche, le 24 septembre 1895, répète le jour de sa mort ; son acte de naissance donne le 23 novembre 1895. Image : Mémoire des hommes, ministère des Armées."
+  },
+  "people": [
+   "ism"
+  ]
+ },
+ {
+  "id": "d217",
+  "kind": "military",
+  "conf": "documented",
+  "date": "1915-04-23",
+  "act": "Mort pour la France, fiche 5570826",
+  "place": {
+   "he": "Canal de l’Yser",
+   "en": "Canal de l’Yser",
+   "fr": "Canal de l’Yser"
+  },
+  "pid": "yser",
+  "repo": {
+   "he": "Mémoire des hommes, משרד הצבא של צרפת",
+   "en": "Mémoire des hommes, the French ministry of the armed forces",
+   "fr": "Mémoire des hommes, ministère des Armées"
+  },
+  "url": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/morts-pour-la-france-de-la-premiere-guerre-mondiale/faire-une-recherche?detail=5570826",
+  "img": [
+   "scans/mdh-1915-jacob-medioni-eliaou-fiche.jpg"
+  ],
+  "credit": "Mémoire des hommes, ministère des Armées (France)",
+  "title": {
+   "he": "כרטיס \"מת למען צרפת\": Jacob Medioni, בנו של Eliaou, 1915",
+   "en": "The \"Mort pour la France\" card: Jacob Medioni, son of Eliaou, 1915",
+   "fr": "La fiche « Mort pour la France » : Jacob Médioni, fils d’Eliaou, 1915"
+  },
+  "transcript": {
+   "he": "Médioni Jacob, חייל, 2e bis Zouaves, הפלוגה השישית, מחזור 1909. \"מת למען צרפת ב-23 באפריל 1915 בתעלת היזר, בלגיה\", \"tué à l’ennemi\". \"נולד ב-20 ביוני 1889 ב-Misserghin, מחוז אוראן\". התעודה הועתקה ב-10 בספטמבר 1919 בקומונה של Misserghin.",
+   "en": "Médioni Jacob, a soldier, 2e bis Zouaves, the sixth company, class 1909. \"Died for France on 23 April 1915 at the Canal de l’Yser, Belgium\", \"tué à l’ennemi\". \"Born on 20 June 1889 at Misserghin, Oran department\". The record was copied on 10 September 1919 at the commune of Misserghin.",
+   "fr": "Médioni Jacob, soldat, 2e bis zouaves, 6e compagnie, classe 1909. « Mort pour la France le 23 avril 1915 au canal de l’Yser, Belgique », « tué à l’ennemi ». « Né le 20 juin 1889 à Misserghin, département d’Oran ». Acte transcrit le 10 septembre 1919 à la commune de Misserghin."
+  },
+  "note": {
+   "he": "עד עכשיו ידענו רק שנפל ב-1915. הכרטיס נותן את היום, את הגדוד ואת המקום: תעלת היזר שבבלגיה, ב-23 באפריל 1915, היום השני של הקרב השני על Ypres. תאריך הלידה שבכרטיס, 20 ביוני 1889, זהה לזה שבתעודת הלידה שלו. צילום: Mémoire des hommes, משרד ההגנה של צרפת.",
+   "en": "Until now we knew only that he fell in 1915. The card gives the day, the regiment and the place: the Canal de l’Yser in Belgium, on 23 April 1915, the second day of the Second Battle of Ypres. The birth date on the card, 20 June 1889, is the one in his birth record. Image: Mémoire des hommes, the French ministry of defence.",
+   "fr": "Jusqu’ici nous savions seulement qu’il était tombé en 1915. La fiche donne le jour, le régiment et le lieu : le canal de l’Yser en Belgique, le 23 avril 1915, le deuxième jour de la seconde bataille d’Ypres. La date de naissance de la fiche, le 20 juin 1889, est bien celle de son acte de naissance. Image : Mémoire des hommes, ministère des Armées."
+  },
+  "people": [
+   "ja1"
+  ]
+ },
+ {
+  "id": "d218",
+  "kind": "military",
+  "conf": "documented",
+  "date": "1915-05-11",
+  "act": "Mort pour la France, fiche 5570825",
+  "place": {
+   "he": "Neuville-Saint-Vaast",
+   "en": "Neuville-Saint-Vaast",
+   "fr": "Neuville-Saint-Vaast"
+  },
+  "pid": "neuville",
+  "repo": {
+   "he": "Mémoire des hommes, משרד הצבא של צרפת",
+   "en": "Mémoire des hommes, the French ministry of the armed forces",
+   "fr": "Mémoire des hommes, ministère des Armées"
+  },
+  "url": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/morts-pour-la-france-de-la-premiere-guerre-mondiale/faire-une-recherche?detail=5570825",
+  "img": [
+   "scans/mdh-1915-jacob-medioni-samuel-fiche.jpg"
+  ],
+  "credit": "Mémoire des hommes, ministère des Armées (France)",
+  "title": {
+   "he": "כרטיס \"מת למען צרפת\": Jacob Medioni, בנו של Samuel, 1915",
+   "en": "The \"Mort pour la France\" card: Jacob Medioni, son of Samuel, 1915",
+   "fr": "La fiche « Mort pour la France » : Jacob Médioni, fils de Samuel, 1915"
+  },
+  "transcript": {
+   "he": "MÉDIONI Jacob, רב\"ט, 2e Régiment de Zouaves, הפלוגה השתים-עשרה, מספר 02520 בגדוד, מחזור 1906, מספר 1994 בלשכת הגיוס של אוראן. \"מת למען צרפת ב-11 במאי 1915 בגבעה 140 ביער la Folie, Pas-de-Calais\". סיבת המוות: \"פטירה שנקבעה ל-11 במאי 1915 בפסק דין הצהרתי שניתן ב-2 במרץ 1921 בידי בית המשפט של Mascara\". \"נולד ב-20 ביוני 1889 ב-Misserghin\". פסק הדין הועתק ב-18 במרץ 1921 בקומונה המעורבת של Frenda.",
+   "en": "MÉDIONI Jacob, a corporal, 2e Régiment de Zouaves, the twelfth company, number 02520 in the regiment, class 1906, number 1994 at the Oran recruiting office. \"Died for France on 11 May 1915 at hill 140 in the Bois de la Folie, Pas-de-Calais\". Cause of death: \"death fixed at 11 May 1915 by a declaratory judgment given on 2 March 1921 by the court of Mascara\". \"Born on 20 June 1889 at Misserghin\". The judgment was copied on 18 March 1921 at the commune mixte of Frenda.",
+   "fr": "MÉDIONI Jacob, caporal, 2e régiment de zouaves, 12e compagnie, n° 02520 au corps, classe 1906, matricule 1994 au recrutement d’Oran. « Mort pour la France le 11 mai 1915 à la cote 140 au bois de la Folie, Pas-de-Calais ». Genre de mort : « décès fixé au 11-5-15 par jugement déclaratif rendu le 2.3.21 par le tribunal de Mascara ». « Né le 20 juin 1889 à Misserghin ». Jugement transcrit le 18 mars 1921 à la commune mixte de Frenda."
+  },
+  "note": {
+   "he": "שני הכרטיסים של שני ה-Jacob נותנים את אותו תאריך לידה, 20 ביוני 1889, וזה אינו יכול להיות. המחזור מכריע: מחזור 1906 פירושו לידה ב-1886, ובאמת תעודת הלידה שלו ב-Mascara נותנת 6 בפברואר 1886. פסק הדין של בית המשפט של Mascara והעתקתו ב-Frenda קושרים אותו אף הם למשפחת Samuel ולא למשפחת Eliaou. שורת הלידה בכרטיס הועתקה אפוא מן הכרטיס השני. שהמוות נקבע בפסק דין שש שנים אחרי הקרב אומר שגופתו לא זוהתה: לכן שמו עומד על טבעת הזיכרון ב-Notre-Dame-de-Lorette, שעל אותו רכס. צילום: Mémoire des hommes, משרד ההגנה של צרפת.",
+   "en": "The two cards of the two Jacobs give the same date of birth, 20 June 1889, and that cannot be. The class settles it: class 1906 means a birth in 1886, and his birth record at Mascara does give 6 February 1886. The judgment of the court of Mascara and its copying at Frenda tie him to Samuel’s household and not to Eliaou’s. So the birth line on the card was copied from the other card. That his death had to be fixed by a judgment six years after the battle means his body was never identified: that is why his name stands on the Ring of Remembrance at Notre-Dame-de-Lorette, on the same ridge. Image: Mémoire des hommes, the French ministry of defence.",
+   "fr": "Les deux fiches des deux Jacob donnent la même date de naissance, le 20 juin 1889, et cela ne se peut. La classe tranche : la classe 1906 signifie une naissance en 1886, et son acte de naissance à Mascara donne bien le 6 février 1886. Le jugement du tribunal de Mascara et sa transcription à Frenda le rattachent eux aussi à la maison de Samuel et non à celle d’Eliaou. La ligne de naissance de la fiche a donc été copiée de l’autre fiche. Que sa mort ait dû être fixée par un jugement six ans après la bataille signifie que son corps n’a jamais été identifié : c’est pourquoi son nom figure sur l’Anneau de la Mémoire à Notre-Dame-de-Lorette, sur la même crête. Image : Mémoire des hommes, ministère des Armées."
+  },
+  "people": [
+   "ja2"
+  ]
  }
 ];
 const PLACES=[
@@ -8585,6 +8708,32 @@ const PLACES=[
   "lng": -0.3707,
   "region": "fr",
   "alt": "קאן"
+ },
+ {
+  "id": "neuville",
+  "name": "Neuville-Saint-Vaast",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 50.3667,
+  "lng": 2.75,
+  "region": "fr",
+  "alt": "נוביל סן ואסט"
+ },
+ {
+  "id": "yser",
+  "name": "Canal de l’Yser",
+  "country": {
+   "he": "בלגיה",
+   "en": "Belgium",
+   "fr": "Belgique"
+  },
+  "lat": 50.9167,
+  "lng": 2.85,
+  "region": "fr",
+  "alt": "תעלת היזר"
  }
 ];
 const PEOPLE=[
@@ -11810,7 +11959,15 @@ const PEOPLE=[
     ],
     [
      "המסמך הצבאי",
-     "כרטיס \"מת למען צרפת\" נמצא בעץ של אדם אחר, ומאשר את ה-24 בספטמבר 1918"
+     "כרטיס \"מת למען צרפת\" מאשר את ה-24 בספטמבר 1918"
+    ],
+    [
+     "בצבא",
+     "טוראי שני בגדוד 3e bis de Zouaves, מספר 15503 בגדוד, מחזור 1915, מספר 3194 בלשכת הגיוס של אוראן"
+    ],
+    [
+     "נפילתו",
+     "24 בספטמבר 1918 ב-Glennes שב-Aisne, \"tué à l’ennemi\", שבעה שבועות לפני סוף המלחמה"
     ]
    ],
    "en": [
@@ -11836,7 +11993,15 @@ const PEOPLE=[
     ],
     [
      "The military paper",
-     "His “Mort pour la France” card, found inside another person’s tree, confirms 24 September 1918"
+     "His “Mort pour la France” card confirms 24 September 1918"
+    ],
+    [
+     "In the army",
+     "A second-class soldier of the 3e bis de Zouaves, number 15503 in the regiment, class 1915, number 3194 at the Oran recruiting office"
+    ],
+    [
+     "Killed",
+     "24 September 1918 at Glennes in the Aisne, \"tué à l’ennemi\", seven weeks before the war ended"
     ]
    ],
    "fr": [
@@ -11862,7 +12027,15 @@ const PEOPLE=[
     ],
     [
      "Le document militaire",
-     "Sa fiche « Mort pour la France », trouvée dans l’arbre d’un particulier, confirme le 24 septembre 1918"
+     "Sa fiche « Mort pour la France » confirme le 24 septembre 1918"
+    ],
+    [
+     "Au régiment",
+     "Soldat de 2e classe au 3e bis de zouaves, n° 15503 au corps, classe 1915, matricule 3194 au recrutement d’Oran"
+    ],
+    [
+     "Mort au combat",
+     "Le 24 septembre 1918 à Glennes, dans l’Aisne, « tué à l’ennemi », sept semaines avant la fin de la guerre"
     ]
    ]
   },
@@ -11894,6 +12067,9 @@ const PEOPLE=[
     "d179"
    ],
    [
+    "d216"
+   ],
+   [
     "d121"
    ]
   ],
@@ -11910,6 +12086,7 @@ const PEOPLE=[
    "d109",
    "d111",
    "d146",
+   "d216",
    "d179",
    "d121"
   ],
@@ -15880,6 +16057,9 @@ const PEOPLE=[
    ],
    [
     "d115"
+   ],
+   [
+    "d217"
    ]
   ],
   "ext": [],
@@ -15904,6 +16084,14 @@ const PEOPLE=[
     [
      "תיק צבאי",
      "מספר 795, לשכת הגיוס של אוראן, מחזור 1909"
+    ],
+    [
+     "בצבא",
+     "חייל בגדוד 2e bis de Zouaves, הפלוגה השישית, מחזור 1909"
+    ],
+    [
+     "נפילתו",
+     "23 באפריל 1915 בתעלת היזר בבלגיה, \"tué à l’ennemi\", ביום השני של הקרב השני על Ypres"
     ]
    ],
    "en": [
@@ -15922,6 +16110,14 @@ const PEOPLE=[
     [
      "Army file",
      "number 795, Oran recruitment office, class 1909"
+    ],
+    [
+     "In the army",
+     "A soldier of the 2e bis de Zouaves, the sixth company, class 1909"
+    ],
+    [
+     "Killed",
+     "23 April 1915 at the Canal de l’Yser in Belgium, \"tué à l’ennemi\", on the second day of the Second Battle of Ypres"
     ]
    ],
    "fr": [
@@ -15940,6 +16136,14 @@ const PEOPLE=[
     [
      "Dossier militaire",
      "numéro 795, bureau de recrutement d’Oran, classe 1909"
+    ],
+    [
+     "Au régiment",
+     "Soldat au 2e bis de zouaves, 6e compagnie, classe 1909"
+    ],
+    [
+     "Mort au combat",
+     "Le 23 avril 1915 au canal de l’Yser, en Belgique, « tué à l’ennemi », le deuxième jour de la seconde bataille d’Ypres"
     ]
    ]
   },
@@ -15953,7 +16157,8 @@ const PEOPLE=[
    "d68",
    "d103",
    "d107",
-   "d115"
+   "d115",
+   "d217"
   ]
  },
  {
@@ -18557,6 +18762,7 @@ const PEOPLE=[
    "d107",
    "d115",
    "d193",
+   "d218",
    "d147"
   ],
   "src": [
@@ -18574,6 +18780,9 @@ const PEOPLE=[
    ],
    [
     "d193"
+   ],
+   [
+    "d218"
    ]
   ],
   "ext": [],
@@ -18602,6 +18811,14 @@ const PEOPLE=[
     [
      "זיכרון",
      "שמו חרוט על טבעת הזיכרון ב-Notre-Dame-de-Lorette, לוח M23, לצד שם אשתו"
+    ],
+    [
+     "בצבא",
+     "רב\"ט בגדוד הזואבים השני, הפלוגה השתים-עשרה, מספר 02520 בגדוד, מחזור 1906, מספר 1994 בלשכת הגיוס של אוראן"
+    ],
+    [
+     "נפילתו",
+     "11 במאי 1915 בגבעה 140 ביער la Folie ליד Neuville-Saint-Vaast. גופתו לא זוהתה, ומותו נקבע בפסק דין של בית המשפט של Mascara ב-2 במרץ 1921"
     ]
    ],
    "en": [
@@ -18628,6 +18845,14 @@ const PEOPLE=[
     [
      "Remembered",
      "His name is cut into the Ring of Remembrance at Notre-Dame-de-Lorette, plaque M23, with his wife’s name beside it"
+    ],
+    [
+     "In the army",
+     "A corporal of the 2nd Zouave Regiment, the twelfth company, number 02520 in the regiment, class 1906, number 1994 at the Oran recruiting office"
+    ],
+    [
+     "Killed",
+     "11 May 1915 at hill 140 in the Bois de la Folie near Neuville-Saint-Vaast. His body was never identified, and his death was fixed by a judgment of the court of Mascara on 2 March 1921"
     ]
    ],
    "fr": [
@@ -18654,6 +18879,14 @@ const PEOPLE=[
     [
      "Mémoire",
      "Son nom est gravé sur l’Anneau de la Mémoire à Notre-Dame-de-Lorette, plaque M23, avec celui de sa femme"
+    ],
+    [
+     "Au régiment",
+     "Caporal au 2e régiment de zouaves, 12e compagnie, n° 02520 au corps, classe 1906, matricule 1994 au recrutement d’Oran"
+    ],
+    [
+     "Mort au combat",
+     "Le 11 mai 1915 à la cote 140 au bois de la Folie, près de Neuville-Saint-Vaast. Son corps n’a jamais été identifié, et sa mort a été fixée par un jugement du tribunal de Mascara le 2 mars 1921"
     ]
    ]
   },
@@ -24463,16 +24696,16 @@ const EVENTS=[
   1915,
   "23.04.1915",
   "ja1",
-  null,
+  "yser",
   "war",
   {
-   "he": "Jacob Medioni, בנו של Eliaou, נהרג בחזית.",
-   "en": "Jacob Medioni, son of Eliaou, is killed at the front.",
-   "fr": "Jacob Medioni, fils d’Eliaou, est tué au front."
+   "he": "Jacob Medioni, בנו של Eliaou, נהרג בתעלת היזר שבבלגיה.",
+   "en": "Jacob Medioni, son of Eliaou, is killed at the Canal de l’Yser in Belgium.",
+   "fr": "Jacob Medioni, fils d’Eliaou, est tué au canal de l’Yser, en Belgique."
   },
   {
    "d": [
-    "d103"
+    "d217"
    ],
    "w": []
   }
@@ -24481,16 +24714,16 @@ const EVENTS=[
   1915,
   "11.05.1915",
   "ja2",
-  "ablain",
+  "neuville",
   "war",
   {
-   "he": "Jacob Medioni, בנו של Samuel, נהרג ב-Ablain-Saint-Nazaire, שלושה-עשר חודשים אחרי חתונתו.",
-   "en": "Jacob Medioni, son of Samuel, is killed at Ablain-Saint-Nazaire, thirteen months after his wedding.",
-   "fr": "Jacob Medioni, fils de Samuel, est tué à Ablain-Saint-Nazaire, treize mois après son mariage."
+   "he": "Jacob Medioni, בנו של Samuel, נהרג בגבעה 140 ביער la Folie.",
+   "en": "Jacob Medioni, son of Samuel, is killed at hill 140 in the Bois de la Folie.",
+   "fr": "Jacob Medioni, fils de Samuel, est tué à la cote 140 au bois de la Folie."
   },
   {
    "d": [
-    "d106",
+    "d218",
     "d147"
    ],
    "w": []
@@ -24611,14 +24844,14 @@ const EVENTS=[
   "glennes",
   "war",
   {
-   "he": "Isaac Medioni נהרג ב-Glennes, שבעה שבועות לפני סוף המלחמה.",
-   "en": "Isaac Medioni is killed at Glennes, seven weeks before the war ended.",
-   "fr": "Isaac Medioni est tué à Glennes, sept semaines avant la fin de la guerre."
+   "he": "Isaac Medioni נהרג ב-Glennes שב-Aisne, שבעה שבועות לפני סוף המלחמה.",
+   "en": "Isaac Medioni is killed at Glennes in the Aisne, seven weeks before the war ended.",
+   "fr": "Isaac Medioni est tué à Glennes, dans l’Aisne, sept semaines avant la fin de la guerre."
   },
   {
    "d": [
+    "d216",
     "d111",
-    "d146",
     "d179"
    ],
    "w": []

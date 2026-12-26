@@ -304,7 +304,7 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
  <div class="mbody" id="mbody"></div>
 </div>
 
-<script src="data.js?v=adffd9acd1"></script>
+<script src="data.js?v=04e1ccc118"></script>
 <script src="stories.js?v=41fc655cd3"></script>
 <script src="read.js?v=5b56241b7d"></script>
 <script src="map.js?v=1a5cb1863b"></script>
@@ -704,7 +704,7 @@ function drawPlaces(){
    '<button class="btn" data-p="'+WHO+'" style="margin-bottom:12px">'+N(P[WHO].name)+'</button>'+
    st.map((s,k)=>'<div class="stop"><span class="n">'+(k+1)+'</span><div><b class="ser"><bdi>'+esc(PL[s.pl].name)+'</bdi></b>'+s.ev.map(evRow).join('')+'</div></div>').join('');
  }else{
-  const REG={na:{he:'אלג׳יריה ומרוקו',en:'Algeria and Morocco',fr:'Algérie et Maroc'},fr:{he:'צרפת',en:'France',fr:'France'},pl:{he:'פולין',en:'Poland',fr:'Pologne'},il:{he:'ישראל',en:'Israel',fr:'Israël'}};
+  const REG={na:{he:'אלג׳יריה ומרוקו',en:'Algeria and Morocco',fr:'Algérie et Maroc'},fr:{he:'צרפת ובלגיה',en:'France and Belgium',fr:'France et Belgique'},pl:{he:'פולין',en:'Poland',fr:'Pologne'},il:{he:'ישראל',en:'Israel',fr:'Israël'}};
   const cnt=p=>EVENTS.filter(e=>e[3]===p.id).length,used=PLACES.filter(cnt);
   for(const rg of ['na','fr','pl','il']){const g=used.filter(p=>p.region===rg);if(!g.length)continue;
    h+='<div class="sect">'+esc(REG[rg][L])+'</div>'+(g.length>1?mapSVG(g.map(p=>({...p,label:cnt(p),r:12+Math.sqrt(cnt(p))*2.4}))):'')+

@@ -1,6 +1,6 @@
 # Sources
 
-212 records. This file is written by the script that builds the site.
+215 records. This file is written by the script that builds the site.
 
 | | Record | Date | People | Kept at | Certainty | Scan |
 |---|---|---|---|---|---|---|
@@ -216,3 +216,6 @@
 | d213 | Death record: the son of Rabbi Jacob Medioni, Oran 1849 | 1849-02-06 |  | [ANOM, via Geneanet](<https://en.geneanet.org/archival-registers/view/344742/428>) | Likely |  |
 | d214 | Death record: Messaoud Medioni, a musician, Oran 1890 | 1890-01-29 |  | [ANOM, via Geneanet](<https://en.geneanet.org/archival-registers/view/344685/77>) | Ruled out |  |
 | d215 | A death notice in L’Écho d’Alger, February 1918 | 1918-02-21 | Farget Medioni, Ichoua Cohen | [Gallica, National Library of France](<https://gallica.bnf.fr/ark:/12148/bpt6k75770407/f3.item>) | Likely | [1](scans/geneanet-echo-alger-1918-02-21-famille-medioni-misserghin.jpg) |
+| d216 | The "Mort pour la France" card: Isaac Medioni, 1918 | 1918-09-24 | Isaac Medioni | [Mémoire des hommes, the French ministry of the armed forces](<https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/morts-pour-la-france-de-la-premiere-guerre-mondiale/faire-une-recherche?detail=5570824>) | Documented | [1](scans/mdh-1918-isaac-medioni-fiche.jpg) |
+| d217 | The "Mort pour la France" card: Jacob Medioni, son of Eliaou, 1915 | 1915-04-23 | Jacob Medioni | [Mémoire des hommes, the French ministry of the armed forces](<https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/morts-pour-la-france-de-la-premiere-guerre-mondiale/faire-une-recherche?detail=5570826>) | Documented | [1](scans/mdh-1915-jacob-medioni-eliaou-fiche.jpg) |
+| d218 | The "Mort pour la France" card: Jacob Medioni, son of Samuel, 1915 | 1915-05-11 | Jacob Medioni | [Mémoire des hommes, the French ministry of the armed forces](<https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/morts-pour-la-france-de-la-premiere-guerre-mondiale/faire-une-recherche?detail=5570825>) | Documented | [1](scans/mdh-1915-jacob-medioni-samuel-fiche.jpg) |
