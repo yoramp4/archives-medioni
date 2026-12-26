@@ -8867,9 +8867,9 @@ const DOCS=[
   },
   "url": "",
   "title": {
-   "he": "רשימת המשפחה: ילדיהם של Messaoud ושל Alice Aziza",
-   "en": "The family’s list: the children of Messaoud and Alice Aziza",
-   "fr": "La liste de la famille : les enfants de Messaoud et d’Alice Aziza"
+   "he": "רשימה משפחתית, 2026",
+   "en": "A family list, 2026",
+   "fr": "Une liste familiale, 2026"
   },
   "transcript": {
    "he": "מתוך הרשימה: Jacques, שנקרא גם Isaac, נולד ב-1927 ומת ב-1999 בגיל 72, וקבור ב-Bondy; Lydie, שאיננה עוד; Nehamia Georges; ו-Sylviane, שמתה בגיל שלוש. Alice מתה בגיל 72.",
