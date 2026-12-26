@@ -341,6 +341,7 @@ const U={
  all:{he:'להציג את כל הטקסט',en:'Show all the text',fr:'Afficher tout le texte'},hide:{he:'להחזיר את כתב היד',en:'Show the handwriting',fr:'Revoir l’écriture'},
  says:{he:'מה כתוב כאן',en:'What it says',fr:'Ce que dit l’acte'},verb:{he:'שורה אחר שורה, בצרפתית',en:'Line by line, in French',fr:'Ligne à ligne'},
  twice:{he:'נקרא פעמיים בנפרד בידי AI, והקריאות תואמות בשמות ובתאריכים. אדם עדיין לא בדק. סימן שאלה מסמן מילה לא בטוחה.',en:'Read twice, separately, by AI; the two readings agree on the names and dates. No person has checked it yet. A question mark shows an unsure word.',fr:'Lu deux fois, séparément, par une IA ; les deux lectures concordent sur les noms et les dates. Personne ne l’a encore vérifié. Un point d’interrogation signale un mot incertain.'},
+ noCopy:{he:'אין כאן עותק של המקור.',en:'There is no copy of the original here.',fr:'Il n’y a pas de copie de l’original ici.'},
  noScan:{he:'אין כאן עותק של המקור. הקישור מוביל אליו.',en:'There is no copy of the original here. The link leads to it.',fr:'Il n’y a pas de copie de l’original ici. Le lien y mène.'},
  whoIn:{he:'מי מופיע כאן',en:'Who is in it',fr:'Qui y figure'},
  route:{he:'לעקוב אחרי אדם אחד',en:'Follow one person',fr:'Suivre une personne'},allPl:{he:'כל המשפחה',en:'The whole family',fr:'Toute la famille'},
@@ -385,7 +386,7 @@ const TREE=G([],null,[
    G(['s71','s76','s77','s79','s84','ja2','ftb','s88','s91','s93','jsp','isr','rem','mam','eli','ch2','jos','ram','esm','for','mst','ch3','ee0','jo7','far','ee1','ab1','e85','ee2','ja1','e92','ee3','ee4','sal','sdl','isl','chl','dvl','jdm','smh','ann','stn','jab','mbh','es','ism','chm','pm'],'pm',[
     G(['sml','sm2','nd2','nat','zar','mkl','zah','sbd','han','gab','mes','moi','rto','elm','erb','q1'],'q1',[G(['mdr','zbh','c1a','c1b'],null,[G(['smd','zhs'],null,[G(['msy','mss'],null)]),G(['nsy','hte'],null)])]),
     G(['q2','ich'],'q2',[G(['ico'],'ico',[G(['sco'],'sco'),G(['mco'],'mco')]),G(['hto'],'hto')]),
-    G(['bra','sea'],'bra',[G(['mkh','msi'],null),G(['moa','aya'],null,[G(['yfa','fbs'],null)])])]),
+    G(['bra','sea','fea'],'bra',[G(['mkh','msi'],null),G(['moa','aya'],null,[G(['yfa','fbs'],null)])])]),
    G(['az'],'az',[G(['ndh'],'ndh'),G(['caz'],'caz')])]),
   G(['sy','sim','jso','isw','pau','jpi','mfb'],'sy',[
    G(['fab','pel','esa','cl'],'cl',[G(['nab'],'nab'),G(['ysc'],'ysc')]),
@@ -624,11 +625,11 @@ function openDoc(id,im,ln){
  $('mbody').innerHTML=(read?'<div class="hint"><span>'+esc(u('tap'))+'</span><button id="allTx">'+esc(u('all'))+'</button></div>':'')+
   im0.map((s,i)=>'<div class="scan"><div class="in" data-img="'+i+'"><img src="'+s+'" alt="'+esc(d.title[L])+'">'+
    (READ[s]||[]).map((l,k)=>'<button class="ln" data-l="'+k+'" style="left:'+l[0]+'%;top:'+l[1]+'%;width:'+(l[2]-l[0]).toFixed(1)+'%;height:'+(l[3]-l[1]).toFixed(1)+'%" aria-label="'+esc(l[4])+'"><span>'+esc(l[4])+'</span></button>').join('')+'</div></div>').join('')+
-  '<div class="sheet"><h3>'+esc(d.pending?u('index'):u('says'))+'</h3>'+(im0.length?'':'<p class="chk">'+esc(d.pending?u('noOpen')+' '+d.pending+'.':u('noScan'))+'</p>')+'<div class="trans">'+B(d.transcript[L])+'</div>'+(d.note[L]?'<p style="margin:12px 0 0">'+B(d.note[L])+'</p>':'')+
+  '<div class="sheet"><h3>'+esc(d.pending?u('index'):u('says'))+'</h3>'+(im0.length?'':'<p class="chk">'+esc(d.pending?u('noOpen')+' '+d.pending+'.':u(d.url?'noScan':'noCopy'))+'</p>')+'<div class="trans">'+B(d.transcript[L])+'</div>'+(d.note[L]?'<p style="margin:12px 0 0">'+B(d.note[L])+'</p>':'')+
    (read?'<details class="more"><summary>'+esc(u('verb'))+'</summary><p class="chk">'+esc(u('twice'))+'</p>'+im0.map((s,i)=>READ[s]?'<div class="verb" data-of="'+i+'">'+READ[s].map((l,k)=>'<button data-l="'+k+'">'+mark3(l[4])+'</button>').join('')+'</div>':'').join('<hr style="border:0;border-top:1px solid var(--line);margin:12px 0">')+'</details>':'')+'</div>'+
   '<div class="sheet">'+((d.people||[]).length?'<h3>'+esc(u('whoIn'))+'</h3><div class="bar" style="margin:4px 0 14px">'+d.people.map(i=>P[i]).filter(Boolean).map(p=>'<button class="btn" data-p="'+p.id+'">'+N(p.name)+'</button>').join('')+'</div>':'')+
    '<p style="margin:0 0 8px;color:var(--ink2);font-size:14px">'+B(d.repo[L])+(d.act?'<br><bdi dir="ltr">n° '+esc(d.act)+' · '+esc(DT(d.date))+'</bdi>':'')+'<br><i class="dot c-'+d.conf+'"></i>'+esc(t(d.conf))+'</p>'+
-   '<a class="btn" style="text-decoration:none;color:inherit" href="'+d.url+'" target="_blank" rel="noopener">'+esc(t('openSource'))+'</a></div>';
+   (d.url?'<a class="btn" style="text-decoration:none;color:inherit" href="'+d.url+'" target="_blank" rel="noopener">'+esc(t('openSource'))+'</a>':'')+'</div>';
  const m=$('mbody');m.scrollTop=0;
  m.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{closeDoc();openPerson(b.dataset.p)});
  m.querySelectorAll('.ln').forEach(b=>b.onclick=()=>show(+b.closest('.in').dataset.img,+b.dataset.l,false));
