@@ -304,7 +304,7 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
  <div class="mbody" id="mbody"></div>
 </div>
 
-<script src="data.js?v=79ddf24c85"></script>
+<script src="data.js?v=296268c168"></script>
 <script src="stories.js?v=41fc655cd3"></script>
 <script src="read.js?v=5b56241b7d"></script>
 <script src="map.js?v=1a5cb1863b"></script>
@@ -382,14 +382,15 @@ const KEY=['ge','sy'],GROW=5;
 const G=(kids,direct,up)=>({kids,direct,up});
 /* a couple's two units meet in the middle: the left partner is last in its row, the right partner first */
 const TREE=G([],null,[
-  G(['rc5','jc6','cec','el2','emm','chc','afb','mac','jsl','lec','elc','esc','rac','ysl','joc','ehz','iac','anc','pbh','lbh','ge'],'ge',[
+  G(['rc5','jc6','cec','el2','emm','chc','afb','mac','jsl','lec','elc','esc','rac','ysl','joc','ehz','iac','anc','pbh','lbh','jqm','ldm','sym','ge'],'ge',[
    G(['s71','s76','s77','s79','s84','ja2','ftb','s88','s91','s93','jsp','mrs','isr','sac','mcz','rem','mam','eli','ch2','jos','ram','esm','chb','for','mst','ch3','ee0','jo7','far','ee1','mpb','ab1','e85','ee2','ebh','ja1','e92','ee3','tac','ee4','sal','sdl','jla','isl','chl','dvl','jdm','smh','ann','stn','jab','mbh','ebd','bd1','fa2','mb9','mr9','rm8','es','ism','chm','pm'],'pm',[
     G(['sml','sm2','nd2','nat','zar','mkl','zah','sbd','han','gab','mes','moi','rto','elm','erb','q1'],'q1',[G(['jsy','jcs','mdr','zbh','c1a','c1b'],null,[G(['smd','zhs'],null,[G(['msy','mss'],null)]),G(['nsy','hte'],null,[G(['mt8','fh8'],null)])])]),
     G(['q2','ich','jbc','mc3','sc4','mc2'],'q2',[G(['ico'],'ico',[G(['lib'],'lib'),G(['sra'],'sra')]),G(['hto'],'hto')]),
-    G(['bra','sea','fea'],'bra',[G(['mkh','msi'],null),G(['moa','aya'],null,[G(['yfa','fbs'],null)])])]),
-   G(['az'],'az',[G(['ndh'],'ndh'),G(['caz'],'caz')])]),
+    G(['bra','sea','fea'],'bra',[G(['mkh','msi'],null),G(['moa','aya'],null,[G(['yfa','fbs'],null)])]),
+    G(['mbz','msz'],null)]),
+   G(['bdz','az'],'az',[G(['ndh'],'ndh'),G(['dbl','caz'],'caz',[G(['jbl','aib'],null)])])]),
   G(['sy','sim','jso','isw','pau','jpi','mfb'],'sy',[
-   G(['fa3','fab','pel','esa','cl'],'cl',[G(['al9','mo9','ai9','sa9','nab'],'nab',[G(['aab','eam'],null)]),G(['ysc'],'ysc')]),
+   G(['fa3','fab','pel','esa','luc','rtd','cl'],'cl',[G(['al9','mo9','ai9','sa9','nab'],'nab',[G(['aab','eam'],null)]),G(['ysc'],'ysc')]),
    G(['ra','jb','slb','nib','mhg','rbm','jul','mil'],'ra',[G(['ms'],'ms'),G(['ib','sul'],'ib')])])]);
 let FOCUS=null;const OPENF={},FOLD=4;
 const FAM={};for(const p of PEOPLE)if(p.parents&&p.parents.length)(FAM[p.parents.join()]=FAM[p.parents.join()]||[]).push(p.id);
