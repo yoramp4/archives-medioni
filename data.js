@@ -8252,9 +8252,9 @@ const DOCS=[
   },
   "url": "https://en.geneanet.org/archival-registers/view/344751/26",
   "title": {
-   "he": "תעודת הנישואין של Sultana Medioni ושל José Antonio Benzaya, אוראן 1913",
-   "en": "The marriage record of Sultana Medioni and José Antonio Benzaya, Oran 1913",
-   "fr": "L’acte de mariage de Sultana Médioni et de José Antonio Benzaya, Oran 1913"
+   "he": "תעודת הנישואין של Sultana Medioni ושל José Antonio Benyaya, אוראן 1913",
+   "en": "The marriage record of Sultana Medioni and José Antonio Benyaya, Oran 1913",
+   "fr": "L’acte de mariage de Sultana Médioni et de José Antonio Benyaya, Oran 1913"
   },
   "transcript": {
    "he": "15 בינואר 1913, אוראן, תעודה 21. הוא: ספר, בן 23, נולד ב-Orihuela שבספרד ב-3 בנובמבר 1889, בנם של Francisco Javier, שמת באוראן ב-26 במאי 1907, ושל Trinidad Santos, שמתה ב-Orihuela ב-21 בדצמבר 1903. היא: בת 25, נולדה באוראן ב-3 במאי 1887, בתו של Samuel, בלא מקצוע, היושב ב-Misserghin, שנותן את הסכמתו בתעודה שערך ראש העיר של Misserghin ב-31 בדצמבר 1912, ושל Esther Robas, שמתה באוראן ב-27 במאי 1887. העדים: Ichoua Cohen, בן 41, אופה; Moïse Medioni, בן 41, בעל נכסים; Jacob Levy, בן 22, צורף; Judas Sebbah, בן 48.",
@@ -8384,6 +8384,7 @@ const DOCS=[
    "fr": "Un mot de l’acte, « frère du décédé », rattache Ichoua Cohen le boulanger à Samuel, fils d’Isaac et de Hanna Teboul, et donc à Zaharah. Anna Cohen, femme de Chaloum, était ainsi la cousine germaine de son mari."
   },
   "people": [
+   "sc4",
    "ich",
    "ico",
    "hto"
@@ -8994,9 +8995,9 @@ const DOCS=[
    "fr": "Décédé à l’hôpital civil d’Oran le 21 novembre 1918, acte 3509. Garde champêtre, né à Orihuela le 3 novembre 1889, fils de feu Francisco et de feue Trinidad Santos, époux de Sultana Medioni, demeurant à Valmy, à la mairie."
   },
   "note": {
-   "he": "התעודה כותבת את שמו Benyaya, וכך גם תעודת לידתו של בנו מאותה שנה; אצלנו היה כתוב Benzaya, ותוקן. הוא מת בגל השפעת הגדול של 1918, חמש שנים וחצי אחרי החתונה, ולאחריו נשארה Sultana עם שני ילדים קטנים. השעה שבתעודה אינה ניתנת לקריאה בבירור, ולכן אינה רשומה כאן.",
-   "en": "The record writes his name Benyaya, and so does his son’s birth record of the same year; we had written Benzaya, and it is corrected. He died in the great influenza of 1918, five and a half years after the wedding, leaving Sultana with two small children. The hour in the record cannot be read with certainty, so it is not given here.",
-   "fr": "L’acte écrit son nom Benyaya, comme l’acte de naissance de son fils la même année ; nous avions écrit Benzaya, et c’est corrigé. Il est mort dans la grande grippe de 1918, cinq ans et demi après le mariage, laissant Sultana avec deux jeunes enfants. L’heure portée sur l’acte ne se lit pas avec certitude ; elle n’est pas donnée ici."
+   "he": "התעודה כותבת את שמו Benyaya, וכך גם תעודת לידתו של בנו מאותה שנה. הוא מת בגל השפעת הגדול של 1918, חמש שנים וחצי אחרי החתונה, ולאחריו נשארה Sultana עם שני ילדים קטנים. השעה שבתעודה אינה ניתנת לקריאה בבירור, ולכן אינה רשומה כאן.",
+   "en": "The record writes his name Benyaya, and so does his son’s birth record of the same year. He died in the great influenza of 1918, five and a half years after the wedding, leaving Sultana with two small children. The hour in the record cannot be read with certainty, so it is not given here.",
+   "fr": "L’acte écrit son nom Benyaya, comme l’acte de naissance de son fils la même année. Il est mort dans la grande grippe de 1918, cinq ans et demi après le mariage, laissant Sultana avec deux jeunes enfants. L’heure portée sur l’acte ne se lit pas avec certitude ; elle n’est pas donnée ici."
   },
   "people": [
    "jab",
@@ -13413,7 +13414,7 @@ const PEOPLE=[
    "he": [
     [
      "נישואין",
-     "15 בינואר 1913, אוראן, עם José Antonio Benzaya"
+     "15 בינואר 1913, אוראן, עם José Antonio Benyaya"
     ],
     [
      "לידה",
@@ -13423,7 +13424,7 @@ const PEOPLE=[
    "en": [
     [
      "Married",
-     "15 January 1913, Oran, to José Antonio Benzaya"
+     "15 January 1913, Oran, to José Antonio Benyaya"
     ],
     [
      "Born",
@@ -13433,7 +13434,7 @@ const PEOPLE=[
    "fr": [
     [
      "Mariage",
-     "15 janvier 1913, Oran, avec José Antonio Benzaya"
+     "15 janvier 1913, Oran, avec José Antonio Benyaya"
     ],
     [
      "Naissance",
@@ -22443,7 +22444,7 @@ const PEOPLE=[
   "row": "g5",
   "gen": "g5",
   "name": "Samuel Cohen",
-  "life": "1874–?",
+  "life": "1874–1913",
   "conf": "documented",
   "src": [
    [
@@ -22454,6 +22455,9 @@ const PEOPLE=[
    ],
    [
     "d157"
+   ],
+   [
+    "d223"
    ]
   ],
   "ext": [],
@@ -22475,6 +22479,10 @@ const PEOPLE=[
     [
      "נישואין",
      "30 בינואר 1901, אוראן, עם Kamra Erbib"
+    ],
+    [
+     "פטירה",
+     "3 באוגוסט 1913, אוראן, rue de Wagram"
     ]
    ],
    "en": [
@@ -22489,6 +22497,10 @@ const PEOPLE=[
     [
      "Married",
      "30 January 1901, Oran, to Kamra Erbib"
+    ],
+    [
+     "Died",
+     "3 August 1913, Oran, rue de Wagram"
     ]
    ],
    "fr": [
@@ -22503,6 +22515,10 @@ const PEOPLE=[
     [
      "Mariage",
      "30 janvier 1901, Oran, avec Kamra Erbib"
+    ],
+    [
+     "Décès",
+     "3 août 1913, Oran, rue de Wagram"
     ]
    ]
   },
@@ -22514,7 +22530,8 @@ const PEOPLE=[
   "docs": [
    "d153",
    "d156",
-   "d157"
+   "d157",
+   "d223"
   ]
  },
  {
@@ -26688,9 +26705,9 @@ const EVENTS=[
   "oran",
   "marriage",
   {
-   "he": "Sultana Medioni נישאת ל-José Antonio Benzaya.",
-   "en": "Sultana Medioni marries José Antonio Benzaya.",
-   "fr": "Sultana Medioni épouse José Antonio Benzaya."
+   "he": "Sultana Medioni נישאת ל-José Antonio Benyaya.",
+   "en": "Sultana Medioni marries José Antonio Benyaya.",
+   "fr": "Sultana Medioni épouse José Antonio Benyaya."
   },
   {
    "d": [
@@ -26715,6 +26732,24 @@ const EVENTS=[
   {
    "d": [
     "d210"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1913,
+  "03.08.1913",
+  "sc4",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Samuel Cohen, אחיה של Zaharah, בן 38.",
+   "en": "Samuel Cohen, Zaharah’s brother, dies aged 38.",
+   "fr": "Décès de Samuel Cohen, frère de Zaharah, à 38 ans."
+  },
+  {
+   "d": [
+    "d223"
    ],
    "w": []
   }
