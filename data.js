@@ -8374,14 +8374,14 @@ const DOCS=[
    "fr": "L’acte de décès de Samuel Cohen, Oran 1913 : Ichoua est son frère"
   },
   "transcript": {
-   "he": "אוראן, תעודה 1739 מ-4 באוגוסט 1913. מת ב-3 באוגוסט בשמונה בבוקר, ברחוב Wagram, סוחר ירקות, בעלה של Kamra Erbib, בן 38 שנים ושבעה חודשים, נולד באוראן ב-17 בדצמבר 1874, בנם של Isaac המנוח ושל Hanna Teboul. הצהירו \"Ichoua Cohen, בן 42, אופה, אחי המנוח\" ו-Joseph Myara, בן 30, צבע מרכבות. Ichoua חותם.",
+   "he": "אוראן, תעודה 1739 מ-4 באוגוסט 1913. מת ב-3 באוגוסט בשמונה בבוקר, ברחוב Wagram, סוחר ירקות, בעלה של Kamra Erbib, בן 38 שנים ושבעה חודשים, נולד באוראן ב-17 בדצמבר 1874, בנם של Isaac המנוח ושל Hanna Teboul. הצהירו \"Ichoua Cohen, בן 42, אופה, אחי הנפטר\" ו-Joseph Myara, בן 30, צבע מרכבות. Ichoua חותם.",
    "en": "Oran, act 1739 of 4 August 1913. Died on 3 August at eight in the morning, rue de Wagram, a vegetable merchant, husband of Kamra Erbib, 38 years and seven months, born at Oran on 17 December 1874, son of the late Isaac and of Hanna Teboul. Declared by \"Ichoua Cohen, 42, a baker, brother of the deceased\" and Joseph Myara, 30, a carriage painter. Ichoua signs.",
-   "fr": "Oran, acte 1739 du 4 août 1913. Décédé le 3 août à huit heures du matin, rue de Wagram, marchand de légumes, époux de Kamra Erbib, 38 ans et 7 mois, né à Oran le 17 décembre 1874, fils de feu Isaac et de Hanna Teboul. Déclaré par « Cohen Ichoua, 42 ans, boulanger, frère du décédé » et Joseph Myara, 30 ans, peintre en voitures. Ichoua signe."
+   "fr": "Oran, acte 1739 du 4 août 1913. Décédé le 3 août à huit heures du matin, rue de Wagram, marchand de légumes, époux de Kamra Erbib, 38 ans et 7 mois, né à Oran le 17 décembre 1874, fils de feu Isaac et de Hanna Teboul. Déclaré par « Cohen Ichoua, 42 ans, boulanger, frère du défunt » et Joseph Myara, 30 ans, peintre en voitures. Ichoua signe."
   },
   "note": {
-   "he": "המילה אחת בתעודה, \"frère du décédé\", קושרת את Ichoua Cohen האופה אל Samuel בנם של Isaac ושל Hanna Teboul, ומכאן אל Zaharah. Anna Cohen, אשתו של Chaloum, היא אפוא בת דודתו הראשונה של בעלה.",
-   "en": "One word in the record, \"frère du décédé\", ties Ichoua Cohen the baker to Samuel, son of Isaac and Hanna Teboul, and so to Zaharah. Anna Cohen, the wife of Chaloum, was therefore her husband’s first cousin.",
-   "fr": "Un mot de l’acte, « frère du décédé », rattache Ichoua Cohen le boulanger à Samuel, fils d’Isaac et de Hanna Teboul, et donc à Zaharah. Anna Cohen, femme de Chaloum, était ainsi la cousine germaine de son mari."
+   "he": "צירוף אחד בתעודה, \"frère du défunt\", קושרת את Ichoua Cohen האופה אל Samuel בנם של Isaac ושל Hanna Teboul, ומכאן אל Zaharah. Anna Cohen, אשתו של Chaloum, היא אפוא בת דודתו הראשונה של בעלה.",
+   "en": "One word in the record, \"frère du défunt\", ties Ichoua Cohen the baker to Samuel, son of Isaac and Hanna Teboul, and so to Zaharah. Anna Cohen, the wife of Chaloum, was therefore her husband’s first cousin.",
+   "fr": "Un mot de l’acte, « frère du défunt », rattache Ichoua Cohen le boulanger à Samuel, fils d’Isaac et de Hanna Teboul, et donc à Zaharah. Anna Cohen, femme de Chaloum, était ainsi la cousine germaine de son mari."
   },
   "people": [
    "sc4",
@@ -8648,6 +8648,7 @@ const DOCS=[
    "en": "ANOM, the registers of Misserghin",
    "fr": "ANOM, registres de Misserghin"
   },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/6a1985b10bab0ad6b56547d818582996",
   "img": [
    "scans/misserghin-1921-18-samuel-medioni-deces.jpg",
    "scans/misserghin-1921-18-samuel-medioni-deces-page.jpg"
@@ -8664,9 +8665,9 @@ const DOCS=[
    "fr": "« Le dix huit avril mil neuf cent vingt-et-un, à dix huit heures, est décédé au lieu dit Vieux Village, Samuel Medioni, né à Oran le dix sept novembre mil huit cent cinquante cinq, fils de feu Chaloum et de feue Esther Saiag, veuf en premières noces de Esther Roas, époux de Zaharah Cohen, en son vivant sans profession, domicilié à Misserghin. Dressé le dix neuf avril mil neuf cent vingt-et-un, à huit heures, sur la déclaration de Medioni Moïse, négociant, cinquante six ans, frère du décédé, et de Cohen Ichoua, boulanger, cinquante ans, beau frère du décédé, domiciliés à Misserghin. » Signé : Cohen et Becker, l’officier."
   },
   "note": {
-   "he": "תעודה אחת סוגרת שלוש שאלות. היא נותנת את יום מותו של Samuel, שלא היה לנו: 18 באפריל 1921, בשש בערב, בכפר העתיק של Misserghin. היא קוראת ל-Ichoua Cohen \"beau frère du décédé\", גיסו, ומכאן שהוא אחיה של Zaharah ולא קרוב רחוק. והיא קוראת ל-Moïse Medioni \"frère du décédé\", כפי שחשבנו מתעודות אחרות. צילום: ANOM, ארכיון צרפת שמעבר לים. עדיין אין כאן קישור ישיר לתעודה. מגיעים אליה באתר ANOM, בחיפוש הרישום האזרחי של אלג'יריה: Misserghin 1921, תעודה 18.",
-   "en": "One record closes three questions. It gives the day of Samuel’s death: 18 April 1921, at six in the evening, in the old village of Misserghin. It calls Ichoua Cohen \"beau frère du décédé\", his brother-in-law, so he is Zaharah’s brother and no distant relative. And it calls Moïse Medioni \"frère du décédé\", as we had thought from other records. Image: ANOM, the French overseas archives. There is no direct link to this record here yet. It is reached on the ANOM site, by searching the civil registers of Algeria: Misserghin 1921, act 18.",
-   "fr": "Un seul acte referme trois questions. Il donne le jour de la mort de Samuel : le 18 avril 1921, à six heures du soir, au Vieux Village de Misserghin. Il appelle Ichoua Cohen « beau frère du décédé », donc frère de Zaharah et non parent éloigné. Et il appelle Moïse Médioni « frère du décédé », comme nous le pensions d’après d’autres actes. Image : ANOM, Archives nationales d’outre-mer. Il n’y a pas encore ici de lien direct vers cet acte. On y accède sur le site des ANOM, en cherchant dans l’état civil de l’Algérie : Misserghin 1921, acte 18."
+   "he": "תעודה אחת סוגרת שלוש שאלות. היא נותנת את יום מותו של Samuel, שלא היה לנו: 18 באפריל 1921, בשש בערב, בכפר העתיק של Misserghin. היא קוראת ל-Ichoua Cohen \"beau frère du décédé\", גיסו, ומכאן שהוא אחיה של Zaharah ולא קרוב רחוק. והיא קוראת ל-Moïse Medioni \"frère du décédé\", כפי שחשבנו מתעודות אחרות. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "One record closes three questions. It gives the day of Samuel’s death: 18 April 1921, at six in the evening, in the old village of Misserghin. It calls Ichoua Cohen \"beau frère du décédé\", his brother-in-law, so he is Zaharah’s brother and no distant relative. And it calls Moïse Medioni \"frère du décédé\", as we had thought from other records. Image: ANOM, the French overseas archives.",
+   "fr": "Un seul acte referme trois questions. Il donne le jour de la mort de Samuel : le 18 avril 1921, à six heures du soir, au Vieux Village de Misserghin. Il appelle Ichoua Cohen « beau frère du décédé », donc frère de Zaharah et non parent éloigné. Et il appelle Moïse Médioni « frère du décédé », comme nous le pensions d’après d’autres actes. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "q1",
@@ -8695,6 +8696,7 @@ const DOCS=[
    "en": "ANOM, the registers of Misserghin",
    "fr": "ANOM, registres de Misserghin"
   },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b17a5338adb164df4668264bac665e64",
   "img": [
    "scans/misserghin-1915-61-jacob-medioni-deces.jpg",
    "scans/misserghin-1915-61-jacob-medioni-deces-page.jpg"
@@ -8711,9 +8713,9 @@ const DOCS=[
    "fr": "Tué le 23 avril 1915 entre le canal de l’Yser et Langemarck, en Belgique, soldat au 2e bis régiment de zouaves de marche, négociant, né à Misserghin le 20 juin 1889. Acte dressé à Stavele le 25 mai 1915 et transcrit à Misserghin le 10 septembre 1915, acte 61. En marge : « Mort pour la France »."
   },
   "note": {
-   "he": "התעודה והכרטיס הצבאי מסכימים על היום ועל התעלה, ומוסיפים זה על זה: התעודה נוקבת ב-Langemarck ובגדוד zouaves de marche, והכרטיס בפלוגה השישית. ב-22 באפריל, יום לפני כן, שוחרר שם גז קרב בפעם הראשונה במערב. צילום: ANOM, ארכיון צרפת שמעבר לים. עדיין אין כאן קישור ישיר לתעודה. מגיעים אליה באתר ANOM, בחיפוש הרישום האזרחי של אלג'יריה: Misserghin 1915, תעודה 61.",
-   "en": "The record and the army card agree on the day and the canal, and each adds to the other: the record names Langemarck and the zouaves de marche, the card the sixth company. On 22 April, the day before, poison gas was released there for the first time on the western front. Image: ANOM, the French overseas archives. There is no direct link to this record here yet. It is reached on the ANOM site, by searching the civil registers of Algeria: Misserghin 1915, act 61.",
-   "fr": "L’acte et la fiche militaire s’accordent sur le jour et le canal, et se complètent : l’acte nomme Langemarck et les zouaves de marche, la fiche la 6e compagnie. Le 22 avril, la veille, les gaz de combat y furent lâchés pour la première fois sur le front de l’Ouest. Image : ANOM, Archives nationales d’outre-mer. Il n’y a pas encore ici de lien direct vers cet acte. On y accède sur le site des ANOM, en cherchant dans l’état civil de l’Algérie : Misserghin 1915, acte 61."
+   "he": "התעודה והכרטיס הצבאי מסכימים על היום ועל התעלה, ומוסיפים זה על זה: התעודה נוקבת ב-Langemarck ובגדוד zouaves de marche, והכרטיס בפלוגה השישית. ב-22 באפריל, יום לפני כן, שוחרר שם גז קרב בפעם הראשונה במערב. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The record and the army card agree on the day and the canal, and each adds to the other: the record names Langemarck and the zouaves de marche, the card the sixth company. On 22 April, the day before, poison gas was released there for the first time on the western front. Image: ANOM, the French overseas archives.",
+   "fr": "L’acte et la fiche militaire s’accordent sur le jour et le canal, et se complètent : l’acte nomme Langemarck et les zouaves de marche, la fiche la 6e compagnie. Le 22 avril, la veille, les gaz de combat y furent lâchés pour la première fois sur le front de l’Ouest. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "ja1",
@@ -8738,6 +8740,7 @@ const DOCS=[
    "en": "ANOM, the registers of Misserghin",
    "fr": "ANOM, registres de Misserghin"
   },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/f20d5781bfd87e4775bebf1e84a1c359",
   "img": [
    "scans/misserghin-1916-46-esther-medioni-deces.jpg",
    "scans/misserghin-1916-46-esther-medioni-deces-page.jpg"
@@ -8754,9 +8757,9 @@ const DOCS=[
    "fr": "Décédée le 20 juin 1916 à neuf heures du matin, chez ses parents à Misserghin, âgée de 35 ans, fille d’Eliaou et de Rachel Touboul, épouse de Messaoud Bedok. Déclarée par son oncle Moïse Médioni, 51 ans. Acte 46."
   },
   "note": {
-   "he": "היא מתה אחת-עשרה חודשים אחרי אחיה Jacob, בבית הוריה ולא בביתה. Moïse Medioni, המצהיר, בן 51 כאן ובן 56 בתעודת 1921: אותו אדם, אחיהם של Eliaou ושל Samuel. צילום: ANOM, ארכיון צרפת שמעבר לים. עדיין אין כאן קישור ישיר לתעודה. מגיעים אליה באתר ANOM, בחיפוש הרישום האזרחי של אלג'יריה: Misserghin 1916, תעודה 46.",
-   "en": "She died eleven months after her brother Jacob, at her parents’ home and not her own. Moïse Medioni, the declarant, is 51 here and 56 in the record of 1921: the same man, the brother of Eliaou and of Samuel. Image: ANOM, the French overseas archives. There is no direct link to this record here yet. It is reached on the ANOM site, by searching the civil registers of Algeria: Misserghin 1916, act 46.",
-   "fr": "Elle est morte onze mois après son frère Jacob, chez ses parents et non chez elle. Moïse Médioni, le déclarant, a 51 ans ici et 56 ans dans l’acte de 1921 : le même homme, frère d’Eliaou et de Samuel. Image : ANOM, Archives nationales d’outre-mer. Il n’y a pas encore ici de lien direct vers cet acte. On y accède sur le site des ANOM, en cherchant dans l’état civil de l’Algérie : Misserghin 1916, acte 46."
+   "he": "היא מתה אחת-עשרה חודשים אחרי אחיה Jacob, בבית הוריה ולא בביתה. Moïse Medioni, המצהיר, בן 51 כאן ובן 56 בתעודת 1921: אותו אדם, אחיהם של Eliaou ושל Samuel. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "She died eleven months after her brother Jacob, at her parents’ home and not her own. Moïse Medioni, the declarant, is 51 here and 56 in the record of 1921: the same man, the brother of Eliaou and of Samuel. Image: ANOM, the French overseas archives.",
+   "fr": "Elle est morte onze mois après son frère Jacob, chez ses parents et non chez elle. Moïse Médioni, le déclarant, a 51 ans ici et 56 ans dans l’acte de 1921 : le même homme, frère d’Eliaou et de Samuel. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "ee1",
@@ -8782,6 +8785,7 @@ const DOCS=[
    "en": "ANOM, the registers of Misserghin",
    "fr": "ANOM, registres de Misserghin"
   },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/d978f92358892ffe6659e502400caa71",
   "img": [
    "scans/misserghin-1920-67-rachel-teboul-veuve-medioni-deces.jpg",
    "scans/misserghin-1920-67-rachel-teboul-veuve-medioni-deces-page.jpg"
@@ -8798,9 +8802,9 @@ const DOCS=[
    "fr": "Décédée le 7 avril 1920 à sept heures du matin à l’hôpital civil d’Oran, âgée de 59 ans, née à Oran, demeurant à Misserghin, Vieux Village, fille d’Isaac et de feue Messaouda Sayac. Transcrit le 21 mai 1920, acte 67."
   },
   "note": {
-   "he": "התעודה אינה נוקבת בשם הבעל. השם, השם הקודם, העיירה והרחוב מתאימים לאשתו של Eliaou Medioni, אך הגיל נותן לידה בסביבות 1861 ואילו אצלנו היא נולדה בסביבות 1851. צריך להשוות עם תעודת הנישואין שלהם לפני שנקשור את ההורים Isaac Teboul ו-Messaouda Sayac לעץ. צילום: ANOM, ארכיון צרפת שמעבר לים. עדיין אין כאן קישור ישיר לתעודה. מגיעים אליה באתר ANOM, בחיפוש הרישום האזרחי של אלג'יריה: Misserghin 1920, תעודה 67.",
-   "en": "The record does not name the husband. The name, the former name, the village and the street fit the wife of Eliaou Medioni, but the age gives a birth about 1861 where we hold about 1851. It has to be compared with their marriage record before the parents Isaac Teboul and Messaouda Sayac are tied to the tree. Image: ANOM, the French overseas archives. There is no direct link to this record here yet. It is reached on the ANOM site, by searching the civil registers of Algeria: Misserghin 1920, act 67.",
-   "fr": "L’acte ne nomme pas le mari. Le nom, le nom de veuve, le village et la rue conviennent à la femme d’Eliaou Médioni, mais l’âge donne une naissance vers 1861 alors que nous portons vers 1851. À comparer avec leur acte de mariage avant de rattacher à l’arbre les parents Isaac Teboul et Messaouda Sayac. Image : ANOM, Archives nationales d’outre-mer. Il n’y a pas encore ici de lien direct vers cet acte. On y accède sur le site des ANOM, en cherchant dans l’état civil de l’Algérie : Misserghin 1920, acte 67."
+   "he": "התעודה אינה נוקבת בשם הבעל. השם, השם הקודם, העיירה והרחוב מתאימים לאשתו של Eliaou Medioni, אך הגיל נותן לידה בסביבות 1861 ואילו אצלנו היא נולדה בסביבות 1851. צריך להשוות עם תעודת הנישואין שלהם לפני שנקשור את ההורים Isaac Teboul ו-Messaouda Sayac לעץ. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The record does not name the husband. The name, the former name, the village and the street fit the wife of Eliaou Medioni, but the age gives a birth about 1861 where we hold about 1851. It has to be compared with their marriage record before the parents Isaac Teboul and Messaouda Sayac are tied to the tree. Image: ANOM, the French overseas archives.",
+   "fr": "L’acte ne nomme pas le mari. Le nom, le nom de veuve, le village et la rue conviennent à la femme d’Eliaou Médioni, mais l’âge donne une naissance vers 1861 alors que nous portons vers 1851. À comparer avec leur acte de mariage avant de rattacher à l’arbre les parents Isaac Teboul et Messaouda Sayac. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "rto",
@@ -8958,9 +8962,9 @@ const DOCS=[
    "fr": "Née le 22 mars 1929 dans le département d’Oran, décédée au Port-Marly (Yvelines) le 27 janvier 2023, acte 21."
   },
   "note": {
-   "he": "קרוב לוודאי Lydie שברשימת המשפחה: היא ה-Lydie Medioni היחידה במרשם, תאריך הלידה נופל בדיוק בין Jacques מינואר 1927 ל-Georges מדצמבר 1931, ושמה הראשון Zahrie מהדהד את סבתה Zaharah, וזו הסקה שלנו. הרישום אינו נוקב בשמות הורים. תעודת הפטירה ב-Le Port-Marly תכריע.",
-   "en": "Most likely the Lydie of the family’s list: she is the only Lydie Medioni in the index, the birth date falls exactly between Jacques of January 1927 and Georges of December 1931, and her first name Zahrie echoes her grandmother Zaharah, which is our own inference. The entry names no parents. The death record at Le Port-Marly would settle it.",
-   "fr": "Très probablement la Lydie de la liste familiale : elle est la seule Lydie Médioni du fichier, la date de naissance tombe exactement entre Jacques de janvier 1927 et Georges de décembre 1931, et son premier prénom Zahrie fait écho à sa grand-mère Zaharah, ce qui est notre propre déduction. L’enregistrement ne nomme aucun parent. L’acte de décès au Port-Marly trancherait."
+   "he": "קרוב לוודאי Lydie שברשימת המשפחה: היא ה-Lydie Medioni היחידה במרשם, תאריך הלידה נופל בדיוק בין Jacques מינואר 1927 ל-Georges מדצמבר 1931, ושמה הראשון Zahrie מהדהד את סבתה Zaharah, וזו הסקה שלנו. הרישום אינו נוקב בשמות הורים. תעודת הפטירה ב-Le Port-Marly, או מילה מן המשפחה על המקום, תכריע.",
+   "en": "Most likely the Lydie of the family’s list: she is the only Lydie Medioni in the index, the birth date falls exactly between Jacques of January 1927 and Georges of December 1931, and her first name Zahrie echoes her grandmother Zaharah, which is our own inference. The entry names no parents. The death record at Le Port-Marly, or a word from the family about the place, would settle it.",
+   "fr": "Très probablement la Lydie de la liste familiale : elle est la seule Lydie Médioni du fichier, la date de naissance tombe exactement entre Jacques de janvier 1927 et Georges de décembre 1931, et son premier prénom Zahrie fait écho à sa grand-mère Zaharah, ce qui est notre propre déduction. L’enregistrement ne nomme aucun parent. L’acte de décès au Port-Marly, ou un mot de la famille sur le lieu, trancherait."
   },
   "people": [
    "ldm"
@@ -22482,7 +22486,7 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "3 באוגוסט 1913, אוראן, rue de Wagram"
+     "3 באוגוסט 1913, אוראן, רחוב Wagram"
     ]
    ],
    "en": [
@@ -22499,7 +22503,7 @@ const PEOPLE=[
      "30 January 1901, Oran, to Kamra Erbib"
     ],
     [
-     "Died",
+     "Death",
      "3 August 1913, Oran, rue de Wagram"
     ]
    ],
@@ -26743,9 +26747,9 @@ const EVENTS=[
   "oran",
   "death",
   {
-   "he": "פטירת Samuel Cohen, אחיה של Zaharah, בן 38.",
-   "en": "Samuel Cohen, Zaharah’s brother, dies aged 38.",
-   "fr": "Décès de Samuel Cohen, frère de Zaharah, à 38 ans."
+   "he": "Samuel Cohen, אחיה של Zaharah, מת באוראן ברחוב Wagram.",
+   "en": "Samuel Cohen, Zaharah’s brother, dies at Oran in the rue de Wagram.",
+   "fr": "Samuel Cohen, frère de Zaharah, meurt à Oran, rue de Wagram."
   },
   {
    "d": [
