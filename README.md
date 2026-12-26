@@ -17,6 +17,10 @@ Un arbre généalogique documenté, en hébreu, en anglais et en français. Il p
 - Archives nationales d'outre-mer (France): civil registers and military registers of Algeria. The date and reference of each record are in the site and in `SOURCES.md`.
 - Archives de Paris: census of 1936, deaths of the 9th arrondissement, 1963.
 - Mémoire des hommes, ministère des Armées (France).
+- Service historique de la Défense (France): catalogue entries.
+- gallica.bnf.fr / Bibliothèque nationale de France: history of the 9th Zouaves, 1921.
 - Family photographs: private collection. Please ask before reusing them.
+
+Where an archive's terms do not allow its picture to be shown again, the record holds a link and our transcription only.
 
 Transcriptions, translations and notes are ours, and may hold mistakes.
