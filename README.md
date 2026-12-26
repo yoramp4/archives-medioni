@@ -18,7 +18,8 @@ Un arbre généalogique documenté, en hébreu, en anglais et en français. Il p
 - Archives de Paris: census of 1936, deaths of the 9th arrondissement, 1963.
 - Mémoire des hommes, ministère des Armées (France).
 - Service historique de la Défense (France): catalogue entries.
-- gallica.bnf.fr / Bibliothèque nationale de France: history of the 9th Zouaves, 1921.
+- gallica.bnf.fr / Bibliothèque nationale de France: history of the 9th Zouaves, 1921; Le Progrès de Sidi-Bel-Abbès, 1930; L’Écho d’Alger, 1918 and 1930.
+- Geneanet: registers read through its collections. Those records hold a link to the page and our transcription.
 - Photograph of the grave of Jacob Ben Mouha at Albert: cl1949, Geneanet, [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/). The second picture is a detail of it.
 - Family photographs: private collection. Please ask before reusing them.
 

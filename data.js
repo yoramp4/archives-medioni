@@ -906,14 +906,14 @@ const DOCS=[
    "scans/anom-d21-page.jpg"
   ],
   "transcript": {
-   "he": "קריאה חלקית. Eliaou Isaac, נולד ב-28 בינואר 1887 ל-Eliaou Medioni, בן 37, פועל יומי, ול-Rachel Touboul, בת 35. בשוליים: נישואין באוראן ב-8 בינואר 1913 עם Benhamou; השם הפרטי נקרא Elise או Elie.",
-   "en": "Partial reading. Eliaou Isaac, born 28 January 1887 to Eliaou Medioni, 37, day labourer, and Rachel Touboul, 35. Margin: marriage at Oran on 8 January 1913 to Benhamou; the first name reads Elise or Elie.",
-   "fr": "Lecture partielle. Eliaou Isaac, né le 28 janvier 1887 d’Eliaou Medioni, 37 ans, journalier, et de Rachel Touboul, 35 ans. En marge : mariage à Oran le 8 janvier 1913 avec Benhamou ; le prénom se lit Elise ou Elie."
+   "he": "קריאה חלקית. ב-29 בינואר 1887 התייצב Médioni Eliaou, פועל יומי, בן שלושים ושבע, מ-Misserghin, והציג ילד שנולד אתמול בשמונה בערב, בנו ובן אשתו Touboul Rachel, בלי מקצוע, בת שלושים וחמש, הגרה עמו, וקרא לו Eliaou Isaac. עדים: Ravaux Jean, שומר שדות, בן 50, ו-France Napoléon Jean, שומר מים, בן 31. המצהיר הצהיר שאינו יודע לחתום. בשוליים: נישא ל-Benhamou Elise בשטר מ-8 בינואר 1913, שנרשם באותו יום בעירייה של אוראן, ונרשם כאן בידי מזכיר בית המשפט של אוראן ב-10 בפברואר.",
+   "en": "Partial reading. On 29 January 1887 Médioni Eliaou, day labourer, thirty-seven, of Misserghin, presented a boy born yesterday at eight in the evening, of himself and of Touboul Rachel, no occupation, thirty-five, his wife living with him, and named him Eliaou Isaac. Witnesses Ravaux Jean, rural warden, 50, and France Napoléon Jean, water warden, 31; the declarant certified that he could not sign. Margin: married Benhamou Elise by an act of 8 January 1913, entered the same day at the town hall of Oran, noted here by the clerk of the Oran court on 10 February.",
+   "fr": "Lecture partielle. Le 29 janvier 1887, Médioni Eliaou, journalier, trente-sept ans, de Misserghin, a présenté un garçon né hier à huit heures du soir, de lui et de Touboul Rachel, sans profession, trente-cinq ans, son épouse vivant avec lui, et l’a nommé Eliaou Isaac. Témoins : Ravaux Jean, garde champêtre, 50 ans, et France Napoléon Jean, garde des eaux, 31 ans ; le déclarant a déclaré ne savoir signer. En marge : marié à Benhamou Elise par acte du 8 janvier 1913, inscrit le même jour à la mairie d’Oran, et porté ici par le greffier du tribunal d’Oran le 10 février."
   },
   "note": {
-   "he": "צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "Image: ANOM, the French overseas archives.",
-   "fr": "Image : ANOM, Archives nationales d’outre-mer."
+   "he": "השוליים נקראו שוב בהגדלה: \"Par acte en date du huit janvier mil neuf cent treize\". התאריך הוא 8 בינואר 1913, ולא 1908 כפי שנקרא תחילה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The margin was read again, enlarged: \"Par acte en date du huit janvier mil neuf cent treize\". The date is 8 January 1913, not 1908 as it was first read. Picture: ANOM, the French overseas archives. Image: ANOM, the French overseas archives.",
+   "fr": "La marge a été relue, agrandie : « Par acte en date du huit janvier mil neuf cent treize ». La date est le 8 janvier 1913, et non 1908 comme on l’avait lue d’abord. Image : ANOM, les Archives nationales d’outre-mer. Image : ANOM, Archives nationales d’outre-mer."
   }
  },
  {
@@ -3665,14 +3665,14 @@ const DOCS=[
   },
   "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F000936%2FDAFANCAOM02_ALGEC000936_0234.jpg/full/2171,/0/default.jpg",
   "transcript": {
-   "he": "ב-2 בספטמבר 1874 בשלוש וחצי אחר הצהריים, בעיריית אוראן. החתן: Samuel Medioni, סוחר, הגר ב-Mascara שבמחוז אוראן, יליד אוראן ב-18 באפריל 1850, מעשה 349, בנם החוקי של Messaoud Medioni, שנפטר באוראן ב-1 ביוני 1851, מעשה 395, ושל Zahra Yahijah, בלי מקצוע, הגרה ב-Mascara, שנכחה ונתנה את הסכמתה לנישואי בנה. הכלה: Nedjma bent Jacob Ben Saïd, בלי מקצוע, ילידת אוראן ב-13 באפריל 1850, מעשה 630, בתם של Jacob Ben Saïd, שנפטר באוראן ב-25 באפריל 1858, מעשה 367, ושל Zahra Cohen, שנפטרה באוראן ב-16 בדצמבר 1858, מעשה 1089. הוצגה תעודת פרסום מראש העיר של Mascara. הזוג הצהיר שאינם קרובים בדרגה אסורה, שלא נישאו קודם, ושערכו חוזה נישואין אצל הנוטריון Moutadier באוראן ב-2 בספטמבר. ואז בא התיקון: \"בטעות נכתב בתעודת הפטירה של אבי החתן שהיה בעלה של Zahra Darmon, במקום Zahra Yahyah\", ולכן הוצגה תעודה מהפרקליט שהתירה לפקיד להשיא אותם למרות הפגם. העדים: Moïse ben Saïd, סוחר בן 34, אחי הכלה; Nathan Djian, מורה בן 60; Simon Lebban, סוחר ירקות בן 50; ו-Chaloum Medioni, גנן בן 55, דודו של החתן מצד האב. כולם מאוראן. התעודה הוקראה והוסברה בערבית על ידי Jacob Mouty, מתורגמן. החתימות: בעברית, ולצידן Samuel Medioni, Moïse ben Saïd ו-Nathan de Aaron Djian.",
-   "en": "On 2 September 1874 at half past three in the afternoon, at the Oran town hall. The groom: Samuel Medioni, merchant, living at Mascara in the department of Oran, born at Oran on 18 April 1850, act 349, the legitimate son of Messaoud Medioni, who died at Oran on 1 June 1851, act 395, and of Zahra Yahijah, without profession, living at Mascara, present and consenting to her son’s marriage. The bride: Nedjma bent Jacob Ben Saïd, without profession, born at Oran on 13 April 1850, act 630, daughter of Jacob Ben Saïd, who died at Oran on 25 April 1858, act 367, and of Zahra Cohen, who died at Oran on 16 December 1858, act 1089. A certificate of publication from the mayor of Mascara was produced. The couple declared that they were not related within a forbidden degree, had never been married, and had made a marriage contract before Maître Moutadier, notary at Oran, on 2 September. Then comes the correction: “it is by mistake that the death record of the groom’s father says he was the husband of Zahra Darmon instead of Zahra Yahyah”, and a certificate from the public prosecutor was produced allowing the registrar to proceed in spite of the flaw. The witnesses: Moïse ben Saïd, merchant, 34, the bride’s brother; Nathan Djian, schoolmaster, 60; Simon Lebban, greengrocer, 50; and Chaloum Medioni, gardener, 55, the groom’s paternal uncle. All lived at Oran. The act was read and explained in Arabic by Jacob Mouty, interpreter. Signatures: in Hebrew, beside them Samuel Medioni, Moïse ben Saïd and Nathan de Aaron Djian.",
-   "fr": "Le 2 septembre 1874 à trois heures et demie du soir, à la mairie d’Oran. L’époux : Samuel Médioni, commerçant, domicilié à Mascara, département d’Oran, né à Oran le 18 avril 1850, acte 349, fils légitime et majeur de Messaoud Médioni, décédé à Oran le 1er juin 1851, acte 395, et de Zahra Yahijah, sans profession, domiciliée à Mascara, présente et donnant consentement au mariage de son fils. L’épouse : Nedjma bent Jacob ben Saïd, sans profession, née à Oran le 13 avril 1850, acte 630, fille légitime de Jacob ben Saïd, décédé à Oran le 25 avril 1858, acte 367, et de Zahra Cohen, décédée à Oran le 16 décembre 1858, acte 1089. Vu le certificat de publication délivré par le maire de Mascara. Les époux ont déclaré n’être point parents à un degré quelconque de prohibition, n’avoir jamais été mariés et avoir réglé les conventions civiles de leur union par contrat passé devant Me Moutadier, notaire à Oran, le 2 septembre courant. Puis vient la rectification : « c’est par erreur que dans l’acte de décès du père du futur il est dit qu’il était époux de Zahra Darmon au lieu de Zahra Yahyah », et il est présenté un certificat de M. le Procureur de la République autorisant l’officier de l’état civil à passer outre malgré cette irrégularité. Les témoins : Moïse ben Saïd, commerçant, 34 ans, frère de la future ; Nathan Djian, instituteur, 60 ans ; Simon Lebban, marchand de légumes, 50 ans ; et Chaloum Médioni, jardinier, oncle paternel du futur, 55 ans. Tous domiciliés à Oran. Lecture faite et traduite en langue arabe par Jacob Mouty, interprète. Signatures : en hébreu, et à côté Samuel Médioni, Moïse ben Saïd et Nathan de Aaron Djian."
+   "he": "ב-2 בספטמבר 1874 בשלוש וחצי אחר הצהריים, בעיריית אוראן. החתן: Samuel Medioni, סוחר, הגר ב-Mascara שבמחוז אוראן, יליד אוראן ב-18 באפריל 1850, מעשה 349, בנם החוקי של Messaoud Medioni, שנפטר באוראן ב-1 ביוני 1851, מעשה 395, ושל Zahra Yahijah, בלי מקצוע, הגרה ב-Mascara, שנכחה ונתנה את הסכמתה לנישואי בנה. הכלה: Nedjma bent Jacob Ben Saïd, בלי מקצוע, ילידת אוראן ב-13 באוגוסט 1850, מעשה 630, בתם של Jacob Ben Saïd, שנפטר באוראן ב-25 באפריל 1858, מעשה 367, ושל Zahra Cohen, שנפטרה באוראן ב-16 בדצמבר 1858, מעשה 1089. הוצגה תעודת פרסום מראש העיר של Mascara. הזוג הצהיר שאינם קרובים בדרגה אסורה, שלא נישאו קודם, ושערכו חוזה נישואין אצל הנוטריון Moutadier באוראן ב-2 בספטמבר. ואז בא התיקון: \"בטעות נכתב בתעודת הפטירה של אבי החתן שהיה בעלה של Zahra Darmon, במקום Zahra Yahyah\", ולכן הוצגה תעודה מהפרקליט שהתירה לפקיד להשיא אותם למרות הפגם. העדים: Moïse ben Saïd, סוחר בן 34, אחי הכלה; Nathan Djian, מורה בן 60; Simon Lebban, סוחר ירקות בן 50; ו-Chaloum Medioni, גנן בן 55, דודו של החתן מצד האב. כולם מאוראן. התעודה הוקראה והוסברה בערבית על ידי Jacob Mouty, מתורגמן. החתימות: בעברית, ולצידן Samuel Medioni, Moïse ben Saïd ו-Nathan de Aaron Djian.",
+   "en": "On 2 September 1874 at half past three in the afternoon, at the Oran town hall. The groom: Samuel Medioni, merchant, living at Mascara in the department of Oran, born at Oran on 18 April 1850, act 349, the legitimate son of Messaoud Medioni, who died at Oran on 1 June 1851, act 395, and of Zahra Yahijah, without profession, living at Mascara, present and consenting to her son’s marriage. The bride: Nedjma bent Jacob Ben Saïd, without profession, born at Oran on 13 August 1850, act 630, daughter of Jacob Ben Saïd, who died at Oran on 25 April 1858, act 367, and of Zahra Cohen, who died at Oran on 16 December 1858, act 1089. A certificate of publication from the mayor of Mascara was produced. The couple declared that they were not related within a forbidden degree, had never been married, and had made a marriage contract before Maître Moutadier, notary at Oran, on 2 September. Then comes the correction: “it is by mistake that the death record of the groom’s father says he was the husband of Zahra Darmon instead of Zahra Yahyah”, and a certificate from the public prosecutor was produced allowing the registrar to proceed in spite of the flaw. The witnesses: Moïse ben Saïd, merchant, 34, the bride’s brother; Nathan Djian, schoolmaster, 60; Simon Lebban, greengrocer, 50; and Chaloum Medioni, gardener, 55, the groom’s paternal uncle. All lived at Oran. The act was read and explained in Arabic by Jacob Mouty, interpreter. Signatures: in Hebrew, beside them Samuel Medioni, Moïse ben Saïd and Nathan de Aaron Djian.",
+   "fr": "Le 2 septembre 1874 à trois heures et demie du soir, à la mairie d’Oran. L’époux : Samuel Médioni, commerçant, domicilié à Mascara, département d’Oran, né à Oran le 18 avril 1850, acte 349, fils légitime et majeur de Messaoud Médioni, décédé à Oran le 1er juin 1851, acte 395, et de Zahra Yahijah, sans profession, domiciliée à Mascara, présente et donnant consentement au mariage de son fils. L’épouse : Nedjma bent Jacob ben Saïd, sans profession, née à Oran le 13 août 1850, acte 630, fille légitime de Jacob ben Saïd, décédé à Oran le 25 avril 1858, acte 367, et de Zahra Cohen, décédée à Oran le 16 décembre 1858, acte 1089. Vu le certificat de publication délivré par le maire de Mascara. Les époux ont déclaré n’être point parents à un degré quelconque de prohibition, n’avoir jamais été mariés et avoir réglé les conventions civiles de leur union par contrat passé devant Me Moutadier, notaire à Oran, le 2 septembre courant. Puis vient la rectification : « c’est par erreur que dans l’acte de décès du père du futur il est dit qu’il était époux de Zahra Darmon au lieu de Zahra Yahyah », et il est présenté un certificat de M. le Procureur de la République autorisant l’officier de l’état civil à passer outre malgré cette irrégularité. Les témoins : Moïse ben Saïd, commerçant, 34 ans, frère de la future ; Nathan Djian, instituteur, 60 ans ; Simon Lebban, marchand de légumes, 50 ans ; et Chaloum Médioni, jardinier, oncle paternel du futur, 55 ans. Tous domiciliés à Oran. Lecture faite et traduite en langue arabe par Jacob Mouty, interprète. Signatures : en hébreu, et à côté Samuel Médioni, Moïse ben Saïd et Nathan de Aaron Djian."
   },
   "note": {
-   "he": "התעודה החשובה ביותר בעץ כולו: היא כותבת במפורש ש-Chaloum Medioni הוא \"דודו של החתן מצד האב\", כלומר אחיו של Messaoud הרב. הקשר בין שני האחים אינו עוד מסקנה אלא כתוב. בנוסף היא מתקנת את שם אשתו של הרב, ונותנת לכלה תאריך לידה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "The most useful record in the whole tree: it says in so many words that Chaloum Medioni is “the groom’s paternal uncle”, that is, the brother of Messaoud the rabbi. The link between the two brothers is no longer an inference but a written statement. It also corrects the name of the rabbi’s wife and gives the bride a date of birth. Image: ANOM, the French overseas archives.",
-   "fr": "L’acte le plus utile de tout l’arbre : il dit en toutes lettres que Chaloum Médioni est « oncle paternel du futur », c’est-à-dire le frère de Messaoud le rabbin. Le lien entre les deux frères n’est plus une déduction mais une mention écrite. Il rectifie aussi le nom de l’épouse du rabbin et donne à la mariée une date de naissance. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "התעודה החשובה ביותר בעץ כולו: היא כותבת במפורש ש-Chaloum Medioni הוא \"דודו של החתן מצד האב\", כלומר אחיו של Messaoud הרב. הקשר בין שני האחים אינו עוד מסקנה אלא כתוב. בנוסף היא מתקנת את שם אשתו של הרב, ונותנת לכלה תאריך לידה.\nתאריך הלידה של הכלה נקרא מחדש על התמונה המלאה: הפקיד כותב \"treize avut\", כלומר 13 באוגוסט, ולא אפריל. באותה תעודה הוא כותב על הפרסומים \"neuf et seize avut dernier\", באותה כתיבה. שני העדים האחרונים הם Simon Sebban, בן חמישים, ו-Chaloum Medioni, גנן, בן חמישים וחמש, \"דודו של החתן מצד האב\". צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The most useful record in the whole tree: it says in so many words that Chaloum Medioni is “the groom’s paternal uncle”, that is, the brother of Messaoud the rabbi. The link between the two brothers is no longer an inference but a written statement. It also corrects the name of the rabbi’s wife and gives the bride a date of birth.\nThe bride’s date of birth was read again on the full picture: the clerk writes \"treize avut\", that is 13 August, not April. In the same record he writes of the banns \"neuf et seize avut dernier\", in the same spelling. The last two witnesses are Simon Sebban, fifty, and Chaloum Medioni, gardener, fifty-five, \"the groom’s paternal uncle\". Image: ANOM, the French overseas archives.",
+   "fr": "L’acte le plus utile de tout l’arbre : il dit en toutes lettres que Chaloum Médioni est « oncle paternel du futur », c’est-à-dire le frère de Messaoud le rabbin. Le lien entre les deux frères n’est plus une déduction mais une mention écrite. Il rectifie aussi le nom de l’épouse du rabbin et donne à la mariée une date de naissance.\nLa date de naissance de l’épouse a été relue sur l’image entière : le clerc écrit « treize avut », c’est-à-dire le 13 août, et non avril. Dans le même acte il écrit, pour les publications, « neuf et seize avut dernier », de la même façon. Les deux derniers témoins sont Simon Sebban, cinquante ans, et Chaloum Médioni, jardinier, cinquante-cinq ans, « oncle paternel du futur ». Image : ANOM, Archives nationales d’outre-mer."
   },
   "img": [
    "scans/anom-d99-acte-page1.jpg",
@@ -4408,7 +4408,8 @@ const DOCS=[
    "pm",
    "az",
    "ism"
-  ]
+  ],
+  "pid": "bondy"
  },
  {
   "id": "d122",
@@ -4448,7 +4449,8 @@ const DOCS=[
    "mbh",
    "q1",
    "q2"
-  ]
+  ],
+  "pid": "paris"
  },
  {
   "id": "d123",
@@ -4526,7 +4528,8 @@ const DOCS=[
   ],
   "img": [
    "scans/shd-caen-ac21p246160.jpg"
-  ]
+  ],
+  "pid": "caen"
  },
  {
   "id": "d126",
@@ -4604,7 +4607,8 @@ const DOCS=[
    "sea",
    "yfa",
    "fbs"
-  ]
+  ],
+  "pid": "aintemouchent"
  },
  {
   "id": "d128",
@@ -4639,7 +4643,8 @@ const DOCS=[
   "people": [
    "lbh",
    "mbh"
-  ]
+  ],
+  "pid": "bagneux"
  },
  {
   "id": "d129",
@@ -4685,7 +4690,8 @@ const DOCS=[
    "mkh",
    "moa",
    "aya"
-  ]
+  ],
+  "pid": "tlemcen"
  },
  {
   "id": "d130",
@@ -4724,7 +4730,8 @@ const DOCS=[
   },
   "people": [
    "c1a"
-  ]
+  ],
+  "pid": "oran"
  },
  {
   "id": "d131",
@@ -4759,7 +4766,8 @@ const DOCS=[
   },
   "people": [
    "ge"
-  ]
+  ],
+  "pid": "toulouse"
  },
  {
   "id": "d132",
@@ -4794,7 +4802,8 @@ const DOCS=[
   },
   "people": [
    "sy"
-  ]
+  ],
+  "pid": "storens"
  },
  {
   "id": "d133",
@@ -4829,7 +4838,8 @@ const DOCS=[
   },
   "people": [
    "pau"
-  ]
+  ],
+  "pid": "paris"
  },
  {
   "id": "d134",
@@ -4864,7 +4874,8 @@ const DOCS=[
   },
   "people": [
    "pbh"
-  ]
+  ],
+  "pid": "boulogne"
  },
  {
   "id": "d135",
@@ -4899,7 +4910,8 @@ const DOCS=[
   },
   "people": [
    "lbh"
-  ]
+  ],
+  "pid": "paris"
  },
  {
   "id": "d136",
@@ -4934,7 +4946,8 @@ const DOCS=[
   },
   "people": [
    "jpi"
-  ]
+  ],
+  "pid": "marseille"
  },
  {
   "id": "d137",
@@ -4969,7 +4982,8 @@ const DOCS=[
   },
   "people": [
    "esa"
-  ]
+  ],
+  "pid": "saintouen"
  },
  {
   "id": "d138",
@@ -5004,7 +5018,8 @@ const DOCS=[
   },
   "people": [
    "pel"
-  ]
+  ],
+  "pid": "brie"
  },
  {
   "id": "d139",
@@ -5039,7 +5054,8 @@ const DOCS=[
   },
   "people": [
    "jul"
-  ]
+  ],
+  "pid": "montpellier"
  },
  {
   "id": "d140",
@@ -5074,7 +5090,8 @@ const DOCS=[
   },
   "people": [
    "rac"
-  ]
+  ],
+  "pid": "aix"
  },
  {
   "id": "d141",
@@ -5109,7 +5126,8 @@ const DOCS=[
   },
   "people": [
    "mac"
-  ]
+  ],
+  "pid": "bobigny"
  },
  {
   "id": "d142",
@@ -5144,7 +5162,8 @@ const DOCS=[
   },
   "people": [
    "chc"
-  ]
+  ],
+  "pid": "aix"
  },
  {
   "id": "d143",
@@ -5269,9 +5288,10 @@ const DOCS=[
   "people": [
    "zah",
    "mkl",
-   "chm",
-   "es"
-  ]
+   "c1a",
+   "c1b"
+  ],
+  "pid": "misserghin"
  },
  {
   "id": "d146",
@@ -5310,7 +5330,8 @@ const DOCS=[
   },
   "people": [
    "ism"
-  ]
+  ],
+  "pid": "glennes"
  },
  {
   "id": "d147",
@@ -5346,7 +5367,8 @@ const DOCS=[
   "people": [
    "ja2",
    "ftb"
-  ]
+  ],
+  "pid": "ablain"
  },
  {
   "id": "d148",
@@ -5389,7 +5411,8 @@ const DOCS=[
    "jo7",
    "elm",
    "rto"
-  ]
+  ],
+  "pid": "misserghin"
  },
  {
   "id": "d149",
@@ -5403,11 +5426,16 @@ const DOCS=[
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet — Oran 1877, image 388",
-   "en": "ANOM, via Geneanet — Oran 1877, image 388",
-   "fr": "ANOM, via Geneanet — Oran 1877, image 388"
+   "he": "ANOM, סליל 00S156, תמונה 027",
+   "en": "ANOM, reel 00S156, image 027",
+   "fr": "ANOM, bobine 00S156, vue 027"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344715/388",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/c44941ba8a0f69c219ad524a8f30e3f8",
+  "img": [
+   "scans/anom-d149-acte.jpg",
+   "scans/anom-d149-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1877, décès, acte 1447",
   "title": {
    "he": "תעודת פטירה: Isaac Cohen יליד ירושלים, אוראן 1877",
    "en": "Death record: Isaac Cohen, born at Jerusalem, Oran 1877",
@@ -5419,16 +5447,19 @@ const DOCS=[
    "fr": "Enregistré à Oran le 14 novembre 1877, acte 1447 : hier treize novembre, à quatre heures du soir, est décédé à son domicile rue d’Austerlitz Isaac Cohen, commissionnaire, âgé de soixante ans, né à Jérusalem (Asie), époux d’Anna Touboul, fils de feu Libe Cohen et de feue Sara Cohen."
   },
   "note": {
-   "he": "זאת תעודת הפטירה של אביה של Zaharah. היא נותנת את אשתו בשמה, את גיל שישים (כלומר לידה בערך ב-1817) ואת עיר הולדתו: ירושלים.",
-   "en": "This is the death record of Zaharah’s father. It gives his wife by name, the age sixty (so born about 1817) and his birthplace: Jerusalem.",
-   "fr": "C’est l’acte de décès du père de Zaharah. Il nomme sa femme, donne l’âge de soixante ans (naissance vers 1817) et sa ville natale : Jérusalem."
+   "he": "זאת תעודת הפטירה של אביה של Zaharah. היא נותנת את אשתו בשמה, את גיל שישים (כלומר לידה בערך ב-1817) ואת עיר הולדתו: ירושלים.\nאת הפטירה הצהירו Eliaou Khalifa, בן שישים ושניים, מרפד מזרנים, ו-Mardochée Bounan (קריאה משוערת), בן ארבעים, שניהם מוכרי דגים מאוראן. התצלום בא משרת התמונות של ANOM עצמו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "This is the death record of Zaharah’s father. It gives his wife by name, the age sixty (so born about 1817) and his birthplace: Jerusalem.\nThe death was declared by Eliaou Khalifa, sixty-two, mattress-maker, and Mardochée Bounan (reading uncertain), forty, both fish sellers of Oran. The picture comes from ANOM’s own image server. Image: ANOM, the French overseas archives.",
+   "fr": "C’est l’acte de décès du père de Zaharah. Il nomme sa femme, donne l’âge de soixante ans (naissance vers 1817) et sa ville natale : Jérusalem.\nLe décès a été déclaré par Eliaou Khalifa, soixante-deux ans, matelassier, et Mardochée Bounan (lecture incertaine), quarante ans, tous deux revendeurs de poissons à Oran. L’image vient du serveur d’images de l’ANOM. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "ico",
    "hto",
    "lib",
    "sra"
-  ]
+  ],
+  "geneanet": "https://en.geneanet.org/archival-registers/view/344715/388",
+  "ark": "ark:/61561/c44941ba8a0f69c219ad524a8f30e3f8",
+  "pid": "oran"
  },
  {
   "id": "d150",
@@ -5442,11 +5473,16 @@ const DOCS=[
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet — Oran 1859, image 70",
-   "en": "ANOM, via Geneanet — Oran 1859, image 70",
-   "fr": "ANOM, via Geneanet — Oran 1859, image 70"
+   "he": "ANOM, סליל 00S134, תמונה 333",
+   "en": "ANOM, reel 00S134, image 333",
+   "fr": "ANOM, bobine 00S134, vue 333"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344894/70",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/397946eca73e8a3ac80ce6ea5a4f016b",
+  "img": [
+   "scans/anom-d150-acte.jpg",
+   "scans/anom-d150-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1859, naissances, acte 862",
   "title": {
    "he": "תעודת לידה: Joseph Cohen, אוראן 1859",
    "en": "Birth record: Joseph Cohen, Oran 1859",
@@ -5458,15 +5494,18 @@ const DOCS=[
    "fr": "Né le 19 septembre 1859 à huit heures du matin, Oran, rue d’Austerlitz, acte 862. Fils de Hanna Teboul, vingt-cinq ans, épouse d’Isaac Benleb Cohen, trente-cinq ans, portefaix. Témoin : Eliaou Friedman, trente-huit ans, bijoutier, de la même rue, qui signe en lettres hébraïques."
   },
   "note": {
-   "he": "\"Ben Leb\" פירושו בנו של לייב, ובדיוק כך נקרא האב בתעודת 1877. זה הקשר בין שתי התעודות.",
-   "en": "\"Ben Leb\" means son of Leib, which is exactly the father named in the act of 1877. That is the link between the two records.",
-   "fr": "« Ben Leb » veut dire fils de Leib, précisément le père nommé dans l’acte de 1877. C’est le lien entre les deux actes."
+   "he": "\"Ben Leb\" פירושו בנו של לייב, ובדיוק כך נקרא האב בתעודת 1877. זה הקשר בין שתי התעודות. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "\"Ben Leb\" means son of Leib, which is exactly the father named in the act of 1877. That is the link between the two records. Image: ANOM, the French overseas archives.",
+   "fr": "« Ben Leb » veut dire fils de Leib, précisément le père nommé dans l’acte de 1877. C’est le lien entre les deux actes. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "jbc",
    "ico",
    "hto"
-  ]
+  ],
+  "geneanet": "https://en.geneanet.org/archival-registers/view/344894/70",
+  "ark": "ark:/61561/397946eca73e8a3ac80ce6ea5a4f016b",
+  "pid": "oran"
  },
  {
   "id": "d151",
@@ -5480,11 +5519,16 @@ const DOCS=[
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet — Oran 1867, image 101",
-   "en": "ANOM, via Geneanet — Oran 1867, image 101",
-   "fr": "ANOM, via Geneanet — Oran 1867, image 101"
+   "he": "ANOM, סליל 00S115, תמונה 492",
+   "en": "ANOM, reel 00S115, image 492",
+   "fr": "ANOM, bobine 00S115, vue 492"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344843/101",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/6fb368e5fe8bb29362b19a761255065e",
+  "img": [
+   "scans/anom-d151-acte.jpg",
+   "scans/anom-d151-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1867, naissances, acte 371",
   "title": {
    "he": "תעודת לידה: Zaharah Cohen, אוראן 1867",
    "en": "Birth record: Zaharah Cohen, Oran 1867",
@@ -5496,15 +5540,18 @@ const DOCS=[
    "fr": "Née le 28 mars 1867 à dix heures du matin, Oran, rue Napoléon ; enregistrée le 30 mars, acte 371. Père Isaac Cohen, cinquante ans, journalier ; mère Hanna Touboul, vingt-cinq ans. Témoins : Abraham Roffé et Aaron Bedok."
   },
   "note": {
-   "he": "תעודת הלידה שלה עצמה. גיל האב, חמישים ב-1867, מתיישב עם שישים ב-1877.",
-   "en": "Her own birth record. The father’s age, fifty in 1867, fits sixty in 1877.",
-   "fr": "Son propre acte de naissance. L’âge du père, cinquante ans en 1867, s’accorde avec soixante ans en 1877."
+   "he": "תעודת הלידה שלה עצמה. גיל האב, חמישים ב-1867, מתיישב עם שישים ב-1877. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Her own birth record. The father’s age, fifty in 1867, fits sixty in 1877. Image: ANOM, the French overseas archives.",
+   "fr": "Son propre acte de naissance. L’âge du père, cinquante ans en 1867, s’accorde avec soixante ans en 1877. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "q2",
    "ico",
    "hto"
-  ]
+  ],
+  "geneanet": "https://en.geneanet.org/archival-registers/view/344843/101",
+  "ark": "ark:/61561/6fb368e5fe8bb29362b19a761255065e",
+  "pid": "oran"
  },
  {
   "id": "d152",
@@ -5534,7 +5581,7 @@ const DOCS=[
    "fr": "Né le 2 mai 1872 à quatre heures du soir, Oran, 7 rue d’Austerlitz ; enregistré le 4 mai, acte 675. Père Isaac Cohen, quarante-cinq ans, portefaix ; mère Hanna Touboul, trente ans. En marge : mariage à Misserghin en mars 1900 avec Fargot Medioni."
   },
   "note": {
-   "he": "תעודת הלידה של אחיה של Zaharah. היום המדויק של הנישואין בשוליים, 21 או 28 במרץ, טעון קריאה נוספת.",
+   "he": "תעודת הלידה של אחיה של Zaharah. היום המדויק של הנישואין בשוליים, 21 או 28 במרץ, טעון קריאה נוספת. התעודה הזאת אינה במפתח של ANOM, ולכן התצלום הוא לכידת מסך מן הפנקס כפי ש-Geneanet מציג אותו, והוא נשאר בגרסה הפרטית בלבד.",
    "en": "The birth record of Zaharah’s brother. The exact day of the marriage in the margin, 21 or 28 March, needs a second reading.",
    "fr": "L’acte de naissance du frère de Zaharah. Le jour exact du mariage en marge, 21 ou 28 mars, reste à relire."
   },
@@ -5543,7 +5590,8 @@ const DOCS=[
    "ico",
    "hto",
    "far"
-  ]
+  ],
+  "pid": "oran"
  },
  {
   "id": "d153",
@@ -5557,11 +5605,16 @@ const DOCS=[
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet — Oran 1874, image 430",
-   "en": "ANOM, via Geneanet — Oran 1874, image 430",
-   "fr": "ANOM, via Geneanet — Oran 1874, image 430"
+   "he": "ANOM, סליל 00S112, תמונה 111",
+   "en": "ANOM, reel 00S112, image 111",
+   "fr": "ANOM, bobine 00S112, vue 111"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344848/430",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/fad3ec9408651c486124258cd93e30d9",
+  "img": [
+   "scans/anom-d153-acte.jpg",
+   "scans/anom-d153-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1874, naissances, acte 1573",
   "title": {
    "he": "תעודת לידה: Samuel Cohen, אוראן 1874",
    "en": "Birth record: Samuel Cohen, Oran 1874",
@@ -5573,15 +5626,18 @@ const DOCS=[
    "fr": "Né le 17 décembre 1874 à dix heures du matin, Oran, 7 rue de Wagram, acte 1573. Père Isaac Cohen, quarante-cinq ans, portefaix ; mère Hanna Teboul, vingt ans."
   },
   "note": {
-   "he": "הגילים שהפקיד רשם להורים בלידות שבין 1859 ל-1874 אינם עקביים (35, 50, 45, 45 לאב), ולכן אינם מכריעים דבר.",
-   "en": "The parents’ ages as the clerk wrote them in the births of 1859 to 1874 are not consistent (35, 50, 45, 45 for the father), so they decide nothing.",
-   "fr": "Les âges des parents inscrits par l’officier dans les naissances de 1859 à 1874 ne sont pas cohérents (35, 50, 45, 45 pour le père) : ils ne décident rien."
+   "he": "הגילים שהפקיד רשם להורים בלידות שבין 1859 ל-1874 אינם עקביים (35, 50, 45, 45 לאב), ולכן אינם מכריעים דבר.\nבשולי התעודה רשם מזכיר בית המשפט של אוראן, ב-16 במרץ 1901: \"בשטר מיום שלושים בינואר אלף תשע מאות ואחת, שנרשם באותו יום בעירייה של אוראן, Samuel Cohen, שלידתו מתועדת ממול, נשא לאישה את Kamra Erbib.\" כך קושר הפנקס עצמו את תעודת הלידה של 1874 לתעודת הנישואין של 1901. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The parents’ ages as the clerk wrote them in the births of 1859 to 1874 are not consistent (35, 50, 45, 45 for the father), so they decide nothing.\nIn the margin the clerk of the Oran court wrote, on 16 March 1901: \"By an act of the thirtieth of January nineteen hundred and one, registered the same day at the town hall of Oran, Samuel Cohen, whose birth is recorded opposite, married Kamra Erbib.\" So the register itself ties the birth record of 1874 to the marriage record of 1901. Image: ANOM, the French overseas archives.",
+   "fr": "Les âges des parents inscrits par l’officier dans les naissances de 1859 à 1874 ne sont pas cohérents (35, 50, 45, 45 pour le père) : ils ne décident rien.\nEn marge, le greffier du tribunal d’Oran a écrit, le 16 mars 1901 : « Par acte en date du trente janvier mil neuf cent un, inscrit le même jour à la mairie d’Oran, Samuel Cohen, dont la naissance est constatée ci-contre, a contracté mariage avec Kamra Erbib. » Le registre lui-même relie donc l’acte de naissance de 1874 à l’acte de mariage de 1901. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "sc4",
    "ico",
    "hto"
-  ]
+  ],
+  "geneanet": "https://en.geneanet.org/archival-registers/view/344848/430",
+  "ark": "ark:/61561/fad3ec9408651c486124258cd93e30d9",
+  "pid": "oran"
  },
  {
   "id": "d154",
@@ -5611,15 +5667,16 @@ const DOCS=[
    "fr": "Mariage de Joseph Benleb Cohen, drapier, né à Oran le 19 septembre 1859, avec Messaouda Sebaan, dix-neuf ans, née à Tiaret le 2 février 1865, fille de Chamouil Sebaan et d’Esther Teboul. Le père est porté ainsi : « Isaac Benleb Cohen, décédé à Oran le 1er janvier 1879, numéro 8 ». Puis vient le serment : l’époux et sa mère jurent que c’est par erreur que l’acte de décès le dit célibataire, et produisent la traduction du mariage d’Isaac Benleb Cohen et de Hanna Teboul, faite sur l’original par Illouz, interprète assermenté. Témoins : Sadia Dahan 46 ans, Eliaou Aknin 28 ans, Moïse Cohen 40 ans, Simon Friedman 27 ans."
   },
   "note": {
-   "he": "השבועה היא לב העניין. המשפחה נשבעה דווקא משום שהתמצית שקיבלה מהעירייה לא התאימה: היא תיארה רווק. אותה תמצית שגויה חוזרת גם בתעודת הנישואין של Zaharah ב-1893.",
-   "en": "The oath is the heart of the matter. The family had to swear exactly because the extract the town hall gave them did not fit: it described an unmarried man. The same wrong extract comes back in Zaharah’s marriage record of 1893.",
-   "fr": "Le serment est le cœur de l’affaire. La famille a dû jurer précisément parce que l’extrait remis par la mairie ne convenait pas : il décrivait un célibataire. Le même extrait erroné revient dans l’acte de mariage de Zaharah en 1893."
+   "he": "השבועה היא לב העניין. המשפחה נשבעה דווקא משום שהתמצית שקיבלה מהעירייה לא התאימה: היא תיארה רווק. אותה תמצית שגויה חוזרת גם בתעודת הנישואין של Zaharah ב-1893. התמונה של הדף הזה אינה נמסרת משרת התמונות של ANOM, אף שהתעודה במפתח שלו. לכן התצלום הוא לכידת מסך מ-Geneanet, והוא נשאר בגרסה הפרטית בלבד.",
+   "en": "The oath is the heart of the matter. The family had to swear exactly because the extract the town hall gave them did not fit: it described an unmarried man. The same wrong extract comes back in Zaharah’s marriage record of 1893. The image of this page is not served by ANOM’s image server, although the record is in its index.",
+   "fr": "Le serment est le cœur de l’affaire. La famille a dû jurer précisément parce que l’extrait remis par la mairie ne convenait pas : il décrivait un célibataire. Le même extrait erroné revient dans l’acte de mariage de Zaharah en 1893. L’image de cette page n’est pas servie par le serveur d’images de l’ANOM, bien que l’acte soit à son index."
   },
   "people": [
    "jbc",
    "ico",
    "hto"
-  ]
+  ],
+  "pid": "oran"
  },
  {
   "id": "d155",
@@ -5633,11 +5690,16 @@ const DOCS=[
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet — Oran 1889, image 406",
-   "en": "ANOM, via Geneanet — Oran 1889, image 406",
-   "fr": "ANOM, via Geneanet — Oran 1889, image 406"
+   "he": "ANOM, סליל 000948, תמונה 406",
+   "en": "ANOM, reel 000948, image 406",
+   "fr": "ANOM, bobine 000948, vue 406"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344799/406",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/8186e040d340a470e5c6be25f83ab2c2",
+  "img": [
+   "scans/anom-d155-acte.jpg",
+   "scans/anom-d155-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1889, mariages, acte 396",
   "title": {
    "he": "תעודת נישואין: Messaoud Cohen, אוראן 1889",
    "en": "Marriage record: Messaoud Cohen, Oran 1889",
@@ -5649,15 +5711,18 @@ const DOCS=[
    "fr": "Mariage de Messaoud Cohen, serrurier, né à Oran le 6 novembre 1864, avec Estrella Abouab. Le père : « Isaac Cohen, décédé à Oran le 13 novembre 1877 ». La mère Anna Touboul est présente. Témoins : Menahim Benoliel 36 ans, Abraham Serruya 46 ans, Isaac Aoudai 22 ans, et Charles Felkar (ou Fetkar), négociant, 27 ans."
   },
   "note": {
-   "he": "כאן, חמש שנים אחרי השבועה, נותנת אותה משפחה לאביה את התאריך הנכון: 13 בנובמבר 1877.",
-   "en": "Here, five years after the oath, the same family gives their father the right date: 13 November 1877.",
-   "fr": "Ici, cinq ans après le serment, la même famille donne à son père la bonne date : le 13 novembre 1877."
+   "he": "כאן, חמש שנים אחרי השבועה, נותנת אותה משפחה לאביה את התאריך הנכון: 13 בנובמבר 1877.\nהתעודה אומרת במילים מפורשות: \"בנם הבגיר של בני הזוג Isaac Cohen, שנפטר באוראן בשלושה-עשר בנובמבר אלף שמונה מאות שבעים ושבע, ושל הגברת Anna Touboul\". צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Here, five years after the oath, the same family gives their father the right date: 13 November 1877.\nThe record says in so many words: \"legitimate son of the spouses Isaac Cohen, died at Oran on the thirteenth of November eighteen hundred and seventy-seven, and of Dame Anna Touboul\". Image: ANOM, the French overseas archives.",
+   "fr": "Ici, cinq ans après le serment, la même famille donne à son père la bonne date : le 13 novembre 1877.\nL’acte dit en toutes lettres : « fils majeur des époux Isaac Cohen, décédé à Oran le treize novembre mil huit cent soixante-dix-sept, et de Dame Anna Touboul ». Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "mc3",
    "ico",
    "hto"
-  ]
+  ],
+  "geneanet": "https://en.geneanet.org/archival-registers/view/344799/406",
+  "ark": "ark:/61561/8186e040d340a470e5c6be25f83ab2c2",
+  "pid": "oran"
  },
  {
   "id": "d156",
@@ -5671,11 +5736,16 @@ const DOCS=[
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet — Oran 1901, image 58",
-   "en": "ANOM, via Geneanet — Oran 1901, image 58",
-   "fr": "ANOM, via Geneanet — Oran 1901, image 58"
+   "he": "ANOM, סליל 000960, תמונה 058",
+   "en": "ANOM, reel 000960, image 058",
+   "fr": "ANOM, bobine 000960, vue 058"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344744/58",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/e7bc734e50f4c7186b973be38aa76d94",
+  "img": [
+   "scans/anom-d156-acte.jpg",
+   "scans/anom-d156-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1901, mariages, acte 53",
   "title": {
    "he": "תעודת נישואין: Samuel Cohen, אוראן 1901",
    "en": "Marriage record: Samuel Cohen, Oran 1901",
@@ -5687,15 +5757,18 @@ const DOCS=[
    "fr": "Mariage de Samuel Cohen, marchand de légumes, né à Oran le 17 décembre 1874, avec Kamra Erbib. Le père : « Isaac Cohen, décédé à Oran le 13 novembre 1877 ». La mère Hanna Teboul est présente. Témoins : Maklouf Seror 33 ans, Abraham Benkimoun 33 ans, Aaron Karsenty 33 ans, Nathan Dahan 29 ans."
   },
   "note": {
-   "he": "תעודה שלישית, בלתי תלויה, שנותנת 13 בנובמבר 1877. Nathan Dahan, אחד העדים כאן, חוזר גם אצל משפחת Bendahan ב-1906.",
-   "en": "A third, independent record giving 13 November 1877. Nathan Dahan, a witness here, appears again with the Bendahan family in 1906.",
-   "fr": "Un troisième acte, indépendant, qui donne le 13 novembre 1877. Nathan Dahan, témoin ici, se retrouve chez les Bendahan en 1906."
+   "he": "תעודה שלישית, בלתי תלויה, שנותנת 13 בנובמבר 1877. Nathan Dahan, אחד העדים כאן, חוזר גם אצל משפחת Bendahan ב-1906.\nגם כאן, שתים-עשרה שנים אחרי נישואי Messaoud, רשום אותו תאריך: \"בנם הבגיר של בני הזוג Isaac Cohen, שנפטר באוראן בשלושה-עשר בנובמבר 1877, ושל הגברת Hanna Teboul\". הכלה Kamra Erbib נולדה באוראן ב-20 בינואר 1879, בתם של Moïse Erbib, צורף, ושל Meriem Sebbag המנוחה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "A third, independent record giving 13 November 1877. Nathan Dahan, a witness here, appears again with the Bendahan family in 1906.\nHere too, twelve years after Messaoud’s wedding, the same date stands: \"legitimate son of the spouses Isaac Cohen, died at Oran on 13 November 1877, and of Dame Hanna Teboul\". The bride Kamra Erbib was born at Oran on 20 January 1879, daughter of Moïse Erbib, jeweller, and of the late Meriem Sebbag. Image: ANOM, the French overseas archives.",
+   "fr": "Un troisième acte, indépendant, qui donne le 13 novembre 1877. Nathan Dahan, témoin ici, se retrouve chez les Bendahan en 1906.\nIci aussi, douze ans après le mariage de Messaoud, la même date figure : « fils majeur des époux Isaac Cohen, décédé à Oran le 13 novembre 1877, et de Dame Hanna Teboul ». L’épouse Kamra Erbib est née à Oran le 20 janvier 1879, fille de Moïse Erbib, bijoutier, et de feue Meriem Sebbag. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "sc4",
    "ico",
    "hto"
-  ]
+  ],
+  "geneanet": "https://en.geneanet.org/archival-registers/view/344744/58",
+  "ark": "ark:/61561/e7bc734e50f4c7186b973be38aa76d94",
+  "pid": "oran"
  },
  {
   "id": "d157",
@@ -5725,16 +5798,17 @@ const DOCS=[
    "fr": "Décédé le 17 mars 1906 à Oran, acte 523 : fils de feu Isaac Benleb et de Hanna Teboul. Le décès est déclaré par « Samuel Cohen, trente et un ans, marchand de légumes, frère du défunt »."
   },
   "note": {
-   "he": "זאת התעודה שסוגרת את הטבעת: היא קובעת בכתב ש-Joseph ו-Samuel היו אחים. מכאן שלאב אחד ויחיד ניתנו שני תאריכי פטירה שונים בתעודות הנישואין, ורק אחת משתי תעודות הפטירה מתאימה לבעלה של Hanna Touboul.",
-   "en": "This is the record that closes the circle: it states in writing that Joseph and Samuel were brothers. So one and the same father was given two different dates of death in the marriage records, and only one of the two death records fits a husband of Hanna Touboul.",
-   "fr": "C’est l’acte qui ferme la boucle : il déclare par écrit que Joseph et Samuel étaient frères. Un seul et même père a donc reçu deux dates de décès différentes dans les actes de mariage, et un seul des deux actes de décès convient à un époux de Hanna Touboul."
+   "he": "זאת התעודה שסוגרת את הטבעת: היא קובעת בכתב ש-Joseph ו-Samuel היו אחים. מכאן שלאב אחד ויחיד ניתנו שני תאריכי פטירה שונים בתעודות הנישואין, ורק אחת משתי תעודות הפטירה מתאימה לבעלה של Hanna Touboul. מרשם האוכלוסין של אוראן פתוח באתר של ANOM עד 1904 בלבד, ולכן אין לתעודה הזאת תצלום משם. התצלום הוא לכידת מסך מ-Geneanet, שמציג את הפנקסים עד 1918, והוא נשאר בגרסה הפרטית בלבד.",
+   "en": "This is the record that closes the circle: it states in writing that Joseph and Samuel were brothers. So one and the same father was given two different dates of death in the marriage records, and only one of the two death records fits a husband of Hanna Touboul. The Oran civil register is open on ANOM’s site only up to 1904, so there is no picture of this record from there.",
+   "fr": "C’est l’acte qui ferme la boucle : il déclare par écrit que Joseph et Samuel étaient frères. Un seul et même père a donc reçu deux dates de décès différentes dans les actes de mariage, et un seul des deux actes de décès convient à un époux de Hanna Touboul. L’état civil d’Oran n’est ouvert sur le site de l’ANOM que jusqu’en 1904 : il n’y a donc pas d’image de cet acte venant de là."
   },
   "people": [
    "jbc",
    "sc4",
    "ico",
    "hto"
-  ]
+  ],
+  "pid": "oran"
  },
  {
   "id": "d158",
@@ -5764,14 +5838,2234 @@ const DOCS=[
    "fr": "Le 31 décembre 1910, Messaouda Cohen, née à Oran le 27 avril 1862, épouse Chaloum Aknine, portefaix, né à Tétouan vers 1851. Le mariage légitime six enfants nés auparavant : Joseph (10 août 1882), Isaac (6 août 1885), Rachel (4 décembre 1887), Maklouf (15 mai 1890), Anna (25 août 1892) et Meriem (1er novembre 1900). Le père Isaac Cohen est porté décédé à Oran, sans date ; la mère Hanna Teboul vit à Oran et n’est pas présente. Témoin : Nathan Dahan, trente-neuf ans, employé."
   },
   "note": {
-   "he": "אותם הורים ואותו עד כמו בנישואי Samuel ב-1901. שהיא אחותה של Zaharah: סביר, לא מוכח.",
-   "en": "The same parents and the same witness as at Samuel’s wedding in 1901. That she is Zaharah’s sister: likely, not proven.",
-   "fr": "Les mêmes parents et le même témoin qu’au mariage de Samuel en 1901. Qu’elle soit la sœur de Zaharah : probable, non prouvé."
+   "he": "אותם הורים ואותו עד כמו בנישואי Samuel ב-1901. שהיא אחותה של Zaharah: סביר, לא מוכח. מרשם האוכלוסין של אוראן פתוח באתר של ANOM עד 1904 בלבד, ולכן אין לתעודה הזאת תצלום משם. התצלום הוא לכידת מסך מ-Geneanet, שמציג את הפנקסים עד 1918, והוא נשאר בגרסה הפרטית בלבד.",
+   "en": "The same parents and the same witness as at Samuel’s wedding in 1901. That she is Zaharah’s sister: likely, not proven. The Oran civil register is open on ANOM’s site only up to 1904, so there is no picture of this record from there.",
+   "fr": "Les mêmes parents et le même témoin qu’au mariage de Samuel en 1901. Qu’elle soit la sœur de Zaharah : probable, non prouvé. L’état civil d’Oran n’est ouvert sur le site de l’ANOM que jusqu’en 1904 : il n’y a donc pas d’image de cet acte venant de là."
   },
   "people": [
    "mc2",
    "ico",
    "hto"
+  ],
+  "pid": "oran"
+ },
+ {
+  "id": "d159",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1891-12-24",
+  "act": "Misserghin 1891, acte 99",
+  "place": {
+   "he": "Misserghin",
+   "en": "Misserghin",
+   "fr": "Misserghin"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/343080/27",
+  "title": {
+   "he": "תעודת לידה: Félicité Medioni, Misserghin 1891",
+   "en": "Birth record: Félicité Medioni, Misserghin 1891",
+   "fr": "Acte de naissance : Félicité Medioni, Misserghin 1891"
+  },
+  "transcript": {
+   "he": "נולדה ב-24 בדצמבר 1891 בשתיים אחר הצהריים ב-Misserghin, ונרשמה למחרת, תעודה 99. בתם של Eliaou Medioni, פועל יומי, בן ארבעים, ושל Rachel Touboul. השם כתוב שם \"Félicitée\".",
+   "en": "Born 24 December 1891 at two in the afternoon at Misserghin, registered the next day, act 99. Daughter of Eliaou Medioni, day labourer, forty, and Rachel Touboul. The name is written there \"Félicitée\".",
+   "fr": "Née le 24 décembre 1891 à deux heures du soir à Misserghin, enregistrée le lendemain, acte 99. Fille d’Eliaou Medioni, journalier, quarante ans, et de Rachel Touboul. Le prénom y est écrit « Félicitée »."
+  },
+  "note": {
+   "he": "התעודה מתקנת את מה שעמד באתר, 23 בדצמבר 1892, שבא מאילנות יוחסין, ואת ההערה שהיא איננה בפנקס של Misserghin: היא בפנקס של 1891.",
+   "en": "The record corrects what the site carried, 23 December 1892, which came from family trees, and the note that she is not in the Misserghin register: she is in the register of 1891.",
+   "fr": "L’acte corrige ce que portait le site, le 23 décembre 1892, venu d’arbres généalogiques, et la note disant qu’elle n’est pas au registre de Misserghin : elle est à celui de 1891."
+  },
+  "people": [
+   "e92",
+   "elm",
+   "rto"
+  ],
+  "pid": "misserghin"
+ },
+ {
+  "id": "d160",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1898-06-18",
+  "act": "Misserghin 1898, acte 57",
+  "place": {
+   "he": "Misserghin",
+   "en": "Misserghin",
+   "fr": "Misserghin"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/343077/15",
+  "title": {
+   "he": "תעודת לידה: Joséphine Medioni, Misserghin 1898",
+   "en": "Birth record: Joséphine Medioni, Misserghin 1898",
+   "fr": "Acte de naissance : Joséphine Medioni, Misserghin 1898"
+  },
+  "transcript": {
+   "he": "נולדה ב-18 ביוני 1898 בשלוש לפנות בוקר ב-Misserghin, ונרשמה ב-20 ביוני, תעודה 57. בתם הטבעית המוכרת של Moïse Medioni, בן שלושים ושתיים, סוחר, ושל Fortunée Medioni.",
+   "en": "Born 18 June 1898 at three in the morning at Misserghin, registered 20 June, act 57. Recognised natural daughter of Moïse Medioni, thirty-two, merchant, and Fortunée Medioni.",
+   "fr": "Née le 18 juin 1898 à trois heures du matin à Misserghin, enregistrée le 20 juin, acte 57. Fille naturelle reconnue de Moïse Medioni, trente-deux ans, négociant, et de Fortunée Medioni."
+  },
+  "note": {
+   "he": "באתר עמד 20 ביוני, שהוא יום הרישום ולא יום הלידה.",
+   "en": "The site carried 20 June, which is the day of registration and not the day of birth.",
+   "fr": "Le site portait le 20 juin, jour de l’enregistrement et non de la naissance."
+  },
+  "people": [
+   "jos",
+   "moi",
+   "for"
+  ],
+  "pid": "misserghin"
+ },
+ {
+  "id": "d161",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1896-03-12",
+  "act": "Misserghin 1896, actes 39 and 40",
+  "place": {
+   "he": "Misserghin",
+   "en": "Misserghin",
+   "fr": "Misserghin"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/343068/11",
+  "title": {
+   "he": "תעודות לידה: Esther ו-Rachel Medioni, תאומות, Misserghin 1896",
+   "en": "Birth records: Esther and Rachel Medioni, twins, Misserghin 1896",
+   "fr": "Actes de naissance : Esther et Rachel Medioni, jumelles, Misserghin 1896"
+  },
+  "transcript": {
+   "he": "נולדו ב-12 במרץ 1896 בשש אחר הצהריים ב-Misserghin, ונרשמו ב-14 במרץ. תעודה 39: Esther, \"התאומה שיצאה ראשונה\"; תעודה 40: Rachel, \"התאומה שיצאה שנייה\". שתיהן בנותיהם הטבעיות המוכרות של Moïse Medioni, בן שלושים, פקיד, ושל Fortunée Medioni, בת עשרים וחמש. בשוליים של תעודת Esther: הוכשרה בנישואי ההורים ב-21 בדצמבר 1898. Moïse חותם.",
+   "en": "Born 12 March 1896 at six in the evening at Misserghin, registered 14 March. Act 39: Esther, \"the twin who came out first\"; act 40: Rachel, \"the twin who came out second\". Both recognised natural daughters of Moïse Medioni, thirty, employee, and Fortunée Medioni, twenty-five. Margin of Esther’s act: legitimated by the parents’ marriage of 21 December 1898. Moïse signs.",
+   "fr": "Nées le 12 mars 1896 à six heures du soir à Misserghin, enregistrées le 14 mars. Acte 39 : Esther, « jumelle sortie première » ; acte 40 : Rachel, « jumelle sortie seconde ». Toutes deux filles naturelles reconnues de Moïse Medioni, trente ans, employé, et de Fortunée Medioni, vingt-cinq ans. En marge de l’acte d’Esther : légitimée par le mariage des parents du 21 décembre 1898. Moïse signe."
+  },
+  "note": {
+   "he": "עד עכשיו לא ידענו מי משתיהן נולדה ראשונה.",
+   "en": "Until now we did not know which of the two was born first.",
+   "fr": "Jusqu’ici nous ne savions pas laquelle des deux était née la première."
+  },
+  "people": [
+   "esm",
+   "ram",
+   "moi",
+   "for"
+  ],
+  "pid": "misserghin"
+ },
+ {
+  "id": "d162",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1877-12-24",
+  "act": "Misserghin 1878, acte 12",
+  "place": {
+   "he": "Misserghin",
+   "en": "Misserghin",
+   "fr": "Misserghin"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/342953/4",
+  "title": {
+   "he": "העתק תעודת הפטירה: Joseph Medioni, Misserghin 1878",
+   "en": "Copy of the death record: Joseph Medioni, Misserghin 1878",
+   "fr": "Transcription de l’acte de décès : Joseph Medioni, Misserghin 1878"
+  },
+  "transcript": {
+   "he": "תעודת הפטירה שלו מאוראן, 25 בדצמבר 1877, הועתקה לפנקס של Misserghin כתעודה 12 של 1878: נפטר ב-24 בדצמבר בצהריים, ב-rue Wagram, \"אצל דודתו\".",
+   "en": "His Oran death record of 25 December 1877 was copied into the Misserghin register as act 12 of 1878: died 24 December at noon, rue Wagram, \"at his aunt’s\".",
+   "fr": "Son acte de décès d’Oran du 25 décembre 1877 a été transcrit au registre de Misserghin comme acte 12 de 1878 : décédé le 24 décembre à midi, rue Wagram, « chez sa tante »."
+  },
+  "note": {
+   "he": "העתק שני, בכתב ברור. \"אצל דודתו\" הוא פרט חדש: התינוק בן היומיים לא היה בבית הוריו ב-Misserghin אלא באוראן.",
+   "en": "A second copy, in a clear hand. \"At his aunt’s\" is new: the two-day-old baby was not at his parents’ house at Misserghin but at Oran.",
+   "fr": "Une seconde copie, d’une écriture claire. « Chez sa tante » est nouveau : le bébé de deux jours n’était pas chez ses parents à Misserghin mais à Oran."
+  },
+  "people": [
+   "jo7",
+   "elm",
+   "rto"
+  ],
+  "pid": "misserghin"
+ },
+ {
+  "id": "d163",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1877-09-08",
+  "act": "Misserghin 1877, acte 41",
+  "place": {
+   "he": "Misserghin",
+   "en": "Misserghin",
+   "fr": "Misserghin"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/342965/11",
+  "title": {
+   "he": "העתק תעודת הפטירה: Isaac Eliaou Medioni, Misserghin 1877",
+   "en": "Copy of the death record: Isaac Eliaou Medioni, Misserghin 1877",
+   "fr": "Transcription de l’acte de décès : Isaac Eliaou Medioni, Misserghin 1877"
+  },
+  "transcript": {
+   "he": "תעודת הפטירה מאוראן, 8 בספטמבר 1877, הועתקה לפנקס של Misserghin ב-13 בנובמבר 1877 כתעודה 41. הסב Chaloum Medioni הוא אחד משני המצהירים.",
+   "en": "The Oran death record of 8 September 1877 was copied into the Misserghin register on 13 November 1877 as act 41. The grandfather Chaloum Medioni is one of the two who declared it.",
+   "fr": "L’acte de décès d’Oran du 8 septembre 1877 a été transcrit au registre de Misserghin le 13 novembre 1877, acte 41. Le grand-père Chaloum Medioni est l’un des deux déclarants."
+  },
+  "note": {
+   "he": "העתק שני של התעודה שכבר באתר.",
+   "en": "A second copy of the record already on the site.",
+   "fr": "Une seconde copie de l’acte déjà au site."
+  },
+  "people": [
+   "ee0",
+   "elm",
+   "rto",
+   "c1a"
+  ],
+  "pid": "misserghin"
+ },
+ {
+  "id": "d164",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1891-10-25",
+  "act": "Oran 1891, acte 2180",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344729/581",
+  "title": {
+   "he": "תעודת פטירה: Abraham Medioni, אוראן 1891",
+   "en": "Death record: Abraham Medioni, Oran 1891",
+   "fr": "Acte de décès : Abraham Medioni, Oran 1891"
+  },
+  "transcript": {
+   "he": "נפטר ב-25 באוקטובר 1891 באחת אחר הצהריים, אוראן, rue de Wagram, \"בית Medioni\", בן שמונה, בנם של Eliaou ושל Rachel Touboul, תעודה 2180. את הפטירה הצהיר דודו Messaoud Medioni, בן עשרים וארבע.",
+   "en": "Died 25 October 1891 at one in the afternoon, Oran, rue de Wagram, \"maison Medioni\", aged eight, son of Eliaou and Rachel Touboul, act 2180. Declared by his uncle Messaoud Medioni, twenty-four.",
+   "fr": "Décédé le 25 octobre 1891 à une heure du soir, Oran, rue de Wagram, « maison Medioni », âgé de huit ans, fils d’Eliaou et de Rachel Touboul, acte 2180. Déclaré par son oncle Messaoud Medioni, vingt-quatre ans."
+  },
+  "note": {
+   "he": "עד עכשיו עמדה פטירתו רק על אילנות יוחסין. התעודה גם מראה שבית המשפחה היה ב-rue de Wagram, וש-Messaoud, יליד 1867, היה דודו.",
+   "en": "Until now his death rested only on family trees. The record also shows that the family house was in rue de Wagram, and that Messaoud, born 1867, was his uncle.",
+   "fr": "Jusqu’ici son décès ne reposait que sur des arbres. L’acte montre aussi que la maison de la famille était rue de Wagram, et que Messaoud, né en 1867, était son oncle."
+  },
+  "people": [
+   "ab1",
+   "elm",
+   "rto",
+   "mes"
+  ],
+  "pid": "oran"
+ },
+ {
+  "id": "d165",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1885-11-19",
+  "act": "Oran 1885, acte 1832",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344726/486",
+  "title": {
+   "he": "תעודת פטירה: Carmel Medioni, אוראן 1885",
+   "en": "Death record: Carmel Medioni, Oran 1885",
+   "fr": "Acte de décès : Carmel Medioni, Oran 1885"
+  },
+  "transcript": {
+   "he": "נפטרה ב-19 בנובמבר 1885 בחמש לפנות בוקר, בבית ההורים ב-rue de la Révolution 79 באוראן, בת שמונה ימים, בתם של Eliaou ושל Rachel Teboul, תעודה 1832.",
+   "en": "Died 19 November 1885 at five in the morning, at the parents’ home, 79 rue de la Révolution, Oran, aged eight days, daughter of Eliaou and Rachel Teboul, act 1832.",
+   "fr": "Décédée le 19 novembre 1885 à cinq heures du matin, au domicile des parents, 79 rue de la Révolution, Oran, âgée de huit jours, fille d’Eliaou et de Rachel Teboul, acte 1832."
+  },
+  "note": {
+   "he": "פטירתה לא הייתה באתר. התעודה גם מאשרת שהייתה בת, כפי שאומרת תעודת הלידה.",
+   "en": "Her death was not on the site. The record also confirms that she was a girl, as her birth record says.",
+   "fr": "Son décès ne figurait pas au site. L’acte confirme aussi que c’était une fille, comme le dit son acte de naissance."
+  },
+  "people": [
+   "e85",
+   "elm",
+   "rto"
+  ],
+  "pid": "oran"
+ },
+ {
+  "id": "d166",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1899-06-01",
+  "act": "Oran 1899, acte 1172",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344692/313",
+  "title": {
+   "he": "תעודת פטירה: Joséphine Medioni, אוראן 1899",
+   "en": "Death record: Joséphine Medioni, Oran 1899",
+   "fr": "Acte de décès : Joséphine Medioni, Oran 1899"
+  },
+  "transcript": {
+   "he": "נפטרה ב-1 ביוני 1899 באחת אחר הצהריים, אוראן, rue d’Austerlitz 64, בת אחד-עשר חודשים וחצי, בתם של Moïse ושל Fortunée Medioni, תעודה 1172 של 2 ביוני. אחד המצהירים הוא Moïse Schoukroun, פועל יומי.",
+   "en": "Died 1 June 1899 at one in the afternoon, Oran, 64 rue d’Austerlitz, aged eleven months and a half, daughter of Moïse and Fortunée Medioni, act 1172 of 2 June. One of the declarants is a Moïse Schoukroun, day labourer.",
+   "fr": "Décédée le 1er juin 1899 à une heure du soir, Oran, 64 rue d’Austerlitz, âgée de onze mois et demi, fille de Moïse et de Fortunée Medioni, acte 1172 du 2 juin. L’un des déclarants est un Moïse Schoukroun, journalier."
+  },
+  "note": {
+   "he": "עד עכשיו עמדה פטירתה רק על אילנות יוחסין. השם Schoukroun חוזר בצד השני של המשפחה, אצל Yamina Schoukroun.",
+   "en": "Until now her death rested only on family trees. The name Schoukroun comes back on the other side of the family, with Yamina Schoukroun.",
+   "fr": "Jusqu’ici son décès ne reposait que sur des arbres. Le nom Schoukroun revient de l’autre côté de la famille, avec Yamina Schoukroun."
+  },
+  "people": [
+   "jos",
+   "moi",
+   "for"
+  ],
+  "pid": "oran"
+ },
+ {
+  "id": "d167",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1899-08-05",
+  "act": "Oran 1899, acte 1557",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344692/416",
+  "title": {
+   "he": "תעודת פטירה: David Medioni, אוראן 1899",
+   "en": "Death record: David Medioni, Oran 1899",
+   "fr": "Acte de décès : David Medioni, Oran 1899"
+  },
+  "transcript": {
+   "he": "נפטר ב-5 באוגוסט 1899 בתשע בבוקר, אוראן, rue de Wagram 47, בן עשרים ואחד חודשים, בנם של Eliaou ושל Rachel Touboul, תעודה 1557.",
+   "en": "Died 5 August 1899 at nine in the morning, Oran, 47 rue de Wagram, aged twenty-one months, son of Eliaou and Rachel Touboul, act 1557.",
+   "fr": "Décédé le 5 août 1899 à neuf heures du matin, Oran, 47 rue de Wagram, âgé de vingt et un mois, fils d’Eliaou et de Rachel Touboul, acte 1557."
+  },
+  "note": {
+   "he": "עד עכשיו עמדה פטירתו רק על אילנות יוחסין. עכשיו יש גם את מספר הבית ב-rue de Wagram.",
+   "en": "Until now his death rested only on family trees. Now there is the house number in rue de Wagram as well.",
+   "fr": "Jusqu’ici son décès ne reposait que sur des arbres. On a maintenant aussi le numéro de la maison rue de Wagram."
+  },
+  "people": [
+   "ee4",
+   "elm",
+   "rto"
+  ],
+  "pid": "oran"
+ },
+ {
+  "id": "d168",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1861-06-20",
+  "act": "Oran 1861, acte 655",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344839/202",
+  "title": {
+   "he": "תעודת לידה: Hanna Medioni, אוראן 1861",
+   "en": "Birth record: Hanna Medioni, Oran 1861",
+   "fr": "Acte de naissance : Hanna Medioni, Oran 1861"
+  },
+  "transcript": {
+   "he": "נולדה ב-20 ביוני 1861 בחמש אחר הצהריים, אוראן, rue d’Austerlitz; נרשמה ב-22 ביוני, תעודה 655. האב Schaloum El Medioni, בן שלושים ושבע, גנן; האם Esther Sayac, בת שלושים. עד: \"Jacob Sayac, אחיה של היולדת, בן שלושים ושלוש, פועל יומי\", מ-rue Wagram.",
+   "en": "Born 20 June 1861 at five in the afternoon, Oran, rue d’Austerlitz; registered 22 June, act 655. Father Schaloum El Medioni, thirty-seven, gardener; mother Esther Sayac, thirty. Witness: \"Jacob Sayac, brother of the mother, thirty-three, day labourer\", of rue Wagram.",
+   "fr": "Née le 20 juin 1861 à cinq heures du soir, Oran, rue d’Austerlitz ; enregistrée le 22 juin, acte 655. Père Schaloum El Medioni, trente-sept ans, jardinier ; mère Esther Sayac, trente ans. Témoin : « Jacob Sayac, frère de l’accouchée, trente-trois ans, journalier », rue Wagram."
+  },
+  "note": {
+   "he": "התעודה עושה שני דברים: היא נותנת ל-Hanna את תעודת הלידה שלה, והיא מוכיחה בכתב שהיה ל-Esther Sayac אח בשם Jacob, יליד 1828 בערך. עד עכשיו הוא עמד רק על אילן היוחסין של David Gordon. האב כתוב כאן \"El Medioni\", בשנת 1861.",
+   "en": "The record does two things: it gives Hanna her own birth record, and it proves in writing that Esther Sayac had a brother Jacob, born about 1828. Until now he stood only in David Gordon’s tree. The father is written here \"El Medioni\", in 1861.",
+   "fr": "L’acte fait deux choses : il donne à Hanna son propre acte de naissance, et il prouve par écrit qu’Esther Sayac avait un frère Jacob, né vers 1828. Jusqu’ici il ne figurait que dans l’arbre de David Gordon. Le père y est écrit « El Medioni », en 1861."
+  },
+  "people": [
+   "han",
+   "c1a",
+   "c1b",
+   "jsy"
+  ],
+  "pid": "oran"
+ },
+ {
+  "id": "d169",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1892-06-07",
+  "act": "Sidi-Bel-Abbès 1892, acte 320",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/350993/86",
+  "title": {
+   "he": "תעודת פטירה: Rachel Ben Mouha, Sidi-Bel-Abbès 1892",
+   "en": "Death record: Rachel Ben Mouha, Sidi-Bel-Abbès 1892",
+   "fr": "Acte de décès : Rachel Ben Mouha, Sidi-Bel-Abbès 1892"
+  },
+  "transcript": {
+   "he": "נפטרה ב-7 ביוני 1892 בצהריים, Sidi-Bel-Abbès, rue Lord Byron, בבית ההורים, בת חמש, בתם של Isaac Ben Mouha, סנדלר, ושל Messaouda Sananes, תעודה 320. המצהירים: David Benzimra, אוכפן, בן ארבעים ושמונה, ו-Samuel Fimat, בן ארבעים וחמש, ידידי המשפחה.",
+   "en": "Died 7 June 1892 at noon, Sidi-Bel-Abbès, rue Lord Byron, at the parents’ home, aged five, daughter of Isaac Ben Mouha, shoemaker, and Messaouda Sananes, act 320. Declared by David Benzimra, saddler, forty-eight, and Samuel Fimat, forty-five, friends of the parents.",
+   "fr": "Décédée le 7 juin 1892 à midi, Sidi-Bel-Abbès, rue Lord Byron, au domicile des parents, âgée de cinq ans, fille d’Isaac Ben Mouha, cordonnier, et de Messaouda Sananes, acte 320. Déclarée par David Benzimra, bourrelier, quarante-huit ans, et Samuel Fimat, quarante-cinq ans, amis des parents."
+  },
+  "note": {
+   "he": "באתר עמדה רק השנה. התעודה נותנת את היום ואת הרחוב.",
+   "en": "The site had only the year. The record gives the day and the street.",
+   "fr": "Le site n’avait que l’année. L’acte donne le jour et la rue."
+  },
+  "people": [
+   "rbm",
+   "ib",
+   "ms"
+  ],
+  "pid": "sba"
+ },
+ {
+  "id": "d170",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1894-04-16",
+  "act": "Sidi-Bel-Abbès 1894, acte 232",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/351023/64",
+  "title": {
+   "he": "תעודת פטירה: Salomon Ben Mouha, Sidi-Bel-Abbès 1894",
+   "en": "Death record: Salomon Ben Mouha, Sidi-Bel-Abbès 1894",
+   "fr": "Acte de décès : Salomon Ben Mouha, Sidi-Bel-Abbès 1894"
+  },
+  "transcript": {
+   "he": "נפטר ב-16 באפריל 1894 באחת-עשרה בבוקר, Sidi-Bel-Abbès, rue Lord Byron, בן חודש וחצי, בנם של Isaac Ben Mouha, סנדלר, ושל Messaouda Sananes, תעודה 232. המצהירים: אביו, בן ארבעים ושלוש, ו-David Benzimra, אוכפן, בן ארבעים ושמונה.",
+   "en": "Died 16 April 1894 at eleven in the morning, Sidi-Bel-Abbès, rue Lord Byron, aged one month and a half, son of Isaac Ben Mouha, shoemaker, and Messaouda Sananes, act 232. Declared by his father, forty-three, and David Benzimra, saddler, forty-eight.",
+   "fr": "Décédé le 16 avril 1894 à onze heures du matin, Sidi-Bel-Abbès, rue Lord Byron, âgé d’un mois et demi, fils d’Isaac Ben Mouha, cordonnier, et de Messaouda Sananes, acte 232. Déclaré par son père, quarante-trois ans, et David Benzimra, bourrelier, quarante-huit ans."
+  },
+  "note": {
+   "he": "גילו של Isaac בתעודה, ארבעים ושלוש ב-1894, נותן לידה בערך ב-1851. David Benzimra עמד לצד המשפחה בשתי הפטירות.",
+   "en": "Isaac’s age in the record, forty-three in 1894, gives a birth about 1851. David Benzimra stood by the family at both deaths.",
+   "fr": "L’âge d’Isaac dans l’acte, quarante-trois ans en 1894, donne une naissance vers 1851. David Benzimra était aux côtés de la famille aux deux décès."
+  },
+  "people": [
+   "slb",
+   "ib",
+   "ms"
+  ],
+  "pid": "sba"
+ },
+ {
+  "id": "d171",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1911-02-01",
+  "act": "Sidi-Bel-Abbès 1911, actes 124 and 102",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/351122/38",
+  "title": {
+   "he": "תעודות לידה: Fortunée Abekacera ותאומתה, Sidi-Bel-Abbès 1911",
+   "en": "Birth records: Fortunée Abekacera and her twin, Sidi-Bel-Abbès 1911",
+   "fr": "Actes de naissance : Fortunée Abekacera et sa jumelle, Sidi-Bel-Abbès 1911"
+  },
+  "transcript": {
+   "he": "תעודה 124: Fortunée נולדה ב-1 בפברואר 1911 באחת לפנות בוקר, Sidi-Bel-Abbès, rue Flatters, \"התאומה הראשונה\", בתם הטבעית המוכרת של Nessim Abekacera, סנדלר, בן עשרים ושש, ושל Yamina Schoukroun, בת עשרים וחמש, \"שניהם רווקים\". בשוליים: נפטרה ביולי 1912. תעודה 102: תאומה שנייה, בת, שנולדה מתה באותו בית בחצי השעה שאחריה. עד בשתיהן: David Benzimra.",
+   "en": "Act 124: Fortunée born 1 February 1911 at one in the morning, Sidi-Bel-Abbès, rue Flatters, \"first twin\", recognised natural daughter of Nessim Abekacera, shoemaker, twenty-six, and Yamina Schoukroun, twenty-five, \"both unmarried\". Margin: died July 1912. Act 102: a second twin, a girl, stillborn in the same house half an hour later. Witness at both: David Benzimra.",
+   "fr": "Acte 124 : Fortunée née le 1er février 1911 à une heure du matin, Sidi-Bel-Abbès, rue Flatters, « première jumelle », fille naturelle reconnue de Nessim Abekacera, cordonnier, vingt-six ans, et de Yamina Schoukroun, vingt-cinq ans, « tous deux célibataires ». En marge : décédée en juillet 1912. Acte 102 : une seconde jumelle, fille, née sans vie dans la même maison une demi-heure plus tard. Témoin aux deux : David Benzimra."
+  },
+  "note": {
+   "he": "באתר עמדו רק השנים. יום הפטירה בשוליים, 10 או 17 ביולי 1912, טעון קריאה נוספת. אותו David Benzimra שעמד לצד משפחת Ben Mouha ב-1892 וב-1894 עומד כאן לצד משפחת Abekacera, תשע-עשרה שנים לפני שהמשפחות התחתנו זו עם זו.",
+   "en": "The site had only the years. The day of death in the margin, 10 or 17 July 1912, needs a second reading. The same David Benzimra who stood by the Ben Mouha family in 1892 and 1894 stands here by the Abekacera family, nineteen years before the two families married.",
+   "fr": "Le site n’avait que les années. Le jour du décès en marge, 10 ou 17 juillet 1912, reste à relire. Le même David Benzimra qui assistait la famille Ben Mouha en 1892 et 1894 assiste ici la famille Abekacera, dix-neuf ans avant que les deux familles ne s’allient."
+  },
+  "people": [
+   "fab",
+   "fa2",
+   "nab",
+   "ysc"
+  ],
+  "pid": "sba"
+ },
+ {
+  "id": "d172",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1891-06-15",
+  "act": "Oran 1891, acte 1208",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344866/356",
+  "title": {
+   "he": "תעודת לידה: Messaoud Beddoh, אוראן 1891",
+   "en": "Birth record: Messaoud Beddoh, Oran 1891",
+   "fr": "Acte de naissance : Messaoud Beddoh, Oran 1891"
+  },
+  "transcript": {
+   "he": "נולד ב-15 ביוני 1891 בשמונה בבוקר, אוראן, rue de Tlemcen 3; נרשם ב-17 ביוני, תעודה 1208. האב סוחר, בן שלושים ושלוש; האם בת שלושים. עד: Joseph Sayag, סוחר, בן עשרים ותשעה.",
+   "en": "Born 15 June 1891 at eight in the morning, Oran, 3 rue de Tlemcen; registered 17 June, act 1208. The father a merchant, thirty-three; the mother thirty. Witness: Joseph Sayag, merchant, twenty-nine.",
+   "fr": "Né le 15 juin 1891 à huit heures du matin, Oran, 3 rue de Tlemcen ; enregistré le 17 juin, acte 1208. Le père négociant, trente-trois ans ; la mère trente ans. Témoin : Joseph Sayag, négociant, vingt-neuf ans."
+  },
+  "note": {
+   "he": "בן של Hanna שלא היה בידינו; עד עכשיו עמד רק על אילן היוחסין של David Gordon. את הצילום העלה ל-Geneanet pierrebenoliel מתוך ANOM.",
+   "en": "A child of Hanna we did not have; until now he stood only in David Gordon’s tree. The picture was uploaded to Geneanet by pierrebenoliel from ANOM.",
+   "fr": "Un enfant de Hanna que nous n’avions pas ; jusqu’ici il ne figurait que dans l’arbre de David Gordon. L’image a été déposée sur Geneanet par pierrebenoliel, d’après l’ANOM."
+  },
+  "people": [
+   "bd1",
+   "han",
+   "sbd"
+  ],
+  "pid": "oran"
+ },
+ {
+  "id": "d173",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1893-02-17",
+  "act": "Oran 1893, acte 431",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344856/123",
+  "title": {
+   "he": "תעודת לידה: Esther Beddoh, אוראן 1893",
+   "en": "Birth record: Esther Beddoh, Oran 1893",
+   "fr": "Acte de naissance : Esther Beddoh, Oran 1893"
+  },
+  "transcript": {
+   "he": "נולדה ב-17 בפברואר 1893 באחת-עשרה בלילה באוראן; נרשמה ב-18 בפברואר, תעודה 431. בשוליים: נישאה באוראן ב-30 ביוני 1920 ל-Elie Benhamou.",
+   "en": "Born 17 February 1893 at eleven at night at Oran; registered 18 February, act 431. Margin: married at Oran 30 June 1920 to Elie Benhamou.",
+   "fr": "Née le 17 février 1893 à onze heures du soir à Oran ; enregistrée le 18 février, acte 431. En marge : mariée à Oran le 30 juin 1920 avec Elie Benhamou."
+  },
+  "note": {
+   "he": "התעודה נותנת גם את לידתה וגם את נישואיה, ומעלה אותה מ\"סביר\" למתועד. שמו המלא של הבעל, Eliaou Elie, בא מאילן היוחסין של chantalou6 ונשאר סביר.",
+   "en": "The record gives both her birth and her marriage, and raises her from likely to documented. The husband’s full first name, Eliaou Elie, comes from the tree of chantalou6 and stays likely.",
+   "fr": "L’acte donne sa naissance et son mariage, et la fait passer de probable à documenté. Le prénom complet du mari, Eliaou Elie, vient de l’arbre de chantalou6 et reste probable."
+  },
+  "people": [
+   "ebd",
+   "han",
+   "sbd"
+  ],
+  "pid": "oran"
+ },
+ {
+  "id": "d174",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1891-03-15",
+  "act": "Mascara 1891, acte 62",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341673/12",
+  "title": {
+   "he": "תעודת לידה: Joseph Medioni, Mascara 1891",
+   "en": "Birth record: Joseph Medioni, Mascara 1891",
+   "fr": "Acte de naissance : Joseph Medioni, Mascara 1891"
+  },
+  "transcript": {
+   "he": "נולד ב-15 במרץ 1891 ונרשם למחרת בשמונה בבוקר, Mascara, rue de Frenda, \"בית Salah\", תעודה 62. בנם החוקי של Samuel Medioni, בן ארבעים ואחת, ושל Nedjma Ben Saïd, בת שלושים ושמונה. עד: Makhlouf Marciano, בעל בית קפה, בן ארבעים ואחת.",
+   "en": "Born 15 March 1891 and registered the next day at eight in the morning, Mascara, rue de Frenda, \"maison Salah\", act 62. Legitimate son of Samuel Medioni, forty-one, and Nedjma Ben Saïd, thirty-eight. Witness: Makhlouf Marciano, coffee-house keeper, forty-one.",
+   "fr": "Né le 15 mars 1891 et enregistré le lendemain à huit heures du matin, Mascara, rue de Frenda, « maison Salah », acte 62. Fils légitime de Samuel Medioni, quarante et un ans, et de Nedjma Ben Saïd, trente-huit ans. Témoin : Makhlouf Marciano, cafetier, quarante et un ans."
+  },
+  "note": {
+   "he": "מעלה אותו מ\"סביר\" למתועד, ונותן את כתובת המשפחה ב-Mascara. מקצועו של האב כתוב \"fripier\" או \"bourrelier\", וטעון קריאה נוספת.",
+   "en": "Raises him from likely to documented, and gives the family’s address at Mascara. The father’s trade is written \"fripier\" or \"bourrelier\", and needs a second reading.",
+   "fr": "Le fait passer de probable à documenté, et donne l’adresse de la famille à Mascara. Le métier du père est écrit « fripier » ou « bourrelier », à relire."
+  },
+  "people": [
+   "s91",
+   "sm2",
+   "nd2"
+  ],
+  "pid": "mascara"
+ },
+ {
+  "id": "d175",
+  "kind": "newspaper",
+  "conf": "documented",
+  "date": "1930-04-01",
+  "act": "Le Progrès de Sidi-Bel-Abbès, 1 avril 1930, p. 1",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "repo": {
+   "he": "Gallica, הספרייה הלאומית של צרפת",
+   "en": "Gallica, National Library of France",
+   "fr": "Gallica, Bibliothèque nationale de France"
+  },
+  "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5745369c/f1.item",
+  "img": [
+   "scans/geneanet-progres-bel-abbes-1930-04-01-fiancailles-raoul-moha-clothilde-abecassera.jpg",
+   "scans/geneanet-progres-bel-abbes-1930-04-01-page.jpg"
+  ],
+  "credit": "Gallica / Bibliothèque nationale de France, domaine public",
+  "title": {
+   "he": "הודעת האירוסין של Raoul ו-Clothilde, Le Progrès, אפריל 1930",
+   "en": "The engagement notice of Raoul and Clothilde, Le Progrès, April 1930",
+   "fr": "L’annonce des fiançailles de Raoul et Clothilde, Le Progrès, avril 1930"
+  },
+  "transcript": {
+   "he": "במדור \"Bloc-notes\" של Le Progrès de Sidi-Bel-Abbès, ביום שלישי 1 באפריל 1930, בעמוד הראשון: \"ברכותינו הטובות ביותר למר Raoul Moha, הסוחר הנחמד מ-Boukanefis, ולעלמה Clotide Abecassera, בתם של מר וגברת Nessin Abecassera, שאירוסיהם נחוגו זה עתה.\"",
+   "en": "In the \"Bloc-notes\" column of Le Progrès de Sidi-Bel-Abbès, on Tuesday 1 April 1930, on the front page: \"Our best congratulations to M. Raoul Moha, the likeable shopkeeper of Boukanefis, and to Mlle Clotide Abecassera, daughter of M. and Mme Nessin Abecassera, whose engagement has just been celebrated.\"",
+   "fr": "Dans la rubrique « Bloc-notes » du Progrès de Sidi-Bel-Abbès, le mardi 1er avril 1930, en première page : « Nos félicitations les meilleures à M. Raoul Moha, le sympathique commerçant de Boukanefis et à Melle Clotide Abecassera fille de M. et Mme Nessin Abecassera, dont les fiançailles viennent d’être célébrées. »"
+  },
+  "note": {
+   "he": "העיתון מספר שלושה דברים שלא ידענו: בעיתון הוא נקרא Raoul MOHA, בלי \"Ben\"; הוא היה סוחר ב-Boukanefis; ואביה של Clothilde, Nessim, היה בחיים באפריל 1930. החתונה נערכה ב-20 באוגוסט אותה שנה. שם המשפחה כתוב כאן Abecassera, עוד כתיב של Abihassira. צילום: Gallica, הספרייה הלאומית של צרפת.",
+   "en": "The paper tells three things we did not know: the groom-to-be went by Raoul MOHA, without the “Ben”; he was a shopkeeper at Boukanefis; and Clothilde’s father Nessim was alive in April 1930. The wedding followed on 20 August of that year. The surname is written Abecassera here, one more spelling of Abihassira. Image: Gallica, the National Library of France.",
+   "fr": "Le journal apprend trois choses que nous ignorions : le fiancé se faisait appeler Raoul MOHA, sans le « Ben » ; il était commerçant à Boukanefis ; et le père de Clothilde, Nessim, était vivant en avril 1930. Le mariage a suivi le 20 août de la même année. Le nom est écrit ici Abecassera, une orthographe de plus pour Abihassira. Image : Gallica, Bibliothèque nationale de France."
+  },
+  "people": [
+   "ra",
+   "cl",
+   "nab"
+  ],
+  "pid": "sba"
+ },
+ {
+  "id": "d176",
+  "kind": "newspaper",
+  "conf": "documented",
+  "date": "1930-04-06",
+  "act": "L’Écho d’Alger, 6 avril 1930, p. 8",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "repo": {
+   "he": "Gallica, הספרייה הלאומית של צרפת",
+   "en": "Gallica, National Library of France",
+   "fr": "Gallica, Bibliothèque nationale de France"
+  },
+  "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7582394j/f8.item",
+  "img": [
+   "scans/geneanet-echo-alger-1930-04-06-fiancailles-raoul-moha-clothilde-abecassera.jpg"
+  ],
+  "credit": "Gallica / Bibliothèque nationale de France, domaine public",
+  "title": {
+   "he": "אותה הודעה ב-L’Écho d’Alger, אפריל 1930",
+   "en": "The same notice in L’Écho d’Alger, April 1930",
+   "fr": "La même annonce dans L’Écho d’Alger, avril 1930"
+  },
+  "transcript": {
+   "he": "במדור של Sidi-Bel-Abbès ב-L’Écho d’Alger מ-6 באפריל 1930, עמוד 8: \"מר Raoul Moha, הסוחר הנחמד מ-Boukanefis, והעלמה Clotilde Abecassera, בתם של מר וגברת Abecassera, שאירוסיהם נחוגו זה עתה.\"",
+   "en": "In the Sidi-Bel-Abbès column of L’Écho d’Alger of 6 April 1930, page 8: \"M. Raoul Moha, the likeable shopkeeper of Boukanefis, and Mlle Clotilde Abecassera, daughter of M. and Mme Abecassera, whose engagement has just been celebrated.\"",
+   "fr": "Dans la colonne de Sidi-Bel-Abbès de L’Écho d’Alger du 6 avril 1930, page 8 : « M. Raoul Moha, le sympathique commerçant de Boukanefis et à Mlle Clotilde Abecassera, fille de M. et Mme Abecassera, dont les fiançailles viennent d’être célébrées. »"
+  },
+  "note": {
+   "he": "העיתון השני של המחוז חזר על ההודעה חמישה ימים אחרי הראשון, וכותב Clotilde בשתי האותיות l. שני עיתונים לאירוסין של זוג מ-Boukanefis מראים שהמשפחה הייתה מוכרת באזור. צילום: Gallica, הספרייה הלאומית של צרפת.",
+   "en": "The region’s second paper repeated the notice five days after the first, and writes Clotilde with two l’s. Two newspapers for the engagement of a couple from Boukanefis show that the family was known in the district. Image: Gallica, the National Library of France.",
+   "fr": "Le second journal de la région a repris l’annonce cinq jours après le premier, et écrit Clotilde avec deux l. Deux journaux pour les fiançailles d’un couple de Boukanefis montrent que la famille était connue dans la région. Image : Gallica, Bibliothèque nationale de France."
+  },
+  "people": [
+   "ra",
+   "cl",
+   "nab"
+  ],
+  "pid": "sba"
+ },
+ {
+  "id": "d177",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1906-02-08",
+  "act": "Oran 1906, acte 424",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344845/113",
+  "title": {
+   "he": "תעודת הלידה של Alice Aziza Bendahan, אוראן 1906",
+   "en": "Birth record: Alice Aziza Bendahan, Oran 1906",
+   "fr": "Acte de naissance : Alice Aziza Bendahan, Oran 1906"
+  },
+  "transcript": {
+   "he": "באוראן, ב-9 בפברואר 1906 בארבע אחר הצהריים, התייצב Nehamia Bendahan, בן שלושים ושתיים, חורט על נחושת, הגר באוראן ברחוב האמה 9, רווק, והציג ילדה שנולדה ב-8 בפברואר בשמונה בבוקר, שהוא מכיר בה כבתו, ובתה של Cota Benlezrah, בת שלושים, בלי מקצוע, הגרה עמו, רווקה. השמות שניתנו לה: Alice, Aziza. עדים: David Benlezrah, בן שלושים ושבע, חורט מתכת, ו-Nathan Dahan, בן שלושים ושלוש, פקיד. האב חתם \"Nehamia Bendahan\".",
+   "en": "At Oran, on 9 February 1906 at four in the afternoon, appeared Nehamia Bendahan, thirty-two, a copper engraver, living at Oran, 9 rue de l’Aqueduc, unmarried, who presented a girl born on 8 February at eight in the morning, whom he recognises as his daughter, and of Cota Benlezrah, thirty, no occupation, living with him, unmarried. The names given her: Alice, Aziza. Witnesses: David Benlezrah, thirty-seven, a metal engraver, and Nathan Dahan, thirty-three, an employee. The father signed \"Nehamia Bendahan\".",
+   "fr": "À Oran, le 9 février 1906 à quatre heures du soir, a comparu Nehamia Bendahan, trente-deux ans, graveur sur cuivre, demeurant à Oran, 9 rue de l’Aqueduc, célibataire, qui a présenté une fille née le 8 février à huit heures du matin, qu’il reconnaît pour sa fille, et de Cota Benlezrah, trente ans, sans profession, demeurant avec lui, célibataire. Prénoms donnés : Alice, Aziza. Témoins : David Benlezrah, trente-sept ans, graveur sur métaux, et Nathan Dahan, trente-trois ans, employé. Le père a signé « Nehamia Bendahan »."
+  },
+  "note": {
+   "he": "עד עכשיו היה לנו רק השורה בטבלה השנתית. התעודה עצמה מוכיחה את מקצועו של Nehamia, חורט על נחושת, שהיה עד כה השערה, ונותנת את חתימתו. העד David Benlezrah, חורט אף הוא, גר באותו בית ברחוב האמה 9, ולכן הוא כנראה אחיה של Cota. Nathan Dahan היה עד גם אצל משפחת Cohen ב-1901 וב-1910: שתי המשפחות של Messaoud ושל Alice הכירו את אותו אדם עשרים שנה לפני החתונה.",
+   "en": "Until now we had only the line in the yearly table. The record itself proves Nehamia’s trade, a copper engraver, which had been an unproven lead, and gives his signature. The witness David Benlezrah, an engraver too, lived in the same house at 9 rue de l’Aqueduc, so he is probably Cota’s brother. Nathan Dahan was also a witness for the Cohen family in 1901 and 1910: the two families of Messaoud and of Alice knew the same man twenty years before the wedding.",
+   "fr": "Jusqu’ici nous n’avions que la ligne du tableau annuel. L’acte lui-même prouve le métier de Nehamia, graveur sur cuivre, qui n’était qu’une piste, et donne sa signature. Le témoin David Benlezrah, graveur lui aussi, habitait la même maison au 9 rue de l’Aqueduc : il est donc probablement le frère de Cota. Nathan Dahan a aussi été témoin chez les Cohen en 1901 et en 1910 : les deux familles, celle de Messaoud et celle d’Alice, connaissaient le même homme vingt ans avant le mariage."
+  },
+  "people": [
+   "az",
+   "ndh",
+   "caz"
+  ],
+  "pid": "oran"
+ },
+ {
+  "id": "d178",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1858-10-17",
+  "act": "Oran 1858, acte 806",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344730/214",
+  "title": {
+   "he": "תעודת פטירה: Hana Touboul, אלמנתו של Nathan Sayac, אוראן 1858",
+   "en": "Death record: Hana Touboul, widow of Nathan Sayac, Oran 1858",
+   "fr": "Acte de décès : Hana Touboul, veuve de Nathan Sayac, Oran 1858"
+  },
+  "transcript": {
+   "he": "ב-18 באוקטובר 1858 התייצבו בעיריית אוראן Joseph Sayac, בן ארבעים ואחת, פועל יומי, הגר ברחוב Zurich, ו-Moise Sayac, בן שלושים ושמונה, סבל, הגר במבוי Quatre Bras, בן דודו של הראשון, והודיעו ש-Hana Touboul, ילידת אוראן, בת שמונים ושלוש, אלמנתו של Nathan Sayac, נפטרה אתמול, 17 באוקטובר, בשלוש אחר הצהריים, בבית בנה ברחוב Zurich. היא בתם של המנוח Moise Touboul ושל המנוחה Farhi Touboul.",
+   "en": "On 18 October 1858 there appeared at the town hall of Oran Joseph Sayac, forty-one, a day labourer, living in rue de Zurich, and Moise Sayac, thirty-eight, a porter, living in the impasse des Quatre Bras, first cousin of the first, who declared that Hana Touboul, born at Oran, eighty-three, widow of Nathan Sayac, died yesterday, 17 October, at three in the afternoon, at her son’s home in rue de Zurich. She is the daughter of the late Moise Touboul and the late Farhi Touboul.",
+   "fr": "Le 18 octobre 1858 ont comparu à la mairie d’Oran Joseph Sayac, quarante et un ans, journalier, demeurant rue de Zurich, et Moise Sayac, trente-huit ans, portefaix, demeurant impasse des Quatre Bras, cousin germain du premier, qui ont déclaré que Hana Touboul, née à Oran, quatre-vingt-trois ans, veuve de Nathan Sayac, est décédée hier, 17 octobre, à trois heures du soir, au domicile de son fils, rue de Zurich. Elle est fille de feu Moise Touboul et de feue Farhi Touboul."
+  },
+  "note": {
+   "he": "התעודה מוסיפה דור שלם: הוריה של Hana, Moise Touboul ו-Farhi Touboul, הם האנשים הרחוקים ביותר בעץ מצד זה. היא גם מראה ש-Nathan Sayac כבר נפטר באוקטובר 1858, ונותנת לה בן, Joseph Sayac, יליד 1817 בערך. ששמות שני בני הזוג זהים לאלה שבתעודת הפטירה של Esther Sayac מ-1891, ושהיא גרה באותו רחוב Zurich שבו נולד נכדה Eliaou ב-1851, מאשרים שזו אמה של Esther. הגיל שמונים ושלוש כנראה מופרז: הוא היה עושה אותה בת חמישים ושלוש בלידת Esther.",
+   "en": "The record adds a whole generation: Hana’s parents, Moise Touboul and Farhi Touboul, the furthest people in the tree on this side. It also shows that Nathan Sayac was already dead in October 1858, and gives her a son, Joseph Sayac, born about 1817. That the couple’s two names are the same as on Esther Sayac’s death record of 1891, and that she lived in the very rue de Zurich where her grandson Eliaou was born in 1851, make her Esther’s mother. The age of eighty-three is probably overstated: it would make her fifty-three when Esther was born.",
+   "fr": "L’acte ajoute toute une génération : les parents de Hana, Moise Touboul et Farhi Touboul, les personnes les plus lointaines de l’arbre de ce côté. Il montre aussi que Nathan Sayac était déjà mort en octobre 1858, et lui donne un fils, Joseph Sayac, né vers 1817. Que les deux noms du couple soient ceux de l’acte de décès d’Esther Sayac en 1891, et qu’elle ait habité cette même rue de Zurich où son petit-fils Eliaou est né en 1851, en font la mère d’Esther. L’âge de quatre-vingt-trois ans est sans doute exagéré : il la ferait mère à cinquante-trois ans."
+  },
+  "people": [
+   "hte",
+   "nsy",
+   "c1b",
+   "jsy",
+   "mt8",
+   "fh8"
+  ],
+  "pid": "oran"
+ },
+ {
+  "id": "d179",
+  "kind": "burial",
+  "conf": "documented",
+  "date": "2007-08-20",
+  "act": "Nécropole nationale La Maison Bleue, Cormicy, p. 186",
+  "place": {
+   "he": "Cormicy",
+   "en": "Cormicy",
+   "fr": "Cormicy"
+  },
+  "repo": {
+   "he": "משרד קברי המלחמה, Metz, דרך Geneanet",
+   "en": "The war graves office at Metz, via Geneanet",
+   "fr": "Direction interrégionale des anciens combattants, Metz, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/43098/188",
+  "title": {
+   "he": "פנקס בית הקברות הצבאי של Cormicy: קברו של Isaac Medioni",
+   "en": "The register of the Cormicy military cemetery: Isaac Medioni’s grave",
+   "fr": "Le registre de la nécropole de Cormicy : la tombe d’Isaac Medioni"
+  },
+  "transcript": {
+   "he": "ברשימה שהדפיסה המנהלה האזורית של יוצאי הצבא ב-Metz ב-20 באוגוסט 2007, בעמוד 186: \"MEDIONI Isaac, 3e Zouaves, 24/09/1918, Tombe, 5530\".",
+   "en": "In the list printed by the regional administration of veterans at Metz on 20 August 2007, page 186: \"MEDIONI Isaac, 3e Zouaves, 24/09/1918, Tombe, 5530\".",
+   "fr": "Dans la liste imprimée par la direction interrégionale des anciens combattants de Metz le 20 août 2007, page 186 : « MEDIONI Isaac, 3e Zouaves, 24/09/1918, Tombe, 5530 »."
+  },
+  "note": {
+   "he": "זהו המקור השלישי שכותב 24 בספטמבר 1918, אחרי תעודת הפטירה מ-1919 ואחרי כרטיס \"מת למען צרפת\": רק MémorialGenWeb כותב נובמבר. הפנקס נותן גם את הגדוד, 3e zouaves, ואת מספר הקבר. לפי תוכנית הקברים שצולמו ב-Geneawiki (ספטמבר 2020), צולמו רק הקברים 1 עד 1,660 בערך, ולכן אין צילום של קבר 5530. התוכנית מראה היכן הוא: בשורת הקברים 5560 עד 5421, בגוש הרביעי מן הקצה, מול הכניסה, בסופו של הגוש ליד 5531.",
+   "en": "This is the third source that writes 24 September 1918, after the 1919 death record and the \"Mort pour la France\" card: only MémorialGenWeb writes November. The register also gives the regiment, the 3e zouaves, and the grave number. By Geneawiki’s plan of the graves photographed (September 2020), only graves 1 to about 1,660 have been photographed, so there is no picture of grave 5530. The plan shows where it is: in the row of graves 5560 to 5421, the fourth block from the far end, opposite the entrance, at the end of the block beside 5531.",
+   "fr": "C’est la troisième source qui écrit le 24 septembre 1918, après l’acte de décès de 1919 et la fiche « Mort pour la France » : seul MémorialGenWeb écrit novembre. Le registre donne aussi le régiment, le 3e zouaves, et le numéro de la tombe. D’après le plan des tombes photographiées de Geneawiki (septembre 2020), seules les tombes 1 à 1 660 environ l’ont été : il n’existe donc pas de photo de la tombe 5530. Le plan montre où elle se trouve : dans la rangée des tombes 5560 à 5421, le quatrième bloc depuis le fond, face à l’entrée, au bout du bloc à côté de la 5531."
+  },
+  "people": [
+   "ism"
+  ],
+  "pid": "cormicy"
+ },
+ {
+  "id": "d180",
+  "kind": "military",
+  "conf": "documented",
+  "date": "1916-07-21",
+  "act": "Procès-verbal no 13, Maricourt (Somme)",
+  "place": {
+   "he": "Maricourt",
+   "en": "Maricourt",
+   "fr": "Maricourt"
+  },
+  "repo": {
+   "he": "הארכיון הלאומי של צרפת, 19860727/45, דרך Geneanet",
+   "en": "The National Archives of France, 19860727/45, via Geneanet",
+   "fr": "Archives nationales, 19860727/45, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/893499/11",
+  "title": {
+   "he": "הדוח שנכתב בשדה הקרב על Jacob Ben Mouha, Maricourt 1916",
+   "en": "The report written on the battlefield for Jacob Ben Mouha, Maricourt 1916",
+   "fr": "Le procès-verbal dressé sur le champ de bataille pour Jacob Ben Mouha, Maricourt 1916"
+  },
+  "transcript": {
+   "he": "דוח מספר 13 מ-21 ביולי 1916, \"בשדה הקרב של Maricourt (Somme)\", שערך קצין המנהלה של קבוצת נושאי האלונקות של הדיוויזיה ה-153, בתפקיד פקיד הרישום. שורה 66: Ben Mouha Jacob, 9e zouaves, סמל, נהרג בידי האויב. בהערה: \"(1) שם שנלקח מפתק שהיה מוצמד למעיל\", ומספרו הצבאי נוסף באדום, אוראן 1441, מחזור 1911. בשוליים: \"מקום הקבורה: בית הקברות הצבאי של Maricourt (החלקה הצרפתית)\". פתק מצורף: התעודה הועתקה ב-Bou-Kanefis שבמחוז אוראן ב-7 באוקטובר 1916.",
+   "en": "Report no. 13 of 21 July 1916, \"on the battlefield of Maricourt (Somme)\", drawn up by the administrative officer of the stretcher-bearer group of the 153rd infantry division, acting as registrar. Line 66: Ben Mouha Jacob, 9e zouaves, sergeant, killed by the enemy. In the note: \"(1) name taken from a card that was pinned to the greatcoat\", with his army number added in red, Oran 1441, class 1911. Margin: \"Place of burial: military cemetery of Maricourt (French plot)\". A slip attached: the act was copied at Bou-Kanefis in the Oran district on 7 October 1916.",
+   "fr": "Procès-verbal no 13 du 21 juillet 1916, « sur le champ de bataille de Maricourt (Somme) », dressé par l’officier d’administration du groupe de brancardiers de la 153e division d’infanterie, faisant fonction d’officier d’état civil. Ligne 66 : Ben Mouha Jacob, 9e zouaves, sergent, tué à l’ennemi. En observation : « (1) nom relevé sur une fiche qui était épinglée à la capote », son numéro matricule ajouté en rouge, Oran 1441, classe 1911. En marge : « Lieu d’inhumation : cimetière militaire de Maricourt (carré français) ». Un feuillet joint : acte transcrit à Bou-Kanefis (Oran) le 7 octobre 1916."
+  },
+  "note": {
+   "he": "שני דברים חדשים. הראשון: למחרת נפילתו מצאו אותו וזיהו אותו מפתק שהיה מוצמד למעילו. השני: הוא נקבר תחילה בבית הקברות הצבאי של Maricourt, בחלקה הצרפתית, ורק אחר כך הועבר ל-Albert, שם עומדת מצבתו. המפתח של Geneanet כותב \"דיוויזיה 163\"; בדף עצמו כתוב 153, הדיוויזיה של גדוד הזואבים התשיעי.",
+   "en": "Two new things. First: the day after he fell he was found and named from a card pinned to his greatcoat. Second: he was first buried in the military cemetery of Maricourt, in the French plot, and moved later to Albert, where his stone stands. Geneanet’s index says \"163rd division\"; the page itself reads 153rd, the division of the 9th Zouaves.",
+   "fr": "Deux choses nouvelles. D’abord : le lendemain de sa mort il a été retrouvé et nommé grâce à une fiche épinglée à sa capote. Ensuite : il a d’abord été inhumé au cimetière militaire de Maricourt, dans le carré français, et transféré plus tard à Albert, où se trouve sa stèle. L’index de Geneanet indique « 163e division » ; la page elle-même porte 153e, la division du 9e zouaves."
+  },
+  "people": [
+   "jb"
+  ],
+  "pid": "maricourt"
+ },
+ {
+  "id": "d181",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1908-12-08",
+  "act": "Sidi-Bel-Abbès 1908, acte 1009",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/351146/264",
+  "title": {
+   "he": "תעודת הלידה של Clothilde, Sidi-Bel-Abbès 1908",
+   "en": "Birth record: Clothilde Abekacera, Sidi-Bel-Abbès 1908",
+   "fr": "Acte de naissance : Clothilde Abekacera, Sidi-Bel-Abbès 1908"
+  },
+  "transcript": {
+   "he": "ב-11 בדצמבר 1908 בתשע בבוקר התייצב Nessim Abekacera, סנדלר, בן עשרים ושלוש, והציג ילדה בשם Clotilde, שנולדה ברחוב Flatters 8 ב-8 בדצמבר 1908 בשמונה בבוקר, \"בתו הטבעית של המתייצב, המכיר בכך שהוא אביה של הילדה\", ובתה של Yamina Schoukroun, בת עשרים ושלוש, בלי מקצוע, שניהם רווקים. בשוליים: \"Israél. alg., 8 בדצמבר\", ונישואין ב-Sidi-Bel-Abbès ב-20 באוגוסט 1930 ל-Messaoud Ben Mouha, רישום מ-22 באוגוסט 1930.",
+   "en": "On 11 December 1908 at nine in the morning appeared Nessim Abekacera, a shoemaker, twenty-three, who presented a girl named Clotilde, born at 8 rue Flatters on 8 December 1908 at eight in the morning, \"the natural daughter of the declarant, who acknowledges that he is the child’s father\", and of Yamina Schoukroun, twenty-three, no occupation, both unmarried. Margin: \"Israél. alg., 8 December\", and a marriage at Sidi-Bel-Abbès on 20 August 1930 to Messaoud Ben Mouha, noted on 22 August 1930.",
+   "fr": "Le 11 décembre 1908 à neuf heures du matin a comparu Nessim Abekacera, cordonnier, vingt-trois ans, qui a présenté une fille nommée Clotilde, née 8 rue Flatters le 8 décembre 1908 à huit heures du matin, « fille naturelle du comparant qui se reconnaît être le père de l’enfant », et de Yamina Schoukroun, vingt-trois ans, sans profession, tous deux célibataires. En marge : « Israél. alg., 8 décembre », et un mariage à Sidi-Bel-Abbès le 20 août 1930 avec Messaoud Ben Mouha, mention du 22 août 1930."
+  },
+  "note": {
+   "he": "התעודה מתקנת את תאריך לידתה: 8 בדצמבר 1908, ולא 10 בינואר, שעמד באתר על סמך אילנות יוחסין. היא גם נותנת את כתובת המשפחה, רחוב Flatters 8, ואת תאריך חתונתה עם Raoul, 20 באוגוסט 1930, ארבעה חודשים וחצי אחרי האירוסין שהעיתונים בישרו.",
+   "en": "The record corrects her date of birth: 8 December 1908, not 10 January, which stood on the site on the word of family trees. It also gives the family’s address, 8 rue Flatters, and the date of her wedding to Raoul, 20 August 1930, four and a half months after the engagement the newspapers announced.",
+   "fr": "L’acte corrige sa date de naissance : le 8 décembre 1908, et non le 10 janvier, qui figurait sur le site d’après des arbres généalogiques. Il donne aussi l’adresse de la famille, 8 rue Flatters, et la date de son mariage avec Raoul, le 20 août 1930, quatre mois et demi après les fiançailles annoncées par les journaux."
+  },
+  "people": [
+   "cl",
+   "nab",
+   "ysc",
+   "ra"
+  ],
+  "pid": "sba"
+ },
+ {
+  "id": "d182",
+  "kind": "burial",
+  "conf": "likely",
+  "date": "1938-01-03",
+  "act": "Cimetière parisien de Thiais, 1938",
+  "place": {
+   "he": "Thiais",
+   "en": "Thiais",
+   "fr": "Thiais"
+  },
+  "repo": {
+   "he": "בית הקברות של פריז ב-Thiais, דרך Geneanet",
+   "en": "The Paris cemetery of Thiais, via Geneanet",
+   "fr": "Cimetière parisien de Thiais, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/207419/8",
+  "title": {
+   "he": "פנקס הקבורה של Thiais: Eliaou Isaac Medioni, 1938",
+   "en": "The burial register of Thiais: Eliaou Isaac Medioni, 1938",
+   "fr": "Le registre d’inhumation de Thiais : Eliaou Isaac Medioni, 1938"
+  },
+  "transcript": {
+   "he": "נקבר ב-3 בינואר 1938 בבית הקברות של פריז ב-Thiais, בן חמישים, שהגיע מן הרובע החמישי של פריז; חלקה 15, שורה 14, קבר 42; הוראה מספר 141.",
+   "en": "Buried on 3 January 1938 at the Paris cemetery of Thiais, aged fifty, come from the 5th arrondissement of Paris; division 15, line 14, grave 42; order no. 141.",
+   "fr": "Inhumé le 3 janvier 1938 au cimetière parisien de Thiais, âgé de cinquante ans, venu du 5e arrondissement de Paris ; division 15, ligne 14, tombe 42 ; ordre no 141."
+  },
+  "note": {
+   "he": "קבורתו ושנת פטירתו לא היו ידועות. שני שמותיו הפרטיים וגילו מתאימים בדיוק: הוא נולד ב-28 בינואר 1887, ולכן היה בן חמישים ועמד למלא חמישים ואחת. מה שחסר כדי לסגור את הזיהוי הוא תעודת הפטירה של הרובע החמישי, מן הימים הראשונים של ינואר 1938, שנמצאת באתר ארכיון פריז.",
+   "en": "His burial and the year of his death were unknown. His two first names and his age fit exactly: he was born on 28 January 1887, so he was fifty and about to turn fifty-one. What is missing to close the identification is the death record of the 5th arrondissement, of the first days of January 1938, which is online at the Paris archive.",
+   "fr": "Son inhumation et l’année de sa mort étaient inconnues. Ses deux prénoms et son âge correspondent exactement : né le 28 janvier 1887, il avait cinquante ans et allait en avoir cinquante et un. Il manque, pour clore l’identification, l’acte de décès du 5e arrondissement, des premiers jours de janvier 1938, qui est en ligne aux Archives de Paris."
+  },
+  "people": [
+   "ee2"
+  ],
+  "pid": "thiais"
+ },
+ {
+  "id": "d183",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1886-12-11",
+  "act": "Sidi-Bel-Abbès 1886, acte 782",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/351114/230",
+  "title": {
+   "he": "תעודת לידה: Messaouda Abecassera, Sidi-Bel-Abbès 1886",
+   "en": "Birth record: Messaouda Abecassera, Sidi-Bel-Abbès 1886",
+   "fr": "Acte de naissance : Messaouda Abecassera, Sidi-Bel-Abbès 1886"
+  },
+  "transcript": {
+   "he": "נולדה ב-11 בדצמבר 1886 בשלוש לפנות בוקר ברחוב Gambetta, תעודה 782. אביה Abraham Abecassera, סוחר, בן ארבעים; אמה Esther Amar, בת עשרים ושמונה; \"נשואים ב-Razauech, מרוקו, ב-1881\". הלאום רשום \"israélite marocaine\".",
+   "en": "Born on 11 December 1886 at three in the morning in rue Gambetta, act 782. Her father Abraham Abecassera, a merchant, forty; her mother Esther Amar, twenty-eight; \"married at Razauech, Morocco, in 1881\". The nationality is entered as \"israélite marocaine\".",
+   "fr": "Née le 11 décembre 1886 à trois heures du matin, rue Gambetta, acte 782. Son père Abraham Abecassera, négociant, quarante ans ; sa mère Esther Amar, vingt-huit ans ; « mariés à Razauech, Maroc, en 1881 ». La nationalité est portée « israélite marocaine »."
+  },
+  "note": {
+   "he": "זו התעודה שמאחורי הדור שמעל Nessim. \"Razauech\" הוא כתיב הפקיד; תעודות אחרות של אותו זוג כותבות Marrakech במילים מלאות, ולכן זה אותו מקום. המשפחה הגיעה ממרוקו וחיה ב-Sidi-Bel-Abbès מ-1886.",
+   "en": "This is the record behind the generation above Nessim. \"Razauech\" is the clerk’s spelling; other records of the same couple write Marrakech out in full, so it is the same place. The family came from Morocco and was living at Sidi-Bel-Abbès from 1886.",
+   "fr": "C’est l’acte qui porte la génération au-dessus de Nessim. « Razauech » est l’orthographe du clerc ; d’autres actes du même couple écrivent Marrakech en toutes lettres : c’est donc le même lieu. La famille venait du Maroc et vivait à Sidi-Bel-Abbès dès 1886."
+  },
+  "people": [
+   "aab",
+   "eam"
+  ],
+  "pid": "sba"
+ },
+ {
+  "id": "d184",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1903-01-28",
+  "act": "Sidi-Bel-Abbès 1903, acte 91",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/351151/31",
+  "title": {
+   "he": "תעודת לידה: Joseph Abihassira, Sidi-Bel-Abbès 1903",
+   "en": "Birth record: Joseph Abihassira, Sidi-Bel-Abbès 1903",
+   "fr": "Acte de naissance : Joseph Abihassira, Sidi-Bel-Abbès 1903"
+  },
+  "transcript": {
+   "he": "נולד ב-28 בינואר 1903 בשתיים אחר הצהריים ברחוב Abattoir, ונרשם ב-30 בינואר, תעודה 91: בנם החוקי של Abraham ABIHASSIRA, בן חמישים וחמש, סוחר, הגר ב-Tenira, ושל Esther Ammar, בת ארבעים, הגרה ב-Sidi-Bel-Abbès, \"נשואים ב-Marakich (מרוקו) ב-1882\". בשוליים: \"Israél. Maroc\", ונישואין ב-Meknès ב-21 בספטמבר 1939 ל-Françoise Vera. עדים: Jacob Rebibo, רוכל, בן עשרים וחמש, ו-Mardochée Faradji, סוחר, בן שלושים ואחת. האב אינו חותם.",
+   "en": "Born on 28 January 1903 at two in the afternoon in rue de l’Abattoir, and registered on 30 January, act 91: legitimate son of Abraham ABIHASSIRA, fifty-five, a merchant, living at Tenira, and of Esther Ammar, forty, living at Sidi-Bel-Abbès, \"married at Marakich (Morocco) in 1882\". Margin: \"Israél. Maroc\", and a marriage at Meknès on 21 September 1939 to Françoise Vera. Witnesses: Jacob Rebibo, a pedlar, twenty-five, and Mardochée Faradji, a merchant, thirty-one. The father does not sign.",
+   "fr": "Né le 28 janvier 1903 à deux heures de l’après-midi, rue de l’Abattoir, et enregistré le 30 janvier, acte 91 : fils légitime d’Abraham ABIHASSIRA, cinquante-cinq ans, négociant, demeurant à Tenira, et d’Esther Ammar, quarante ans, demeurant à Sidi-Bel-Abbès, « mariés à Marakich (Maroc) en 1882 ». En marge : « Israél. Maroc », et un mariage à Meknès le 21 septembre 1939 avec Françoise Vera. Témoins : Jacob Rebibo, colporteur, vingt-cinq ans, et Mardochée Faradji, négociant, trente et un ans. Le père ne signe pas."
+  },
+  "note": {
+   "he": "התעודה הזאת כותבת את שם המשפחה במלואו: ABIHASSIRA, כלומר אבוחצירא. Abekacera, Abecassera ו-Abiksera הם כתיבים של הפקידים לאותו שם. שזהו אותו זוג עולה מן הצירוף: Abraham ו-Esther Amar, חתונה במרוקו ב-1881 או 1882, הגיל (ארבעים ב-1886, חמישים ב-1896, חמישים וחמש ב-1903), המקצוע ו-Tenira, שבה נולד בנם Salomon ב-1896. אילן יוחסין אחד עושה את Abraham הזה בנו של רבי יעקב אבוחצירא, ה\"אביר יעקב\". בדף שלו אין שום מסמך לכך, ולכן זו טענה ולא עובדה, ואינה נכנסת לעץ.",
+   "en": "This record writes the surname out in full: ABIHASSIRA, that is Abouhatzeira. Abekacera, Abecassera and Abiksera are the clerks’ spellings of the same name. That it is the same couple comes from the whole: Abraham and Esther Amar, a marriage in Morocco in 1881 or 1882, the ages (forty in 1886, fifty in 1896, fifty-five in 1903), the trade, and Tenira, where their son Salomon was born in 1896. One family tree makes this Abraham a son of Rabbi Yaakov Abouhatzeira, the \"Abir Yaakov\". Its page carries no document for that, so it is a claim and not a fact, and it does not go into the tree.",
+   "fr": "Cet acte écrit le nom en toutes lettres : ABIHASSIRA, c’est-à-dire Abouhatzeira. Abekacera, Abecassera et Abiksera sont les orthographes des clercs pour le même nom. Que ce soit le même couple ressort de l’ensemble : Abraham et Esther Amar, un mariage au Maroc en 1881 ou 1882, les âges (quarante ans en 1886, cinquante en 1896, cinquante-cinq en 1903), le métier, et Tenira, où leur fils Salomon est né en 1896. Un arbre généalogique fait de cet Abraham un fils du rabbin Yaakov Abouhatzeira, l’« Abir Yaakov ». Sa page ne porte aucun document pour cela : c’est donc une affirmation et non un fait, et elle n’entre pas dans l’arbre."
+  },
+  "people": [
+   "aab",
+   "eam"
+  ],
+  "pid": "sba"
+ },
+ {
+  "id": "d185",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1871-05-14",
+  "act": "Mascara 1871, acte 92",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341712/27",
+  "title": {
+   "he": "תעודת לידה: Messaouda Medioni, Mascara 1871, acte 92",
+   "en": "Birth record: Messaouda Medioni, Mascara 1871, acte 92",
+   "fr": "Acte de naissance : Messaouda Médioni, Mascara 1871, acte 92"
+  },
+  "transcript": {
+   "he": "נולדה ב-14 במאי 1871 בשבע בבוקר, place de l’Argoub, תעודה 92. אמה Semha bent Labouse, בת שבע-עשרה, אשתו הראשונה של Samuel.",
+   "en": "Born 14 May 1871 at seven in the morning, place de l’Argoub, act 92. Her mother is Semha bent Labouse, seventeen, Samuel’s first wife.",
+   "fr": "Née le 14 mai 1871 à sept heures du matin, place de l’Argoub, acte 92. Sa mère est Semha bent Labouse, dix-sept ans, la première femme de Samuel."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "s71",
+   "sm2"
+  ]
+ },
+ {
+  "id": "d186",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1876-01-16",
+  "act": "Mascara 1876, acte 16",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341709/5",
+  "title": {
+   "he": "תעודת לידה: Messaoud Medioni, Mascara 1876, acte 16",
+   "en": "Birth record: Messaoud Medioni, Mascara 1876, acte 16",
+   "fr": "Acte de naissance : Messaoud Médioni, Mascara 1876, acte 16"
+  },
+  "transcript": {
+   "he": "נולד ב-16 בינואר 1876 בשבע וחצי בבוקר, רובע l’Argoub, תעודה 16; אמו Nedjma bent Ben Saïd. בשוליים: נפטר ב-Frenda ב-5 ביולי 1959.",
+   "en": "Born 16 January 1876 at half past seven in the morning, the Argoub quarter, act 16; his mother Nedjma bent Ben Saïd. Margin: died at Frenda on 5 July 1959.",
+   "fr": "Né le 16 janvier 1876 à sept heures et demie du matin, quartier de l’Argoub, acte 16 ; sa mère Nedjma bent Ben Saïd. En marge : décédé à Frenda le 5 juillet 1959."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "s76",
+   "sm2",
+   "nd2"
+  ]
+ },
+ {
+  "id": "d187",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1877-08-05",
+  "act": "Mascara 1877, acte 192",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341675/53",
+  "title": {
+   "he": "תעודת לידה: Zahra Medioni, Mascara 1877, acte 192",
+   "en": "Birth record: Zahra Medioni, Mascara 1877, acte 192",
+   "fr": "Acte de naissance : Zahra Médioni, Mascara 1877, acte 192"
+  },
+  "transcript": {
+   "he": "נולדה ב-5 באוגוסט 1877 בשש בערב, תעודה 192.",
+   "en": "Born 5 August 1877 at six in the evening, act 192.",
+   "fr": "Née le 5 août 1877 à six heures du soir, acte 192."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "s77",
+   "sm2",
+   "nd2"
+  ]
+ },
+ {
+  "id": "d188",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1878-02-24",
+  "act": "Mascara 1878, acte 70",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341553/20",
+  "title": {
+   "he": "תעודת פטירה: Zahra Medioni, Mascara 1878, acte 70",
+   "en": "Death record: Zahra Medioni, Mascara 1878, acte 70",
+   "fr": "Acte de décès : Zahra Médioni, Mascara 1878, acte 70"
+  },
+  "transcript": {
+   "he": "נפטרה ב-24 בפברואר 1878 בשש בערב, בת חמישה חודשים, תעודה 70.",
+   "en": "Died 24 February 1878 at six in the evening, five months old, act 70.",
+   "fr": "Décédée le 24 février 1878 à six heures du soir, à cinq mois, acte 70."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "s77",
+   "sm2",
+   "nd2"
+  ]
+ },
+ {
+  "id": "d189",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1879-08-03",
+  "act": "Mascara 1879, acte 183",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341704/57",
+  "title": {
+   "he": "תעודת לידה: Zaara Medioni, Mascara 1879, acte 183",
+   "en": "Birth record: Zaara Medioni, Mascara 1879, acte 183",
+   "fr": "Acte de naissance : Zaara Médioni, Mascara 1879, acte 183"
+  },
+  "transcript": {
+   "he": "נולדה ב-3 באוגוסט 1879 בשבע בבוקר, תעודה 183.",
+   "en": "Born 3 August 1879 at seven in the morning, act 183.",
+   "fr": "Née le 3 août 1879 à sept heures du matin, acte 183."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "s79",
+   "sm2",
+   "nd2"
+  ]
+ },
+ {
+  "id": "d190",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1881-10-19",
+  "act": "Mascara 1881, acte 413",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341567/60",
+  "title": {
+   "he": "תעודת פטירה: Zaara Medioni, Mascara 1881, acte 413",
+   "en": "Death record: Zaara Medioni, Mascara 1881, acte 413",
+   "fr": "Acte de décès : Zaara Médioni, Mascara 1881, acte 413"
+  },
+  "transcript": {
+   "he": "נפטרה ב-19 באוקטובר 1881 באחת אחר הצהריים, תעודה 413, בשם \"Zahra El Medioni\".",
+   "en": "Died 19 October 1881 at one in the afternoon, act 413, under the name \"Zahra El Medioni\".",
+   "fr": "Décédée le 19 octobre 1881 à une heure de l’après-midi, acte 413, sous le nom « Zahra El Medioni »."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "s79",
+   "sm2",
+   "nd2"
+  ]
+ },
+ {
+  "id": "d191",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1884-12-10",
+  "act": "Mascara 1884, acte 290",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341679/77",
+  "title": {
+   "he": "תעודת לידה: Esther Medioni, Mascara 1884, acte 290",
+   "en": "Birth record: Esther Medioni, Mascara 1884, acte 290",
+   "fr": "Acte de naissance : Esther Médioni, Mascara 1884, acte 290"
+  },
+  "transcript": {
+   "he": "נולדה ב-10 בדצמבר 1884 בתשע וחצי בבוקר, תעודה 290.",
+   "en": "Born 10 December 1884 at half past nine in the morning, act 290.",
+   "fr": "Née le 10 décembre 1884 à neuf heures et demie du matin, acte 290."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "s84",
+   "sm2",
+   "nd2"
+  ]
+ },
+ {
+  "id": "d192",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1884-12-17",
+  "act": "Mascara 1884, acte 564",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341583/98",
+  "title": {
+   "he": "תעודת פטירה: Esther Medioni, Mascara 1884, acte 564",
+   "en": "Death record: Esther Medioni, Mascara 1884, acte 564",
+   "fr": "Acte de décès : Esther Médioni, Mascara 1884, acte 564"
+  },
+  "transcript": {
+   "he": "נפטרה ב-17 בדצמבר 1884 בחמש אחר הצהריים, שבעה ימים אחרי שנולדה, תעודה 564.",
+   "en": "Died 17 December 1884 at five in the afternoon, seven days after she was born, act 564.",
+   "fr": "Décédée le 17 décembre 1884 à cinq heures du soir, sept jours après sa naissance, acte 564."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "s84",
+   "sm2",
+   "nd2"
+  ]
+ },
+ {
+  "id": "d193",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1886-02-06",
+  "act": "Mascara 1886, acte 48",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341711/14",
+  "title": {
+   "he": "תעודת לידה: Jacob Medioni, Mascara 1886, acte 48",
+   "en": "Birth record: Jacob Medioni, Mascara 1886, acte 48",
+   "fr": "Acte de naissance : Jacob Médioni, Mascara 1886, acte 48"
+  },
+  "transcript": {
+   "he": "נולד ב-6 בפברואר 1886 בעשר בבוקר, rue Masséna, תעודה 48. בשוליים: נישא ב-Frenda ב-8 באפריל 1914 ל-Farhi Teboul.",
+   "en": "Born 6 February 1886 at ten in the morning, rue Masséna, act 48. Margin: married at Frenda on 8 April 1914 to Farhi Teboul.",
+   "fr": "Né le 6 février 1886 à dix heures du matin, rue Masséna, acte 48. En marge : marié à Frenda le 8 avril 1914 à Farhi Teboul."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "ja2",
+   "sm2",
+   "nd2"
+  ]
+ },
+ {
+  "id": "d194",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1888-02-04",
+  "act": "Mascara 1888, acte 35",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341684/8",
+  "title": {
+   "he": "תעודת לידה: Zahra Medioni, Mascara 1888, acte 35",
+   "en": "Birth record: Zahra Medioni, Mascara 1888, acte 35",
+   "fr": "Acte de naissance : Zahra Médioni, Mascara 1888, acte 35"
+  },
+  "transcript": {
+   "he": "נולדה ב-4 בפברואר 1888 באחת אחר הצהריים, rue d’Austerlitz, תעודה 35.",
+   "en": "Born 4 February 1888 at one in the afternoon, rue d’Austerlitz, act 35.",
+   "fr": "Née le 4 février 1888 à une heure de l’après-midi, rue d’Austerlitz, acte 35."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "s88",
+   "sm2",
+   "nd2"
+  ]
+ },
+ {
+  "id": "d195",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1893-12-24",
+  "act": "Mascara 1893, acte 256",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341562/27",
+  "title": {
+   "he": "תעודת פטירה: Zahra Medioni, Mascara 1893, acte 256",
+   "en": "Death record: Zahra Medioni, Mascara 1893, acte 256",
+   "fr": "Acte de décès : Zahra Médioni, Mascara 1893, acte 256"
+  },
+  "transcript": {
+   "he": "נפטרה ב-24 בדצמבר 1893, בת חמש, תעודה 256.",
+   "en": "Died 24 December 1893, five years old, act 256.",
+   "fr": "Décédée le 24 décembre 1893, à cinq ans, acte 256."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "s88",
+   "sm2",
+   "nd2"
+  ]
+ },
+ {
+  "id": "d196",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1893-03-27",
+  "act": "Mascara 1893, acte 77",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341699/12",
+  "title": {
+   "he": "תעודת לידה: Joséphine Medioni, Mascara 1893, acte 77",
+   "en": "Birth record: Joséphine Medioni, Mascara 1893, acte 77",
+   "fr": "Acte de naissance : Joséphine Médioni, Mascara 1893, acte 77"
+  },
+  "transcript": {
+   "he": "נולדה ב-27 במרץ 1893 בשתיים לפנות בוקר, rue de Frenda, \"בית Salah\", תעודה 77.",
+   "en": "Born 27 March 1893 at two in the morning, rue de Frenda, \"maison Salah\", act 77.",
+   "fr": "Née le 27 mars 1893 à deux heures du matin, rue de Frenda, « maison Salah », acte 77."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "s93",
+   "sm2",
+   "nd2"
+  ]
+ },
+ {
+  "id": "d197",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1893-12-16",
+  "act": "Mascara 1893, acte 250",
+  "place": {
+   "he": "Mascara",
+   "en": "Mascara",
+   "fr": "Mascara"
+  },
+  "pid": "mascara",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/341562/26",
+  "title": {
+   "he": "תעודת פטירה: Joséphine Medioni, Mascara 1893, acte 250",
+   "en": "Death record: Joséphine Medioni, Mascara 1893, acte 250",
+   "fr": "Acte de décès : Joséphine Médioni, Mascara 1893, acte 250"
+  },
+  "transcript": {
+   "he": "נפטרה ב-16 בדצמבר 1893 (היום טעון קריאה נוספת), תעודה 250. שתי אחיות אבדו בתשעה ימים.",
+   "en": "Died 16 December 1893 (the day needs a second reading), act 250. Two sisters were lost in nine days.",
+   "fr": "Décédée le 16 décembre 1893 (le jour est à relire), acte 250. Deux sœurs perdues en neuf jours."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "s93",
+   "sm2",
+   "nd2"
+  ]
+ },
+ {
+  "id": "d198",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1908-08-31",
+  "act": "Bou-Tlélis 1908, acte 152",
+  "place": {
+   "he": "Bou-Tlélis",
+   "en": "Bou-Tlélis",
+   "fr": "Bou-Tlélis"
+  },
+  "pid": "boutlelis",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/327374/31",
+  "title": {
+   "he": "תעודת לידה: Rachel Marcelle Medioni, Bou-Tlélis 1908",
+   "en": "Birth record: Rachel Marcelle Medioni, Bou-Tlélis 1908",
+   "fr": "Acte de naissance : Rachel Marcelle Médioni, Bou-Tlélis 1908"
+  },
+  "transcript": {
+   "he": "נולדה ב-31 באוגוסט 1908 בעשר בבוקר, תעודה 152. אביה Chaloum Medioni, פקיד, בן שלושים וחמש, יליד Misserghin; אמה Messaouda Teboul, בת שלושים וארבע.",
+   "en": "Born 31 August 1908 at ten in the morning, act 152. Her father Chaloum Medioni, an employee, thirty-five, born at Misserghin; her mother Messaouda Teboul, thirty-four.",
+   "fr": "Née le 31 août 1908 à dix heures du matin, acte 152. Son père Chaloum Médioni, employé, trente-cinq ans, né à Misserghin ; sa mère Messaouda Teboul, trente-quatre ans."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "rm8",
+   "ch3",
+   "mst"
+  ]
+ },
+ {
+  "id": "d199",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1906-05-17",
+  "act": "Bou-Tlélis 1906, acte 86",
+  "place": {
+   "he": "Bou-Tlélis",
+   "en": "Bou-Tlélis",
+   "fr": "Bou-Tlélis"
+  },
+  "pid": "boutlelis",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/327405/17",
+  "title": {
+   "he": "תעודת לידה: Emma Medioni, Bou-Tlélis 1906",
+   "en": "Birth record: Emma Medioni, Bou-Tlélis 1906",
+   "fr": "Acte de naissance : Emma Médioni, Bou-Tlélis 1906"
+  },
+  "transcript": {
+   "he": "נולדה ב-17 במאי 1906 בשלוש אחר הצהריים, תעודה 86. אביה Chaloum, פקיד, בן שלושים ושלוש; עדים Messaoud Bedok, סוחר בן עשרים וחמש, ו-Jules Teboul, מנהל חשבונות בן עשרים וארבע.",
+   "en": "Born 17 May 1906 at three in the afternoon, act 86. Her father Chaloum, an employee, thirty-three; witnesses Messaoud Bedok, a merchant of twenty-five, and Jules Teboul, an accountant of twenty-four.",
+   "fr": "Née le 17 mai 1906 à trois heures de l’après-midi, acte 86. Son père Chaloum, employé, trente-trois ans ; témoins Messaoud Bedok, négociant de vingt-cinq ans, et Jules Teboul, comptable de vingt-quatre ans."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "emm",
+   "ch3",
+   "mst"
+  ]
+ },
+ {
+  "id": "d200",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1908-11-15",
+  "act": "Bou-Tlélis 1908, acte 201",
+  "place": {
+   "he": "Bou-Tlélis",
+   "en": "Bou-Tlélis",
+   "fr": "Bou-Tlélis"
+  },
+  "pid": "boutlelis",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/327374/39",
+  "title": {
+   "he": "תעודת לידה: Joséphine Bedouck, Bou-Tlélis 1908",
+   "en": "Birth record: Joséphine Bedouck, Bou-Tlélis 1908",
+   "fr": "Acte de naissance : Joséphine Bedouck, Bou-Tlélis 1908"
+  },
+  "transcript": {
+   "he": "נולדה ב-15 בנובמבר 1908 בצהריים, תעודה 201. אביה Messaoud Bedouck, חקלאי בן עשרים ושבע, יליד אוראן; אמה Ester Medioni, בת עשרים ושבע; עד: Chaloum Medioni, פקיד בן שלושים וארבע. בשוליים: נישואין באוראן, מרץ 1925 בערך, ל-Albert Abraham Ayache.",
+   "en": "Born 15 November 1908 at noon, act 201. Her father Messaoud Bedouck, a farmer of twenty-seven, born at Oran; her mother Ester Medioni, twenty-seven; witness Chaloum Medioni, an employee of thirty-four. Margin: a marriage at Oran, about March 1925, to Albert Abraham Ayache.",
+   "fr": "Née le 15 novembre 1908 à midi, acte 201. Son père Messaoud Bedouck, cultivateur de vingt-sept ans, né à Oran ; sa mère Ester Médioni, vingt-sept ans ; témoin Chaloum Médioni, employé de trente-quatre ans. En marge : un mariage à Oran, vers mars 1925, avec Albert Abraham Ayache."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "ee1"
+  ]
+ },
+ {
+  "id": "d201",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1903-03-03",
+  "act": "Bou-Tlélis 1903, acte 43",
+  "place": {
+   "he": "Bou-Tlélis",
+   "en": "Bou-Tlélis",
+   "fr": "Bou-Tlélis"
+  },
+  "pid": "boutlelis",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/327382/9",
+  "title": {
+   "he": "תעודת לידה: Moïse Beddok, Bou-Tlélis 1903",
+   "en": "Birth record: Moïse Beddok, Bou-Tlélis 1903",
+   "fr": "Acte de naissance : Moïse Beddok, Bou-Tlélis 1903"
+  },
+  "transcript": {
+   "he": "נולד ב-3 במרץ 1903 בשש בערב, תעודה 43. אביו Salomon Beddok, סוחר בן ארבעים וארבע; אמו Hanna El Medioni; עד: Chaloum Medioni, בן שלושים.",
+   "en": "Born 3 March 1903 at six in the evening, act 43. His father Salomon Beddok, a merchant of forty-four; his mother Hanna El Medioni; witness Chaloum Medioni, thirty.",
+   "fr": "Né le 3 mars 1903 à six heures du soir, acte 43. Son père Salomon Beddok, négociant de quarante-quatre ans ; sa mère Hanna El Médioni ; témoin Chaloum Médioni, trente ans."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "mb9",
+   "sbd",
+   "han"
+  ]
+ },
+ {
+  "id": "d202",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1906-04-11",
+  "act": "Bou-Tlélis 1906, acte 59",
+  "place": {
+   "he": "Bou-Tlélis",
+   "en": "Bou-Tlélis",
+   "fr": "Bou-Tlélis"
+  },
+  "pid": "boutlelis",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/327405/12",
+  "title": {
+   "he": "תעודת לידה: Marie Beddok, Bou-Tlélis 1906",
+   "en": "Birth record: Marie Beddok, Bou-Tlélis 1906",
+   "fr": "Acte de naissance : Marie Beddok, Bou-Tlélis 1906"
+  },
+  "transcript": {
+   "he": "נולדה ב-11 באפריל 1906 באחת-עשרה בבוקר, תעודה 59. השם כתוב כאן Beddok, ובאוראן Beddoh.",
+   "en": "Born 11 April 1906 at eleven in the morning, act 59. The name is written Beddok here, and Beddoh at Oran.",
+   "fr": "Née le 11 avril 1906 à onze heures du matin, acte 59. Le nom est écrit Beddok ici, et Beddoh à Oran."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "mr9",
+   "sbd",
+   "han"
+  ]
+ },
+ {
+  "id": "d203",
+  "kind": "birth",
+  "conf": "likely",
+  "date": "1870-12-04",
+  "act": "Oran 1870, acte 1330",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "pid": "oran",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344849/357",
+  "title": {
+   "he": "תעודת לידה: Sultana Touboul, אוראן 1870",
+   "en": "Birth record: Sultana Touboul, Oran 1870",
+   "fr": "Acte de naissance : Sultana Touboul, Oran 1870"
+  },
+  "transcript": {
+   "he": "נולדה ב-4 בדצמבר 1870 בשמונה בבוקר, רחוב נפוליאון, ונרשמה ב-6 בדצמבר, תעודה 1330. אביה Moïse Touboul, בן שלושים ושבע; אמה Messaouda Sikler, בת עשרים ושתיים. אילנות היוחסין נותנים את 6 בדצמבר, שהוא יום הרישום.",
+   "en": "Born 4 December 1870 at eight in the morning, rue Napoléon, and registered on 6 December, act 1330. Her father Moïse Touboul, thirty-seven; her mother Messaouda Sikler, twenty-two. The family trees give 6 December, which is the day of registration.",
+   "fr": "Née le 4 décembre 1870 à huit heures du matin, rue Napoléon, et enregistrée le 6 décembre, acte 1330. Son père Moïse Touboul, trente-sept ans ; sa mère Messaouda Sikler, vingt-deux ans. Les arbres donnent le 6 décembre, qui est le jour de l’enregistrement."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "sul"
+  ]
+ },
+ {
+  "id": "d204",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1905-05-08",
+  "act": "Misserghin 1905, acte 49",
+  "place": {
+   "he": "Misserghin",
+   "en": "Misserghin",
+   "fr": "Misserghin"
+  },
+  "pid": "misserghin",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/343086/13",
+  "title": {
+   "he": "תעודת לידה: Rachel Cohen הבכורה, Misserghin 1905",
+   "en": "Birth record: Rachel Cohen the elder, Misserghin 1905",
+   "fr": "Acte de naissance : Rachel Cohen l’aînée, Misserghin 1905"
+  },
+  "transcript": {
+   "he": "נולדה ב-8 במאי 1905 באחת לפנות בוקר, תעודה 49. אביה Ichoua Cohen, אופה בן שלושים ושלוש, שחתם \"Ichoua Cohen\"; אמה Farget Medioni, בת עשרים ושש.",
+   "en": "Born 8 May 1905 at one in the morning, act 49. Her father Ichoua Cohen, a baker of thirty-three, who signed \"Ichoua Cohen\"; her mother Farget Medioni, twenty-six.",
+   "fr": "Née le 8 mai 1905 à une heure du matin, acte 49. Son père Ichoua Cohen, boulanger de trente-trois ans, qui a signé « Ichoua Cohen » ; sa mère Farget Médioni, vingt-six ans."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "rc5",
+   "ich",
+   "far"
+  ]
+ },
+ {
+  "id": "d205",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1917-10-06",
+  "act": "Oran 1917, acte 2538",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "pid": "oran",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344714/345",
+  "title": {
+   "he": "תעודת פטירה: Jacob Cohen, אוראן 1917",
+   "en": "Death record: Jacob Cohen, Oran 1917",
+   "fr": "Acte de décès : Jacob Cohen, Oran 1917"
+  },
+  "transcript": {
+   "he": "נפטר ב-6 באוקטובר 1917 בארבע אחר הצהריים, רחוב Zurich 9, תעודה 2538; הודיע עליו אביו Ichoua, בן ארבעים וחמש, סוחר. הוא נולד ב-12 באפריל 1916 ב-Misserghin.",
+   "en": "Died 6 October 1917 at four in the afternoon, 9 rue de Zurich, act 2538; declared by his father Ichoua, forty-five, a merchant. He was born on 12 April 1916 at Misserghin.",
+   "fr": "Décédé le 6 octobre 1917 à quatre heures du soir, 9 rue de Zurich, acte 2538 ; déclaré par son père Ichoua, quarante-cinq ans, négociant. Il était né le 12 avril 1916 à Misserghin."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "jc6",
+   "ich",
+   "far"
+  ]
+ },
+ {
+  "id": "d206",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1889-01-28",
+  "act": "Sidi-Bel-Abbès 1889, acte 71",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "pid": "sba",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/351128/23",
+  "title": {
+   "he": "תעודת לידה: Alia Abecassera, Sidi-Bel-Abbès 1889",
+   "en": "Birth record: Alia Abecassera, Sidi-Bel-Abbès 1889",
+   "fr": "Acte de naissance : Alia Abecassera, Sidi-Bel-Abbès 1889"
+  },
+  "transcript": {
+   "he": "נולדה ב-28 בינואר 1889 בחמש אחר הצהריים, faubourg Bugeaud, תעודה 71. האב פועל יומי בן ארבעים ושתיים, האם בת שלושים, \"נשואים ב-Marakeche, מרוקו, ב-1881\". בשוליים: נפטרה שם ב-1 בספטמבר 1890.",
+   "en": "Born 28 January 1889 at five in the afternoon, faubourg Bugeaud, act 71. The father a day labourer of forty-two, the mother thirty, \"married at Marakeche, Morocco, in 1881\". Margin: died there on 1 September 1890.",
+   "fr": "Née le 28 janvier 1889 à cinq heures du soir, faubourg Bugeaud, acte 71. Le père journalier de quarante-deux ans, la mère de trente ans, « mariés à Marakeche, Maroc, en 1881 ». En marge : décédée là-bas le 1er septembre 1890."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "al9",
+   "aab",
+   "eam"
+  ]
+ },
+ {
+  "id": "d207",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1891-01-27",
+  "act": "Sidi-Bel-Abbès 1891, acte 88",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "pid": "sba",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/351170/25",
+  "title": {
+   "he": "תעודת לידה: Moïse Abecassera, Sidi-Bel-Abbès 1891",
+   "en": "Birth record: Moïse Abecassera, Sidi-Bel-Abbès 1891",
+   "fr": "Acte de naissance : Moïse Abecassera, Sidi-Bel-Abbès 1891"
+  },
+  "transcript": {
+   "he": "נולד ב-27 בינואר 1891 בשמונה בבוקר, faubourg Bugeaud, תעודה 88. האב רוכל בן ארבעים וארבע, האם בת שלושים ושתיים. בשוליים: נפטר ב-Fès שבמרוקו ב-6 בדצמבר 1945.",
+   "en": "Born 27 January 1891 at eight in the morning, faubourg Bugeaud, act 88. The father a pedlar of forty-four, the mother thirty-two. Margin: died at Fès in Morocco on 6 December 1945.",
+   "fr": "Né le 27 janvier 1891 à huit heures du matin, faubourg Bugeaud, acte 88. Le père colporteur de quarante-quatre ans, la mère de trente-deux ans. En marge : décédé à Fès, au Maroc, le 6 décembre 1945."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "mo9",
+   "aab",
+   "eam"
+  ]
+ },
+ {
+  "id": "d208",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1893-12-20",
+  "act": "Sidi-Bel-Abbès 1893, acte 983",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "pid": "sba",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/351125/265",
+  "title": {
+   "he": "תעודת לידה: Aicha Abecassera, Sidi-Bel-Abbès 1893",
+   "en": "Birth record: Aicha Abecassera, Sidi-Bel-Abbès 1893",
+   "fr": "Acte de naissance : Aicha Abecassera, Sidi-Bel-Abbès 1893"
+  },
+  "transcript": {
+   "he": "נולדה ב-20 בדצמבר 1893 בשבע בערב, faubourg Bugeaud, תעודה 983. האב רוכל בן ארבעים ושבע, האם בת שלושים וחמש, \"נשואים ב-Marrakech, מרוקו, ב-1881\". בשוליים: נפטרה בפברואר 1921.",
+   "en": "Born 20 December 1893 at seven in the evening, faubourg Bugeaud, act 983. The father a pedlar of forty-seven, the mother thirty-five, \"married at Marrakech, Morocco, in 1881\". Margin: died in February 1921.",
+   "fr": "Née le 20 décembre 1893 à sept heures du soir, faubourg Bugeaud, acte 983. Le père colporteur de quarante-sept ans, la mère de trente-cinq ans, « mariés à Marrakech, Maroc, en 1881 ». En marge : décédée en février 1921."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "ai9",
+   "aab",
+   "eam"
+  ]
+ },
+ {
+  "id": "d209",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1896-06-07",
+  "act": "Tenira 1896, acte 48",
+  "place": {
+   "he": "Tenira",
+   "en": "Tenira",
+   "fr": "Tenira"
+  },
+  "pid": "tenira",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/353177/11",
+  "title": {
+   "he": "תעודת לידה: Salomon Abecassera, Tenira 1896",
+   "en": "Birth record: Salomon Abecassera, Tenira 1896",
+   "fr": "Acte de naissance : Salomon Abecassera, Tenira 1896"
+  },
+  "transcript": {
+   "he": "נולד ב-7 ביוני 1896 בשש בערב, תעודה 48. אביו Abram Abecassera, בן חמישים, \"tributaire\"; אמו Esther Amar, בת ארבעים. בשוליים: נישא ב-Sidi-Bel-Abbès ב-9 באפריל 1924 ל-Josephine Ben Sadoun, וב-29 בספטמבר 1934 ל-Marie Ben Sadoun.",
+   "en": "Born 7 June 1896 at six in the evening, act 48. His father Abram Abecassera, fifty, \"tributaire\"; his mother Esther Amar, forty. Margin: married at Sidi-Bel-Abbès on 9 April 1924 to Josephine Ben Sadoun, and on 29 September 1934 to Marie Ben Sadoun.",
+   "fr": "Né le 7 juin 1896 à six heures du soir, acte 48. Son père Abram Abecassera, cinquante ans, « tributaire » ; sa mère Esther Amar, quarante ans. En marge : marié à Sidi-Bel-Abbès le 9 avril 1924 à Joséphine Ben Sadoun, et le 29 septembre 1934 à Marie Ben Sadoun."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "sa9",
+   "aab",
+   "eam"
+  ]
+ },
+ {
+  "id": "d210",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1913-01-24",
+  "act": "Sidi-Bel-Abbès 1913, acte 109",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "pid": "sba",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/351134/33",
+  "title": {
+   "he": "תעודת לידה: Fortunée Abiksera השנייה, Sidi-Bel-Abbès 1913",
+   "en": "Birth record: the second Fortunée Abiksera, Sidi-Bel-Abbès 1913",
+   "fr": "Acte de naissance : la seconde Fortunée Abiksera, Sidi-Bel-Abbès 1913"
+  },
+  "transcript": {
+   "he": "נולדה ב-24 בינואר 1913 בעשר בבוקר, rue d’Austerlitz, תעודה 109. אביה Nessim Abiksera, סנדלר בן עשרים ושמונה; אמה Yamina Schoukroun, בת עשרים ושמונה; עדים Aaron Azan, סנדלר, ו-Chaloum Sayag. היא קיבלה את שמה של התאומה שנפטרה ב-1912.",
+   "en": "Born 24 January 1913 at ten in the morning, rue d’Austerlitz, act 109. Her father Nessim Abiksera, a shoemaker of twenty-eight; her mother Yamina Schoukroun, twenty-eight; witnesses Aaron Azan, a shoemaker, and Chaloum Sayag. She was given the name of the twin who died in 1912.",
+   "fr": "Née le 24 janvier 1913 à dix heures du matin, rue d’Austerlitz, acte 109. Son père Nessim Abiksera, cordonnier de vingt-huit ans ; sa mère Yamina Schoukroun, vingt-huit ans ; témoins Aaron Azan, cordonnier, et Chaloum Sayag. Elle a reçu le prénom de la jumelle morte en 1912."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "fa3",
+   "nab",
+   "ysc"
+  ]
+ },
+ {
+  "id": "d211",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1914-09-26",
+  "act": "Sidi-Bel-Abbès 1914, acte 652",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "pid": "sba",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/350985/162",
+  "title": {
+   "he": "תעודת פטירה: Fortunée Abiksera השנייה, Sidi-Bel-Abbès 1914",
+   "en": "Death record: the second Fortunée Abiksera, Sidi-Bel-Abbès 1914",
+   "fr": "Acte de décès : la seconde Fortunée Abiksera, Sidi-Bel-Abbès 1914"
+  },
+  "transcript": {
+   "he": "נפטרה ב-26 בספטמבר 1914 בארבע אחר הצהריים, rue d’Austerlitz 7, בת עשרים חודשים, תעודה 652.",
+   "en": "Died 26 September 1914 at four in the afternoon, 7 rue d’Austerlitz, twenty months old, act 652.",
+   "fr": "Décédée le 26 septembre 1914 à quatre heures du soir, 7 rue d’Austerlitz, à vingt mois, acte 652."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": [
+   "fa3",
+   "nab",
+   "ysc"
+  ]
+ },
+ {
+  "id": "d212",
+  "kind": "death",
+  "conf": "ruledOut",
+  "date": "1904-08-19",
+  "act": "Sidi-Bel-Abbès 1904, acte 513",
+  "place": {
+   "he": "Sidi-Bel-Abbès",
+   "en": "Sidi-Bel-Abbès",
+   "fr": "Sidi-Bel-Abbès"
+  },
+  "pid": "sba",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/351007/131",
+  "title": {
+   "he": "תעודת פטירה: Messaouda Sananes אחרת, Sidi-Bel-Abbès 1904",
+   "en": "Death record: another Messaouda Sananes, Sidi-Bel-Abbès 1904",
+   "fr": "Acte de décès : une autre Messaouda Sananes, Sidi-Bel-Abbès 1904"
+  },
+  "transcript": {
+   "he": "נפטרה ב-19 באוגוסט 1904, בת שלושים ושמונה, ילידת Sidi-Bel-Abbès, בתם של המנוח Moise Sananes ושל המנוחה Meriem Benoiel, תעודה 513. זו אינה Messaouda שלנו: שלנו נולדה לפי שלושה אילנות ב-Tétouan, והגיל אינו מתאים.",
+   "en": "Died 19 August 1904, thirty-eight years old, born at Sidi-Bel-Abbès, daughter of the late Moise Sananes and the late Meriem Benoiel, act 513. This is not our Messaouda: ours was born at Tétouan by three family trees, and the age does not fit.",
+   "fr": "Décédée le 19 août 1904, trente-huit ans, née à Sidi-Bel-Abbès, fille de feu Moise Sananes et de feue Meriem Benoiel, acte 513. Ce n’est pas notre Messaouda : la nôtre est née à Tétouan d’après trois arbres, et l’âge ne convient pas."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": []
+ },
+ {
+  "id": "d213",
+  "kind": "death",
+  "conf": "likely",
+  "date": "1849-02-06",
+  "act": "Oran 1849, acte 149",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "pid": "oran",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344742/428",
+  "title": {
+   "he": "תעודת פטירה: בנו של הרב Jacob Medioni, אוראן 1849",
+   "en": "Death record: the son of Rabbi Jacob Medioni, Oran 1849",
+   "fr": "Acte de décès : le fils du rabbin Jacob Médioni, Oran 1849"
+  },
+  "transcript": {
+   "he": "Haim Semouil, בן שמונה חודשים, נפטר ב-6 בפברואר 1849, תעודה 149: \"בנו של Jacob Medioni, בן ארבעים, רב, הגר ברחוב Zurich, ושל Aziza Saia, בת שלושים\". המצהיר הראשון: Jousef Medioni, בן עשרים וארבעה, סוחר בדים מאותו רחוב, בן דודו של הילד.",
+   "en": "Haim Semouil, eight months old, died on 6 February 1849, act 149: \"son of Jacob Medioni, forty, a rabbi, living in rue de Zurich, and of Aziza Saia, thirty\". The first declarant: Jousef Medioni, twenty-four, a cloth merchant of the same street, the child’s cousin.",
+   "fr": "Haim Semouil, huit mois, décédé le 6 février 1849, acte 149 : « fils de Jacob Médioni, quarante ans, rabbin, demeurant rue de Zurich, et d’Aziza Saia, trente ans ». Premier déclarant : Jousef Médioni, vingt-quatre ans, marchand d’étoffes de la même rue, cousin de l’enfant."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": []
+ },
+ {
+  "id": "d214",
+  "kind": "death",
+  "conf": "ruledOut",
+  "date": "1890-01-29",
+  "act": "Oran 1890",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "pid": "oran",
+  "repo": {
+   "he": "ANOM, דרך Geneanet",
+   "en": "ANOM, via Geneanet",
+   "fr": "ANOM, via Geneanet"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/344685/77",
+  "title": {
+   "he": "תעודת פטירה: Messaoud Medioni, מוזיקאי, אוראן 1890",
+   "en": "Death record: Messaoud Medioni, a musician, Oran 1890",
+   "fr": "Acte de décès : Messaoud Médioni, musicien, Oran 1890"
+  },
+  "transcript": {
+   "he": "נפטר ב-29 בינואר 1890, רחוב d’Austerlitz, בית Jaoui, בן שמונים, בעלה של Meriem Benkimoun, בנם של המנוח Samuel Medioni ושל המנוחה Esther. אמו Esther ולא Zahra Sayag, ולכן לפי התעודה הזאת אינו אחיו של Chaloum.",
+   "en": "Died 29 January 1890, rue d’Austerlitz, maison Jaoui, eighty years old, husband of Meriem Benkimoun, son of the late Samuel Medioni and the late Esther. His mother is Esther and not Zahra Sayag, so by this record he is not a brother of Chaloum.",
+   "fr": "Décédé le 29 janvier 1890, rue d’Austerlitz, maison Jaoui, quatre-vingts ans, époux de Meriem Benkimoun, fils de feu Samuel Médioni et de feue Esther. Sa mère est Esther et non Zahra Sayag : d’après cet acte il n’est donc pas un frère de Chaloum."
+  },
+  "note": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "people": []
+ },
+ {
+  "id": "d215",
+  "kind": "newspaper",
+  "conf": "likely",
+  "date": "1918-02-21",
+  "act": "L’Écho d’Alger, 21 février 1918, p. 3",
+  "place": {
+   "he": "Alger",
+   "en": "Alger",
+   "fr": "Alger"
+  },
+  "pid": "alger",
+  "repo": {
+   "he": "Gallica, הספרייה הלאומית של צרפת",
+   "en": "Gallica, National Library of France",
+   "fr": "Gallica, Bibliothèque nationale de France"
+  },
+  "url": "https://gallica.bnf.fr/ark:/12148/bpt6k75770407/f3.item",
+  "img": [
+   "scans/geneanet-echo-alger-1918-02-21-famille-medioni-misserghin.jpg"
+  ],
+  "credit": "Gallica / Bibliothèque nationale de France, domaine public",
+  "title": {
+   "he": "מודעת אבל ב-L’Écho d’Alger, פברואר 1918",
+   "en": "A death notice in L’Écho d’Alger, February 1918",
+   "fr": "Un avis de décès dans L’Écho d’Alger, février 1918"
+  },
+  "transcript": {
+   "he": "מודעת האבל על Charles Fretkar שנפטר באלג׳יר מונה בין הקרובים המודיעים את \"משפחת Medioni מ-Misserghin, משפחת Bedoc מ-Bou-Tlélis, והגברת ומר Cohen Isidore מ-Misserghin\": שלוש המשפחות של העץ הזה יחד. כיצד היה קשור אליהן עדיין לא ידוע.",
+   "en": "The death notice of Charles Fretkar, who died at Alger, names among the relatives announcing it \"the Medioni family of Misserghin, the Bedoc family of Bou-Tlélis, and Mme and M. Cohen Isidore of Misserghin\": the three families of this tree together. How he was related to them is not yet known.",
+   "fr": "L’avis de décès de Charles Fretkar, mort à Alger, nomme parmi les parents qui l’annoncent « la famille Médioni, de Miserghin ; la famille Bedoc, de Bou-Tlélis ; Mme et M. Cohen Isidore, de Miserghin » : les trois familles de cet arbre réunies. Comment il leur était apparenté n’est pas encore établi."
+  },
+  "note": {
+   "he": "צילום: Gallica, הספרייה הלאומית של צרפת.",
+   "en": "Image: Gallica, the National Library of France.",
+   "fr": "Image : Gallica, Bibliothèque nationale de France."
+  },
+  "people": [
+   "far",
+   "ich"
   ]
  }
 ];
@@ -6005,6 +8299,292 @@ const PLACES=[
   "region": "na",
   "now": "El Djazaïr",
   "alt": "אלג׳יר Algiers"
+ },
+ {
+  "id": "jerusalem",
+  "name": "Jérusalem",
+  "country": {
+   "he": "ארץ ישראל העות’מאנית",
+   "en": "Ottoman Palestine",
+   "fr": "Palestine ottomane"
+  },
+  "lat": 31.7683,
+  "lng": 35.2137,
+  "region": "na",
+  "alt": "ירושלים"
+ },
+ {
+  "id": "tlemcen",
+  "name": "Tlemcen",
+  "country": {
+   "he": "אלג’יריה",
+   "en": "Algeria",
+   "fr": "Algérie"
+  },
+  "lat": 34.8828,
+  "lng": -1.3167,
+  "region": "na",
+  "alt": "תלמסאן"
+ },
+ {
+  "id": "mascara",
+  "name": "Mascara",
+  "country": {
+   "he": "אלג’יריה",
+   "en": "Algeria",
+   "fr": "Algérie"
+  },
+  "lat": 35.3944,
+  "lng": 0.1403,
+  "region": "na",
+  "alt": "מסקרה"
+ },
+ {
+  "id": "marrakech",
+  "name": "Marrakech",
+  "country": {
+   "he": "מרוקו",
+   "en": "Morocco",
+   "fr": "Maroc"
+  },
+  "lat": 31.6295,
+  "lng": -7.9811,
+  "region": "na",
+  "alt": "מרקש"
+ },
+ {
+  "id": "aintemouchent",
+  "name": "Aïn-Témouchent",
+  "country": {
+   "he": "אלג’יריה",
+   "en": "Algeria",
+   "fr": "Algérie"
+  },
+  "lat": 35.2972,
+  "lng": -1.1394,
+  "region": "na",
+  "alt": "Aïn-Témouchent"
+ },
+ {
+  "id": "tenira",
+  "name": "Tenira",
+  "country": {
+   "he": "אלג’יריה",
+   "en": "Algeria",
+   "fr": "Algérie"
+  },
+  "lat": 34.9253,
+  "lng": -0.5464,
+  "region": "na",
+  "alt": "תנירה"
+ },
+ {
+  "id": "nemours",
+  "name": "Nemours (Algérie)",
+  "country": {
+   "he": "אלג’יריה",
+   "en": "Algeria",
+   "fr": "Algérie"
+  },
+  "lat": 35.1017,
+  "lng": -1.865,
+  "region": "na",
+  "alt": "נמור"
+ },
+ {
+  "id": "frenda",
+  "name": "Frenda",
+  "country": {
+   "he": "אלג’יריה",
+   "en": "Algeria",
+   "fr": "Algérie"
+  },
+  "lat": 35.0686,
+  "lng": 1.0433,
+  "region": "na",
+  "alt": "פרנדה"
+ },
+ {
+  "id": "cormicy",
+  "name": "Cormicy, Marne",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 49.3417,
+  "lng": 3.9122,
+  "region": "fr",
+  "alt": "קורמיסי"
+ },
+ {
+  "id": "albert",
+  "name": "Albert, Somme",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 49.9964,
+  "lng": 2.6629,
+  "region": "fr",
+  "alt": "אלבר"
+ },
+ {
+  "id": "glennes",
+  "name": "Glennes, Aisne",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 49.3917,
+  "lng": 3.75,
+  "region": "fr",
+  "alt": "גלן"
+ },
+ {
+  "id": "ablain",
+  "name": "Ablain-Saint-Nazaire",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 50.3881,
+  "lng": 2.7175,
+  "region": "fr",
+  "alt": "אבלן סן נזר"
+ },
+ {
+  "id": "thiais",
+  "name": "Thiais",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 48.7653,
+  "lng": 2.3925,
+  "region": "fr",
+  "alt": "תיאה"
+ },
+ {
+  "id": "bagneux",
+  "name": "Bagneux",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 48.7956,
+  "lng": 2.3089,
+  "region": "fr",
+  "alt": "בניה"
+ },
+ {
+  "id": "bondy",
+  "name": "Bondy",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 48.9022,
+  "lng": 2.4833,
+  "region": "fr",
+  "alt": "בונדי"
+ },
+ {
+  "id": "bobigny",
+  "name": "Bobigny",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 48.9106,
+  "lng": 2.4397,
+  "region": "fr",
+  "alt": "בוביני"
+ },
+ {
+  "id": "montpellier",
+  "name": "Montpellier",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 43.6119,
+  "lng": 3.8772,
+  "region": "fr",
+  "alt": "מונפלייה"
+ },
+ {
+  "id": "aix",
+  "name": "Aix-en-Provence",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 43.5297,
+  "lng": 5.4474,
+  "region": "fr",
+  "alt": "אקס אן פרובנס"
+ },
+ {
+  "id": "boulogne",
+  "name": "Boulogne-Billancourt",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 48.8333,
+  "lng": 2.25,
+  "region": "fr",
+  "alt": "בולון ביאנקור"
+ },
+ {
+  "id": "brie",
+  "name": "Brie-Comte-Robert",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 48.6889,
+  "lng": 2.6089,
+  "region": "fr",
+  "alt": "ברי קונט רובר"
+ },
+ {
+  "id": "saintouen",
+  "name": "Saint-Ouen-l’Aumône",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 49.0444,
+  "lng": 2.1183,
+  "region": "fr",
+  "alt": "סנט אואן לומון"
+ },
+ {
+  "id": "caen",
+  "name": "Caen",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 49.1829,
+  "lng": -0.3707,
+  "region": "fr",
+  "alt": "קאן"
  }
 ];
 const PEOPLE=[
@@ -6420,10 +9000,28 @@ const PEOPLE=[
     "d73"
    ],
    [
+    "d163"
+   ],
+   [
     "d148"
    ],
    [
+    "d162"
+   ],
+   [
     "d114"
+   ],
+   [
+    "d165"
+   ],
+   [
+    "d164"
+   ],
+   [
+    "d159"
+   ],
+   [
+    "d167"
    ]
   ],
   "parents": [
@@ -6456,8 +9054,14 @@ const PEOPLE=[
    "d107",
    "d72",
    "d73",
+   "d163",
    "d148",
+   "d162",
    "d114",
+   "d165",
+   "d164",
+   "d159",
+   "d167",
    "d1"
   ]
  },
@@ -6819,6 +9423,9 @@ const PEOPLE=[
    ],
    [
     "d121"
+   ],
+   [
+    "d177"
    ]
   ],
   "ext": [
@@ -6832,7 +9439,8 @@ const PEOPLE=[
    "d71",
    "d78",
    "d121",
-   "d1"
+   "d1",
+   "d177"
   ],
   "photo": "photos/alice-aziza-portrait.jpg",
   "burial": {
@@ -6919,8 +9527,8 @@ const PEOPLE=[
      "At Tlemcen, in a year that is not known. The records give ages pointing anywhere between 1814 and 1825, so no year can be fixed"
     ],
     [
-     "Brother",
-     "Messaoud Medioni, a rabbi at Oran, who died in 1851"
+     "His brother",
+     "Messaoud Medioni, a rabbi at Oran, who died in 1851. In the 1874 marriage record of the rabbi’s son, Chaloum appears as a witness described as “the groom’s paternal uncle”. That is the written proof of the link"
     ],
     [
      "Occupation",
@@ -6947,38 +9555,30 @@ const PEOPLE=[
      "El Medioni and Medioni are one name. A record of 1867 calls him Chaloum El Médioni"
     ],
     [
-     "Age in the records",
-     "28 in 1851, 31 in 1855 and 55 in 1879, so born about 1823. The 1877 death record of his grandson writes 61, and it is the only one out of step"
-    ],
-    [
      "His age in the records",
      "Twenty-eight in June 1851, twenty-nine in December 1854, fifty in March 1867, forty-nine in October 1867, fifty-five in September 1874, seventy-eight on his death record in 1892. Seven readings spread over a decade, as happens with someone born before civil registration"
-    ],
-    [
-     "His brother",
-     "Messaoud Medioni, a rabbi at Oran, who died in 1851. In the 1874 marriage record of the rabbi’s son, Chaloum appears as a witness described as “the groom’s paternal uncle”. That is the written proof of the link"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "À Tlemcen, année inconnue. Les actes donnent des âges qui vont de 1814 à 1825, aucune année ne peut donc être fixée"
+     "À Tlemcen, année inconnue. Les actes donnent des âges qui vont de 1814 à 1825, aucune année ne peut être fixée"
     ],
     [
-     "Frère",
-     "Messaoud Medioni, rabbin à Oran, mort en 1851"
+     "Son frère",
+     "Messaoud Médioni, rabbin à Oran, décédé en 1851. Dans l’acte de mariage du fils du rabbin, en septembre 1874, Chaloum figure comme témoin, décrit comme « l’oncle paternel du futur ». C’est la preuve écrite du lien"
     ],
     [
      "Métier",
-     "jardinier"
+     "Jardinier dans la plupart des actes, et en décembre 1854 « fripier », marchand d’habits d’occasion"
     ],
     [
-     "Décédé",
+     "Décès",
      "23 juin 1892, Oran, rue de l’Aqueduc, maison Chabbat, à quatre heures du soir"
     ],
     [
      "Parents",
-     "Samuel Medioni et Zahra Sayag, tous deux décédés en 1892"
+     "Samuel Médioni et Zahra Sayag, tous deux décédés avant 1892"
     ],
     [
      "Mention",
@@ -6993,20 +9593,8 @@ const PEOPLE=[
      "El Medioni et Medioni sont un seul nom. Un acte de 1867 l’appelle Chaloum El Médioni"
     ],
     [
-     "Âge dans les actes",
-     "28 en 1851, 31 en 1855 et 55 en 1879, donc né vers 1823. L’acte de décès de son petit-fils en 1877 écrit 61, seul chiffre discordant"
-    ],
-    [
      "Son âge dans les actes",
-     "Vingt-huit en juin 1851, vingt-neuf en décembre 1854, cinquante en mars 1867, quarante-neuf en octobre 1867, cinquante-cinq en septembre 1874, soixante-dix-huit sur son acte de décès en 1892. Sept lectures étalées sur une décennie, comme il arrive pour qui est né avant l’état civil"
-    ],
-    [
-     "Son frère",
-     "Messaoud Médioni, rabbin à Oran, décédé en 1851. Dans l’acte de mariage du fils du rabbin, en septembre 1874, Chaloum figure comme témoin, désigné « oncle paternel du futur ». C’est la preuve écrite du lien"
-    ],
-    [
-     "Profession",
-     "Jardinier dans la plupart des actes, et en décembre 1854 « fripier »"
+     "Vingt-huit en juin 1851, vingt-neuf en décembre 1854, cinquante en mars 1867, quarante-neuf en octobre 1867, cinquante-cinq en septembre 1874, soixante-dix-huit sur son acte de décès en 1892. Sept lectures étalées sur une dizaine d’années, comme il arrive pour quelqu’un né avant l’état civil"
     ]
    ]
   },
@@ -7065,10 +9653,25 @@ const PEOPLE=[
     "d126"
    ],
    [
+    "d213"
+   ],
+   [
+    "d214"
+   ],
+   [
+    "d168"
+   ],
+   [
     "d130"
    ],
    [
     "d52"
+   ],
+   [
+    "d145"
+   ],
+   [
+    "d163"
    ],
    [
     "d55"
@@ -7097,8 +9700,11 @@ const PEOPLE=[
    "d102",
    "d104",
    "d126",
+   "d168",
    "d130",
    "d52",
+   "d145",
+   "d163",
    "d55"
   ],
   "parents": [
@@ -7143,6 +9749,10 @@ const PEOPLE=[
     [
      "אח",
      "Joseph Sayag, לפי שני עצים"
+    ],
+    [
+     "אחיה",
+     "Joseph Sayac, יליד 1817 בערך, ו-Jacob Sayac, יליד 1828 בערך, שניהם מוכחים בתעודות"
     ]
    ],
    "en": [
@@ -7161,6 +9771,10 @@ const PEOPLE=[
     [
      "Brother",
      "Joseph Sayag, in two trees"
+    ],
+    [
+     "Her brothers",
+     "Joseph Sayac, born about 1817, and Jacob Sayac, born about 1828, both proved by records"
     ]
    ],
    "fr": [
@@ -7179,6 +9793,10 @@ const PEOPLE=[
     [
      "Frère",
      "Joseph Sayag, d’après deux arbres"
+    ],
+    [
+     "Ses frères",
+     "Joseph Sayac, né vers 1817, et Jacob Sayac, né vers 1828, tous deux prouvés par des actes"
     ]
    ]
   },
@@ -7219,13 +9837,22 @@ const PEOPLE=[
     "d143"
    ],
    [
+    "d168"
+   ],
+   [
     "d89"
    ],
    [
     "d91"
    ],
    [
+    "d178"
+   ],
+   [
     "d52"
+   ],
+   [
+    "d145"
    ],
    [
     "d55"
@@ -7249,7 +9876,10 @@ const PEOPLE=[
    "d101",
    "d102",
    "d126",
+   "d178",
+   "d168",
    "d52",
+   "d145",
    "d55",
    "d143"
   ],
@@ -7372,6 +10002,12 @@ const PEOPLE=[
    ],
    [
     "d104"
+   ],
+   [
+    "d169"
+   ],
+   [
+    "d170"
    ]
   ],
   "ext": [
@@ -7387,7 +10023,9 @@ const PEOPLE=[
    "d33",
    "d34",
    "d95",
-   "d104"
+   "d104",
+   "d169",
+   "d170"
   ]
  },
  {
@@ -7489,6 +10127,15 @@ const PEOPLE=[
    ],
    [
     "d95"
+   ],
+   [
+    "d212"
+   ],
+   [
+    "d169"
+   ],
+   [
+    "d170"
    ]
   ],
   "ext": [
@@ -7504,7 +10151,9 @@ const PEOPLE=[
    "d25",
    "d33",
    "d34",
-   "d95"
+   "d95",
+   "d169",
+   "d170"
   ]
  },
  {
@@ -7571,6 +10220,10 @@ const PEOPLE=[
     [
      "הכרטיס הצבאי",
      "הכרטיס כותב \"3e zouaves de marche\", מספר 3225 ביחידה, מחזור 1910, מספר גיוס 1441 באוראן, והנפילה ב-Hardecourt שבסום. על המצבה חרוט \"9me Zouaves\", ולכן הגדוד על האבן ועל הכרטיס אינם זהים"
+    ],
+    [
+     "קבורה ראשונה",
+     "בבית הקברות הצבאי של Maricourt, בחלקה הצרפתית, ביולי 1916. הועבר אחר כך ל-Albert, קבר 1047"
     ]
    ],
    "en": [
@@ -7625,6 +10278,10 @@ const PEOPLE=[
     [
      "His army card",
      "The card writes \"3e zouaves de marche\", number 3225 in the corps, class 1910, recruiting number 1441 at Oran, and the death at Hardecourt in the Somme. The gravestone is cut \"9me Zouaves\", so the regiment on the stone and on the card are not the same"
+    ],
+    [
+     "First burial",
+     "In the military cemetery of Maricourt, in the French plot, in July 1916. Moved afterwards to Albert, grave 1047"
     ]
    ],
    "fr": [
@@ -7679,6 +10336,10 @@ const PEOPLE=[
     [
      "Sa fiche militaire",
      "La fiche écrit « 3e zouaves de marche », n° 3225 au corps, classe 1910, matricule 1441 à Oran, et la mort à Hardecourt dans la Somme. La pierre tombale porte « 9me Zouaves » : le régiment de la tombe et celui de la fiche ne concordent donc pas"
+    ],
+    [
+     "Première inhumation",
+     "Au cimetière militaire de Maricourt, dans le carré français, en juillet 1916. Transféré ensuite à Albert, tombe 1047"
     ]
    ]
   },
@@ -7708,6 +10369,9 @@ const PEOPLE=[
    ],
    [
     "d112"
+   ],
+   [
+    "d180"
    ]
   ],
   "docs": [
@@ -7717,7 +10381,8 @@ const PEOPLE=[
    "d85",
    "d86",
    "d98",
-   "d112"
+   "d112",
+   "d180"
   ],
   "ext": [
    [
@@ -7791,6 +10456,10 @@ const PEOPLE=[
     [
      "צאצאים",
      "אילן יוחסין מראה ארבעה מילדיו, בלי Sylviane: Jean Pierre Isaac, בת שנשאה אדם בשם Israel, בת שנשאה את Jean Sonigo, וילד רביעי שנפטר ושמו מוסתר, שאולי הוא Sylviane עצמה"
+    ],
+    [
+     "השם Moha",
+     "שני העיתונים ב-1930 קוראים לו Raoul Moha, בלי \"Ben\", והוא \"הסוחר הנחמד מ-Boukanefis\""
     ]
    ],
    "en": [
@@ -7825,6 +10494,10 @@ const PEOPLE=[
     [
      "Descendants",
      "a family tree shows four of his children, without Sylviane: Jean Pierre Isaac, a daughter married to a man named Israel, a daughter married to Jean Sonigo, and a fourth child who has died and whose name is hidden, who may be Sylviane herself"
+    ],
+    [
+     "The name Moha",
+     "Both newspapers of 1930 call him Raoul Moha, without the \"Ben\", and \"the likeable shopkeeper of Boukanefis\""
     ]
    ],
    "fr": [
@@ -7859,6 +10532,10 @@ const PEOPLE=[
     [
      "Descendance",
      "un arbre montre quatre de ses enfants, sans Sylviane : Jean Pierre Isaac, une fille mariée à un Israel, une fille mariée à Jean Sonigo, et un quatrième enfant décédé au prénom masqué, qui pourrait être Sylviane elle-même"
+    ],
+    [
+     "Le nom Moha",
+     "Les deux journaux de 1930 l’appellent Raoul Moha, sans le « Ben », et « le sympathique commerçant de Boukanefis »"
     ]
    ]
   },
@@ -7888,7 +10565,16 @@ const PEOPLE=[
     "d123"
    ],
    [
+    "d175"
+   ],
+   [
+    "d176"
+   ],
+   [
     "d92"
+   ],
+   [
+    "d181"
    ]
   ],
   "ext": [
@@ -7908,7 +10594,10 @@ const PEOPLE=[
    "d95",
    "d96",
    "d97",
-   "d123"
+   "d123",
+   "d181",
+   "d175",
+   "d176"
   ]
  },
  {
@@ -7933,7 +10622,7 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "10 בינואר 1908, Sidi-Bel-Abbès"
+     "8 בדצמבר 1908 בשמונה בבוקר, Sidi-Bel-Abbès, רחוב Flatters 8, מעשה 1009. התאריך מתוקן לפי התעודה עצמה"
     ],
     [
      "נישואין",
@@ -7950,12 +10639,16 @@ const PEOPLE=[
     [
      "אם",
      "Yamina Schoukroun, ~1886"
+    ],
+    [
+     "אירוסין",
+     "נחוגו בסוף מרץ 1930 והוכרזו בשני עיתוני המחוז, ב-1 וב-6 באפריל"
     ]
    ],
    "en": [
     [
      "Born",
-     "10 January 1908, Sidi-Bel-Abbès"
+     "8 December 1908 at eight in the morning, Sidi-Bel-Abbès, 8 rue Flatters, act 1009. The date is corrected from the record itself"
     ],
     [
      "Married",
@@ -7972,12 +10665,16 @@ const PEOPLE=[
     [
      "Mother",
      "Yamina Schoukroun, about 1886"
+    ],
+    [
+     "Engagement",
+     "Celebrated at the end of March 1930 and announced in the region’s two newspapers, on 1 and 6 April"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "10 janvier 1908, Sidi-Bel-Abbès"
+     "8 décembre 1908 à huit heures du matin, Sidi-Bel-Abbès, 8 rue Flatters, acte 1009. La date est corrigée d’après l’acte lui-même"
     ],
     [
      "Mariage",
@@ -7994,6 +10691,10 @@ const PEOPLE=[
     [
      "Mère",
      "Yamina Schoukroun, vers 1886"
+    ],
+    [
+     "Fiançailles",
+     "Célébrées fin mars 1930 et annoncées dans les deux journaux de la région, les 1er et 6 avril"
     ]
    ]
   },
@@ -8011,7 +10712,10 @@ const PEOPLE=[
   "docs": [
    "d95",
    "d123",
-   "d10"
+   "d10",
+   "d181",
+   "d175",
+   "d176"
   ],
   "src": [
    [
@@ -8019,6 +10723,15 @@ const PEOPLE=[
    ],
    [
     "d123"
+   ],
+   [
+    "d181"
+   ],
+   [
+    "d175"
+   ],
+   [
+    "d176"
    ],
    [
     "d10"
@@ -8550,9 +11263,6 @@ const PEOPLE=[
     "d124"
    ],
    [
-    "d145"
-   ],
-   [
     "d74"
    ]
   ],
@@ -8572,7 +11282,6 @@ const PEOPLE=[
    "d122",
    "d123",
    "d124",
-   "d145",
    "d74"
   ]
  },
@@ -9049,9 +11758,6 @@ const PEOPLE=[
    ],
    [
     "d65"
-   ],
-   [
-    "d145"
    ]
   ],
   "ext": [
@@ -9063,8 +11769,7 @@ const PEOPLE=[
   "docs": [
    "d14",
    "d37",
-   "d65",
-   "d145"
+   "d65"
   ],
   "spouse": [
    "anc"
@@ -9186,6 +11891,9 @@ const PEOPLE=[
     "d146"
    ],
    [
+    "d179"
+   ],
+   [
     "d121"
    ]
   ],
@@ -9202,6 +11910,7 @@ const PEOPLE=[
    "d109",
    "d111",
    "d146",
+   "d179",
    "d121"
   ],
   "burial": {
@@ -9611,7 +12320,7 @@ const PEOPLE=[
    "he": [
     [
      "פטירה",
-     "1892, Sidi-Bel-Abbès"
+     "7 ביוני 1892 בצהריים, Sidi-Bel-Abbès, rue Lord Byron, בבית ההורים, בת חמש, תעודה 320"
     ],
     [
      "לידה",
@@ -9621,21 +12330,21 @@ const PEOPLE=[
    "en": [
     [
      "Died",
-     "1892, Sidi-Bel-Abbès"
+     "7 June 1892 at noon, Sidi-Bel-Abbès, rue Lord Byron, at her parents’ home, five years old, act 320"
     ],
     [
      "Born",
-     "2 December 1886 at Sidi-Bel-Abbès, rue Mogador"
+     "2 December 1886, Sidi-Bel-Abbès, rue Mogador"
     ]
    ],
    "fr": [
     [
      "Décès",
-     "1892, Sidi-Bel-Abbès"
+     "7 juin 1892 à midi, Sidi-Bel-Abbès, rue Lord Byron, au domicile de ses parents, à cinq ans, acte 320"
     ],
     [
      "Naissance",
-     "2 décembre 1886 à Sidi-Bel-Abbès, rue Mogador"
+     "2 décembre 1886, Sidi-Bel-Abbès, rue Mogador"
     ]
    ]
   },
@@ -9647,6 +12356,9 @@ const PEOPLE=[
   "src": [
    [
     "d33"
+   ],
+   [
+    "d169"
    ]
   ],
   "ext": [
@@ -9656,7 +12368,8 @@ const PEOPLE=[
    ]
   ],
   "docs": [
-   "d33"
+   "d33",
+   "d169"
   ]
  },
  {
@@ -9725,6 +12438,24 @@ const PEOPLE=[
   "src": [
    [
     "d47"
+   ],
+   [
+    "d210"
+   ],
+   [
+    "d211"
+   ],
+   [
+    "d181"
+   ],
+   [
+    "d171"
+   ],
+   [
+    "d175"
+   ],
+   [
+    "d176"
    ]
   ],
   "ext": [
@@ -9734,7 +12465,17 @@ const PEOPLE=[
    ]
   ],
   "docs": [
-   "d47"
+   "d47",
+   "d181",
+   "d171",
+   "d210",
+   "d211",
+   "d175",
+   "d176"
+  ],
+  "parents": [
+   "aab",
+   "eam"
   ]
  },
  {
@@ -9779,6 +12520,18 @@ const PEOPLE=[
   "src": [
    [
     "d47"
+   ],
+   [
+    "d210"
+   ],
+   [
+    "d211"
+   ],
+   [
+    "d181"
+   ],
+   [
+    "d171"
    ]
   ],
   "ext": [
@@ -9788,16 +12541,20 @@ const PEOPLE=[
    ]
   ],
   "docs": [
-   "d47"
+   "d47",
+   "d181",
+   "d171",
+   "d210",
+   "d211"
   ]
  },
  {
   "id": "ndh",
   "row": "g5",
   "gen": "g5",
-  "name": "Nehamia Dahan (Ben Dahan)",
-  "life": "",
-  "conf": "uncertain",
+  "name": "Nehamia Bendahan",
+  "life": "~1874–?",
+  "conf": "documented",
   "spouse": [
    "caz"
   ],
@@ -9808,26 +12565,38 @@ const PEOPLE=[
    "he": [
     [
      "הערה",
-     "כל מה שידוע עליו מגיע מאילן יוחסין, ואין עליו עדיין תעודה"
+     "תעודת הלידה של בתו Alice, מפברואר 1906, היא התעודה הראשונה שלו: בן שלושים ושתיים, חורט על נחושת, הגר באוראן ברחוב האמה 9, רווק, והוא חתם \"Nehamia Bendahan\" בכתב ידו"
+    ],
+    [
+     "כתיבת השם",
+     "הוא רשום Bendahan בתעודה ובחתימתו. Dahan ו-Ben Dahan הן צורות אחרות של אותו שם"
     ]
    ],
    "en": [
     [
      "Note",
-     "everything known of him comes from a family tree; no record of him has been seen yet"
+     "His daughter Alice’s birth record, of February 1906, is the first record of him: thirty-two, a copper engraver, living at Oran, 9 rue de l’Aqueduc, unmarried, and he signed \"Nehamia Bendahan\" in his own hand"
+    ],
+    [
+     "The name",
+     "He is written Bendahan in the record and in his signature. Dahan and Ben Dahan are other forms of the same name"
     ]
    ],
    "fr": [
     [
      "Note",
-     "tout ce que l’on sait de lui vient d’un arbre ; aucun acte le concernant n’a encore été vu"
+     "L’acte de naissance de sa fille Alice, en février 1906, est le premier acte qui le concerne : trente-deux ans, graveur sur cuivre, demeurant à Oran, 9 rue de l’Aqueduc, célibataire, et il a signé « Nehamia Bendahan » de sa main"
+    ],
+    [
+     "Le nom",
+     "Il est écrit Bendahan dans l’acte et dans sa signature. Dahan et Ben Dahan sont d’autres formes du même nom"
     ]
    ]
   },
   "bio": {
-   "he": "אביה של Alice Aziza, ונכדו Nehamia Georges נושא את שמו. עוד לא נמצאה עליו שום תעודה, וגם שנת הלידה בערך 1874 מגיעה מאילנות יוחסין בלבד.\nקצה פתוח: אילן אחד רושם ש-Nehamia Dahan, חרט על נחושת, רווק, היה עד בנישואין ב-1919. רווק לא מתאים לאיש נשוי שבתו נולדה ב-1906, ולכן ייתכן מאוד שזה אדם אחר באותו שם, ואנחנו לא מניחים שזה הוא. תעודת הלידה המלאה של Alice Aziza מ-1906, שבה כתובים גילו ומקצועו של האב, היא מה שיכריע.",
-   "en": "Alice Aziza’s father, and his grandson Nehamia Georges carries his name. No record of him has been found yet, and even the birth year of about 1874 comes from family trees alone.\nAn open lead: one tree records that a Nehamia Dahan, copper engraver, unmarried, was a witness at a marriage in 1919. Unmarried does not fit a married man whose daughter was born in 1906, so this may well be another man of the same name, and we do not take it to be him. Alice Aziza’s full birth record of 1906, which gives her father’s age and trade, is what would settle it.",
-   "fr": "Père d’Alice Aziza ; son petit-fils Nehamia Georges porte son prénom. Aucun acte le concernant n’a encore été trouvé, et même l’année de naissance vers 1874 ne vient que d’arbres généalogiques.\nPiste ouverte : un arbre indique qu’un Nehamia Dahan, graveur sur cuivre, célibataire, fut témoin à un mariage en 1919. « Célibataire » ne convient pas à un homme marié dont la fille naît en 1906 : il pourrait bien s’agir d’un homonyme, et nous ne le tenons pas pour lui. L’acte de naissance complet d’Alice Aziza, en 1906, qui donne l’âge et le métier du père, trancherait."
+   "he": "אביה של Alice Aziza, ונכדו Nehamia Georges נושא את שמו. תעודת הלידה של בתו, מפברואר 1906, היא התעודה הראשונה שנמצאה עליו: היא נותנת את גילו, את מקצועו, חורט על נחושת, את כתובתו ברחוב האמה 9 באוראן, ואת חתימתו.",
+   "en": "Alice Aziza’s father, and his grandson Nehamia Georges carries his name. His daughter’s birth record, of February 1906, is the first record found of him: it gives his age, his trade as a copper engraver, his address at 9 rue de l’Aqueduc in Oran, and his signature.",
+   "fr": "Père d’Alice Aziza ; son petit-fils Nehamia Georges porte son prénom. L’acte de naissance de sa fille, en février 1906, est le premier acte retrouvé le concernant : il donne son âge, son métier de graveur sur cuivre, son adresse au 9 rue de l’Aqueduc à Oran, et sa signature."
   },
   "ext": [
    [
@@ -9836,11 +12605,15 @@ const PEOPLE=[
    ]
   ],
   "docs": [
-   "d88"
+   "d88",
+   "d177"
   ],
   "src": [
    [
     "d88"
+   ],
+   [
+    "d177"
    ]
   ]
  },
@@ -9848,9 +12621,9 @@ const PEOPLE=[
   "id": "caz",
   "row": "g5",
   "gen": "g5",
-  "name": "Cota Azerad (Ben Lezerak)",
+  "name": "Cota Benlezrah",
   "life": "~1876–?",
-  "conf": "uncertain",
+  "conf": "documented",
   "spouse": [
    "ndh"
   ],
@@ -9861,31 +12634,43 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1876 בערך"
+     "בערך 1876. בתעודת הלידה של בתה, מפברואר 1906, היא בת שלושים, בלי מקצוע, רווקה, הגרה עם Nehamia ברחוב האמה 9"
     ],
     [
-     "שם",
-     "נרשם גם כ-Ben Lezerak"
+     "כתיבת השם",
+     "התעודה כותבת Benlezrah. Azerad ו-Ben Lezerak הן צורות אחרות של אותו שם"
+    ],
+    [
+     "משפחתה",
+     "העד בלידת בתה, David Benlezrah, חורט מתכת בן שלושים ושבע, גר באותו בית, ולכן הוא כנראה אחיה. בתעודת לידה של בתו מ-1901 הוא רשום יליד Tangier שבמרוקו"
     ]
    ],
    "en": [
     [
      "Born",
-     "about 1876"
+     "About 1876. In her daughter’s birth record, of February 1906, she is thirty, no occupation, unmarried, living with Nehamia at 9 rue de l’Aqueduc"
     ],
     [
-     "Name",
-     "also recorded as Ben Lezerak"
+     "The name",
+     "The record writes Benlezrah. Azerad and Ben Lezerak are other forms of the same name"
+    ],
+    [
+     "Her family",
+     "The witness at her daughter’s birth, David Benlezrah, a metal engraver of thirty-seven, lived in the same house, so he is probably her brother. In the 1901 birth record of his own daughter he is entered as born at Tangier in Morocco"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "vers 1876"
+     "Vers 1876. Dans l’acte de naissance de sa fille, en février 1906, elle a trente ans, sans profession, célibataire, demeurant avec Nehamia au 9 rue de l’Aqueduc"
     ],
     [
-     "Nom",
-     "également porté Ben Lezerak"
+     "Le nom",
+     "L’acte écrit Benlezrah. Azerad et Ben Lezerak sont d’autres formes du même nom"
+    ],
+    [
+     "Sa famille",
+     "Le témoin de la naissance de sa fille, David Benlezrah, graveur sur métaux de trente-sept ans, habitait la même maison : c’est donc probablement son frère. Dans l’acte de naissance de sa propre fille, en 1901, il est dit né à Tanger, au Maroc"
     ]
    ]
   },
@@ -9900,8 +12685,14 @@ const PEOPLE=[
     "https://gw.geneanet.org/lelia11?lang=fr&m=N&v=DAHAN"
    ]
   ],
-  "src": [],
-  "docs": []
+  "src": [
+   [
+    "d177"
+   ]
+  ],
+  "docs": [
+   "d177"
+  ]
  },
  {
   "id": "moi",
@@ -9998,6 +12789,15 @@ const PEOPLE=[
     "d87"
    ],
    [
+    "d161"
+   ],
+   [
+    "d160"
+   ],
+   [
+    "d166"
+   ],
+   [
     "d110"
    ]
   ],
@@ -10015,6 +12815,9 @@ const PEOPLE=[
    "d40",
    "d42",
    "d87",
+   "d161",
+   "d160",
+   "d166",
    "d110"
   ],
   "children": [
@@ -10731,6 +13534,21 @@ const PEOPLE=[
    ],
    [
     "d143"
+   ],
+   [
+    "d201"
+   ],
+   [
+    "d202"
+   ],
+   [
+    "d168"
+   ],
+   [
+    "d172"
+   ],
+   [
+    "d173"
    ]
   ],
   "ext": [
@@ -10741,6 +13559,11 @@ const PEOPLE=[
   ],
   "docs": [
    "d55",
+   "d168",
+   "d172",
+   "d173",
+   "d201",
+   "d202",
    "d143"
   ],
   "spouse": [
@@ -10759,7 +13582,11 @@ const PEOPLE=[
   ],
   "docs": [
    "d55",
-   "d36"
+   "d36",
+   "d172",
+   "d173",
+   "d201",
+   "d202"
   ],
   "f": {
    "he": [
@@ -10818,6 +13645,18 @@ const PEOPLE=[
    [
     "d36",
     ""
+   ],
+   [
+    "d201"
+   ],
+   [
+    "d202"
+   ],
+   [
+    "d172"
+   ],
+   [
+    "d173"
    ]
   ]
  },
@@ -10911,6 +13750,9 @@ const PEOPLE=[
    ],
    [
     "d143"
+   ],
+   [
+    "d164"
    ]
   ],
   "ext": [
@@ -10924,7 +13766,8 @@ const PEOPLE=[
    "d18",
    "d19",
    "d91",
-   "d126"
+   "d126",
+   "d164"
   ],
   "spouse": [
    "gab"
@@ -10953,7 +13796,7 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "אפריל 1894 ב-Sidi-Bel-Abbès, כבן שישה שבועות"
+     "16 באפריל 1894 באחת-עשרה בבוקר, Sidi-Bel-Abbès, rue Lord Byron, בן חודש וחצי, תעודה 232. אביו, בן ארבעים ושלוש, הודיע עליו"
     ]
    ],
    "en": [
@@ -10963,7 +13806,7 @@ const PEOPLE=[
     ],
     [
      "Died",
-     "April 1894 at Sidi-Bel-Abbès, aged about six weeks"
+     "16 April 1894 at eleven in the morning, Sidi-Bel-Abbès, rue Lord Byron, a month and a half old, act 232. His father, forty-three, declared it"
     ]
    ],
    "fr": [
@@ -10973,7 +13816,7 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "avril 1894 à Sidi-Bel-Abbès, à six semaines environ"
+     "16 avril 1894 à onze heures du matin, Sidi-Bel-Abbès, rue Lord Byron, à un mois et demi, acte 232. Son père, quarante-trois ans, l’a déclaré"
     ]
    ]
   },
@@ -10985,6 +13828,9 @@ const PEOPLE=[
   "src": [
    [
     "d34"
+   ],
+   [
+    "d170"
    ]
   ],
   "ext": [
@@ -10994,7 +13840,8 @@ const PEOPLE=[
    ]
   ],
   "docs": [
-   "d34"
+   "d34",
+   "d170"
   ]
  },
  {
@@ -11167,8 +14014,14 @@ const PEOPLE=[
    "mil",
    "jul"
   ],
-  "src": [],
-  "docs": []
+  "src": [
+   [
+    "d203"
+   ]
+  ],
+  "docs": [
+   "d203"
+  ]
  },
  {
   "id": "mil",
@@ -11531,7 +14384,7 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "בערך 1817, ירושלים"
+     "בערך 1817, ירושלים (הגילים בתעודות נעים בין 1817 ל-1829)"
     ],
     [
      "מקצוע",
@@ -11553,7 +14406,7 @@ const PEOPLE=[
    "en": [
     [
      "Born",
-     "about 1817, Jerusalem"
+     "about 1817, Jerusalem (the ages in the records run from 1817 to 1829)"
     ],
     [
      "Occupation",
@@ -11575,7 +14428,7 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "vers 1817, Jérusalem"
+     "vers 1817, Jérusalem (les âges des actes vont de 1817 à 1829)"
     ],
     [
      "Profession",
@@ -11596,9 +14449,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "אביה של Zaharah Cohen, ואיש ירושלים. תעודת הפטירה שלו באוראן, 13 בנובמבר 1877, אומרת שנולד בירושלים, שהיה בן שישים, ושהיה בעלה של Anna Touboul, בנם של Libe ו-Sara Cohen.\nתעודת פטירה אחרת, של אדם רווק שנפטר באוראן ב-1 בינואר 1879, יוחסה לו בטעות, גם בתעודות של המשפחה עצמה (ראו \"תעודת פטירה: Isaac Cohen אחר\"). זאת תעודה של אדם אחר. העירייה מסרה למשפחה בטעות את התמצית ההיא, ובדיוק משום כך נאלצו בנו Joseph ואמו להישבע ב-1884 שהכתוב בה שגוי. שתי תעודות אחרות, נישואי Messaoud ב-1889 ונישואי Samuel ב-1901, נותנות את 13 בנובמבר 1877, ובפטירת Joseph ב-1906 רשום Samuel כאחיו.\nההסבר שפקיד החליף בין שני גברים בשם אחד הוא מסקנה שלנו, ואינו כתוב בשום מקום.",
-   "en": "Zaharah Cohen’s father, and a man of Jerusalem. His death record at Oran, 13 November 1877, says he was born at Jerusalem, that he was sixty, and that he was the husband of Anna Touboul, son of Libe and Sara Cohen.\nAnother death record, that of an unmarried man who died at Oran on 1 January 1879, was given to him by mistake, even in the family’s own records (see \"Death record: another Isaac Cohen\"). That record is another man’s. The town hall handed the family that extract by mistake, which is exactly why his son Joseph and his mother had to swear in 1884 that what it said was wrong. Two other records, Messaoud’s marriage in 1889 and Samuel’s in 1901, give 13 November 1877, and in Joseph’s death record of 1906 Samuel is entered as his brother.\nThat a clerk mixed up two men of one name is our own explanation, and is written nowhere.",
-   "fr": "Le père de Zaharah Cohen, et un homme de Jérusalem. Son acte de décès à Oran, le 13 novembre 1877, dit qu’il est né à Jérusalem, qu’il avait soixante ans et qu’il était l’époux d’Anna Touboul, fils de Libe et de Sara Cohen.\nUn autre acte de décès, celui d’un célibataire mort à Oran le 1er janvier 1879, lui a été attribué par erreur, jusque dans les actes de la famille (voir « Acte de décès : un autre Isaac Cohen »). Cet acte est celui d’un autre homme. La mairie a remis cet extrait à la famille par erreur, et c’est précisément pour cela que son fils Joseph et sa mère ont dû jurer en 1884 que ce qui y était écrit était faux. Deux autres actes, le mariage de Messaoud en 1889 et celui de Samuel en 1901, donnent le 13 novembre 1877, et dans l’acte de décès de Joseph en 1906 Samuel est inscrit comme son frère.\nQu’un employé ait confondu deux hommes du même nom est notre explication, et n’est écrit nulle part."
+   "he": "אביה של Zaharah Cohen, ואיש ירושלים. תעודת הפטירה שלו באוראן, 13 בנובמבר 1877, אומרת שנולד בירושלים, שהיה בן שישים, ושהיה בעלה של Anna Touboul, בנם של Libe ו-Sara Cohen.\nתעודת פטירה אחרת, של אדם רווק שנפטר באוראן ב-1 בינואר 1879, יוחסה לו בטעות, גם בתעודות של המשפחה עצמה (ראו \"תעודת פטירה: Isaac Cohen אחר\"). זאת תעודה של אדם אחר. העירייה מסרה למשפחה בטעות את התמצית ההיא, ובדיוק משום כך נאלצו בנו Joseph ואמו להישבע ב-1884 שהכתוב בה שגוי. שתי תעודות אחרות, נישואי Messaoud ב-1889 ונישואי Samuel ב-1901, נותנות את 13 בנובמבר 1877, ובפטירת Joseph ב-1906 רשום Samuel כאחיו.\nההסבר שפקיד החליף בין שני גברים בשם אחד הוא מסקנה שלנו, ואינו כתוב בשום מקום.\nשנת הלידה אינה בטוחה. \"בערך 1817\" באה משתי התעודות הטובות ביותר: תעודת הפטירה שלו, שנותנת לו שישים ב-1877, ותעודת הלידה של Zaharah, שנותנת לו חמישים ב-1867. התעודות האחרות עושות אותו צעיר יותר: שלושים וחמש ב-1859 וארבעים וחמש ב-1872 וב-1874, כלומר לידה בערך ב-1824 עד 1829. פקידי אוראן רשמו גילים בעל פה, והם רחוקים מלהיות עקביים.",
+   "en": "Zaharah Cohen’s father, and a man of Jerusalem. His death record at Oran, 13 November 1877, says he was born at Jerusalem, that he was sixty, and that he was the husband of Anna Touboul, son of Libe and Sara Cohen.\nAnother death record, that of an unmarried man who died at Oran on 1 January 1879, was given to him by mistake, even in the family’s own records (see \"Death record: another Isaac Cohen\"). That record is another man’s. The town hall handed the family that extract by mistake, which is exactly why his son Joseph and his mother had to swear in 1884 that what it said was wrong. Two other records, Messaoud’s marriage in 1889 and Samuel’s in 1901, give 13 November 1877, and in Joseph’s death record of 1906 Samuel is entered as his brother.\nThat a clerk mixed up two men of one name is our own explanation, and is written nowhere.\nThe year of birth is not certain. \"About 1817\" comes from the two best records: his death act, which makes him sixty in 1877, and Zaharah’s birth act, which makes him fifty in 1867. The other records make him younger: thirty-five in 1859 and forty-five in both 1872 and 1874, that is a birth between about 1824 and 1829. The Oran clerks wrote ages down from what they were told, and they are far from consistent.",
+   "fr": "Le père de Zaharah Cohen, et un homme de Jérusalem. Son acte de décès à Oran, le 13 novembre 1877, dit qu’il est né à Jérusalem, qu’il avait soixante ans et qu’il était l’époux d’Anna Touboul, fils de Libe et de Sara Cohen.\nUn autre acte de décès, celui d’un célibataire mort à Oran le 1er janvier 1879, lui a été attribué par erreur, jusque dans les actes de la famille (voir « Acte de décès : un autre Isaac Cohen »). Cet acte est celui d’un autre homme. La mairie a remis cet extrait à la famille par erreur, et c’est précisément pour cela que son fils Joseph et sa mère ont dû jurer en 1884 que ce qui y était écrit était faux. Deux autres actes, le mariage de Messaoud en 1889 et celui de Samuel en 1901, donnent le 13 novembre 1877, et dans l’acte de décès de Joseph en 1906 Samuel est inscrit comme son frère.\nQu’un employé ait confondu deux hommes du même nom est notre explication, et n’est écrit nulle part.\nL’année de naissance n’est pas sûre. « Vers 1817 » vient des deux meilleurs actes : son acte de décès, qui lui donne soixante ans en 1877, et l’acte de naissance de Zaharah, qui lui en donne cinquante en 1867. Les autres actes le font plus jeune : trente-cinq ans en 1859 et quarante-cinq ans en 1872 comme en 1874, soit une naissance entre 1824 et 1829 environ. Les officiers d’Oran inscrivaient les âges sur déclaration, et ils sont loin d’être cohérents."
   },
   "docs": [
    "d149",
@@ -11794,10 +14647,28 @@ const PEOPLE=[
     "d103"
    ],
    [
+    "d163"
+   ],
+   [
     "d148"
    ],
    [
+    "d162"
+   ],
+   [
     "d114"
+   ],
+   [
+    "d165"
+   ],
+   [
+    "d164"
+   ],
+   [
+    "d159"
+   ],
+   [
+    "d167"
    ]
   ],
   "ext": [],
@@ -11857,8 +14728,14 @@ const PEOPLE=[
    "d36",
    "d93",
    "d103",
+   "d163",
    "d148",
-   "d114"
+   "d162",
+   "d114",
+   "d165",
+   "d164",
+   "d159",
+   "d167"
   ]
  },
  {
@@ -11880,6 +14757,15 @@ const PEOPLE=[
    ],
    [
     "d42"
+   ],
+   [
+    "d161"
+   ],
+   [
+    "d160"
+   ],
+   [
+    "d166"
    ]
   ],
   "ext": [],
@@ -11938,7 +14824,10 @@ const PEOPLE=[
    "d9",
    "d23",
    "d40",
-   "d42"
+   "d42",
+   "d161",
+   "d160",
+   "d166"
   ]
  },
  {
@@ -11951,6 +14840,9 @@ const PEOPLE=[
   "src": [
    [
     "d9"
+   ],
+   [
+    "d161"
    ],
    [
     "d143"
@@ -11988,6 +14880,7 @@ const PEOPLE=[
   },
   "docs": [
    "d9",
+   "d161",
    "d143"
   ],
   "spouse": [
@@ -12007,6 +14900,9 @@ const PEOPLE=[
    ],
    [
     "d143"
+   ],
+   [
+    "d161"
    ]
   ],
   "ext": [],
@@ -12053,6 +14949,7 @@ const PEOPLE=[
   },
   "docs": [
    "d9",
+   "d161",
    "d143"
   ]
  },
@@ -12061,11 +14958,17 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Joséphine Medioni",
-  "life": "1898–?",
+  "life": "1898–1899",
   "conf": "documented",
   "src": [
    [
     "d9"
+   ],
+   [
+    "d160"
+   ],
+   [
+    "d166"
    ]
   ],
   "ext": [],
@@ -12077,19 +14980,31 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "20 ביוני 1898, Misserghin"
+     "18 ביוני 1898 בשלוש לפנות בוקר, Misserghin, תעודה 57. העשרים ביוני הוא יום הרישום"
+    ],
+    [
+     "פטירה",
+     "1 ביוני 1899 באחת אחר הצהריים, אוראן, rue d’Austerlitz 64, בת אחד-עשר חודשים וחצי, תעודה 1172"
     ]
    ],
    "en": [
     [
      "Born",
-     "20 June 1898, Misserghin"
+     "18 June 1898 at three in the morning, Misserghin, act 57. The twentieth of June is the day of registration"
+    ],
+    [
+     "Died",
+     "1 June 1899 at one in the afternoon, Oran, 64 rue d’Austerlitz, eleven and a half months old, act 1172"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "20 juin 1898, Misserghin"
+     "18 juin 1898 à trois heures du matin, Misserghin, acte 57. Le 20 juin est le jour de l’enregistrement"
+    ],
+    [
+     "Décès",
+     "1er juin 1899 à une heure de l’après-midi, Oran, 64 rue d’Austerlitz, à onze mois et demi, acte 1172"
     ]
    ]
   },
@@ -12099,7 +15014,9 @@ const PEOPLE=[
    "fr": "Née à Misserghin de Moïse et Fortunée Medioni, qui la reconnaissent lors de leur mariage en 1898."
   },
   "docs": [
-   "d9"
+   "d9",
+   "d160",
+   "d166"
   ]
  },
  {
@@ -12115,6 +15032,9 @@ const PEOPLE=[
    ],
    [
     "d107"
+   ],
+   [
+    "d200"
    ],
    [
     "d143"
@@ -12177,6 +15097,7 @@ const PEOPLE=[
   "docs": [
    "d20",
    "d107",
+   "d200",
    "d143"
   ],
   "spouse": [
@@ -12188,7 +15109,7 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Eliaou Isaac Medioni",
-  "life": "1887–?",
+  "life": "1887–1938",
   "conf": "documented",
   "src": [
    [
@@ -12196,6 +15117,9 @@ const PEOPLE=[
    ],
    [
     "d67"
+   ],
+   [
+    "d182"
    ],
    [
     "d143"
@@ -12214,11 +15138,11 @@ const PEOPLE=[
     ],
     [
      "נישואין",
-     "8 בינואר 1913, אוראן, עם Benhamou (השם הפרטי: Elise או Elie)"
+     "8 בינואר 1913, אוראן, ל-Elise Benhamou, לפי שולי תעודת הלידה: \"Par acte en date du huit janvier mil neuf cent treize, inscrit le même jour à la Mairie d’Oran\""
     ],
     [
-     "נישואין",
-     "8 בינואר 1908 באוראן, ל-Elise Benhamou, לפי שולי תעודת הלידה"
+     "קבורה",
+     "3 בינואר 1938, בית הקברות של פריז ב-Thiais, חלקה 15, שורה 14, קבר 42. סביר, ועדיין חסרה תעודת הפטירה"
     ]
    ],
    "en": [
@@ -12228,11 +15152,11 @@ const PEOPLE=[
     ],
     [
      "Married",
-     "8 January 1913, Oran, to Benhamou (first name: Elise or Elie)"
+     "8 January 1913, Oran, to Elise Benhamou, by the margin of his birth record: \"Par acte en date du huit janvier mil neuf cent treize, inscrit le même jour à la Mairie d’Oran\""
     ],
     [
-     "Married",
-     "8 January 1908 at Oran, to Elise Benhamou, by the margin of his birth record"
+     "Buried",
+     "3 January 1938, the Paris cemetery of Thiais, division 15, line 14, grave 42. Likely, and the death record is still missing"
     ]
    ],
    "fr": [
@@ -12242,11 +15166,11 @@ const PEOPLE=[
     ],
     [
      "Mariage",
-     "8 janvier 1913, Oran, avec Benhamou (prénom : Elise ou Elie)"
+     "8 janvier 1913, Oran, avec Elise Benhamou, d’après la marge de son acte de naissance : « Par acte en date du huit janvier mil neuf cent treize, inscrit le même jour à la Mairie d’Oran »"
     ],
     [
-     "Mariage",
-     "8 janvier 1908 à Oran, avec Elise Benhamou, selon la mention marginale de son acte de naissance"
+     "Inhumation",
+     "3 janvier 1938, cimetière parisien de Thiais, division 15, ligne 14, tombe 42. Probable, l’acte de décès manque encore"
     ]
    ]
   },
@@ -12258,6 +15182,7 @@ const PEOPLE=[
   "docs": [
    "d21",
    "d67",
+   "d182",
    "d143"
   ],
   "spouse": [
@@ -12354,6 +15279,9 @@ const PEOPLE=[
    ],
    [
     "d143"
+   ],
+   [
+    "d167"
    ]
   ],
   "ext": [],
@@ -12400,6 +15328,7 @@ const PEOPLE=[
   },
   "docs": [
    "d22",
+   "d167",
    "d143"
   ]
  },
@@ -12666,6 +15595,9 @@ const PEOPLE=[
   "src": [
    [
     "d27"
+   ],
+   [
+    "d163"
    ]
   ],
   "ext": [],
@@ -12711,7 +15643,8 @@ const PEOPLE=[
    "fr": "Fils d’Eliaou et de Rachel. Il meurt à Oran à 20 mois ; son grand-père Chaloum déclare le décès. Dix ans plus tard, un autre frère reçoit les deux mêmes prénoms, Eliaou Isaac."
   },
   "docs": [
-   "d27"
+   "d27",
+   "d163"
   ]
  },
  {
@@ -12754,6 +15687,15 @@ const PEOPLE=[
    ],
    [
     "d143"
+   ],
+   [
+    "d204"
+   ],
+   [
+    "d205"
+   ],
+   [
+    "d215"
    ],
    [
     "d152"
@@ -12837,6 +15779,9 @@ const PEOPLE=[
    "d45",
    "d46",
    "d152",
+   "d204",
+   "d205",
+   "d215",
    "d143"
   ],
   "spouse": [
@@ -12859,6 +15804,9 @@ const PEOPLE=[
    ],
    [
     "d143"
+   ],
+   [
+    "d164"
    ]
   ],
   "ext": [],
@@ -12874,7 +15822,7 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "25 באוקטובר 1891, אוראן, בגיל שמונה"
+     "25 באוקטובר 1891 באחת אחר הצהריים, אוראן, rue de Wagram, \"בית Medioni\", בן שמונה, תעודה 2180. הודיע עליו דודו Messaoud Medioni, בן עשרים וארבעה"
     ]
    ],
    "en": [
@@ -12884,7 +15832,7 @@ const PEOPLE=[
     ],
     [
      "Died",
-     "25 October 1891, Oran, aged eight"
+     "25 October 1891 at one in the afternoon, Oran, rue de Wagram, \"maison Medioni\", eight years old, act 2180. His uncle Messaoud Medioni, twenty-four, declared it"
     ]
    ],
    "fr": [
@@ -12894,18 +15842,19 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "25 octobre 1891, Oran, à huit ans"
+     "25 octobre 1891 à une heure de l’après-midi, Oran, rue de Wagram, « maison Médioni », à huit ans, acte 2180. Son oncle Messaoud Médioni, vingt-quatre ans, l’a déclaré"
     ]
    ]
   },
   "bio": {
-   "he": "בנם של Eliaou ו-Rachel. ב-1894 נולד לאותם הורים בן נוסף בשם Abraham, ולכן ייתכן שהוא מת בילדותו; תעודת פטירה לא נמצאה.",
-   "en": "Son of Eliaou and Rachel. In 1894 the same parents had another son named Abraham, so he may have died in childhood; no death record has been found.",
-   "fr": "Fils d’Eliaou et de Rachel. En 1894, les mêmes parents ont un autre fils prénommé Abraham : il est donc possible qu’il soit mort enfant ; aucun acte de décès n’a été trouvé."
+   "he": "בנם של Eliaou ו-Rachel. הוא נפטר בן שמונה ב-25 באוקטובר 1891, ברחוב Wagram באוראן, ודודו Messaoud, בן עשרים וארבעה, הודיע על כך. ב-1894 נולד לאותם הורים בן נוסף בשם Abraham.",
+   "en": "A son of Eliaou and Rachel. He died at eight on 25 October 1891, in rue de Wagram at Oran, and his uncle Messaoud, twenty-four, declared it. In 1894 the same parents had another son named Abraham.",
+   "fr": "Fils d’Eliaou et de Rachel. Il est mort à huit ans le 25 octobre 1891, rue de Wagram à Oran, et son oncle Messaoud, vingt-quatre ans, l’a déclaré. En 1894, les mêmes parents ont eu un autre fils prénommé Abraham."
   },
   "docs": [
    "d29",
    "d107",
+   "d164",
    "d143"
   ]
  },
@@ -13025,6 +15974,12 @@ const PEOPLE=[
     "d66"
    ],
    [
+    "d198"
+   ],
+   [
+    "d199"
+   ],
+   [
     "d143"
    ]
   ],
@@ -13062,6 +16017,8 @@ const PEOPLE=[
    "d31",
    "d32",
    "d66",
+   "d199",
+   "d198",
    "d143"
   ],
   "spouse": [
@@ -13088,6 +16045,12 @@ const PEOPLE=[
    ],
    [
     "d143"
+   ],
+   [
+    "d198"
+   ],
+   [
+    "d199"
    ]
   ],
   "ext": [],
@@ -13137,7 +16100,9 @@ const PEOPLE=[
   },
   "docs": [
    "d31",
-   "d32"
+   "d32",
+   "d199",
+   "d198"
   ]
  },
  {
@@ -13336,6 +16301,15 @@ const PEOPLE=[
     "d46"
    ],
    [
+    "d204"
+   ],
+   [
+    "d205"
+   ],
+   [
+    "d215"
+   ],
+   [
     "d152"
    ]
   ],
@@ -13349,7 +16323,10 @@ const PEOPLE=[
    "d44",
    "d45",
    "d46",
-   "d152"
+   "d152",
+   "d204",
+   "d205",
+   "d215"
   ],
   "ext": []
  },
@@ -13479,9 +16456,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "בנם של Ichoua ו-Farget. שמו כשם סבו, Isaac Cohen, שנפטר ב-1877. נישא באוראן ב-1929.",
-   "en": "Son of Ichoua and Farget. He bears the name of his grandfather Isaac Cohen, who died in 1877. He married at Oran in 1929.",
-   "fr": "Fils d’Ichoua et de Farget. Il porte le nom de son grand-père Isaac Cohen, mort en 1877. Il se marie à Oran en 1929."
+   "he": "בנם של Ichoua ו-Farget. שמו כשם סבו, Isaac Cohen, שנפטר באוראן ב-1877, עשרים ושש שנים לפני לידתו. נישא באוראן ב-1929.",
+   "en": "Son of Ichoua and Farget. He bears the name of his grandfather Isaac Cohen, who died at Oran in 1877, twenty-six years before he was born. He married at Oran in 1929.",
+   "fr": "Fils d’Ichoua et de Farget. Il porte le nom de son grand-père Isaac Cohen, mort à Oran en 1877, vingt-six ans avant sa naissance. Il se marie à Oran en 1929."
   },
   "parents": [
    "far",
@@ -14213,8 +17190,10 @@ const PEOPLE=[
   "gen": "gg",
   "name": "Fortunée Abekacera",
   "life": "1911–1912",
-  "conf": "likely",
-  "docs": [],
+  "conf": "documented",
+  "docs": [
+   "d171"
+  ],
   "ext": [
    [
     "Geneanet: vcaliselevy",
@@ -14226,9 +17205,36 @@ const PEOPLE=[
    ]
   ],
   "f": {
-   "he": [],
-   "en": [],
-   "fr": []
+   "he": [
+    [
+     "לידה",
+     "1 בפברואר 1911 באחת לפנות בוקר, Sidi-Bel-Abbès, rue Flatters, \"התאומה הראשונה\", תעודה 124"
+    ],
+    [
+     "פטירה",
+     "17 ביולי 1912, Sidi-Bel-Abbès, לפי שולי תעודת הלידה"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "1 February 1911 at one in the morning, Sidi-Bel-Abbès, rue Flatters, \"the first twin\", act 124"
+    ],
+    [
+     "Died",
+     "17 July 1912, Sidi-Bel-Abbès, by the margin of her birth record"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1er février 1911 à une heure du matin, Sidi-Bel-Abbès, rue Flatters, « première jumelle », acte 124"
+    ],
+    [
+     "Décès",
+     "17 juillet 1912, Sidi-Bel-Abbès, d’après la marge de son acte de naissance"
+    ]
+   ]
   },
   "bio": {
    "he": "אחותן של Esther ו-Clothilde. נפטרה בינקותה. לפי Geneanet, תינוק נוסף של המשפחה נולד ונפטר ב-1911.",
@@ -14239,7 +17245,11 @@ const PEOPLE=[
    "nab",
    "ysc"
   ],
-  "src": []
+  "src": [
+   [
+    "d171"
+   ]
+  ]
  },
  {
   "id": "nsy",
@@ -14289,11 +17299,15 @@ const PEOPLE=[
    "fr": "Les parents d’Esther Sayac, d’après son acte de décès de 1891. L’arbre de David Gordon sur Geneanet donne le même couple."
   },
   "docs": [
-   "d87"
+   "d87",
+   "d178"
   ],
   "src": [
    [
     "d87"
+   ],
+   [
+    "d178"
    ]
   ]
  },
@@ -14302,7 +17316,7 @@ const PEOPLE=[
   "row": "g6",
   "gen": "g6",
   "name": "Hanna Teboul",
-  "life": "",
+  "life": "~1790–1858",
   "conf": "documented",
   "spouse": [
    "nsy"
@@ -14312,18 +17326,42 @@ const PEOPLE=[
     [
      "הערה",
      "נזכרת בתעודת הפטירה של בתה ב-1891"
+    ],
+    [
+     "פטירה",
+     "17 באוקטובר 1858 בשלוש אחר הצהריים, אוראן, בבית בנה ברחוב Zurich, מעשה 806. בתעודה היא בת שמונים ושלוש, וזה כנראה מופרז"
+    ],
+    [
+     "הורים",
+     "Moïse Touboul ו-Farhi Touboul, שניהם כבר נפטרו ב-1858"
     ]
    ],
    "en": [
     [
      "Note",
      "named in her daughter’s death record of 1891"
+    ],
+    [
+     "Died",
+     "17 October 1858 at three in the afternoon, Oran, at her son’s home in rue de Zurich, act 806. The record makes her eighty-three, which is probably overstated"
+    ],
+    [
+     "Parents",
+     "Moïse Touboul and Farhi Touboul, both dead by 1858"
     ]
    ],
    "fr": [
     [
      "Remarque",
      "citée dans l’acte de décès de sa fille en 1891"
+    ],
+    [
+     "Décès",
+     "17 octobre 1858 à trois heures du soir, Oran, au domicile de son fils, rue de Zurich, acte 806. L’acte la dit âgée de quatre-vingt-trois ans, ce qui est sans doute exagéré"
+    ],
+    [
+     "Parents",
+     "Moïse Touboul et Farhi Touboul, tous deux décédés avant 1858"
     ]
    ]
   },
@@ -14333,12 +17371,20 @@ const PEOPLE=[
    "fr": "Les parents d’Esther Sayac, d’après son acte de décès de 1891. L’arbre de David Gordon sur Geneanet donne le même couple."
   },
   "docs": [
-   "d87"
+   "d87",
+   "d178"
   ],
   "src": [
    [
     "d87"
+   ],
+   [
+    "d178"
    ]
+  ],
+  "parents": [
+   "mt8",
+   "fh8"
   ]
  },
  {
@@ -14556,10 +17602,6 @@ const PEOPLE=[
     [
      "ילדים",
      "Zahra Sayac"
-    ],
-    [
-     "לידה, מאילנות יוחסין",
-     "שלושה אילנות שונים נותנים לידה ב-1755 או לפניה"
     ],
     [
      "לידה, מתוך עצי משפחה",
@@ -14789,7 +17831,8 @@ const PEOPLE=[
   "children": [],
   "docs": [
    "d93",
-   "d148"
+   "d148",
+   "d162"
   ],
   "src": [
    [
@@ -14797,6 +17840,9 @@ const PEOPLE=[
    ],
    [
     "d148"
+   ],
+   [
+    "d162"
    ]
   ],
   "ext": [],
@@ -14825,10 +17871,6 @@ const PEOPLE=[
     [
      "Naissance",
      "22 décembre 1877, à quatre heures du matin, dans la maison familiale à Misserghin"
-    ],
-    [
-     "Décédé",
-     "24 décembre 1877, Oran, rue Wagram, à trois jours"
     ],
     [
      "Décès",
@@ -15211,6 +18253,20 @@ const PEOPLE=[
   "docs": [
    "d99",
    "d107",
+   "d185",
+   "d186",
+   "d187",
+   "d188",
+   "d189",
+   "d190",
+   "d191",
+   "d192",
+   "d193",
+   "d194",
+   "d174",
+   "d196",
+   "d197",
+   "d195",
    "d106"
   ],
   "src": [
@@ -15219,6 +18275,48 @@ const PEOPLE=[
    ],
    [
     "d107"
+   ],
+   [
+    "d185"
+   ],
+   [
+    "d186"
+   ],
+   [
+    "d187"
+   ],
+   [
+    "d188"
+   ],
+   [
+    "d189"
+   ],
+   [
+    "d190"
+   ],
+   [
+    "d191"
+   ],
+   [
+    "d192"
+   ],
+   [
+    "d193"
+   ],
+   [
+    "d194"
+   ],
+   [
+    "d195"
+   ],
+   [
+    "d196"
+   ],
+   [
+    "d197"
+   ],
+   [
+    "d174"
    ],
    [
     "d106"
@@ -15311,6 +18409,19 @@ const PEOPLE=[
   "docs": [
    "d99",
    "d107",
+   "d186",
+   "d187",
+   "d188",
+   "d189",
+   "d190",
+   "d191",
+   "d192",
+   "d193",
+   "d194",
+   "d174",
+   "d196",
+   "d197",
+   "d195",
    "d106"
   ],
   "src": [
@@ -15321,6 +18432,45 @@ const PEOPLE=[
     "d107"
    ],
    [
+    "d186"
+   ],
+   [
+    "d187"
+   ],
+   [
+    "d188"
+   ],
+   [
+    "d189"
+   ],
+   [
+    "d190"
+   ],
+   [
+    "d191"
+   ],
+   [
+    "d192"
+   ],
+   [
+    "d193"
+   ],
+   [
+    "d194"
+   ],
+   [
+    "d195"
+   ],
+   [
+    "d196"
+   ],
+   [
+    "d197"
+   ],
+   [
+    "d174"
+   ],
+   [
     "d106"
    ]
   ],
@@ -15329,7 +18479,7 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "13 באפריל 1850, אוראן, מעשה 630. הפקיד כתב תחילה תאריך אחר ומחק אותו"
+     "13 באוגוסט 1850, אוראן, מעשה 630. הפקיד כתב תחילה תאריך אחר ומחק אותו היא נולדה ארבעה חודשים אחרי בעלה לעתיד, שנולד באפריל אותה שנה."
     ],
     [
      "הורים",
@@ -15347,7 +18497,7 @@ const PEOPLE=[
    "en": [
     [
      "Born",
-     "13 April 1850, Oran, act 630. The registrar first wrote another date and struck it out"
+     "13 August 1850, Oran, act 630. The registrar first wrote another date and struck it out She was born four months after the man she would marry, who was born in April of the same year."
     ],
     [
      "Parents",
@@ -15365,7 +18515,7 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "13 avril 1850, Oran, acte 630. Le greffier avait d’abord écrit une autre date, rayée"
+     "13 août 1850, Oran, acte 630. Le greffier avait d’abord écrit une autre date, rayée. Elle est née quatre mois après celui qu’elle allait épouser, né en avril de la même année."
     ],
     [
      "Parents",
@@ -15406,6 +18556,7 @@ const PEOPLE=[
    "d106",
    "d107",
    "d115",
+   "d193",
    "d147"
   ],
   "src": [
@@ -15420,6 +18571,9 @@ const PEOPLE=[
    ],
    [
     "d147"
+   ],
+   [
+    "d193"
    ]
   ],
   "ext": [],
@@ -15427,7 +18581,7 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "6 בפברואר 1886, Mascara"
+     "6 בפברואר 1886 בעשר בבוקר, Mascara, rue Masséna, תעודה 48"
     ],
     [
      "שירת",
@@ -15435,7 +18589,7 @@ const PEOPLE=[
     ],
     [
      "נישואין",
-     "8 באפריל 1914, Frenda, עם Farhi Teboul"
+     "8 באפריל 1914 ב-Frenda, ל-Farhi Teboul, לפי שולי תעודת הלידה"
     ],
     [
      "פטירה",
@@ -15453,7 +18607,7 @@ const PEOPLE=[
    "en": [
     [
      "Born",
-     "6 February 1886, Mascara"
+     "6 February 1886 at ten in the morning, Mascara, rue Masséna, act 48"
     ],
     [
      "Served",
@@ -15461,7 +18615,7 @@ const PEOPLE=[
     ],
     [
      "Married",
-     "8 April 1914, Frenda, to Farhi Teboul"
+     "8 April 1914 at Frenda, to Farhi Teboul, by the margin of his birth record"
     ],
     [
      "Died",
@@ -15479,7 +18633,7 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "6 février 1886, Mascara"
+     "6 février 1886 à dix heures du matin, Mascara, rue Masséna, acte 48"
     ],
     [
      "Service",
@@ -15487,7 +18641,7 @@ const PEOPLE=[
     ],
     [
      "Mariage",
-     "8 avril 1914, Frenda, avec Farhi Teboul"
+     "8 avril 1914 à Frenda, avec Farhi Teboul, d’après la marge de son acte de naissance"
     ],
     [
      "Décès",
@@ -15631,7 +18785,7 @@ const PEOPLE=[
   "gen": "gg",
   "name": "Messaouda Medioni",
   "life": "1871–?",
-  "conf": "likely",
+  "conf": "documented",
   "parents": [
    "sm2",
    "sml"
@@ -15639,11 +18793,15 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d107"
+   "d107",
+   "d185"
   ],
   "src": [
    [
     "d107"
+   ],
+   [
+    "d185"
    ]
   ],
   "ext": [],
@@ -15651,26 +18809,26 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1871"
+     "14 במאי 1871 בשבע בבוקר, Mascara, place de l’Argoub, תעודה 92"
     ]
    ],
    "en": [
     [
      "Born",
-     "1871"
+     "14 May 1871 at seven in the morning, Mascara, place de l’Argoub, act 92"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "1871"
+     "14 mai 1871 à sept heures du matin, Mascara, place de l’Argoub, acte 92"
     ]
    ]
   },
   "bio": {
-   "he": "מילדיו של Samuel Medioni, נכדו של Messaoud הרב. הפרט נמסר באילן יוחסין, ותעודה עוד לא נקראה.",
-   "en": "One of the children of Samuel Medioni, a grandson of Messaoud the rabbi. The detail comes from a family tree, and no record has been read yet.",
-   "fr": "Un des enfants de Samuel Medioni, petit-fils de Messaoud le rabbin. Le détail vient d’un arbre ; aucun acte n’a encore été lu."
+   "he": "הבכורה של Samuel Medioni, ובתה היחידה הידועה של אשתו הראשונה Semha bent Labouse, שהייתה בת שבע-עשרה כשילדה אותה. לפי אילנות יוחסין נישאה ל-Mimoun Sicsic.",
+   "en": "The eldest child of Samuel Medioni, and the only known daughter of his first wife Semha bent Labouse, who was seventeen when she bore her. By family trees she married Mimoun Sicsic.",
+   "fr": "L’aînée de Samuel Médioni, et la seule fille connue de sa première femme Semha bent Labouse, qui avait dix-sept ans à sa naissance. D’après des arbres, elle a épousé Mimoun Sicsic."
   }
  },
  {
@@ -15678,8 +18836,8 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Messaoud Medioni",
-  "life": "1876–?",
-  "conf": "likely",
+  "life": "1876–1959",
+  "conf": "documented",
   "parents": [
    "sm2",
    "nd2"
@@ -15687,11 +18845,15 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d107"
+   "d107",
+   "d186"
   ],
   "src": [
    [
     "d107"
+   ],
+   [
+    "d186"
    ]
   ],
   "ext": [],
@@ -15699,26 +18861,38 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1876, Mascara"
+     "16 בינואר 1876 בשבע וחצי בבוקר, Mascara, רובע l’Argoub, תעודה 16"
+    ],
+    [
+     "פטירה",
+     "5 ביולי 1959, Frenda, לפי שולי תעודת הלידה"
     ]
    ],
    "en": [
     [
      "Born",
-     "1876, Mascara"
+     "16 January 1876 at half past seven in the morning, Mascara, the Argoub quarter, act 16"
+    ],
+    [
+     "Died",
+     "5 July 1959, Frenda, by the margin of his birth record"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "1876, Mascara"
+     "16 janvier 1876 à sept heures et demie du matin, Mascara, quartier de l’Argoub, acte 16"
+    ],
+    [
+     "Décès",
+     "5 juillet 1959, Frenda, d’après la marge de son acte de naissance"
     ]
    ]
   },
   "bio": {
-   "he": "מילדיו של Samuel Medioni, נכדו של Messaoud הרב. הפרט נמסר באילן יוחסין, ותעודה עוד לא נקראה.",
-   "en": "One of the children of Samuel Medioni, a grandson of Messaoud the rabbi. The detail comes from a family tree, and no record has been read yet.",
-   "fr": "Un des enfants de Samuel Medioni, petit-fils de Messaoud le rabbin. Le détail vient d’un arbre ; aucun acte n’a encore été lu."
+   "he": "הבן הבכור של Samuel ושל Nedjma. הוא נשאר באלג׳יריה כל חייו ונפטר ב-Frenda ב-1959, בן שמונים ושלוש. שמונת ילדיו, שנולדו בין 1903 ל-1919, הם ענף Frenda של המשפחה.",
+   "en": "The eldest son of Samuel and Nedjma. He stayed in Algeria all his life and died at Frenda in 1959, eighty-three years old. His eight children, born between 1903 and 1919, are the Frenda branch of the family.",
+   "fr": "Le fils aîné de Samuel et de Nedjma. Il est resté en Algérie toute sa vie et est mort à Frenda en 1959, à quatre-vingt-trois ans. Ses huit enfants, nés entre 1903 et 1919, forment la branche de Frenda."
   }
  },
  {
@@ -15727,7 +18901,7 @@ const PEOPLE=[
   "gen": "gg",
   "name": "Zahra Medioni",
   "life": "1877–1878",
-  "conf": "likely",
+  "conf": "documented",
   "parents": [
    "sm2",
    "nd2"
@@ -15735,11 +18909,19 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d107"
+   "d107",
+   "d187",
+   "d188"
   ],
   "src": [
    [
     "d107"
+   ],
+   [
+    "d187"
+   ],
+   [
+    "d188"
    ]
   ],
   "ext": [],
@@ -15747,26 +18929,38 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1877, ונפטרה בינקותה"
+     "5 באוגוסט 1877 בשש בערב, Mascara, תעודה 192"
+    ],
+    [
+     "פטירה",
+     "24 בפברואר 1878 בשש בערב, בת חמישה חודשים, תעודה 70"
     ]
    ],
    "en": [
     [
      "Born",
-     "1877, and died in infancy"
+     "5 August 1877 at six in the evening, Mascara, act 192"
+    ],
+    [
+     "Died",
+     "24 February 1878 at six in the evening, five months old, act 70"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "1877, morte en bas âge"
+     "5 août 1877 à six heures du soir, Mascara, acte 192"
+    ],
+    [
+     "Décès",
+     "24 février 1878 à six heures du soir, à cinq mois, acte 70"
     ]
    ]
   },
   "bio": {
-   "he": "מילדיו של Samuel Medioni, נכדו של Messaoud הרב. הפרט נמסר באילן יוחסין, ותעודה עוד לא נקראה.",
-   "en": "One of the children of Samuel Medioni, a grandson of Messaoud the rabbi. The detail comes from a family tree, and no record has been read yet.",
-   "fr": "Un des enfants de Samuel Medioni, petit-fils de Messaoud le rabbin. Le détail vient d’un arbre ; aucun acte n’a encore été lu."
+   "he": "חיה חמישה חודשים. שמה חזר לאחותה שנולדה שנה וחצי אחריה, ושוב לאחות שנולדה ב-1888.",
+   "en": "She lived five months. Her name went to the sister born a year and a half later, and again to the sister born in 1888.",
+   "fr": "Elle a vécu cinq mois. Son prénom est revenu à la sœur née un an et demi plus tard, puis encore à celle née en 1888."
   }
  },
  {
@@ -15775,7 +18969,7 @@ const PEOPLE=[
   "gen": "gg",
   "name": "Zaara Medioni",
   "life": "1879–1881",
-  "conf": "likely",
+  "conf": "documented",
   "parents": [
    "sm2",
    "nd2"
@@ -15783,11 +18977,19 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d107"
+   "d107",
+   "d189",
+   "d190"
   ],
   "src": [
    [
     "d107"
+   ],
+   [
+    "d189"
+   ],
+   [
+    "d190"
    ]
   ],
   "ext": [],
@@ -15795,26 +18997,38 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1879, ונפטרה בילדותה"
+     "3 באוגוסט 1879 בשבע בבוקר, Mascara, תעודה 183"
+    ],
+    [
+     "פטירה",
+     "19 באוקטובר 1881 באחת אחר הצהריים, בת שנתיים, תעודה 413, בשם Zahra El Medioni"
     ]
    ],
    "en": [
     [
      "Born",
-     "1879, and died as a small child"
+     "3 August 1879 at seven in the morning, Mascara, act 183"
+    ],
+    [
+     "Died",
+     "19 October 1881 at one in the afternoon, two years old, act 413, under the name Zahra El Medioni"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "1879, morte en bas âge"
+     "3 août 1879 à sept heures du matin, Mascara, acte 183"
+    ],
+    [
+     "Décès",
+     "19 octobre 1881 à une heure de l’après-midi, à deux ans, acte 413, sous le nom Zahra El Medioni"
     ]
    ]
   },
   "bio": {
-   "he": "מילדיו של Samuel Medioni, נכדו של Messaoud הרב. הפרט נמסר באילן יוחסין, ותעודה עוד לא נקראה.",
-   "en": "One of the children of Samuel Medioni, a grandson of Messaoud the rabbi. The detail comes from a family tree, and no record has been read yet.",
-   "fr": "Un des enfants de Samuel Medioni, petit-fils de Messaoud le rabbin. Le détail vient d’un arbre ; aucun acte n’a encore été lu."
+   "he": "חיה שנתיים ושני חודשים. תעודת פטירתה כותבת את שם המשפחה El Medioni, כמו אצל סבה Chaloum.",
+   "en": "She lived two years and two months. Her death record writes the surname El Medioni, as her grandfather Chaloum’s records do.",
+   "fr": "Elle a vécu deux ans et deux mois. Son acte de décès écrit le nom El Medioni, comme les actes de son grand-père Chaloum."
   }
  },
  {
@@ -15822,8 +19036,8 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Esther Medioni",
-  "life": "1884–?",
-  "conf": "likely",
+  "life": "1884",
+  "conf": "documented",
   "parents": [
    "sm2",
    "nd2"
@@ -15831,11 +19045,19 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d107"
+   "d107",
+   "d191",
+   "d192"
   ],
   "src": [
    [
     "d107"
+   ],
+   [
+    "d191"
+   ],
+   [
+    "d192"
    ]
   ],
   "ext": [],
@@ -15843,26 +19065,38 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1884"
+     "10 בדצמבר 1884 בתשע וחצי בבוקר, Mascara, תעודה 290"
+    ],
+    [
+     "פטירה",
+     "17 בדצמבר 1884 בחמש אחר הצהריים, שבעה ימים אחרי שנולדה, תעודה 564"
     ]
    ],
    "en": [
     [
      "Born",
-     "1884"
+     "10 December 1884 at half past nine in the morning, Mascara, act 290"
+    ],
+    [
+     "Died",
+     "17 December 1884 at five in the afternoon, seven days after she was born, act 564"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "1884"
+     "10 décembre 1884 à neuf heures et demie du matin, Mascara, acte 290"
+    ],
+    [
+     "Décès",
+     "17 décembre 1884 à cinq heures du soir, sept jours après sa naissance, acte 564"
     ]
    ]
   },
   "bio": {
-   "he": "מילדיו של Samuel Medioni, נכדו של Messaoud הרב. הפרט נמסר באילן יוחסין, ותעודה עוד לא נקראה.",
-   "en": "One of the children of Samuel Medioni, a grandson of Messaoud the rabbi. The detail comes from a family tree, and no record has been read yet.",
-   "fr": "Un des enfants de Samuel Medioni, petit-fils de Messaoud le rabbin. Le détail vient d’un arbre ; aucun acte n’a encore été lu."
+   "he": "חיה שבעה ימים.",
+   "en": "She lived seven days.",
+   "fr": "Elle a vécu sept jours."
   }
  },
  {
@@ -15871,7 +19105,7 @@ const PEOPLE=[
   "gen": "gg",
   "name": "Zahra Medioni",
   "life": "1888–1893",
-  "conf": "likely",
+  "conf": "documented",
   "parents": [
    "sm2",
    "nd2"
@@ -15879,11 +19113,19 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d107"
+   "d107",
+   "d194",
+   "d195"
   ],
   "src": [
    [
     "d107"
+   ],
+   [
+    "d194"
+   ],
+   [
+    "d195"
    ]
   ],
   "ext": [],
@@ -15891,26 +19133,38 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1888, ונפטרה בילדותה"
+     "4 בפברואר 1888 באחת אחר הצהריים, Mascara, rue d’Austerlitz, תעודה 35"
+    ],
+    [
+     "פטירה",
+     "24 בדצמבר 1893, בת חמש, תעודה 256"
     ]
    ],
    "en": [
     [
      "Born",
-     "1888, and died as a small child"
+     "4 February 1888 at one in the afternoon, Mascara, rue d’Austerlitz, act 35"
+    ],
+    [
+     "Died",
+     "24 December 1893, five years old, act 256"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "1888, morte en bas âge"
+     "4 février 1888 à une heure de l’après-midi, Mascara, rue d’Austerlitz, acte 35"
+    ],
+    [
+     "Décès",
+     "24 décembre 1893, à cinq ans, acte 256"
     ]
    ]
   },
   "bio": {
-   "he": "מילדיו של Samuel Medioni, נכדו של Messaoud הרב. הפרט נמסר באילן יוחסין, ותעודה עוד לא נקראה.",
-   "en": "One of the children of Samuel Medioni, a grandson of Messaoud the rabbi. The detail comes from a family tree, and no record has been read yet.",
-   "fr": "Un des enfants de Samuel Medioni, petit-fils de Messaoud le rabbin. Le détail vient d’un arbre ; aucun acte n’a encore été lu."
+   "he": "בדצמבר 1893 איבדו Samuel ו-Nedjma שתי בנות בתוך תשעה ימים: Joséphine בת התשעה חודשים ב-16 בחודש, ו-Zahra בת החמש ב-24 בו.",
+   "en": "In December 1893 Samuel and Nedjma lost two daughters within nine days: Joséphine, nine months old, on the 16th, and Zahra, five years old, on the 24th.",
+   "fr": "En décembre 1893, Samuel et Nedjma ont perdu deux filles en neuf jours : Joséphine, neuf mois, le 16, et Zahra, cinq ans, le 24."
   }
  },
  {
@@ -15919,7 +19173,7 @@ const PEOPLE=[
   "gen": "gg",
   "name": "Joseph Medioni",
   "life": "1891–?",
-  "conf": "likely",
+  "conf": "documented",
   "parents": [
    "sm2",
    "nd2"
@@ -15927,11 +19181,15 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d107"
+   "d107",
+   "d174"
   ],
   "src": [
    [
     "d107"
+   ],
+   [
+    "d174"
    ]
   ],
   "ext": [],
@@ -15939,26 +19197,26 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1891"
+     "15 במרץ 1891, Mascara, rue de Frenda, \"בית Salah\", תעודה 62"
     ]
    ],
    "en": [
     [
      "Born",
-     "1891"
+     "15 March 1891, Mascara, rue de Frenda, \"maison Salah\", act 62"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "1891"
+     "15 mars 1891, Mascara, rue de Frenda, « maison Salah », acte 62"
     ]
    ]
   },
   "bio": {
-   "he": "מילדיו של Samuel Medioni, נכדו של Messaoud הרב. הפרט נמסר באילן יוחסין, ותעודה עוד לא נקראה.",
-   "en": "One of the children of Samuel Medioni, a grandson of Messaoud the rabbi. The detail comes from a family tree, and no record has been read yet.",
-   "fr": "Un des enfants de Samuel Medioni, petit-fils de Messaoud le rabbin. Le détail vient d’un arbre ; aucun acte n’a encore été lu."
+   "he": "תעודת לידתו נותנת את כתובת המשפחה ב-Mascara. אילן יוחסין אחד מזהה אותו עם Joseph Medioni שנפל ב-1916 ליד Verdun, אבל אותו חייל נולד ב-1895 ב-Marnia, ולכן אין זה הוא.",
+   "en": "His birth record gives the family’s address at Mascara. One family tree makes him the Joseph Medioni who fell near Verdun in 1916, but that soldier was born in 1895 at Marnia, so it is not him.",
+   "fr": "Son acte de naissance donne l’adresse de la famille à Mascara. Un arbre l’identifie au Joseph Médioni tombé près de Verdun en 1916, mais ce soldat est né en 1895 à Marnia : ce n’est donc pas lui."
   }
  },
  {
@@ -15966,8 +19224,8 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Joséphine Medioni",
-  "life": "1893–?",
-  "conf": "likely",
+  "life": "1893",
+  "conf": "documented",
   "parents": [
    "sm2",
    "nd2"
@@ -15975,11 +19233,19 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d107"
+   "d107",
+   "d196",
+   "d197"
   ],
   "src": [
    [
     "d107"
+   ],
+   [
+    "d196"
+   ],
+   [
+    "d197"
    ]
   ],
   "ext": [],
@@ -15987,26 +19253,38 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1893"
+     "27 במרץ 1893 בשתיים לפנות בוקר, Mascara, rue de Frenda, \"בית Salah\", תעודה 77"
+    ],
+    [
+     "פטירה",
+     "16 בדצמבר 1893, בת תשעה חודשים, תעודה 250"
     ]
    ],
    "en": [
     [
      "Born",
-     "1893"
+     "27 March 1893 at two in the morning, Mascara, rue de Frenda, \"maison Salah\", act 77"
+    ],
+    [
+     "Died",
+     "16 December 1893, nine months old, act 250"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "1893"
+     "27 mars 1893 à deux heures du matin, Mascara, rue de Frenda, « maison Salah », acte 77"
+    ],
+    [
+     "Décès",
+     "16 décembre 1893, à neuf mois, acte 250"
     ]
    ]
   },
   "bio": {
-   "he": "מילדיו של Samuel Medioni, נכדו של Messaoud הרב. הפרט נמסר באילן יוחסין, ותעודה עוד לא נקראה.",
-   "en": "One of the children of Samuel Medioni, a grandson of Messaoud the rabbi. The detail comes from a family tree, and no record has been read yet.",
-   "fr": "Un des enfants de Samuel Medioni, petit-fils de Messaoud le rabbin. Le détail vient d’un arbre ; aucun acte n’a encore été lu."
+   "he": "חיה תשעה חודשים, ונפטרה שמונה ימים לפני אחותה Zahra.",
+   "en": "She lived nine months, and died eight days before her sister Zahra.",
+   "fr": "Elle a vécu neuf mois, et est morte huit jours avant sa sœur Zahra."
   }
  },
  {
@@ -16014,7 +19292,7 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Carmel Medioni",
-  "life": "1885–?",
+  "life": "1885",
   "conf": "documented",
   "parents": [
    "elm",
@@ -16024,7 +19302,8 @@ const PEOPLE=[
   "children": [],
   "docs": [
    "d107",
-   "d114"
+   "d114",
+   "d165"
   ],
   "src": [
    [
@@ -16032,6 +19311,9 @@ const PEOPLE=[
    ],
    [
     "d114"
+   ],
+   [
+    "d165"
    ]
   ],
   "ext": [],
@@ -16048,6 +19330,10 @@ const PEOPLE=[
     [
      "הורים",
      "Eliaou Medioni, סוחר בן 36, ו-Rachel Teboul בת 34"
+    ],
+    [
+     "פטירה",
+     "19 בנובמבר 1885 בחמש לפנות בוקר, אוראן, בבית ההורים ברחוב המהפכה 79, בת שמונה ימים, תעודה 1832"
     ]
    ],
    "en": [
@@ -16062,6 +19348,10 @@ const PEOPLE=[
     [
      "Parents",
      "Eliaou Medioni, merchant aged 36, and Rachel Teboul aged 34"
+    ],
+    [
+     "Died",
+     "19 November 1885 at five in the morning, Oran, at her parents’ home, 79 rue de la Révolution, eight days old, act 1832"
     ]
    ],
    "fr": [
@@ -16076,13 +19366,17 @@ const PEOPLE=[
     [
      "Parents",
      "Eliaou Medioni, commerçant, 36 ans, et Rachel Teboul, 34 ans"
+    ],
+    [
+     "Décès",
+     "19 novembre 1885 à cinq heures du matin, Oran, au domicile de ses parents, 79 rue de la Révolution, à huit jours, acte 1832"
     ]
    ]
   },
   "bio": {
-   "he": "מילדיהם של Eliaou Medioni ו-Rachel Touboul, לפי אילן יוחסין. תעודה עוד לא נקראה.",
-   "en": "One of the children of Eliaou Medioni and Rachel Touboul, per a family tree. No record has been read yet.",
-   "fr": "Un des enfants d’Eliaou Medioni et de Rachel Touboul, selon un arbre. Aucun acte n’a encore été lu."
+   "he": "בתם של Eliaou Medioni ושל Rachel Touboul. שתי תעודות נקראו: לידתה ב-12 בנובמבר 1885 ב-Misserghin, ופטירתה שבעה ימים אחר כך באוראן, בבית ההורים ברחוב המהפכה.",
+   "en": "A daughter of Eliaou Medioni and Rachel Touboul. Two records have been read: her birth on 12 November 1885 at Misserghin, and her death seven days later at Oran, at her parents’ home in rue de la Révolution.",
+   "fr": "Fille d’Eliaou Médioni et de Rachel Touboul. Deux actes ont été lus : sa naissance le 12 novembre 1885 à Misserghin, et son décès sept jours plus tard à Oran, au domicile de ses parents, rue de la Révolution."
   },
   "b": {
    "he": "בתם של Eliaou Medioni ו-Rachel Teboul, נולדה ב-Misserghin ב-12 בנובמבר 1885. אביה, שהיה אז סוחר בן 36, רשם אותה כעבור יומיים. מה עלה בגורלה אינו ידוע.",
@@ -16095,8 +19389,8 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Félicité Medioni",
-  "life": "1892–?",
-  "conf": "likely",
+  "life": "1891–?",
+  "conf": "documented",
   "parents": [
    "elm",
    "rto"
@@ -16104,11 +19398,15 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d107"
+   "d107",
+   "d159"
   ],
   "src": [
    [
     "d107"
+   ],
+   [
+    "d159"
    ]
   ],
   "ext": [],
@@ -16116,19 +19414,19 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "23 בדצמבר 1892, Misserghin"
+     "24 בדצמבר 1891 בשתיים אחר הצהריים, Misserghin, תעודה 99 מ-25 בדצמבר. השם כתוב בתעודה \"Félicitée\""
     ]
    ],
    "en": [
     [
      "Born",
-     "23 December 1892, Misserghin"
+     "24 December 1891 at two in the afternoon, Misserghin, act 99 of 25 December. The name is written \"Félicitée\" in the record"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "23 décembre 1892, Misserghin"
+     "24 décembre 1891 à deux heures de l’après-midi, Misserghin, acte 99 du 25 décembre. Le prénom est écrit « Félicitée » dans l’acte"
     ]
    ]
   },
@@ -16910,12 +20208,15 @@ const PEOPLE=[
   "id": "ebd",
   "row": "gg",
   "gen": "gg",
-  "name": "Esther Beddock",
-  "life": "",
-  "conf": "likely",
+  "name": "Esther Beddoh",
+  "life": "1893–?",
+  "conf": "documented",
   "src": [
    [
     "d143"
+   ],
+   [
+    "d173"
    ]
   ],
   "ext": [],
@@ -16929,18 +20230,42 @@ const PEOPLE=[
     [
      "קרבה",
      "בתם של Hanna Medioni ושל Salomon Beddoh"
+    ],
+    [
+     "לידה",
+     "17 בפברואר 1893 באחת-עשרה בלילה, אוראן, תעודה 431 מ-18 בפברואר"
+    ],
+    [
+     "נישואין",
+     "30 ביוני 1920 באוראן, ל-Elie Benhamou, לפי שולי תעודת הלידה"
     ]
    ],
    "en": [
     [
      "Relation",
      "Daughter of Hanna Medioni and Salomon Beddoh"
+    ],
+    [
+     "Born",
+     "17 February 1893 at eleven at night, Oran, act 431 of 18 February"
+    ],
+    [
+     "Married",
+     "30 June 1920 at Oran, to Elie Benhamou, by the margin of her birth record"
     ]
    ],
    "fr": [
     [
      "Lien",
      "Fille de Hanna Medioni et de Salomon Beddoh"
+    ],
+    [
+     "Naissance",
+     "17 février 1893 à onze heures du soir, Oran, acte 431 du 18 février"
+    ],
+    [
+     "Mariage",
+     "30 juin 1920 à Oran, avec Elie Benhamou, d’après la marge de son acte de naissance"
     ]
    ]
   },
@@ -16949,7 +20274,9 @@ const PEOPLE=[
    "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
    "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
   },
-  "docs": []
+  "docs": [
+   "d173"
+  ]
  },
  {
   "id": "mcz",
@@ -17245,11 +20572,14 @@ const PEOPLE=[
   "row": "gp",
   "gen": "gp",
   "name": "Emma Medioni",
-  "life": "",
-  "conf": "likely",
+  "life": "1906–?",
+  "conf": "documented",
   "src": [
    [
     "d143"
+   ],
+   [
+    "d199"
    ]
   ],
   "ext": [],
@@ -17263,38 +20593,58 @@ const PEOPLE=[
     [
      "קרבה",
      "בתם של Chaloum Medioni ושל Messaouda Teboul"
+    ],
+    [
+     "לידה",
+     "17 במאי 1906 בשלוש אחר הצהריים, Bou-Tlélis, תעודה 86"
     ]
    ],
    "en": [
     [
      "Relation",
      "Daughter of Chaloum Medioni and Messaouda Teboul"
+    ],
+    [
+     "Born",
+     "17 May 1906 at three in the afternoon, Bou-Tlélis, act 86"
     ]
    ],
    "fr": [
     [
      "Lien",
      "Fille de Chaloum Medioni et de Messaouda Teboul"
+    ],
+    [
+     "Naissance",
+     "17 mai 1906 à trois heures du soir, Bou-Tlélis, acte 86"
     ]
    ]
   },
   "bio": {
-   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
-   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
-   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+   "he": "תעודת הלידה שלה מ-Bou-Tlélis נותנת את הוריה. מה עלה בגורלה אחר כך עוד לא ידוע.",
+   "en": "Her birth record at Bou-Tlélis names her parents. What became of her is not yet known.",
+   "fr": "Son acte de naissance à Bou-Tlélis nomme ses parents. On ne sait pas encore ce qu’elle est devenue."
   },
-  "docs": []
+  "docs": [
+   "d199"
+  ]
  },
  {
   "id": "jsy",
   "row": "g6",
   "gen": "g6",
   "name": "Joseph Sayag",
-  "life": "",
-  "conf": "likely",
+  "life": "~1817–?",
+  "conf": "documented",
   "src": [
    [
     "d143"
+   ],
+   [
+    "d178"
+   ],
+   [
+    "d168"
    ]
   ],
   "ext": [],
@@ -17308,18 +20658,30 @@ const PEOPLE=[
     [
      "קרבה",
      "אחיה של Esther Sayac, לפי שני עצים נפרדים"
+    ],
+    [
+     "הערה",
+     "אחיה של Esther Sayac. בתעודת הפטירה של אמם, מאוקטובר 1858, הוא רשום בן ארבעים ואחת, פועל יומי מרחוב Zurich, ובתעודת הלידה של אחייניתו Hanna, מיוני 1861, בן עשרים ותשעה, סוחר"
     ]
    ],
    "en": [
     [
      "Relation",
      "Brother of Esther Sayac, in two separate trees"
+    ],
+    [
+     "Note",
+     "The brother of Esther Sayac. In their mother’s death record of October 1858 he is forty-one, a day labourer of rue de Zurich, and in the birth record of his niece Hanna, of June 1861, twenty-nine, a merchant"
     ]
    ],
    "fr": [
     [
      "Lien",
      "Frère d’Esther Sayac, dans deux arbres distincts"
+    ],
+    [
+     "Note",
+     "Le frère d’Esther Sayac. Dans l’acte de décès de leur mère, en octobre 1858, il a quarante et un ans, journalier rue de Zurich, et dans l’acte de naissance de sa nièce Hanna, en juin 1861, vingt-neuf ans, négociant"
     ]
    ]
   },
@@ -17328,7 +20690,10 @@ const PEOPLE=[
    "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
    "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
   },
-  "docs": []
+  "docs": [
+   "d178",
+   "d168"
+  ]
  },
  {
   "id": "jla",
@@ -17392,7 +20757,7 @@ const PEOPLE=[
   "row": "g7",
   "gen": "g7",
   "name": "Libe Cohen",
-  "life": "?–לפני 1877",
+  "life": "",
   "conf": "documented",
   "src": [
    [
@@ -17438,7 +20803,7 @@ const PEOPLE=[
   "row": "g7",
   "gen": "g7",
   "name": "Sara Cohen",
-  "life": "?–לפני 1877",
+  "life": "",
   "conf": "documented",
   "src": [
    [
@@ -17790,6 +21155,1107 @@ const PEOPLE=[
   "docs": [
    "d158"
   ]
+ },
+ {
+  "id": "mt8",
+  "row": "g7",
+  "gen": "g7",
+  "name": "Moïse Touboul",
+  "life": "",
+  "conf": "documented",
+  "src": [
+   [
+    "d178"
+   ]
+  ],
+  "ext": [],
+  "parents": [],
+  "spouse": [
+   "fh8"
+  ],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "אביה של Hana Touboul. כבר לא היה בחיים באוקטובר 1858, לפי תעודת הפטירה של בתו. זהו הדור הרחוק ביותר בעץ מצד זה"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "The father of Hana Touboul. He was already dead in October 1858, by his daughter’s death record. This is the furthest generation in the tree on this side"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "Le père de Hana Touboul. Il était déjà mort en octobre 1858, d’après l’acte de décès de sa fille. C’est la génération la plus lointaine de l’arbre de ce côté"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "כל מה שידוע עליו בא משורה אחת בתעודת הפטירה של בתו: הוא ואשתו Farhi כבר לא היו בחיים באוקטובר 1858. בתם Hana נולדה באוראן, ולכן המשפחה חיה בעיר לכל המאוחר בעשורים הראשונים של המאה התשע-עשרה.",
+   "en": "All that is known of him comes from one line in his daughter’s death record: he and his wife Farhi were already dead in October 1858. Their daughter Hana was born at Oran, so the family was living in the town by the first decades of the nineteenth century at the latest.",
+   "fr": "Tout ce que l’on sait de lui vient d’une ligne de l’acte de décès de sa fille : lui et sa femme Farhi étaient déjà morts en octobre 1858. Leur fille Hana est née à Oran : la famille vivait donc dans la ville au plus tard dans les premières décennies du XIXe siècle."
+  },
+  "docs": [
+   "d178"
+  ]
+ },
+ {
+  "id": "fh8",
+  "row": "g7",
+  "gen": "g7",
+  "name": "Farhi Touboul",
+  "life": "",
+  "conf": "documented",
+  "src": [
+   [
+    "d178"
+   ]
+  ],
+  "ext": [],
+  "parents": [],
+  "spouse": [
+   "mt8"
+  ],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "אמה של Hana Touboul. כבר לא הייתה בחיים באוקטובר 1858. שם משפחתה בתעודה זהה לשם בעלה"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "The mother of Hana Touboul. She was already dead in October 1858. Her surname in the record is the same as her husband’s"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "La mère de Hana Touboul. Elle était déjà morte en octobre 1858. Son nom de famille dans l’acte est le même que celui de son mari"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "תעודת הפטירה של בתה משנת 1858 כותבת את שתי המשפחות Touboul, שלה ושל בעלה. זה היה נפוץ בקהילות שבהן נישאו בתוך אותו חוג משפחות.",
+   "en": "Her daughter’s death record of 1858 gives both her own surname and her husband’s as Touboul. That was common in communities where people married within the same circle of families.",
+   "fr": "L’acte de décès de sa fille, en 1858, donne Touboul pour son nom comme pour celui de son mari. C’était courant dans les communautés où l’on se mariait à l’intérieur d’un même cercle de familles."
+  },
+  "docs": [
+   "d178"
+  ]
+ },
+ {
+  "id": "jcs",
+  "row": "g6",
+  "gen": "g6",
+  "name": "Jacob Sayac",
+  "life": "~1828–?",
+  "conf": "documented",
+  "src": [
+   [
+    "d168"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "nsy",
+   "hte"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "אחיה של Esther Sayac. בתעודת הלידה של אחייניתו Hanna, מיוני 1861, הוא רשום כעד: \"Jacob Sayac, אחי היולדת, בן שלושים ושלוש, פועל יומי\", מרחוב Wagram"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "The brother of Esther Sayac. In the birth record of his niece Hanna, of June 1861, he stands as a witness: \"Jacob Sayac, brother of the mother, thirty-three, a day labourer\", of rue de Wagram"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "Le frère d’Esther Sayac. Dans l’acte de naissance de sa nièce Hanna, en juin 1861, il figure comme témoin : « Jacob Sayac, frère de l’accouchée, âgé de trente-trois ans, journalier », rue de Wagram"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "עד יוני 1861 הוא עמד רק באילן היוחסין של David Gordon. תעודת הלידה של Hanna מוכיחה אותו: אח של Esther, יליד 1828 בערך, פועל יומי שגר ברחוב Wagram, באותה שכונה כמו אחותו.",
+   "en": "Until now he stood only in David Gordon’s family tree. Hanna’s birth record proves him: a brother of Esther, born about 1828, a day labourer living in rue de Wagram, in the same quarter as his sister.",
+   "fr": "Jusqu’ici il ne figurait que dans l’arbre de David Gordon. L’acte de naissance de Hanna le prouve : un frère d’Esther, né vers 1828, journalier habitant rue de Wagram, dans le même quartier que sa sœur."
+  },
+  "docs": []
+ },
+ {
+  "id": "aab",
+  "row": "g6",
+  "gen": "g6",
+  "name": "Abraham Abihassira",
+  "life": "~1848–?",
+  "conf": "likely",
+  "src": [
+   [
+    "d183"
+   ],
+   [
+    "d184"
+   ],
+   [
+    "d206"
+   ],
+   [
+    "d207"
+   ],
+   [
+    "d208"
+   ],
+   [
+    "d209"
+   ]
+  ],
+  "ext": [],
+  "parents": [],
+  "spouse": [
+   "eam"
+  ],
+  "f": {
+   "he": [
+    [
+     "נישואין",
+     "ב-Marrakech שבמרוקו, ב-1881 או 1882, לפי ארבע תעודות של ילדיהם"
+    ],
+    [
+     "מקצוע",
+     "סוחר, ובתעודות אחרות רוכל"
+    ],
+    [
+     "מגורים",
+     "Sidi-Bel-Abbès מ-1886, ואחר כך Tenira"
+    ],
+    [
+     "כתיבת השם",
+     "Abecassera, Abekacera, Abiksera ו-Abihassira הם כתיבי הפקידים לאותו שם"
+    ]
+   ],
+   "en": [
+    [
+     "Married",
+     "At Marrakech in Morocco, in 1881 or 1882, by four records of their children"
+    ],
+    [
+     "Occupation",
+     "A merchant, and in other records a pedlar"
+    ],
+    [
+     "Lived",
+     "Sidi-Bel-Abbès from 1886, and afterwards Tenira"
+    ],
+    [
+     "The name",
+     "Abecassera, Abekacera, Abiksera and Abihassira are the clerks’ spellings of one name"
+    ]
+   ],
+   "fr": [
+    [
+     "Mariage",
+     "À Marrakech, au Maroc, en 1881 ou 1882, d’après quatre actes de leurs enfants"
+    ],
+    [
+     "Métier",
+     "Négociant, et dans d’autres actes colporteur"
+    ],
+    [
+     "Domicile",
+     "Sidi-Bel-Abbès à partir de 1886, puis Tenira"
+    ],
+    [
+     "Le nom",
+     "Abecassera, Abekacera, Abiksera et Abihassira sont les orthographes des clercs pour un seul nom"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "הוא ואשתו Esther Amar נשאו את השם אבוחצירא ממרוקו ל-Sidi-Bel-Abbès. ארבע תעודות לידה של ילדיהם, מ-1886 עד 1903, נותנות את אותו זוג, את אותה חתונה במרוקו ואת אותו גיל הולך ועולה. שהוא אביו של Nessim, אביה של Clothilde, הוא עדיין סביר ולא מוכח: תעודת הלידה של Nessim מ-Nemours אינה מקוונת, ותיקו הצבאי, שיש לו מספר, ייתן את שמות הוריו כשייפתח.",
+   "en": "He and his wife Esther Amar carried the name Abouhatzeira from Morocco to Sidi-Bel-Abbès. Four birth records of their children, from 1886 to 1903, give the same couple, the same marriage in Morocco and the same rising age. That he is the father of Nessim, Clothilde’s father, is still likely and not proven: Nessim’s birth record at Nemours is not online, and his army file, whose number we have, will give his parents’ names when it opens.",
+   "fr": "Lui et sa femme Esther Amar ont porté le nom Abouhatzeira du Maroc à Sidi-Bel-Abbès. Quatre actes de naissance de leurs enfants, de 1886 à 1903, donnent le même couple, le même mariage au Maroc et le même âge qui monte. Qu’il soit le père de Nessim, le père de Clothilde, reste probable et non prouvé : l’acte de naissance de Nessim à Nemours n’est pas en ligne, et son dossier militaire, dont nous avons le numéro, donnera les noms de ses parents quand il s’ouvrira."
+  },
+  "docs": [
+   "d183",
+   "d206",
+   "d207",
+   "d208",
+   "d209",
+   "d184"
+  ]
+ },
+ {
+  "id": "eam",
+  "row": "g6",
+  "gen": "g6",
+  "name": "Esther Amar",
+  "life": "~1856–?",
+  "conf": "likely",
+  "src": [
+   [
+    "d183"
+   ],
+   [
+    "d184"
+   ],
+   [
+    "d206"
+   ],
+   [
+    "d207"
+   ],
+   [
+    "d208"
+   ],
+   [
+    "d209"
+   ]
+  ],
+  "ext": [],
+  "parents": [],
+  "spouse": [
+   "aab"
+  ],
+  "f": {
+   "he": [
+    [
+     "נישואין",
+     "ב-Marrakech, 1881 או 1882"
+    ],
+    [
+     "אביה",
+     "Israel Amar, לפי אילן יוחסין"
+    ],
+    [
+     "ילדים",
+     "Messaouda 1886, Alia 1889, Moïse 1891, Aicha 1893, Salomon 1896, Joseph 1903, ולפי אילנות יוחסין גם Nessim, יליד Nemours 1884"
+    ]
+   ],
+   "en": [
+    [
+     "Married",
+     "At Marrakech, 1881 or 1882"
+    ],
+    [
+     "Her father",
+     "Israel Amar, by a family tree"
+    ],
+    [
+     "Children",
+     "Messaouda 1886, Alia 1889, Moïse 1891, Aicha 1893, Salomon 1896, Joseph 1903, and by family trees Nessim too, born at Nemours in 1884"
+    ]
+   ],
+   "fr": [
+    [
+     "Mariage",
+     "À Marrakech, 1881 ou 1882"
+    ],
+    [
+     "Son père",
+     "Israel Amar, d’après un arbre généalogique"
+    ],
+    [
+     "Enfants",
+     "Messaouda 1886, Alia 1889, Moïse 1891, Aicha 1893, Salomon 1896, Joseph 1903, et d’après des arbres Nessim aussi, né à Nemours en 1884"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "גילה עולה בקצב סביר מתעודה לתעודה: עשרים ושמונה ב-1886, שלושים ב-1889, שלושים ושתיים ב-1891, שלושים וחמש ב-1893, ארבעים ב-1896 וב-1903. בתעודה של 1903 שם משפחתה כתוב Ammar.",
+   "en": "Her age rises at a reasonable rate from record to record: twenty-eight in 1886, thirty in 1889, thirty-two in 1891, thirty-five in 1893, forty in 1896 and in 1903. In the record of 1903 her surname is written Ammar.",
+   "fr": "Son âge monte à un rythme vraisemblable d’un acte à l’autre : vingt-huit ans en 1886, trente en 1889, trente-deux en 1891, trente-cinq en 1893, quarante en 1896 et en 1903. Dans l’acte de 1903 son nom est écrit Ammar."
+  },
+  "docs": [
+   "d183",
+   "d206",
+   "d207",
+   "d208",
+   "d209",
+   "d184"
+  ]
+ },
+ {
+  "id": "bd1",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Messaoud Beddoh",
+  "life": "1891–?",
+  "conf": "documented",
+  "src": [
+   [
+    "d172"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "han",
+   "sbd"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "15 ביוני 1891 בשמונה בבוקר, אוראן, רחוב Tlemcen 3"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "15 June 1891 at eight in the morning, Oran, 3 rue de Tlemcen"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "15 juin 1891 à huit heures du matin, Oran, 3 rue de Tlemcen"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בנם הבכור של Hanna Medioni ו-Salomon Beddoh, שנולד שלושה-עשר חודשים אחרי חתונתם. אביו רשום סוחר בן שלושים ושלוש, אמו בת שלושים. העד הוא Joseph Sayag, סוחר בן עשרים ותשעה, קרוב מצד אמו.",
+   "en": "The eldest son of Hanna Medioni and Salomon Beddoh, born thirteen months after their wedding. His father is entered as a merchant of thirty-three, his mother as thirty. The witness is Joseph Sayag, a merchant of twenty-nine, kin on his mother’s side.",
+   "fr": "Le fils aîné de Hanna Médioni et de Salomon Beddoh, né treize mois après leur mariage. Son père est porté négociant, trente-trois ans, sa mère trente ans. Le témoin est Joseph Sayag, négociant de vingt-neuf ans, parent du côté maternel."
+  },
+  "docs": [
+   "d172"
+  ]
+ },
+ {
+  "id": "fa2",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Abekacera",
+  "life": "1911",
+  "conf": "documented",
+  "src": [
+   [
+    "d171"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "nab",
+   "ysc"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "שם",
+     "התעודה אינה נותנת לה שם פרטי. היא רשומה \"התאומה השנייה\""
+    ],
+    [
+     "לידה ופטירה",
+     "1 בפברואר 1911, בשעה 1:30 לפנות בוקר, Sidi-Bel-Abbès, רחוב Flatters. נולדה ללא רוח חיים, \"התאומה השנייה\""
+    ],
+    [
+     "לידה",
+     "1 בפברואר 1911 בשעה 1:30 לפנות בוקר, Sidi-Bel-Abbès, rue Flatters, \"התאומה השנייה\", תעודה 102. נולדה ללא רוח חיים"
+    ]
+   ],
+   "en": [
+    [
+     "Name",
+     "The record gives her no first name. She is entered as \"the second twin\""
+    ],
+    [
+     "Born and died",
+     "1 February 1911, at half past one in the morning, Sidi-Bel-Abbès, rue Flatters. Stillborn, \"the second twin\""
+    ],
+    [
+     "Born",
+     "1 February 1911 at half past one in the morning, Sidi-Bel-Abbès, rue Flatters, \"the second twin\", act 102. Stillborn"
+    ]
+   ],
+   "fr": [
+    [
+     "Prénom",
+     "L’acte ne lui donne pas de prénom. Elle est inscrite « deuxième jumelle »"
+    ],
+    [
+     "Naissance et décès",
+     "1er février 1911, à une heure et demie du matin, Sidi-Bel-Abbès, rue Flatters. Née sans vie, « deuxième jumelle »"
+    ],
+    [
+     "Naissance",
+     "1er février 1911 à une heure et demie du matin, Sidi-Bel-Abbès, rue Flatters, « deuxième jumelle », acte 102. Née sans vie"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "Fortunée, שנולדה חצי שעה לפניה, הייתה תאומה. האב Nessim הודיע על שתי הלידות באותו יום, ובשתיהן עמד לצדו David Benzimra, שומר ותיק של שתי המשפחות. התינוקת הזאת אינה נושאת שם בתעודה.",
+   "en": "Fortunée, born half an hour before her, was a twin. Their father Nessim declared both births on the same day, and at both David Benzimra stood beside him, a long-standing friend of the two families. This baby is given no name in the record.",
+   "fr": "Fortunée, née une demi-heure avant elle, était jumelle. Leur père Nessim a déclaré les deux naissances le même jour, et dans les deux David Benzimra se tenait à ses côtés, un vieil ami des deux familles. Cette enfant ne porte pas de prénom dans l’acte."
+  },
+  "docs": [
+   "d171"
+  ]
+ },
+ {
+  "id": "rm8",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Rachel Marcelle Medioni",
+  "life": "1908–1990",
+  "conf": "documented",
+  "src": [
+   [
+    "d198"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "ch3",
+   "mst"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "בתם של Chaloum Medioni ושל Messaouda Teboul, שנולדה ב-Bou-Tlélis. לפי מרשם הפטירות הצרפתי נפטרה ב-1990 ב-Saintry-sur-Seine."
+    ],
+    [
+     "לידה",
+     "31 באוגוסט 1908 בעשר בבוקר, Bou-Tlélis, תעודה 152"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "A daughter of Chaloum Medioni and Messaouda Teboul, born at Bou-Tlélis. By the French death file she died in 1990 at Saintry-sur-Seine."
+    ],
+    [
+     "Born",
+     "31 August 1908 at ten in the morning, Bou-Tlélis, act 152"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "Fille de Chaloum Médioni et de Messaouda Teboul, née à Bou-Tlélis. D’après le fichier des décès elle est morte en 1990 à Saintry-sur-Seine."
+    ],
+    [
+     "Naissance",
+     "31 août 1908 à dix heures du matin, Bou-Tlélis, acte 152"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "docs": [
+   "d198"
+  ]
+ },
+ {
+  "id": "mb9",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Moïse Beddok",
+  "life": "1903–1962",
+  "conf": "documented",
+  "src": [
+   [
+    "d201"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "han",
+   "sbd"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "בנם של Salomon Beddok ושל Hanna Medioni. ששנת פטירתו באוראן היא 1962 בא משני אילנות יוחסין ונשאר סביר."
+    ],
+    [
+     "לידה",
+     "3 במרץ 1903 בשש בערב, Bou-Tlélis, תעודה 43"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "A son of Salomon Beddok and Hanna Medioni. That he died at Oran in 1962 comes from two family trees and stays likely."
+    ],
+    [
+     "Born",
+     "3 March 1903 at six in the evening, Bou-Tlélis, act 43"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "Fils de Salomon Beddok et de Hanna Médioni. Qu’il soit mort à Oran en 1962 vient de deux arbres et reste probable."
+    ],
+    [
+     "Naissance",
+     "3 mars 1903 à six heures du soir, Bou-Tlélis, acte 43"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "docs": [
+   "d201"
+  ]
+ },
+ {
+  "id": "mr9",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Marie Beddok",
+  "life": "1906–1995",
+  "conf": "documented",
+  "src": [
+   [
+    "d202"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "han",
+   "sbd"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "בתם של Salomon Beddok ושל Hanna Medioni. לפי מרשם הפטירות הצרפתי נפטרה ב-1995 ב-Épinay-sur-Seine."
+    ],
+    [
+     "לידה",
+     "11 באפריל 1906 באחת-עשרה בבוקר, Bou-Tlélis, תעודה 59"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "A daughter of Salomon Beddok and Hanna Medioni. By the French death file she died in 1995 at Épinay-sur-Seine."
+    ],
+    [
+     "Born",
+     "11 April 1906 at eleven in the morning, Bou-Tlélis, act 59"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "Fille de Salomon Beddok et de Hanna Médioni. D’après le fichier des décès elle est morte en 1995 à Épinay-sur-Seine."
+    ],
+    [
+     "Naissance",
+     "11 avril 1906 à onze heures du matin, Bou-Tlélis, acte 59"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "docs": [
+   "d202"
+  ]
+ },
+ {
+  "id": "rc5",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Rachel Cohen",
+  "life": "1905–1906",
+  "conf": "documented",
+  "src": [
+   [
+    "d204"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "far",
+   "ich"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "הבת הראשונה של Ichoua Cohen ושל Farget Medioni. ארבעה אילנות יוחסין אומרים שנפטרה ב-1906 באוראן, והבת שנולדה ב-1908 קיבלה את שמה."
+    ],
+    [
+     "לידה",
+     "8 במאי 1905 באחת לפנות בוקר, Misserghin, תעודה 49"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "The first daughter of Ichoua Cohen and Farget Medioni. Four family trees say she died in 1906 at Oran, and the daughter born in 1908 was given her name."
+    ],
+    [
+     "Born",
+     "8 May 1905 at one in the morning, Misserghin, act 49"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "La première fille d’Ichoua Cohen et de Farget Médioni. Quatre arbres disent qu’elle est morte en 1906 à Oran, et la fille née en 1908 a reçu son prénom."
+    ],
+    [
+     "Naissance",
+     "8 mai 1905 à une heure du matin, Misserghin, acte 49"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "docs": [
+   "d204"
+  ]
+ },
+ {
+  "id": "jc6",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Jacob Cohen",
+  "life": "1916–1917",
+  "conf": "documented",
+  "src": [
+   [
+    "d205"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "far",
+   "ich"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "בנם של Ichoua Cohen ושל Farget Medioni, שנפטר בן שנה וחצי. תעודתו מראה גם שאביו היה בחיים באוקטובר 1917, ולכן הפטירה ב-1915 שאילן יוחסין נותן לו אינה נכונה."
+    ],
+    [
+     "לידה",
+     "12 באפריל 1916, Misserghin"
+    ],
+    [
+     "פטירה",
+     "6 באוקטובר 1917 בארבע אחר הצהריים, אוראן, רחוב Zurich 9, תעודה 2538"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "A son of Ichoua Cohen and Farget Medioni, who died at a year and a half. His record also shows that his father was alive in October 1917, so the death in 1915 that one family tree gives him is wrong."
+    ],
+    [
+     "Born",
+     "12 April 1916, Misserghin"
+    ],
+    [
+     "Died",
+     "6 October 1917 at four in the afternoon, Oran, 9 rue de Zurich, act 2538"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "Fils d’Ichoua Cohen et de Farget Médioni, mort à un an et demi. Son acte montre aussi que son père était vivant en octobre 1917 : le décès en 1915 que lui donne un arbre est donc faux."
+    ],
+    [
+     "Naissance",
+     "12 avril 1916, Misserghin"
+    ],
+    [
+     "Décès",
+     "6 octobre 1917 à quatre heures du soir, Oran, 9 rue de Zurich, acte 2538"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "docs": [
+   "d205"
+  ]
+ },
+ {
+  "id": "fa3",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Fortunée Abiksera",
+  "life": "1913–1914",
+  "conf": "documented",
+  "src": [
+   [
+    "d210"
+   ],
+   [
+    "d211"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "nab",
+   "ysc"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "אחותה של Clothilde, שקיבלה את שמה של התאומה שנפטרה ב-1912 ונפטרה אף היא בת עשרים חודשים. שם המשפחה כתוב בתעודתה Abiksera."
+    ],
+    [
+     "לידה",
+     "24 בינואר 1913 בעשר בבוקר, Sidi-Bel-Abbès, rue d’Austerlitz, תעודה 109"
+    ],
+    [
+     "פטירה",
+     "26 בספטמבר 1914 בארבע אחר הצהריים, rue d’Austerlitz 7, בת עשרים חודשים, תעודה 652"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "A sister of Clothilde, given the name of the twin who died in 1912, and who died herself at twenty months. The surname is written Abiksera in her record."
+    ],
+    [
+     "Born",
+     "24 January 1913 at ten in the morning, Sidi-Bel-Abbès, rue d’Austerlitz, act 109"
+    ],
+    [
+     "Died",
+     "26 September 1914 at four in the afternoon, 7 rue d’Austerlitz, twenty months old, act 652"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "Une sœur de Clothilde, qui a reçu le prénom de la jumelle morte en 1912 et qui est morte elle-même à vingt mois. Le nom est écrit Abiksera dans son acte."
+    ],
+    [
+     "Naissance",
+     "24 janvier 1913 à dix heures du matin, Sidi-Bel-Abbès, rue d’Austerlitz, acte 109"
+    ],
+    [
+     "Décès",
+     "26 septembre 1914 à quatre heures du soir, 7 rue d’Austerlitz, à vingt mois, acte 652"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "docs": [
+   "d210",
+   "d211"
+  ]
+ },
+ {
+  "id": "al9",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Alia Abecassera",
+  "life": "1889–1890",
+  "conf": "documented",
+  "src": [
+   [
+    "d206"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "aab",
+   "eam"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
+    ],
+    [
+     "לידה",
+     "28 בינואר 1889 בחמש אחר הצהריים, Sidi-Bel-Abbès, faubourg Bugeaud, תעודה 71"
+    ],
+    [
+     "פטירה",
+     "1 בספטמבר 1890, לפי שולי תעודת הלידה"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
+    ],
+    [
+     "Born",
+     "28 January 1889 at five in the afternoon, Sidi-Bel-Abbès, faubourg Bugeaud, act 71"
+    ],
+    [
+     "Died",
+     "1 September 1890, by the margin of her birth record"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
+    ],
+    [
+     "Naissance",
+     "28 janvier 1889 à cinq heures du soir, Sidi-Bel-Abbès, faubourg Bugeaud, acte 71"
+    ],
+    [
+     "Décès",
+     "1er septembre 1890, d’après la marge de son acte de naissance"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "docs": [
+   "d206"
+  ]
+ },
+ {
+  "id": "mo9",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Moïse Abecassera",
+  "life": "1891–1945",
+  "conf": "documented",
+  "src": [
+   [
+    "d207"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "aab",
+   "eam"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
+    ],
+    [
+     "לידה",
+     "27 בינואר 1891 בשמונה בבוקר, Sidi-Bel-Abbès, faubourg Bugeaud, תעודה 88"
+    ],
+    [
+     "פטירה",
+     "6 בדצמבר 1945, Fès, מרוקו, לפי שולי תעודת הלידה"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
+    ],
+    [
+     "Born",
+     "27 January 1891 at eight in the morning, Sidi-Bel-Abbès, faubourg Bugeaud, act 88"
+    ],
+    [
+     "Died",
+     "6 December 1945, Fès, Morocco, by the margin of his birth record"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
+    ],
+    [
+     "Naissance",
+     "27 janvier 1891 à huit heures du matin, Sidi-Bel-Abbès, faubourg Bugeaud, acte 88"
+    ],
+    [
+     "Décès",
+     "6 décembre 1945, Fès, Maroc, d’après la marge de son acte de naissance"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "docs": [
+   "d207"
+  ]
+ },
+ {
+  "id": "ai9",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Aicha Abecassera",
+  "life": "1893–1921",
+  "conf": "documented",
+  "src": [
+   [
+    "d208"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "aab",
+   "eam"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
+    ],
+    [
+     "לידה",
+     "20 בדצמבר 1893 בשבע בערב, Sidi-Bel-Abbès, faubourg Bugeaud, תעודה 983"
+    ],
+    [
+     "פטירה",
+     "פברואר 1921, לפי שולי תעודת הלידה"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
+    ],
+    [
+     "Born",
+     "20 December 1893 at seven in the evening, Sidi-Bel-Abbès, faubourg Bugeaud, act 983"
+    ],
+    [
+     "Died",
+     "February 1921, by the margin of her birth record"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
+    ],
+    [
+     "Naissance",
+     "20 décembre 1893 à sept heures du soir, Sidi-Bel-Abbès, faubourg Bugeaud, acte 983"
+    ],
+    [
+     "Décès",
+     "février 1921, d’après la marge de son acte de naissance"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "docs": [
+   "d208"
+  ]
+ },
+ {
+  "id": "sa9",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Salomon Abecassera",
+  "life": "1896–?",
+  "conf": "documented",
+  "src": [
+   [
+    "d209"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "aab",
+   "eam"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "הערה",
+     "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
+    ],
+    [
+     "לידה",
+     "7 ביוני 1896 בשש בערב, Tenira, תעודה 48"
+    ]
+   ],
+   "en": [
+    [
+     "Note",
+     "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
+    ],
+    [
+     "Born",
+     "7 June 1896 at six in the evening, Tenira, act 48"
+    ]
+   ],
+   "fr": [
+    [
+     "Note",
+     "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
+    ],
+    [
+     "Naissance",
+     "7 juin 1896 à six heures du soir, Tenira, acte 48"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "docs": [
+   "d209"
+  ]
  }
 ];
 const EVENTS=[
@@ -17859,7 +22325,25 @@ const EVENTS=[
  ],
  [
   1851,
-  "20.8.1851",
+  "01.06.1851",
+  "mdr",
+  null,
+  "death",
+  {
+   "he": "פטירת Messaoud Medioni.",
+   "en": "Death of Messaoud Medioni.",
+   "fr": "Décès de Messaoud Medioni."
+  },
+  {
+   "d": [
+    "d100"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1851,
+  "20.08.1851",
   "elm",
   "oran",
   "birth",
@@ -17871,6 +22355,42 @@ const EVENTS=[
   {
    "d": [
     "d26"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1851,
+  "24.08.1851",
+  "zar",
+  null,
+  "death",
+  {
+   "he": "פטירת Zara Medioni.",
+   "en": "Death of Zara Medioni.",
+   "fr": "Décès de Zara Medioni."
+  },
+  {
+   "d": [
+    "d101"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1854,
+  "13.12.1854",
+  "nat",
+  null,
+  "death",
+  {
+   "he": "פטירת Nathan Medioni.",
+   "en": "Death of Nathan Medioni.",
+   "fr": "Décès de Nathan Medioni."
+  },
+  {
+   "d": [
+    "d102"
    ],
    "w": []
   }
@@ -17895,7 +22415,7 @@ const EVENTS=[
  ],
  [
   1858,
-  "28.6.1858",
+  "28.06.1858",
   "sbd",
   "oran",
   "birth",
@@ -17913,7 +22433,7 @@ const EVENTS=[
  ],
  [
   1858,
-  "16.7.1858",
+  "16.07.1858",
   "zah",
   "oran",
   "birth",
@@ -17925,6 +22445,42 @@ const EVENTS=[
   {
    "d": [
     "d52"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1858,
+  "17.10.1858",
+  "hte",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Hana Touboul, אלמנתו של Nathan Sayac.",
+   "en": "Death of Hana Touboul, widow of Nathan Sayac.",
+   "fr": "Décès de Hana Touboul, veuve de Nathan Sayac."
+  },
+  {
+   "d": [
+    "d178"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1859,
+  "19.09.1859",
+  "jbc",
+  "oran",
+  "birth",
+  {
+   "he": "נולד/ה: Joseph Benleb Cohen.",
+   "en": "Joseph Benleb Cohen is born.",
+   "fr": "Naissance de Joseph Benleb Cohen."
+  },
+  {
+   "d": [
+    "d150"
    ],
    "w": []
   }
@@ -17949,7 +22505,7 @@ const EVENTS=[
  ],
  [
   1861,
-  "20.6.1861",
+  "20.06.1861",
   "han",
   "oran",
   "birth",
@@ -17967,7 +22523,7 @@ const EVENTS=[
  ],
  [
   1865,
-  "8.2.1865",
+  "08.02.1865",
   "moi",
   "misserghin",
   "birth",
@@ -18001,7 +22557,25 @@ const EVENTS=[
  ],
  [
   1867,
-  "28.3.1867",
+  "08.03.1867",
+  "zhs",
+  null,
+  "death",
+  {
+   "he": "פטירת Zahra Sayag.",
+   "en": "Death of Zahra Sayag.",
+   "fr": "Décès de Zahra Sayag."
+  },
+  {
+   "d": [
+    "d90"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1867,
+  "28.03.1867",
   "q2",
   "oran",
   "birth",
@@ -18013,6 +22587,24 @@ const EVENTS=[
   {
    "d": [
     "d8"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1867,
+  "08.10.1867",
+  "mes",
+  null,
+  "birth",
+  {
+   "he": "נולד/ה: Messaoud Medioni.",
+   "en": "Messaoud Medioni is born.",
+   "fr": "Naissance de Messaoud Medioni."
+  },
+  {
+   "d": [
+    "d91"
    ],
    "w": []
   }
@@ -18035,7 +22627,7 @@ const EVENTS=[
  ],
  [
   1871,
-  "19.4.1871",
+  "19.04.1871",
   "for",
   "misserghin",
   "birth",
@@ -18052,8 +22644,26 @@ const EVENTS=[
   }
  ],
  [
+  1871,
+  "14.05.1871",
+  "s71",
+  "mascara",
+  "birth",
+  {
+   "he": "נולד/ה: Messaouda Medioni.",
+   "en": "Messaouda Medioni is born.",
+   "fr": "Naissance de Messaouda Medioni."
+  },
+  {
+   "d": [
+    "d185"
+   ],
+   "w": []
+  }
+ ],
+ [
   1872,
-  "2.5.1872",
+  "02.05.1872",
   "ich",
   "oran",
   "birth",
@@ -18088,8 +22698,44 @@ const EVENTS=[
   }
  ],
  [
+  1874,
+  "17.12.1874",
+  "sc4",
+  "oran",
+  "birth",
+  {
+   "he": "נולד/ה: Samuel Cohen.",
+   "en": "Samuel Cohen is born.",
+   "fr": "Naissance de Samuel Cohen."
+  },
+  {
+   "d": [
+    "d153"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1876,
+  "16.01.1876",
+  "s76",
+  "mascara",
+  "birth",
+  {
+   "he": "נולד/ה: Messaoud Medioni.",
+   "en": "Messaoud Medioni is born.",
+   "fr": "Naissance de Messaoud Medioni."
+  },
+  {
+   "d": [
+    "d186"
+   ],
+   "w": []
+  }
+ ],
+ [
   1877,
-  "14.2.1877",
+  "14.02.1877",
   "zah",
   "misserghin",
   "marriage",
@@ -18109,7 +22755,43 @@ const EVENTS=[
  ],
  [
   1877,
-  "8.9.1877",
+  "14.02.1877",
+  "zah",
+  "misserghin",
+  "marriage",
+  {
+   "he": "Zahra, בתם של Chaloum ושל Esther, נישאה ל-Maklouf Lasry",
+   "en": "Zahra, daughter of Chaloum and Esther, married Maklouf Lasry",
+   "fr": "Zahra, fille de Chaloum et d’Esther, épouse Maklouf Lasry"
+  },
+  {
+   "d": [
+    "d145"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1877,
+  "05.08.1877",
+  "s77",
+  "mascara",
+  "birth",
+  {
+   "he": "נולד/ה: Zahra Medioni.",
+   "en": "Zahra Medioni is born.",
+   "fr": "Naissance de Zahra Medioni."
+  },
+  {
+   "d": [
+    "d187"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1877,
+  "08.09.1877",
   "ee0",
   "oran",
   "death",
@@ -18121,6 +22803,24 @@ const EVENTS=[
   {
    "d": [
     "d27"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1877,
+  "13.11.1877",
+  "ico",
+  "oran",
+  "death",
+  {
+   "he": "Isaac Cohen, יליד ירושלים, נפטר בביתו באוראן ב-rue d’Austerlitz, בן שישים.",
+   "en": "Isaac Cohen, born at Jerusalem, dies at his home in Oran, rue d’Austerlitz, aged sixty.",
+   "fr": "Isaac Cohen, né à Jérusalem, meurt à son domicile d’Oran, rue d’Austerlitz, à soixante ans."
+  },
+  {
+   "d": [
+    "d149"
    ],
    "w": []
   }
@@ -18145,43 +22845,61 @@ const EVENTS=[
  ],
  [
   1877,
-  "14.02.1877",
-  "zah",
+  "22.12.1877",
+  "jo7",
   "misserghin",
-  "marriage",
+  "birth",
   {
-   "he": "Zahra, בתם של Chaloum ושל Esther, נישאה ל-Maklouf Lasry",
-   "en": "Zahra, daughter of Chaloum and Esther, married Maklouf Lasry",
-   "fr": "Zahra, fille de Chaloum et d’Esther, épouse Maklouf Lasry"
+   "he": "נולד/ה: Joseph Medioni.",
+   "en": "Joseph Medioni is born.",
+   "fr": "Naissance de Joseph Medioni."
   },
   {
    "d": [
-    "d145"
+    "d148"
    ],
    "w": []
   }
  ],
  [
   1877,
-  "13.11.1877",
-  "ico",
-  "oran",
+  "24.12.1877",
+  "jo7",
+  null,
   "death",
   {
-   "he": "Isaac Cohen, יליד ירושלים, נפטר בביתו באוראן ב-rue d’Austerlitz, בן שישים.",
-   "en": "Isaac Cohen, born at Jerusalem, dies at his home in Oran, rue d’Austerlitz, aged sixty.",
-   "fr": "Isaac Cohen, né à Jérusalem, meurt à son domicile d’Oran, rue d’Austerlitz, à soixante ans."
+   "he": "פטירת Joseph Medioni.",
+   "en": "Death of Joseph Medioni.",
+   "fr": "Décès de Joseph Medioni."
   },
   {
    "d": [
-    "d149"
+    "d93"
    ],
    "w": []
   }
  ],
  [
   1878,
-  "7.12.1878",
+  "24.02.1878",
+  "s77",
+  "mascara",
+  "death",
+  {
+   "he": "פטירת Zahra Medioni.",
+   "en": "Death of Zahra Medioni.",
+   "fr": "Décès de Zahra Medioni."
+  },
+  {
+   "d": [
+    "d188"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1878,
+  "07.12.1878",
   "far",
   "misserghin",
   "birth",
@@ -18199,7 +22917,25 @@ const EVENTS=[
  ],
  [
   1879,
-  "29.9.1879",
+  "03.08.1879",
+  "s79",
+  "mascara",
+  "birth",
+  {
+   "he": "נולד/ה: Zaara Medioni.",
+   "en": "Zaara Medioni is born.",
+   "fr": "Naissance de Zaara Medioni."
+  },
+  {
+   "d": [
+    "d189"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1879,
+  "29.09.1879",
   "q1",
   "misserghin",
   "marriage",
@@ -18219,7 +22955,7 @@ const EVENTS=[
  ],
  [
   1880,
-  "11.3.1880",
+  "11.03.1880",
   "sdl",
   "misserghin",
   "birth",
@@ -18237,7 +22973,7 @@ const EVENTS=[
  ],
  [
   1881,
-  "30.6.1881",
+  "30.06.1881",
   "ee1",
   "misserghin",
   "birth",
@@ -18254,8 +22990,26 @@ const EVENTS=[
   }
  ],
  [
+  1881,
+  "19.10.1881",
+  "s79",
+  "mascara",
+  "death",
+  {
+   "he": "פטירת Zaara Medioni.",
+   "en": "Death of Zaara Medioni.",
+   "fr": "Décès de Zaara Medioni."
+  },
+  {
+   "d": [
+    "d190"
+   ],
+   "w": []
+  }
+ ],
+ [
   1882,
-  "14.5.1882",
+  "14.05.1882",
   "smh",
   "oran",
   "birth",
@@ -18291,6 +23045,60 @@ const EVENTS=[
  ],
  [
   1884,
+  "13.02.1884",
+  "jbc",
+  "oran",
+  "other",
+  {
+   "he": "בנישואיו נשבעים Joseph Benleb Cohen ואמו שתעודת הפטירה שבידיהם אינה של אביהם, ומגישים תרגום מושבע של כתובת הנישואין של ההורים.",
+   "en": "At his wedding Joseph Benleb Cohen and his mother swear that the death record they hold is not their father’s, and hand in a sworn translation of their parents’ marriage contract.",
+   "fr": "À son mariage, Joseph Benleb Cohen et sa mère jurent que l’acte de décès qu’ils détiennent n’est pas celui de leur père, et produisent la traduction assermentée du contrat de mariage de leurs parents."
+  },
+  {
+   "d": [
+    "d154"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1884,
+  "13.02.1884",
+  "jbc",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Joseph Benleb Cohen.",
+   "en": "Joseph Benleb Cohen marries.",
+   "fr": "Mariage de Joseph Benleb Cohen."
+  },
+  {
+   "d": [
+    "d154"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1884,
+  "12.07.1884",
+  "moa",
+  "aintemouchent",
+  "death",
+  {
+   "he": "פטירת Moïse Ayache.",
+   "en": "Death of Moïse Ayache.",
+   "fr": "Décès de Moïse Ayache."
+  },
+  {
+   "d": [
+    "d127"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1884,
   "27.10.1884",
   "ann",
   "oran",
@@ -18309,18 +23117,36 @@ const EVENTS=[
  ],
  [
   1884,
-  "13.02.1884",
-  "jbc",
-  "oran",
-  "other",
+  "10.12.1884",
+  "s84",
+  "mascara",
+  "birth",
   {
-   "he": "בנישואיו נשבעים Joseph Benleb Cohen ואמו שתעודת הפטירה שבידיהם אינה של אביהם, ומגישים תרגום מושבע של כתובת הנישואין של ההורים.",
-   "en": "At his wedding Joseph Benleb Cohen and his mother swear that the death record they hold is not their father’s, and hand in a sworn translation of their parents’ marriage contract.",
-   "fr": "À son mariage, Joseph Benleb Cohen et sa mère jurent que l’acte de décès qu’ils détiennent n’est pas celui de leur père, et produisent la traduction assermentée du contrat de mariage de leurs parents."
+   "he": "נולד/ה: Esther Medioni.",
+   "en": "Esther Medioni is born.",
+   "fr": "Naissance de Esther Medioni."
   },
   {
    "d": [
-    "d154"
+    "d191"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1884,
+  "17.12.1884",
+  "s84",
+  "mascara",
+  "death",
+  {
+   "he": "פטירת Esther Medioni.",
+   "en": "Death of Esther Medioni.",
+   "fr": "Décès de Esther Medioni."
+  },
+  {
+   "d": [
+    "d192"
    ],
    "w": []
   }
@@ -18347,7 +23173,7 @@ const EVENTS=[
  ],
  [
   1885,
-  "14.3.1885",
+  "14.03.1885",
   "isl",
   "misserghin",
   "birth",
@@ -18364,8 +23190,62 @@ const EVENTS=[
   }
  ],
  [
+  1885,
+  "12.11.1885",
+  "e85",
+  null,
+  "birth",
+  {
+   "he": "נולד/ה: Carmel Medioni.",
+   "en": "Carmel Medioni is born.",
+   "fr": "Naissance de Carmel Medioni."
+  },
+  {
+   "d": [
+    "d114"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1885,
+  "19.11.1885",
+  "e85",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Carmel Medioni.",
+   "en": "Death of Carmel Medioni.",
+   "fr": "Décès de Carmel Medioni."
+  },
+  {
+   "d": [
+    "d165"
+   ],
+   "w": []
+  }
+ ],
+ [
   1886,
-  "2.12.1886",
+  "06.02.1886",
+  "ja2",
+  "mascara",
+  "birth",
+  {
+   "he": "נולד/ה: Jacob Medioni.",
+   "en": "Jacob Medioni is born.",
+   "fr": "Naissance de Jacob Medioni."
+  },
+  {
+   "d": [
+    "d193"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1886,
+  "02.12.1886",
   "rbm",
   "sba",
   "birth",
@@ -18383,7 +23263,7 @@ const EVENTS=[
  ],
  [
   1887,
-  "28.1.1887",
+  "28.01.1887",
   "ee2",
   "misserghin",
   "birth",
@@ -18401,7 +23281,7 @@ const EVENTS=[
  ],
  [
   1887,
-  "3.5.1887",
+  "03.05.1887",
   "stn",
   "oran",
   "birth",
@@ -18419,7 +23299,7 @@ const EVENTS=[
  ],
  [
   1887,
-  "27.5.1887",
+  "27.05.1887",
   "erb",
   "oran",
   "death",
@@ -18454,8 +23334,44 @@ const EVENTS=[
   }
  ],
  [
+  1888,
+  "04.02.1888",
+  "s88",
+  "mascara",
+  "birth",
+  {
+   "he": "נולד/ה: Zahra Medioni.",
+   "en": "Zahra Medioni is born.",
+   "fr": "Naissance de Zahra Medioni."
+  },
+  {
+   "d": [
+    "d194"
+   ],
+   "w": []
+  }
+ ],
+ [
   1889,
-  "20.6.1889",
+  "28.01.1889",
+  "al9",
+  "sba",
+  "birth",
+  {
+   "he": "נולד/ה: Alia Abecassera.",
+   "en": "Alia Abecassera is born.",
+   "fr": "Naissance de Alia Abecassera."
+  },
+  {
+   "d": [
+    "d206"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1889,
+  "20.06.1889",
   "ja1",
   "misserghin",
   "birth",
@@ -18472,8 +23388,26 @@ const EVENTS=[
   }
  ],
  [
+  1889,
+  "18.12.1889",
+  "mc3",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Messaoud Cohen.",
+   "en": "Messaoud Cohen marries.",
+   "fr": "Mariage de Messaoud Cohen."
+  },
+  {
+   "d": [
+    "d155"
+   ],
+   "w": []
+  }
+ ],
+ [
   1890,
-  "21.5.1890",
+  "21.05.1890",
   "han",
   "oran",
   "marriage",
@@ -18511,7 +23445,7 @@ const EVENTS=[
  ],
  [
   1891,
-  "26.1.1891",
+  "26.01.1891",
   "c1b",
   "oran",
   "death",
@@ -18523,6 +23457,96 @@ const EVENTS=[
   {
    "d": [
     "d8"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1891,
+  "27.01.1891",
+  "mo9",
+  "sba",
+  "birth",
+  {
+   "he": "נולד/ה: Moïse Abecassera.",
+   "en": "Moïse Abecassera is born.",
+   "fr": "Naissance de Moïse Abecassera."
+  },
+  {
+   "d": [
+    "d207"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1891,
+  "15.03.1891",
+  "s91",
+  "mascara",
+  "birth",
+  {
+   "he": "נולד/ה: Joseph Medioni.",
+   "en": "Joseph Medioni is born.",
+   "fr": "Naissance de Joseph Medioni."
+  },
+  {
+   "d": [
+    "d174"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1891,
+  "15.06.1891",
+  "bd1",
+  "oran",
+  "birth",
+  {
+   "he": "נולד/ה: Messaoud Beddoh.",
+   "en": "Messaoud Beddoh is born.",
+   "fr": "Naissance de Messaoud Beddoh."
+  },
+  {
+   "d": [
+    "d172"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1891,
+  "25.10.1891",
+  "ab1",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Abraham Medioni.",
+   "en": "Death of Abraham Medioni.",
+   "fr": "Décès de Abraham Medioni."
+  },
+  {
+   "d": [
+    "d164"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1891,
+  "24.12.1891",
+  "e92",
+  "misserghin",
+  "birth",
+  {
+   "he": "נולד/ה: Félicité Medioni.",
+   "en": "Félicité Medioni is born.",
+   "fr": "Naissance de Félicité Medioni."
+  },
+  {
+   "d": [
+    "d159"
    ],
    "w": []
   }
@@ -18545,7 +23569,7 @@ const EVENTS=[
  ],
  [
   1892,
-  "23.6.1892",
+  "23.06.1892",
   "c1a",
   "oran",
   "death",
@@ -18563,7 +23587,25 @@ const EVENTS=[
  ],
  [
   1893,
-  "22.3.1893",
+  "17.02.1893",
+  "ebd",
+  "oran",
+  "birth",
+  {
+   "he": "נולד/ה: Esther Beddoh.",
+   "en": "Esther Beddoh is born.",
+   "fr": "Naissance de Esther Beddoh."
+  },
+  {
+   "d": [
+    "d173"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1893,
+  "22.03.1893",
   "q1",
   "oran",
   "marriage",
@@ -18583,7 +23625,25 @@ const EVENTS=[
  ],
  [
   1893,
-  "15.8.1893",
+  "27.03.1893",
+  "s93",
+  "mascara",
+  "birth",
+  {
+   "he": "נולד/ה: Joséphine Medioni.",
+   "en": "Joséphine Medioni is born.",
+   "fr": "Naissance de Joséphine Medioni."
+  },
+  {
+   "d": [
+    "d196"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1893,
+  "15.08.1893",
   "sea",
   null,
   "death",
@@ -18600,8 +23660,62 @@ const EVENTS=[
   }
  ],
  [
+  1893,
+  "16.12.1893",
+  "s93",
+  "mascara",
+  "death",
+  {
+   "he": "פטירת Joséphine Medioni.",
+   "en": "Death of Joséphine Medioni.",
+   "fr": "Décès de Joséphine Medioni."
+  },
+  {
+   "d": [
+    "d197"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1893,
+  "20.12.1893",
+  "ai9",
+  "sba",
+  "birth",
+  {
+   "he": "נולד/ה: Aicha Abecassera.",
+   "en": "Aicha Abecassera is born.",
+   "fr": "Naissance de Aicha Abecassera."
+  },
+  {
+   "d": [
+    "d208"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1893,
+  "24.12.1893",
+  "s88",
+  "mascara",
+  "death",
+  {
+   "he": "פטירת Zahra Medioni.",
+   "en": "Death of Zahra Medioni.",
+   "fr": "Décès de Zahra Medioni."
+  },
+  {
+   "d": [
+    "d195"
+   ],
+   "w": []
+  }
+ ],
+ [
   1894,
-  "15.1.1894",
+  "15.01.1894",
   "ee3",
   "misserghin",
   "birth",
@@ -18619,7 +23733,7 @@ const EVENTS=[
  ],
  [
   1894,
-  "27.1.1894",
+  "27.01.1894",
   "chm",
   "misserghin",
   "birth",
@@ -18637,7 +23751,7 @@ const EVENTS=[
  ],
  [
   1894,
-  "1.3.1894",
+  "01.03.1894",
   "slb",
   "sba",
   "birth",
@@ -18649,6 +23763,24 @@ const EVENTS=[
   {
    "d": [
     "d34"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1894,
+  "16.04.1894",
+  "slb",
+  "sba",
+  "death",
+  {
+   "he": "פטירת Salomon Ben Mouha.",
+   "en": "Death of Salomon Ben Mouha.",
+   "fr": "Décès de Salomon Ben Mouha."
+  },
+  {
+   "d": [
+    "d170"
    ],
    "w": []
   }
@@ -18673,24 +23805,6 @@ const EVENTS=[
  ],
  [
   1895,
-  "28.12.1895",
-  "nib",
-  "sba",
-  "birth",
-  {
-   "he": "Nessim Ben Mouha נולד.",
-   "en": "Nessim Ben Mouha is born.",
-   "fr": "Naissance de Nessim Ben Mouha."
-  },
-  {
-   "d": [
-    "d25"
-   ],
-   "w": []
-  }
- ],
- [
-  1895,
   "11.12.1895",
   "bra",
   null,
@@ -18708,8 +23822,26 @@ const EVENTS=[
   }
  ],
  [
+  1895,
+  "28.12.1895",
+  "nib",
+  "sba",
+  "birth",
+  {
+   "he": "Nessim Ben Mouha נולד.",
+   "en": "Nessim Ben Mouha is born.",
+   "fr": "Naissance de Nessim Ben Mouha."
+  },
+  {
+   "d": [
+    "d25"
+   ],
+   "w": []
+  }
+ ],
+ [
   1896,
-  "12.3.1896",
+  "12.03.1896",
   "esm",
   "misserghin",
   "birth",
@@ -18729,7 +23861,7 @@ const EVENTS=[
  ],
  [
   1896,
-  "5.4.1896",
+  "05.04.1896",
   "isr",
   "boutlelis",
   "birth",
@@ -18741,6 +23873,24 @@ const EVENTS=[
   {
    "d": [
     "d18"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1896,
+  "07.06.1896",
+  "sa9",
+  "tenira",
+  "birth",
+  {
+   "he": "נולד/ה: Salomon Abecassera.",
+   "en": "Salomon Abecassera is born.",
+   "fr": "Naissance de Salomon Abecassera."
+  },
+  {
+   "d": [
+    "d209"
    ],
    "w": []
   }
@@ -18765,7 +23915,25 @@ const EVENTS=[
  ],
  [
   1898,
-  "24.9.1898",
+  "18.06.1898",
+  "jos",
+  "misserghin",
+  "birth",
+  {
+   "he": "נולד/ה: Joséphine Medioni.",
+   "en": "Joséphine Medioni is born.",
+   "fr": "Naissance de Joséphine Medioni."
+  },
+  {
+   "d": [
+    "d160"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1898,
+  "24.09.1898",
   "jsp",
   "misserghin",
   "birth",
@@ -18802,8 +23970,26 @@ const EVENTS=[
   }
  ],
  [
+  1899,
+  "01.06.1899",
+  "jos",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Joséphine Medioni.",
+   "en": "Death of Joséphine Medioni.",
+   "fr": "Décès de Joséphine Medioni."
+  },
+  {
+   "d": [
+    "d166"
+   ],
+   "w": []
+  }
+ ],
+ [
   1900,
-  "21.3.1900",
+  "21.03.1900",
   "far",
   "misserghin",
   "marriage",
@@ -18823,7 +24009,7 @@ const EVENTS=[
  ],
  [
   1900,
-  "11.6.1900",
+  "11.06.1900",
   "cec",
   "boutlelis",
   "birth",
@@ -18841,7 +24027,7 @@ const EVENTS=[
  ],
  [
   1900,
-  "17.9.1900",
+  "17.09.1900",
   "ch2",
   "misserghin",
   "birth",
@@ -18913,7 +24099,25 @@ const EVENTS=[
  ],
  [
   1901,
-  "27.5.1901",
+  "30.01.1901",
+  "sc4",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Samuel Cohen.",
+   "en": "Samuel Cohen marries.",
+   "fr": "Mariage de Samuel Cohen."
+  },
+  {
+   "d": [
+    "d156"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1901,
+  "27.05.1901",
   "anc",
   "misserghin",
   "birth",
@@ -18949,7 +24153,7 @@ const EVENTS=[
  ],
  [
   1903,
-  "8.1.1903",
+  "08.01.1903",
   "es",
   "misserghin",
   "birth",
@@ -18967,7 +24171,25 @@ const EVENTS=[
  ],
  [
   1903,
-  "26.4.1903",
+  "03.03.1903",
+  "mb9",
+  "boutlelis",
+  "birth",
+  {
+   "he": "נולד/ה: Moïse Beddok.",
+   "en": "Moïse Beddok is born.",
+   "fr": "Naissance de Moïse Beddok."
+  },
+  {
+   "d": [
+    "d201"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1903,
+  "26.04.1903",
   "eli",
   "misserghin",
   "birth",
@@ -19002,8 +24224,26 @@ const EVENTS=[
   }
  ],
  [
+  1905,
+  "08.05.1905",
+  "rc5",
+  "misserghin",
+  "birth",
+  {
+   "he": "נולד/ה: Rachel Cohen.",
+   "en": "Rachel Cohen is born.",
+   "fr": "Naissance de Rachel Cohen."
+  },
+  {
+   "d": [
+    "d204"
+   ],
+   "w": []
+  }
+ ],
+ [
   1906,
-  "8.2.1906",
+  "08.02.1906",
   "az",
   "oran",
   "birth",
@@ -19020,8 +24260,44 @@ const EVENTS=[
   }
  ],
  [
+  1906,
+  "17.03.1906",
+  "jbc",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Joseph Benleb Cohen.",
+   "en": "Death of Joseph Benleb Cohen.",
+   "fr": "Décès de Joseph Benleb Cohen."
+  },
+  {
+   "d": [
+    "d157"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1906,
+  "11.04.1906",
+  "mr9",
+  "boutlelis",
+  "birth",
+  {
+   "he": "נולד/ה: Marie Beddok.",
+   "en": "Marie Beddok is born.",
+   "fr": "Naissance de Marie Beddok."
+  },
+  {
+   "d": [
+    "d202"
+   ],
+   "w": []
+  }
+ ],
+ [
   1907,
-  "7.2.1907",
+  "07.02.1907",
   "esa",
   "sba",
   "birth",
@@ -19039,23 +24315,25 @@ const EVENTS=[
  ],
  [
   1908,
-  "10.1.1908",
-  "cl",
-  "sba",
+  "31.08.1908",
+  "rm8",
+  "boutlelis",
   "birth",
   {
-   "he": "Clothilde Abekacera נולדת ב-Sidi-Bel-Abbès.",
-   "en": "Clothilde Abekacera is born at Sidi-Bel-Abbès.",
-   "fr": "Naissance de Clothilde Abekacera à Sidi-Bel-Abbès."
+   "he": "נולד/ה: Rachel Marcelle Medioni.",
+   "en": "Rachel Marcelle Medioni is born.",
+   "fr": "Naissance de Rachel Marcelle Medioni."
   },
   {
-   "d": [],
+   "d": [
+    "d198"
+   ],
    "w": []
   }
  ],
  [
   1908,
-  "6.10.1908",
+  "06.10.1908",
   "chl",
   "blida",
   "move",
@@ -19072,8 +24350,26 @@ const EVENTS=[
   }
  ],
  [
+  1908,
+  "08.12.1908",
+  "cl",
+  "sba",
+  "birth",
+  {
+   "he": "Clothilde Abekacera נולדת ב-Sidi-Bel-Abbès.",
+   "en": "Clothilde Abekacera is born at Sidi-Bel-Abbès.",
+   "fr": "Naissance de Clothilde Abekacera à Sidi-Bel-Abbès."
+  },
+  {
+   "d": [
+    "d181"
+   ],
+   "w": []
+  }
+ ],
+ [
   1909,
-  "18.5.1909",
+  "18.05.1909",
   "rem",
   "misserghin",
   "birth",
@@ -19090,8 +24386,26 @@ const EVENTS=[
   }
  ],
  [
+  1911,
+  "01.02.1911",
+  "fab",
+  "sba",
+  "birth",
+  {
+   "he": "נולד/ה: Fortunée Abekacera.",
+   "en": "Fortunée Abekacera is born.",
+   "fr": "Naissance de Fortunée Abekacera."
+  },
+  {
+   "d": [
+    "d171"
+   ],
+   "w": []
+  }
+ ],
+ [
   1913,
-  "8.1.1913",
+  "08.01.1913",
   "ee2",
   "oran",
   "marriage",
@@ -19109,7 +24423,7 @@ const EVENTS=[
  ],
  [
   1913,
-  "15.1.1913",
+  "15.01.1913",
   "stn",
   "oran",
   "marriage",
@@ -19128,8 +24442,99 @@ const EVENTS=[
   }
  ],
  [
+  1913,
+  "24.01.1913",
+  "fa3",
+  "sba",
+  "birth",
+  {
+   "he": "נולד/ה: Fortunée Abiksera.",
+   "en": "Fortunée Abiksera is born.",
+   "fr": "Naissance de Fortunée Abiksera."
+  },
+  {
+   "d": [
+    "d210"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1914,
+  "08.04.1914",
+  "ja2",
+  "frenda",
+  "marriage",
+  {
+   "he": "נישואי Jacob Medioni ו-Farhi Teboul ב-Frenda.",
+   "en": "Jacob Medioni marries Farhi Teboul at Frenda.",
+   "fr": "Mariage de Jacob Médioni et de Farhi Teboul à Frenda."
+  },
+  {
+   "d": [
+    "d193"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1914,
+  "26.09.1914",
+  "fa3",
+  "sba",
+  "death",
+  {
+   "he": "פטירת Fortunée Abiksera.",
+   "en": "Death of Fortunée Abiksera.",
+   "fr": "Décès de Fortunée Abiksera."
+  },
+  {
+   "d": [
+    "d211"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1915,
+  "23.04.1915",
+  "ja1",
+  null,
+  "war",
+  {
+   "he": "Jacob Medioni, בנו של Eliaou, נהרג בחזית.",
+   "en": "Jacob Medioni, son of Eliaou, is killed at the front.",
+   "fr": "Jacob Médioni, fils d’Eliaou, est tué au front."
+  },
+  {
+   "d": [
+    "d103"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1915,
+  "11.05.1915",
+  "ja2",
+  "ablain",
+  "war",
+  {
+   "he": "Jacob Medioni, בנו של Samuel, נהרג ב-Ablain-Saint-Nazaire, שלושה-עשר חודשים אחרי חתונתו.",
+   "en": "Jacob Medioni, son of Samuel, is killed at Ablain-Saint-Nazaire, thirteen months after his wedding.",
+   "fr": "Jacob Médioni, fils de Samuel, est tué à Ablain-Saint-Nazaire, treize mois après son mariage."
+  },
+  {
+   "d": [
+    "d106",
+    "d147"
+   ],
+   "w": []
+  }
+ ],
+ [
   1916,
-  "20.7.1916",
+  "20.07.1916",
   "jb",
   "maricourt",
   "war",
@@ -19146,8 +24551,26 @@ const EVENTS=[
   }
  ],
  [
+  1916,
+  "21.07.1916",
+  "jb",
+  "maricourt",
+  "burial",
+  {
+   "he": "Jacob Ben Mouha נקבר בבית הקברות הצבאי של Maricourt, ואחר כך הועבר ל-Albert.",
+   "en": "Jacob Ben Mouha is buried in the military cemetery of Maricourt, and moved later to Albert.",
+   "fr": "Jacob Ben Mouha est inhumé au cimetière militaire de Maricourt, puis transféré à Albert."
+  },
+  {
+   "d": [
+    "d180"
+   ],
+   "w": []
+  }
+ ],
+ [
   1917,
-  "20.8.1917",
+  "20.08.1917",
   "nib",
   "sba",
   "war",
@@ -19159,6 +24582,24 @@ const EVENTS=[
   {
    "d": [
     "d59"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1917,
+  "06.10.1917",
+  "jc6",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Jacob Cohen.",
+   "en": "Death of Jacob Cohen.",
+   "fr": "Décès de Jacob Cohen."
+  },
+  {
+   "d": [
+    "d205"
    ],
    "w": []
   }
@@ -19181,7 +24622,7 @@ const EVENTS=[
  ],
  [
   1918,
-  "26.8.1918",
+  "26.08.1918",
   "ra",
   "sba",
   "war",
@@ -19199,7 +24640,7 @@ const EVENTS=[
  ],
  [
   1918,
-  "23.9.1918",
+  "23.09.1918",
   "ra",
   "alger",
   "war",
@@ -19211,6 +24652,44 @@ const EVENTS=[
   {
    "d": [
     "d58"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1918,
+  "24.09.1918",
+  "ism",
+  "glennes",
+  "war",
+  {
+   "he": "Isaac Medioni נהרג ב-Glennes, שבעה שבועות לפני סוף המלחמה.",
+   "en": "Isaac Medioni is killed at Glennes, seven weeks before the war ended.",
+   "fr": "Isaac Medioni est tué à Glennes, sept semaines avant la fin de la guerre."
+  },
+  {
+   "d": [
+    "d111",
+    "d146",
+    "d179"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1918,
+  "25.09.1918",
+  "ism",
+  "cormicy",
+  "burial",
+  {
+   "he": "Isaac Medioni נקבר בבית הקברות הצבאי La Maison Bleue ב-Cormicy, קבר 5530.",
+   "en": "Isaac Medioni is buried in the La Maison Bleue military cemetery at Cormicy, grave 5530.",
+   "fr": "Isaac Medioni est inhumé à la nécropole de La Maison Bleue à Cormicy, tombe 5530."
+  },
+  {
+   "d": [
+    "d179"
    ],
    "w": []
   }
@@ -19235,7 +24714,7 @@ const EVENTS=[
  ],
  [
   1919,
-  "3.12.1919",
+  "03.12.1919",
   "nib",
   "marseille",
   "move",
@@ -19291,7 +24770,7 @@ const EVENTS=[
  ],
  [
   1924,
-  "26.3.1924",
+  "26.03.1924",
   "es",
   "misserghin",
   "marriage",
@@ -19311,7 +24790,7 @@ const EVENTS=[
  ],
  [
   1924,
-  "3.5.1924",
+  "03.05.1924",
   "nib",
   "sba",
   "marriage",
@@ -19331,7 +24810,7 @@ const EVENTS=[
  ],
  [
   1925,
-  "1.4.1925",
+  "01.04.1925",
   "smh",
   "oran",
   "marriage",
@@ -19351,7 +24830,7 @@ const EVENTS=[
  ],
  [
   1926,
-  "3.2.1926",
+  "03.02.1926",
   "pm",
   "oran",
   "marriage",
@@ -19371,7 +24850,7 @@ const EVENTS=[
  ],
  [
   1929,
-  "12.6.1929",
+  "12.06.1929",
   "iac",
   "oran",
   "marriage",
@@ -19391,7 +24870,7 @@ const EVENTS=[
  ],
  [
   1930,
-  "18.2.1930",
+  "18.02.1930",
   "nib",
   "oujda",
   "move",
@@ -19409,7 +24888,26 @@ const EVENTS=[
  ],
  [
   1930,
-  "20.8.1930",
+  "01.04.1930",
+  "ra",
+  "sba",
+  "other",
+  {
+   "he": "אירוסי Raoul ו-Clothilde מוכרזים בעיתוני המחוז.",
+   "en": "The engagement of Raoul and Clothilde is announced in the region’s newspapers.",
+   "fr": "Les fiançailles de Raoul et Clothilde sont annoncées dans les journaux de la région."
+  },
+  {
+   "d": [
+    "d175",
+    "d176"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1930,
+  "20.08.1930",
   "ra",
   "sba",
   "marriage",
@@ -19463,7 +24961,7 @@ const EVENTS=[
  ],
  [
   1934,
-  "14.3.1934",
+  "14.03.1934",
   "lec",
   "misserghin",
   "marriage",
@@ -19483,7 +24981,7 @@ const EVENTS=[
  ],
  [
   1935,
-  "16.1.1935",
+  "16.01.1935",
   "mac",
   "misserghin",
   "marriage",
@@ -19523,7 +25021,7 @@ const EVENTS=[
  ],
  [
   1936,
-  "11.6.1936",
+  "11.06.1936",
   "ra",
   "oran",
   "move",
@@ -19557,7 +25055,7 @@ const EVENTS=[
  ],
  [
   1937,
-  "17.2.1937",
+  "17.02.1937",
   "joc",
   "oran",
   "marriage",
@@ -19573,6 +25071,24 @@ const EVENTS=[
    "w": [
     "ysl"
    ]
+  }
+ ],
+ [
+  1938,
+  "03.01.1938",
+  "ee2",
+  null,
+  "burial",
+  {
+   "he": "Eliaou Isaac Medioni נקבר ב-Thiais, בן חמישים.",
+   "en": "Eliaou Isaac Medioni is buried at Thiais, aged fifty.",
+   "fr": "Eliaou Isaac Medioni est inhumé à Thiais, à cinquante ans."
+  },
+  {
+   "d": [
+    "d182"
+   ],
+   "w": []
   }
  ],
  [
@@ -19593,7 +25109,7 @@ const EVENTS=[
  ],
  [
   1939,
-  "2.9.1939",
+  "02.09.1939",
   "pm",
   "oran",
   "war",
@@ -19611,7 +25127,7 @@ const EVENTS=[
  ],
  [
   1939,
-  "4.9.1939",
+  "04.09.1939",
   "ra",
   "oran",
   "war",
@@ -19629,7 +25145,7 @@ const EVENTS=[
  ],
  [
   1940,
-  "7.10.1940",
+  "07.10.1940",
   null,
   null,
   "context",
@@ -19715,7 +25231,7 @@ const EVENTS=[
  ],
  [
   1943,
-  "2.11.1943",
+  "02.11.1943",
   "es",
   "auschwitz",
   "war",
@@ -19732,8 +25248,28 @@ const EVENTS=[
   }
  ],
  [
+  1943,
+  "02.11.1943",
+  "es",
+  "auschwitz",
+  "death",
+  {
+   "he": "Esther Medioni נרצחה ב-Auschwitz-Birkenau, בת ארבעים.",
+   "en": "Esther Medioni is murdered at Auschwitz-Birkenau, aged forty.",
+   "fr": "Esther Medioni est assassinée à Auschwitz-Birkenau, à quarante ans."
+  },
+  {
+   "d": [
+    "d61",
+    "d110",
+    "d117"
+   ],
+   "w": []
+  }
+ ],
+ [
   1945,
-  "2.7.1945",
+  "02.07.1945",
   "esa",
   "sba",
   "marriage",
@@ -19753,7 +25289,7 @@ const EVENTS=[
  ],
  [
   1951,
-  "24.1.1951",
+  "24.01.1951",
   "anc",
   "oran",
   "death",
@@ -19771,7 +25307,7 @@ const EVENTS=[
  ],
  [
   1952,
-  "19.5.1952",
+  "19.05.1952",
   "isl",
   "oran",
   "death",
@@ -19789,7 +25325,7 @@ const EVENTS=[
  ],
  [
   1957,
-  "9.2.1957",
+  "09.02.1957",
   "ra",
   "remchi",
   "death",
@@ -19823,7 +25359,7 @@ const EVENTS=[
  ],
  [
   1962,
-  "12.1.1962",
+  "12.01.1962",
   "far",
   "misserghin",
   "death",
@@ -19852,6 +25388,24 @@ const EVENTS=[
   },
   {
    "d": [],
+   "w": []
+  }
+ ],
+ [
+  1975,
+  "08.04.1975",
+  "jul",
+  "montpellier",
+  "death",
+  {
+   "he": "פטירת Julie Touboul.",
+   "en": "Death of Julie Touboul.",
+   "fr": "Décès de Julie Touboul."
+  },
+  {
+   "d": [
+    "d139"
+   ],
    "w": []
   }
  ],
@@ -19888,6 +25442,150 @@ const EVENTS=[
   }
  ],
  [
+  1990,
+  "27.04.1990",
+  "mac",
+  "bobigny",
+  "death",
+  {
+   "he": "פטירת Marie Cohen.",
+   "en": "Death of Marie Cohen.",
+   "fr": "Décès de Marie Cohen."
+  },
+  {
+   "d": [
+    "d141"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1990,
+  "20.06.1990",
+  "pel",
+  "brie",
+  "death",
+  {
+   "he": "פטירת Paul Elischer.",
+   "en": "Death of Paul Elischer.",
+   "fr": "Décès de Paul Elischer."
+  },
+  {
+   "d": [
+    "d138"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1993,
+  "22.02.1993",
+  "esa",
+  "saintouen",
+  "death",
+  {
+   "he": "פטירת Esther Abekacera.",
+   "en": "Death of Esther Abekacera.",
+   "fr": "Décès de Esther Abekacera."
+  },
+  {
+   "d": [
+    "d137"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1994,
+  "11.08.1994",
+  "rac",
+  "aix",
+  "death",
+  {
+   "he": "פטירת Rachel Cohen.",
+   "en": "Death of Rachel Cohen.",
+   "fr": "Décès de Rachel Cohen."
+  },
+  {
+   "d": [
+    "d140"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1994,
+  "02.10.1994",
+  "chc",
+  "aix",
+  "death",
+  {
+   "he": "פטירת Charles Cohen.",
+   "en": "Death of Charles Cohen.",
+   "fr": "Décès de Charles Cohen."
+  },
+  {
+   "d": [
+    "d142"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1996,
+  "1996",
+  "lbh",
+  "bagneux",
+  "burial",
+  {
+   "he": "קבורת Lucien Benhamou.",
+   "en": "Lucien Benhamou is buried.",
+   "fr": "Inhumation de Lucien Benhamou."
+  },
+  {
+   "d": [
+    "d128"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1996,
+  "25.11.1996",
+  "lbh",
+  "paris",
+  "death",
+  {
+   "he": "פטירת Lucien Benhamou.",
+   "en": "Death of Lucien Benhamou.",
+   "fr": "Décès de Lucien Benhamou."
+  },
+  {
+   "d": [
+    "d135"
+   ],
+   "w": []
+  }
+ ],
+ [
+  2000,
+  "16.02.2000",
+  "pbh",
+  "boulogne",
+  "death",
+  {
+   "he": "פטירת Paul Benhamou.",
+   "en": "Death of Paul Benhamou.",
+   "fr": "Décès de Paul Benhamou."
+  },
+  {
+   "d": [
+    "d134"
+   ],
+   "w": []
+  }
+ ],
+ [
   2002,
   "28.10.2002",
   "jpi",
@@ -19905,7 +25603,7 @@ const EVENTS=[
  ],
  [
   2007,
-  "4.9.2007",
+  "04.09.2007",
   "es",
   null,
   "context",
@@ -19923,7 +25621,25 @@ const EVENTS=[
  ],
  [
   2025,
-  "4.7.2025",
+  "21.01.2025",
+  "pau",
+  "paris",
+  "death",
+  {
+   "he": "פטירת Paulette Ben Mouha.",
+   "en": "Death of Paulette Ben Mouha.",
+   "fr": "Décès de Paulette Ben Mouha."
+  },
+  {
+   "d": [
+    "d133"
+   ],
+   "w": []
+  }
+ ],
+ [
+  2025,
+  "04.07.2025",
   "ge",
   "toulouse",
   "death",
@@ -19952,193 +25668,232 @@ const EVENTS=[
    "d": [],
    "w": []
   }
+ ],
+ [
+  2026,
+  "26.12.2026",
+  "ja2",
+  "ablain",
+  "burial",
+  {
+   "he": "קבורת Jacob Medioni.",
+   "en": "Jacob Medioni is buried.",
+   "fr": "Inhumation de Jacob Medioni."
+  },
+  {
+   "d": [
+    "d147"
+   ],
+   "w": []
+  }
  ]
 ];
 const STORY={
  "he": {
-  "title": "מ-Tétouan ומאוראן לטולוז",
+  "title": "מ-Tlemcen, מ-Tétouan ומירושלים לטולוז",
   "sub": "מה ידוע, ומה עדיין לא",
   "p": [
-   "Chaloum Medioni נולד בסביבות 1824, לפני הכיבוש הצרפתי. בנו Samuel נולד באוראן ב-1855 ונישא פעמיים: ל-Esther Robas ב-1879, ואחרי מותה ל-Zaharah Cohen ב-1893. שלושה מאחיו חיו לצידו ב-Misserghin: Eliaou, Moïse ו-Messaoud. Moïse נישא ב-1898 לאחייניתו Fortunée, בתו של Eliaou, בהיתר של נשיא הרפובליקה. Messaoud נפטר ב-23 באוקטובר 1900. חודשיים אחר כך, ב-23 בדצמבר, נולד ל-Samuel בן שקיבל אותו שם: Messaoud.",
-   "שלושה ימים קודם לכן נולד ב-Sidi-Bel-Abbès ילד בשם Raoul Messaoud Ben Mouha. אביו, Isaac, היה סנדלר, כנראה יליד Tétouan שבמרוקו. לימים נישאו ילדיהם של שני הגברים, Georges Medioni ו-Sylviane Ben Mouha.",
-   "Jacob, אחיו של Raoul, נהרג בסום ב-1916, בגיל 25. Esther Medioni, אחותו של Messaoud, הייתה מוכרת בפריז. היא גורשה בשיירה 61 ונרצחה באושוויץ ב-1943. באלג׳יריה איבדו היהודים את האזרחות הצרפתית ב-1940 וקיבלו אותה בחזרה ב-1943.",
-   "אחרי עצמאות אלג׳יריה ב-1962 עזבו כמעט כל יהודיה. לפי עדות המשפחה עזבו Georges ו-Sylviane את אלג׳יריה ב-1962, היא במרץ והוא ביולי, והגיעו לטולוז, ושם גרו עד סוף חייהם. שניהם נפטרו באזור טולוז ב-2025, בהפרש של שלושה חודשים וחצי, ונקברו בעיר.",
-   "על השם: במשפחה מספרים שעד Samuel כולם היו El Medioni, ושאצלו נפל ה-El. הרישומים עצמם מראים תמונה אחרת. בתעודת הלידה של Eliaou מ-1851, ארבע שנים לפני שנולד Samuel, האב כבר רשום Médioni, וגם ב-1855, ב-1877 וב-1879. ואילו ב-1867, בפברואר ובדצמבר 1877 ובמאי 1889 אותו Chaloum ושתיים מבנותיו רשומים El Medioni, וחנה אף חתמה כך בכתב ידה. כלומר שתי הצורות רצו זו לצד זו לאורך כל התקופה, והפקיד בחר. הסיפור המשפחתי נשמר כאן כמסורת, לא כעובדה מוכחת."
+   "הדור הרחוק ביותר שאפשר לנקוב בשמו הוא של [[smd|Samuel Medioni]] ו-[[zhs|Zahra Sayag]], שחיו ב-Tlemcen בתחילת המאה התשע-עשרה. שני בניהם עברו לאוראן: [[mdr|Messaoud]], שהיה {{d100|רב בעיר}} ונפטר ב-1851 בן ארבעים ושבע, ו-[[c1a|Chaloum]], גנן, שחי עוד ארבעים שנה. {{d99|תעודת הנישואין של בנו של הרב}}, מ-1874, קוראת ל-Chaloum \"דודו של החתן מצד האב\", וזו הראיה הכתובה שהשניים היו אחים.",
+   "Zahra Sayag {{d90|נפטרה באוראן ב-1867}}, ובתעודה היא בת תשעים ושש, גיל שקשה להאמין לו, שכן בנה Chaloum נולד בערך ב-1824, ובתעודה הודיע עליה בנה Chaloum, שלא ידע לקרוא ולחתום. אשתו של Chaloum, [[c1b|Esther Sayac]], הייתה בתם של [[nsy|Nathan Sayac]] ו-[[hte|Hana Touboul]]. {{d178|תעודת הפטירה של Hana}}, מאוקטובר 1858, מוסיפה דור שלם: הוריה [[mt8|Moïse Touboul]] ו-[[fh8|Farhi Touboul]], האנשים הרחוקים ביותר בעץ מצד זה. שזו אמה של Esther הוא הסביר ביותר: שני שמות ההורים זהים לאלה שבתעודת הפטירה של Esther, והיא גרה באותו רחוב שבו נולד נכדה.",
+   "בצד השני של המשפחה הגיע [[ico|Isaac Cohen]] לאוראן מירושלים. {{d149|תעודת פטירתו}}, מנובמבר 1877, כותבת \"יליד ירושלים (אסיה)\", בן שישים, סבל ואיש שליחויות, בעלה של Anna Touboul, בנם של Libe ושל Sara Cohen. באוראן היה אדם נוסף באותו שם, שנפטר ב-1879 ושתעודתו מכנה אותו רווק. ב-1884, כשנישא בנו Joseph, נשבעו החתן ואמו בפני ראש העיר שאותה תעודה קוראת לאביהם רווק בטעות, והגישו תרגום מושבע של תעודת הנישואין. שתי תעודות נישואין של הילדים, מ-1889 ומ-1901, כותבות 13 בנובמבר 1877, ושהתעודות התערבבו הוא מה שאנחנו מסיקים מכך. בתו [[q2|Zaharah]] נישאה ל-[[q1|Samuel Medioni]] ב-1893.",
+   "משפחת Ben Mouha באה מ-Tétouan שבמרוקו. [[ib|Isaac Ben Mouha]], סנדלר, נולד שם בערך ב-1851, וחי ב-Sidi-Bel-Abbès עם [[ms|Messaouda Sananes]]. שתיים מתעודות ילדיהם, {{d169|מ-1892}} ו{{d170|מ-1894}}, מראות שחבר אחד, David Benzimra, עמד לצידם בשתי הפעמים. אותו אדם עמד ב-1911 גם לצד [[nab|Nessim]], אביה של [[cl|Clothilde]], תשע-עשרה שנה לפני שהמשפחות התחתנו.",
+   "המלחמה לקחה שלושה. [[jb|Jacob Ben Mouha]], סמל בגדוד הזואבים התשיעי, {{d180|נהרג ב-Maricourt ב-1916}} בן עשרים וחמש; למחרת מצאו אותו וזיהו אותו מפתק שהיה מוצמד למעילו, קברו אותו שם, ואחר כך העבירו אותו ל-Albert. [[ja2|Jacob Medioni]] נהרג ב-1915, שלושה-עשר חודשים אחרי חתונתו, ו[[ism|Isaac Medioni]] {{d179|נהרג ב-1918}}, שבעה שבועות לפני סוף המלחמה, ונקבר ב-Cormicy בקבר 5530.",
+   "[[ra|Raoul Ben Mouha]] פתח חנות ב-Boukanéfis, ו{{d175|שני עיתוני המחוז}} בישרו באפריל 1930 על אירוסיו ל-Clothilde. שם הם קראו לו Raoul Moha, בלי \"Ben\". {{d181|תעודת הלידה של Clothilde}} מראה שנולדה ב-8 בדצמבר 1908, ולא ב-10 בינואר כפי שנכתב באילנות יוחסין, ושהם נישאו ב-20 באוגוסט 1930. שם משפחתה נכתב בפנקסים בחמש צורות, ואחת מהן, {{d184|Abihassira}}, היא השם המלא.",
+   "מצד Medioni, {{d177|תעודת הלידה של [[az|Alice Aziza]]}} מ-1906 מראה שאביה [[ndh|Nehamia Bendahan]] היה חורט על נחושת, ושהעד בלידתה היה חורט אף הוא וגר באותו בית. Alice נישאה ל-[[pm|Messaoud]] ב-1926. בנם [[ge|Georges Nehamia]] נישא ל-[[sy|Sylviane Ben Mouha]], בתם של Raoul ו-Clothilde.",
+   "אחרי עצמאות אלג׳יריה ב-1962 עזבו כמעט כל יהודיה. לפי עדות המשפחה עזבו Georges ו-Sylviane את אלג׳יריה באותה שנה, היא במרץ והוא ביולי, והגיעו לטולוז, ושם גרו עד סוף חייהם. שניהם נפטרו באזור טולוז ב-2025, בהפרש של שלושה חודשים וחצי, ונקברו בעיר.",
+   "על השם: במשפחה מספרים שעד Samuel כולם היו El Medioni, ושאצלו נפל ה-El. הרישומים מראים תמונה אחרת. בתעודת הלידה של Eliaou מ-1851 האב כבר רשום Médioni, וכך גם ב-1855, ב-1877 וב-1879; ואילו ב-1867, בפברואר ובדצמבר 1877 ובמאי 1889 אותו Chaloum ושתיים מבנותיו רשומים El Medioni. שתי הצורות רצו זו לצד זו, והפקיד בחר. הסיפור המשפחתי נשמר כאן כמסורת, לא כעובדה מוכחת."
   ]
  },
  "en": {
-  "title": "From Tétouan and Oran to Toulouse",
+  "title": "From Tlemcen, Tétouan and Jerusalem to Toulouse",
   "sub": "What is known, and what is not yet",
   "p": [
-   "Chaloum Medioni was born around 1824, before the French conquest. His son Samuel was born at Oran in 1855 and married twice: Esther Robas in 1879 and, after her death, Zaharah Cohen in 1893. Three of his brothers lived near him at Misserghin: Eliaou, Moïse and Messaoud. In 1898 Moïse married his niece Fortunée, Eliaou’s daughter, with a dispensation from the President of the Republic. Messaoud died on 23 October 1900. Two months later, on 23 December, Samuel had a son who was given the same name: Messaoud.",
-   "Three days earlier a boy named Raoul Messaoud Ben Mouha was born at Sidi-Bel-Abbès. His father, Isaac, was a shoemaker, probably born at Tétouan in Morocco. The two men’s children, Georges Medioni and Sylviane Ben Mouha, later married.",
-   "Raoul’s brother Jacob was killed on the Somme in 1916, aged 25. Esther Medioni, Messaoud’s sister, was a saleswoman in Paris. She was deported on convoy 61 and murdered at Auschwitz in 1943. In Algeria, Jews lost French citizenship in 1940 and regained it in 1943.",
-   "After Algerian independence in 1962 almost all the country’s Jews left. According to the family, Georges and Sylviane left Algeria in 1962, she in March and he in July, and came to Toulouse, where they lived for the rest of their lives. Both died in the Toulouse area in 2025, three and a half months apart, and are buried in the city.",
-   "On the name: the family tells that until Samuel everyone was El Medioni, and that with him the El fell away. The registers show something else. In Eliaou’s birth record of 1851, four years before Samuel was born, the father is already written Médioni, and so he is in 1855, 1877 and 1879. Yet in 1867, in February and December 1877 and in May 1889 the same Chaloum and two of his daughters are written El Medioni, and Hanna signed it that way in her own hand. So the two forms ran side by side through the whole period and the clerk chose between them. The family’s account is kept here as a tradition, not as a proven fact."
+   "The furthest generation we can name is that of [[smd|Samuel Medioni]] and [[zhs|Zahra Sayag]], who lived at Tlemcen in the early nineteenth century. Two of their sons moved to Oran: [[mdr|Messaoud]], {{d100|a rabbi in the town}}, who died in 1851 at forty-seven, and [[c1a|Chaloum]], a gardener, who lived forty years longer. {{d99|The marriage record of the rabbi’s son}}, in 1874, calls Chaloum \"the groom’s paternal uncle\", and that is the written proof that the two were brothers.",
+   "Zahra Sayag {{d90|died at Oran in 1867}}, and the record makes her ninety-six, an age hard to believe, since her son Chaloum was born about 1824, and the record was declared by her son Chaloum, who could not read or sign. Chaloum’s wife, [[c1b|Esther Sayac]], was the daughter of [[nsy|Nathan Sayac]] and [[hte|Hana Touboul]]. {{d178|Hana’s death record}}, of October 1858, adds a whole generation: her parents [[mt8|Moïse Touboul]] and [[fh8|Farhi Touboul]], the furthest people in the tree on that side. That she is Esther’s mother is the most likely reading: the two parents’ names are those of Esther’s own death record, and she lived in the street where her grandson was born.",
+   "On the other side of the family, [[ico|Isaac Cohen]] came to Oran from Jerusalem. {{d149|His death record}}, of November 1877, writes \"born at Jerusalem (Asia)\", sixty years old, a porter and errand-man, husband of Anna Touboul, son of Libe and Sara Cohen. There was a second man of the same name at Oran, who died in 1879 and whose record calls him unmarried. In 1884, when his son Joseph married, the groom and his mother swore before the mayor that the record calls their father unmarried by mistake, and handed in a sworn translation of the marriage record. Two marriage records of the children, of 1889 and 1901, write 13 November 1877, and that the two records were mixed up is what we infer from that. His daughter [[q2|Zaharah]] married [[q1|Samuel Medioni]] in 1893.",
+   "The Ben Mouha family came from Tétouan in Morocco. [[ib|Isaac Ben Mouha]], a shoemaker, was born there about 1851 and lived at Sidi-Bel-Abbès with [[ms|Messaouda Sananes]]. Two records of their children, {{d169|of 1892}} and {{d170|of 1894}}, show that one friend, David Benzimra, stood beside them both times. The same man stood in 1911 beside [[nab|Nessim]], the father of [[cl|Clothilde]], nineteen years before the two families married.",
+   "The war took three. [[jb|Jacob Ben Mouha]], a sergeant of the 9th Zouaves, {{d180|was killed at Maricourt in 1916}} at twenty-five; the next day he was found and named from a card pinned to his greatcoat, buried there, and moved afterwards to Albert. [[ja2|Jacob Medioni]] was killed in 1915, thirteen months after his wedding, and [[ism|Isaac Medioni]] {{d179|was killed in 1918}}, seven weeks before the war ended, and lies at Cormicy in grave 5530.",
+   "[[ra|Raoul Ben Mouha]] kept a shop at Boukanéfis, and {{d175|the region’s two newspapers}} announced his engagement to Clothilde in April 1930. There they call him Raoul Moha, without the \"Ben\". {{d181|Clothilde’s birth record}} shows that she was born on 8 December 1908, not 10 January as family trees had it, and that they married on 20 August 1930. Her surname is written in the registers in five ways, and one of them, {{d184|Abihassira}}, is the name in full.",
+   "On the Medioni side, {{d177|the birth record of [[az|Alice Aziza]]}}, of 1906, shows that her father [[ndh|Nehamia Bendahan]] was a copper engraver, and that the witness at her birth was an engraver too and lived in the same house. Alice married [[pm|Messaoud]] in 1926. Their son [[ge|Georges Nehamia]] married [[sy|Sylviane Ben Mouha]], the daughter of Raoul and Clothilde.",
+   "After Algeria became independent in 1962 nearly all its Jews left. By the family’s own account Georges and Sylviane left that same year, she in March and he in July, and came to Toulouse, where they lived for the rest of their lives. Both died in the Toulouse region in 2025, three and a half months apart, and are buried in the city.",
+   "About the name: the family says that until Samuel everyone was El Medioni, and that with him the El fell away. The records show something else. In Eliaou’s birth record of 1851 the father is already written Médioni, and so in 1855, 1877 and 1879; while in 1867, in February and December 1877 and in May 1889 the same Chaloum and two of his daughters are written El Medioni. The two forms ran side by side, and the clerk chose. The family’s story is kept here as a tradition, not as a proven fact."
   ]
  },
  "fr": {
-  "title": "De Tétouan et d’Oran à Toulouse",
-  "sub": "Ce que l’on sait, et ce que l’on ignore encore",
+  "title": "De Tlemcen, de Tétouan et de Jérusalem à Toulouse",
+  "sub": "Ce que l’on sait, et ce que l’on ne sait pas encore",
   "p": [
-   "Chaloum Medioni naît vers 1824, avant la conquête française. Son fils Samuel naît à Oran en 1855 et se marie deux fois : avec Esther Robas en 1879 puis, après sa mort, avec Zaharah Cohen en 1893. Trois de ses frères vivent près de lui à Misserghin : Eliaou, Moïse et Messaoud. En 1898, Moïse épouse sa nièce Fortunée, fille d’Eliaou, avec une dispense du président de la République. Messaoud meurt le 23 octobre 1900. Deux mois plus tard, le 23 décembre, Samuel a un fils qui reçoit le même prénom : Messaoud.",
-   "Trois jours plus tôt, Raoul Messaoud Ben Mouha naît à Sidi-Bel-Abbès. Son père, Isaac, est un cordonnier, probablement né à Tétouan, au Maroc. Les enfants des deux hommes, Georges Medioni et Sylviane Ben Mouha, se marieront.",
-   "Jacob, frère de Raoul, est tué sur la Somme en 1916, à 25 ans. Esther Medioni, la sœur de Messaoud, est vendeuse à Paris. Déportée par le convoi 61, elle est assassinée à Auschwitz en 1943. En Algérie, les Juifs perdent la citoyenneté française en 1940 et la retrouvent en 1943.",
-   "Après l’indépendance de l’Algérie, en 1962, presque tous les Juifs quittent le pays. Selon la famille, Georges et Sylviane ont quitté l’Algérie en 1962, elle en mars et lui en juillet, et sont arrivés à Toulouse, où ils ont vécu jusqu’à la fin de leur vie. Tous deux meurent dans la région de Toulouse en 2025, à trois mois et demi d’intervalle, et y sont inhumés.",
-   "Sur le nom : la famille raconte que jusqu’à Samuel tout le monde s’appelait El Medioni et que le El a disparu avec lui. Les registres disent autre chose. Dans l’acte de naissance d’Eliaou en 1851, quatre ans avant la naissance de Samuel, le père est déjà écrit Médioni, et il l’est encore en 1855, 1877 et 1879. Mais en 1867, en février et en décembre 1877 et en mai 1889, le même Chaloum et deux de ses filles sont écrits El Medioni, et Hanna a signé ainsi de sa main. Les deux formes ont donc couru côte à côte pendant toute la période, et c’est l’employé de mairie qui choisissait. Le récit familial est gardé ici comme une tradition, non comme un fait établi."
+   "La génération la plus lointaine que l’on puisse nommer est celle de [[smd|Samuel Médioni]] et de [[zhs|Zahra Sayag]], qui vivaient à Tlemcen au début du XIXe siècle. Deux de leurs fils sont passés à Oran : [[mdr|Messaoud]], {{d100|rabbin de la ville}}, mort en 1851 à quarante-sept ans, et [[c1a|Chaloum]], jardinier, qui a vécu quarante ans de plus. {{d99|L’acte de mariage du fils du rabbin}}, en 1874, appelle Chaloum « l’oncle paternel du futur » : c’est la preuve écrite que les deux étaient frères.",
+   "Zahra Sayag {{d90|est morte à Oran en 1867}}, et l’acte lui donne quatre-vingt-seize ans, un âge difficile à croire, puisque son fils Chaloum est né vers 1824, et l’acte a été déclaré par son fils Chaloum, qui ne savait ni lire ni signer. L’épouse de Chaloum, [[c1b|Esther Sayac]], était la fille de [[nsy|Nathan Sayac]] et de [[hte|Hana Touboul]]. {{d178|L’acte de décès de Hana}}, en octobre 1858, ajoute toute une génération : ses parents [[mt8|Moïse Touboul]] et [[fh8|Farhi Touboul]], les personnes les plus lointaines de l’arbre de ce côté. Qu’elle soit la mère d’Esther est la lecture la plus probable : les deux noms des parents sont ceux de l’acte de décès d’Esther, et elle habitait la rue où son petit-fils est né.",
+   "De l’autre côté de la famille, [[ico|Isaac Cohen]] est venu à Oran depuis Jérusalem. {{d149|Son acte de décès}}, en novembre 1877, écrit « né à Jérusalem (Asie) », soixante ans, portefaix et commissionnaire, époux d’Anna Touboul, fils de Libe et de Sara Cohen. Il y avait à Oran un second homme du même nom, mort en 1879, dont l’acte le dit célibataire. En 1884, au mariage de son fils Joseph, le marié et sa mère ont juré devant le maire que cet acte dit leur père célibataire par erreur, et ont remis une traduction assermentée de l’acte de mariage. Deux actes de mariage des enfants, de 1889 et de 1901, écrivent le 13 novembre 1877, et que les deux actes aient été confondus est ce que nous en déduisons. Sa fille [[q2|Zaharah]] a épousé [[q1|Samuel Médioni]] en 1893.",
+   "La famille Ben Mouha venait de Tétouan, au Maroc. [[ib|Isaac Ben Mouha]], cordonnier, y est né vers 1851 et vivait à Sidi-Bel-Abbès avec [[ms|Messaouda Sananes]]. Deux actes de leurs enfants, {{d169|en 1892}} et {{d170|en 1894}}, montrent qu’un ami, David Benzimra, se tenait à leurs côtés les deux fois. Le même homme était là en 1911 auprès de [[nab|Nessim]], le père de [[cl|Clothilde]], dix-neuf ans avant que les deux familles ne s’allient.",
+   "La guerre en a pris trois. [[jb|Jacob Ben Mouha]], sergent au 9e zouaves, {{d180|a été tué à Maricourt en 1916}}, à vingt-cinq ans ; le lendemain on l’a retrouvé et nommé grâce à une fiche épinglée à sa capote, on l’a enterré là, puis transféré à Albert. [[ja2|Jacob Médioni]] a été tué en 1915, treize mois après son mariage, et [[ism|Isaac Médioni]] {{d179|a été tué en 1918}}, sept semaines avant la fin de la guerre ; il repose à Cormicy, tombe 5530.",
+   "[[ra|Raoul Ben Mouha]] tenait un commerce à Boukanéfis, et {{d175|les deux journaux de la région}} ont annoncé ses fiançailles avec Clothilde en avril 1930. Ils l’appellent Raoul Moha, sans le « Ben ». {{d181|L’acte de naissance de Clothilde}} montre qu’elle est née le 8 décembre 1908, et non le 10 janvier comme le disaient des arbres généalogiques, et qu’ils se sont mariés le 20 août 1930. Son nom est écrit de cinq façons dans les registres, et l’une d’elles, {{d184|Abihassira}}, est le nom entier.",
+   "Du côté Médioni, {{d177|l’acte de naissance d’[[az|Alice Aziza]]}}, en 1906, montre que son père [[ndh|Nehamia Bendahan]] était graveur sur cuivre, et que le témoin de sa naissance était graveur lui aussi et habitait la même maison. Alice a épousé [[pm|Messaoud]] en 1926. Leur fils [[ge|Georges Nehamia]] a épousé [[sy|Sylviane Ben Mouha]], fille de Raoul et de Clothilde.",
+   "Après l’indépendance de l’Algérie en 1962, presque tous ses Juifs sont partis. D’après la famille, Georges et Sylviane ont quitté l’Algérie cette année-là, elle en mars et lui en juillet, et sont arrivés à Toulouse, où ils ont vécu jusqu’à la fin de leur vie. Tous deux sont morts dans la région de Toulouse en 2025, à trois mois et demi d’intervalle, et sont enterrés dans la ville.",
+   "À propos du nom : la famille raconte que jusqu’à Samuel tous étaient El Medioni, et qu’avec lui le El est tombé. Les registres montrent autre chose. Dans l’acte de naissance d’Eliaou, en 1851, le père est déjà écrit Médioni, et de même en 1855, 1877 et 1879 ; tandis qu’en 1867, en février et décembre 1877 et en mai 1889, ce même Chaloum et deux de ses filles sont écrits El Medioni. Les deux formes ont couru côte à côte, et le clerc choisissait. L’histoire de la famille est gardée ici comme une tradition, non comme un fait prouvé."
   ]
  }
 };
 const MISSING={
  "he": [
-  "מה עלה בגורלו של Moïse Ben Hamou אחרי שגויס בספטמבר 1939. בדקתי את מפתחות הפטירות של פריז ברובע התשיעי ובאחד-עשר, 1955 עד 1974, ואין בהם Moïse Benhamou. גם במאגרי קורבנות השואה אין לו זכר. נותרו תיקי הירושה של פריז, ותעודות הפטירה של שני בניו.",
-  "תעודת הנישואין עצמה של Isaac Ben Mouha ו-Messaouda Sananes, Tétouan 1885. היום ידועה רק השנה, מתעודת הלידה של בנם Raoul.",
-  "תעודת הלידה של Clothilde Abekacera. לא נמצאה בתאריך ש-Geneanet נותן; אולי נרשמה בשם אמה, Schoukroun.",
-  "תעודת הלידה המלאה של Alice Aziza Bendahan (אוראן, 1906, מספר 424), שתראה את שמות הוריה.",
-  "שמונה תיקים צבאיים שהארכיון מציג ברישום, אבל הסריקות שלהם עוד לא נפתחות, ובהם התיק של Jacob Ben Mouha. הם מופיעים במסמכים עם קישור.",
-  "תעודות הלידה של Georges ו-Sylviane.",
-  "מיקום הקברים בטולוז.",
-  "תעודת הלידה או הנישואין של Chaloum Medioni מ-Bou-Tlélis, כנראה יליד 15 בספטמבר 1873, כדי להכריע אם היה בנם של Eliaou ו-Rachel.",
-  "Enny Bendahan, ילידת אוראן 1909: אולי אחותה של Alice Aziza. התעודה שלה תכריע.",
-  "אחים ואחיות נוספים של Georges ושל Sylviane.",
-  "ילדים נוספים ב-Misserghin ב-1905 וב-1906. חלק מהסריקות לא נטענו מאתר הארכיון.",
-  "Jacques, דוד שהמשפחה זוכרת. לא ידוע אם היה אחיו של Georges, אחיה של Sylviane, או קרוב אחר. מועמד אחד: Jacques Lucien Mouha (Sidi-Bel-Abbès 1924, פריז 2012), אולי בנו של Nessim Ben Mouha.",
-  "הדרך שעשו Georges ו-Sylviane ב-1962, ובאיזו עיר נישאו.",
-  "עשרת המסמכים בתיק האיתור 959.088 בארכיוני Arolsen, שאפשר לבקש מהארכיון. אולי יעידו מי שאל על Esther בשנות השישים.",
-  "תעודת הנישואין של Georges ו-Sylviane. לפי עדות המשפחה נישאו באלג׳יריה, והעיר עוד לא ידועה; התעודה שמורה בשירות המרכזי למעמד אישי בנאנט.",
-  "תעודות הפטירה המלאות של Georges ושל Sylviane מ-2025. בידינו רק מספרי הרישום.",
-  "תעודת הפטירה של Jacob, שנרשמה ב-7 באוקטובר 1916 בפנקס של Boukanéfis.",
   "תעודת הנישואין של Chaloum Medioni ו-Esther Sayac, בערך 1848 עד 1853. אינה במפתח של אוראן, וייתכן שהנישואין נערכו רק בבית הדין הרבני ולא נרשמו.",
   "תעודת הלידה של Samuel Medioni, אוראן 18 באפריל 1850, מעשה 349, שתיתן את גילו של אביו Messaoud ואולי את שמות הסבים.",
   "שתי תעודות פטירה של Samuel Medioni באוראן ב-1847: אחת מהן אולי של אביו של Chaloum.",
-  "שתי תעודות הפטירה של Samuel Medioni באוראן ב-1847 אינן נפתחות: שני העמודים חסרים בסריקות של ANOM, בשני העותקים (סליל 00S229 תמונה 0506 וסליל 00S230 תמונה 0195). אולי אחת מהן של אביו של Chaloum.",
-  "שתי תעודות הפטירה על שם Samuel Medioni באוראן ב-1847, שאחת מהן אולי של אביו של Chaloum: מעשה 229 ומעשה 922. שני העמודים חסרים מהסריקה של ANOM, והם ברשימה שנשלחה לארכיון.",
+  "פנקסי קהילת אוראן משנות ה-30 וה-40 של המאה התשע-עשרה. {{d100|תעודת הפטירה של Messaoud Medioni}} מ-1851 קוראת לו \"rabbin\", ולכן התואר עצמו מתועד; מה שחסר הוא איפה שימש ובאיזה בית כנסת. רב הקונסיסטואר בשנות ה-50 היה Lazare Cohen, ולכן Messaoud היה כנראה רב קהילה או דיין ולא רב ראשי.",
+  "הדור שמעל Samuel Medioni ו-Zahra Sayag. בדקתי את אילנות המשתמשים הגדולים, ובאף אחד מהם אין להם הורים, ולכן התקרה אחת בכל מקום ורק תעודה תפרוץ אותה.",
+  "ברשימת רבני אלג’יריה של JewishGen מופיע \"Elmedioni, Yaakov — Tlemcen 1805 עד אוראן 1867\". הוא נולד ב-Tlemcen ונפטר באוראן בדיוק כמו המשפחה שלנו, ובאותה שנה שבה נפטרה Zahra Sayag. האם היה אח של Chaloum ושל הרב Messaoud? מעשה הפטירה שלו באוראן ב-1867 יענה, אבל הוא אינו במפתח ודורש קריאה של הפנקס.",
+  "רישומי הקהילה היהודית בירושלים מן המחצית הראשונה של המאה התשע-עשרה, שבהם אולי נולד Isaac Cohen בערך ב-1817, ושם אביו Libe ושם אמו Sara. השם Libe (לייב) הוא אשכנזי, ולכן כדאי לחפש בפנקסי כולל אשכנזי ובמפקדי מונטיפיורי.",
+  "תעודת הנישואין של Isaac Cohen ושל Hanna Touboul. בשבועה שנשבעו ב-1884 הגישו תרגום של התעודה, שעשה המתורגמן המושבע Illouz מן המקור. התרגום הזה אולי עדיין בתיק של בית המשפט באוראן.",
+  "הסריקה של התיק הצבאי של Nessim Abiksera, מחזור 1905, מספר 2465, פנקס 2RM107. שרת התמונות של הארכיון אינו מוסר אותה. התיק ייתן את שמות הוריו, ויהפוך את Abraham Abihassira ואת Esther Amar מסבירים למתועדים.",
+  "כל מה שאפשר למצוא על Moïse Touboul ועל Farhi Touboul, הוריה של Hana. הם כבר לא היו בחיים באוקטובר 1858, ובתם נולדה באוראן, ולכן המשפחה הייתה בעיר לכל המאוחר בעשורים הראשונים של המאה.",
+  "כיצד קשור Joseph El Medioni, שנישא באוראן ב-1852 ושהודיע על פטירת הרב Messaoud ב-1851, אל Chaloum. הוא יליד Tlemcen בערך 1824, בנם של Massaoud El Medioni ושל Zahra bent Yessim, שניהם מתים ב-1852, וזו Zahra אחרת מזו של Chaloum.",
+  "תעודת הנישואין עצמה של Isaac Ben Mouha ו-Messaouda Sananes, Tétouan 1885. היום ידועה רק השנה, מתעודת הלידה של בנם Raoul.",
+  "תעודות הלידה של Georges ו-Sylviane.",
+  "Enny Bendahan, ילידת אוראן 1909: אולי אחותה של Alice Aziza. התעודה שלה תכריע.",
+  "אחים ואחיות נוספים של Georges ושל Sylviane.",
+  "הדרך שעשו Georges ו-Sylviane ב-1962, ובאיזו עיר נישאו.",
+  "תעודת הנישואין של Georges ו-Sylviane. לפי עדות המשפחה נישאו באלג׳יריה, והעיר עוד לא ידועה; התעודה שמורה בשירות המרכזי למעמד אישי בנאנט.",
+  "תעודות הפטירה המלאות של Georges ושל Sylviane מ-2025. בידינו רק מספרי הרישום.",
+  "מה עלה בגורלו של Moïse Ben Hamou אחרי שגויס בספטמבר 1939. בדקתי את מפתחות הפטירות של פריז ברובע התשיעי ובאחד-עשר, 1955 עד 1974, ואין בהם Moïse Benhamou. גם במאגרי קורבנות השואה אין לו זכר. נותרו תיקי הירושה של פריז, ותעודות הפטירה של שני בניו.",
+  "ילדים נוספים של Ichoua Cohen ושל Farget Medioni. Rachel הבכורה (1905) ו-Jacob (1916) נמצאו הלילה; Esther (1910) ו-Elie (1911) עומדים עדיין על אילנות יוחסין בלבד, ותעודותיהם באוראן טרם נפתחו.",
+  "עשרת המסמכים בתיק האיתור 959.088 בארכיוני Arolsen, שאפשר לבקש מהארכיון. אולי יעידו מי שאל על Esther בשנות השישים.",
+  "מי הוא Isaac Medioni, 1927 עד 2002, הקבור באותה חלקה עם Messaoud ו-Alice. גילו מתאים לבן בכור שנולד שנה אחרי נישואיהם ב-1926, אבל שום רישום אינו קושר אותו אליהם. באותה חלקה קבורה גם Zahra Benhamou, 1897 עד 1995, ושני השמות חוזרים במשפחה.",
+  "מי ביקש מבית המשפט ב-1963 להכריז על פטירתה של Esther, והרישום שנעשה בעקבות זאת בפנקס של פריז 9 ב-8 במאי 1963. התיק של בית המשפט המחוזי של הסן והרישום עצמו עשויים לומר מי ביקש, וממילא אם Moïse היה אז בחיים.",
+  "מי היה Chaloum Benhamou, יליד תלמסאן ב-21 בספטמבר 1879, שנפטר ברובע האחד-עשר של פריז ב-18 באוקטובר 1958. מעשה 1739 נקרא: בנם של Salomon Benhamou ושל Semha Benichou, אלמן של Cécile Lévy, ומקום מגוריו תלמסאן. הוריו אינם הוריו של Moïse, ולכן הוא אינו אחיו ואינו נכנס לעץ. ייתכן שהוא בן משפחה רחוק יותר.",
+  "שני תיקים אישיים על שם Esther בארכיון הצבאי בקאן: AC 21 P 246160 ו-AC 21 P 423506. שניהם רשומים בקטלוג ואינם סרוקים, ויש לבקש אותם. הם יכולים להחזיק את תיק הגירוש, ואולי גם פרטים על בעלה.",
+  "האם שמה של Esther חקוק על קיר השמות במוזיאון השואה בפריז. המשפחה מדברת על קיר המגורשים, ואפשר לבדוק זאת במאגר של המוזיאון.",
+  "האם ה-Moise Benhamou שקבור בבניו, בחלקת Bikur Cholim de Montmartre, הוא Moïse Ben Hamou שלנו? משרד בית הקברות יכול לומר מי קבור בחלקה ומתי.",
+  "שמונה תיקים צבאיים שהארכיון מציג ברישום, אבל הסריקות שלהם עוד לא נפתחות, ובהם התיק של Jacob Ben Mouha. הם מופיעים במסמכים עם קישור.",
+  "תעודת הפטירה של Jacob, שנרשמה ב-7 באוקטובר 1916 בפנקס של Boukanéfis.",
   "תעודת הפטירה של Jacob Medioni, בנו של Eliaou, שאילן יוחסין מתארך ל-1915. התיק הצבאי שלו הוא מספר 795 ממחזור 1909.",
   "הסריקות של שני תיקי הגיוס של שני Jacob Medioni שנפלו ב-1915: תיק 795 ממחזור 1909 לבנו של Eliaou, ותיק 1994 ממחזור 1906 לבנו של Samuel. שתי הרשומות נמצאו באינדקס של ANOM, אבל התמונות עצמן אינן נפתחות.",
   "הרישום של פסק הדין על מותו של Jacob בן Samuel, 18 במרס 1921, בקומונה המעורבת של Frenda.",
-  "מדוע רשומת הנופלים של Isaac Medioni כותבת 24 בנובמבר 1918 בעוד הפנקס של Misserghin, שקראתי, כותב 24 בספטמבר. התיק הצבאי שלו, מספר 3194 ממחזור 1915, אינו נפתח, והוא ברשימה שנשלחה ל-ANOM. גם צילום של קברו בבית הקברות הצבאי ב-Cormicy עוד חסר.",
-  "מקומות הקבורה של בני המשפחה שנפטרו באלג׳יריה. בתי הקברות היהודיים של אוראן, Misserghin ו-Sidi-Bel-Abbès כמעט אינם מצולמים במאגרים הפתוחים, ולכן דרושים אוספי צילומים, פנקסי החברה קדישא או עמותות של יוצאי אוראן.",
-  "רשימות הרבנים והפנקסים של קהילת אוראן בשנות ה-30 וה-40 של המאה ה-19, שבהם אפשר לבדוק אם Messaoud Medioni היה רב שם. הידוע הוא שרב הקונסיסטואר בשנות ה-50 היה Lazare Cohen; כינויו של Messaoud כרב בא מאילנות ועוד אין לו תעודה.",
-  "מי הוא Isaac Medioni, 1927 עד 2002, הקבור באותה חלקה עם Messaoud ו-Alice. גילו מתאים לבן בכור שנולד שנה אחרי נישואיהם ב-1926, אבל שום רישום אינו קושר אותו אליהם.",
-  "שישה קברי Medioni בבית הקברות היהודי הישן של Portet-sur-Garonne, ליד טולוז, משנות 1971 עד 2009. הסבא והסבתא חיו בטולוז, ולכן כדאי לברר אם אלה בני משפחה.",
-  "צילום של המצבות ב-Bondy. אין צילום לא בפנקס הקבורה ולא ב-Geneanet, ואפשר לבקש אותו משירות המתנדבים של Geneanet או ממשרד בית הקברות.",
-  "מי ביקש מבית המשפט ב-1963 להכריז על פטירתה של Esther, והרישום שנעשה בעקבות זאת בפנקס של פריז 9 ב-8 במאי 1963. התיק של בית המשפט המחוזי של הסן והרישום עצמו עשויים לומר מי ביקש, וממילא אם Moïse היה אז בחיים.",
-  "מי היה Chaloum Benhamou, יליד תלמסאן ב-21 בספטמבר 1879, שנפטר ברובע האחד-עשר של פריז ב-18 באוקטובר 1958. מעשה 1739 נקרא: בנם של Salomon Benhamou ושל Semha Benichou, אלמן של Cécile Lévy, ומקום מגוריו תלמסאן. הוריו אינם הוריו של Moïse, ולכן הוא אינו אחיו ואינו נכנס לעץ. ייתכן שהוא בן משפחה רחוק יותר.",
+  "מדוע רשומת הנופלים של Isaac Medioni ב-MémorialGenWeb כותבת 24 בנובמבר 1918. שלושה מקורות כותבים 24 בספטמבר: {{d111|הפנקס של Misserghin}}, כרטיס \"מת למען צרפת\" ו{{d179|פנקס בית הקברות של Cormicy}}. התיק הצבאי שלו, מספר 3194 ממחזור 1915, אינו נפתח, והוא ברשימה שנשלחה ל-ANOM.",
   "שמות חמשת אחיו ואחיותיו של סבא Nehamia Georges. אילן היוחסין של David Gordon מראה שישה ילדים ל-Messaoud Georges ול-Alice ומסתיר את שמותיהם. Isaac Medioni, 1927 עד 2002, הקבור באותה חלקה ב-Bondy, מתאים לבכור שבהם.",
-  "שני תיקים אישיים על שם Esther בארכיון הצבאי בקאן: AC 21 P 246160 ו-AC 21 P 423506. שניהם רשומים בקטלוג ואינם סרוקים, ויש לבקש אותם. הם יכולים להחזיק את תיק הגירוש, ואולי גם פרטים על בעלה.",
-  "האם שמה של Esther חקוק על קיר השמות במוזיאון השואה בפריז. המשפחה מדברת על קיר המגורשים, ואפשר לבדוק זאת במאגר של המוזיאון.",
+  "צילום של קברו של Isaac Medioni, קבר 5530 ב-Cormicy. התוכנית של Geneawiki מראה שצולמו רק הקברים 1 עד 1,660 בערך, ולכן יש לבקש צילום משירות המתנדבים של Geneanet או מן העירייה.",
+  "תעודת הפטירה של Eliaou Isaac Medioni, ברובע החמישי של פריז, בימים הראשונים של ינואר 1938. פנקס הקבורה של Thiais נותן את הקבורה ואת הגיל; התעודה תיתן את שמות ההורים ותסגור את הזיהוי.",
+  "מיקום הקברים בטולוז.",
+  "מקומות הקבורה של בני המשפחה שנפטרו באלג׳יריה. בתי הקברות היהודיים של אוראן, Misserghin ו-Sidi-Bel-Abbès כמעט אינם מצולמים במאגרים הפתוחים, ולכן דרושים אוספי צילומים, פנקסי החברה קדישא או עמותות של יוצאי אוראן.",
+  "שישה קברי Medioni בבית הקברות היהודי הישן של Portet-sur-Garonne, ליד טולוז, משנות 1971 עד 2009. הסבא והסבתא חיו בטולוז, ולכן כדאי לברר אם אלה בני משפחה.",
+  "צילום של המצבות ב-Bondy ושל קברו של Lucien ב-Bagneux. אין צילום לא בפנקסי הקבורה ולא ב-Geneanet; פנינו לשני משרדי בתי הקברות ב-26 בדצמבר 2026 ואנחנו ממתינים לתשובה.",
+  "תעודת הלידה או הנישואין של Chaloum Medioni מ-Bou-Tlélis, כנראה יליד 15 בספטמבר 1873, כדי להכריע אם היה בנם של Eliaou ו-Rachel.",
+  "Jacques, דוד שהמשפחה זוכרת. לא ידוע אם היה אחיו של Georges, אחיה של Sylviane, או קרוב אחר. מועמד אחד: Jacques Lucien Mouha (Sidi-Bel-Abbès 1924, פריז 2012), אולי בנו של Nessim Ben Mouha.",
   "תעודת הפטירה המלאה של פולט, פריז 2025, שתיתן את שמות ההורים ותהפוך את עדות המשפחה לתעודה.",
-  "הדור שמעל Samuel Medioni ו-Zahra Sayag. בדקתי את אילנות המשתמשים הגדולים, ובאף אחד מהם אין להם הורים, ולכן התקרה אחת בכל מקום ורק תעודה תפרוץ אותה.",
   "תעודת הנישואין של Simone עם Jean Sonigo, שתיתן את שמות הוריה ותוכיח שהיא אחותה של Sylviane.",
   "מעשה הנישואין או הפטירה של Youssef Ayache ושל Ferahi bent Ben Sadoun, שהיו ב-Tlemcen סביב 1840.",
   "מעשה הלידה של Semha Ayache, Tlemcen, 20 בינואר 1873, ומעשה הפטירה של אמה Hassouna Touati.",
-  "באותו בית קברות בבניו קבורה Zahra Benhamou, 1897 עד 1995. השם Zahra חוזר במשפחה, והגיל מתאים לאחות של Moïse (בן Braham ו-Semha, נולד 1891). האם היא אחותו? מפתח הלידות של Tlemcen בשנים 1892 עד 1900 יכול לענות.",
-  "האם ה-Moise Benhamou שקבור בבניו, בחלקת Bikur Cholim de Montmartre, הוא Moïse Ben Hamou שלנו? משרד בית הקברות יכול לומר מי קבור בחלקה ומתי.",
   "ההיתר הנשיאותי מ-7 באוקטובר 1895 פורסם קרוב לוודאי בעיתון הרשמי של צרפת. חיפוש שם ייתן את נוסח ההיתר ואולי פרטים נוספים.",
   "מעשה הפטירה של Semha Ayache, Tlemcen, 15 באוגוסט 1893: כדאי לקרוא אותו עצמו, כי הוא עשוי לתת את סיבת הפטירה ואת שמות המצהירים.",
   "האם ל-Braham ו-Ferahi נולדו ילדים אחרי 1895? אחים למחצה של Moïse יופיעו בפנקסי הלידה של Tlemcen.",
   "אחד מעדי הנישואין של 1895 הוא Mardochée Touaty, בן 24, סוחר מ-Aïn-Témouchent. השם Touaty הוא שמה של Hassouna Touati, אמה של הכלה, ו-Aïn-Témouchent היא המקום שבו נפטר אביה. האם הוא קרוב משפחה שלה?",
-  "ברשימת רבני אלג’יריה של JewishGen מופיע \"Elmedioni, Yaakov — Tlemcen 1805 עד אוראן 1867\". הוא נולד ב-Tlemcen ונפטר באוראן בדיוק כמו המשפחה שלנו, ובאותה שנה שבה נפטרה Zahra Sayag. האם היה אח של Chaloum ושל הרב Messaoud? מעשה הפטירה שלו באוראן ב-1867 יענה, אבל הוא אינו במפתח ודורש קריאה של הפנקס."
+  "תעודת הנישואין של Samuel Medioni ושל אשתו הראשונה Semha bent Labouse, ב-Mascara בערך ב-1870. בתם Messaouda נולדה שם במאי 1871, כשאמה בת שבע-עשרה."
  ],
  "en": [
-  "What became of Moïse Ben Hamou after he was called up in September 1939. I went through the Paris death indexes for the 9th and the 11th arrondissements, 1955 to 1974, and no Moïse Benhamou is in them, and he is in no database of Shoah victims. What is left: the Paris probate files, and the death records of his two sons.",
+  "The marriage record of Chaloum Medioni and Esther Sayac, about 1848 to 1853. It is not in the Oran index, and the marriage may have been rabbinical only and never registered.",
+  "Who Chaloum Ben Mouha, born 1905 and died 1959, buried in the Paris cemetery of Pantin, was. The years fit a brother or a cousin of Raoul, and no link is documented yet.",
+  "The registers of the Oran community from the 1830s and 1840s. {{d100|Messaoud Medioni’s death record}} of 1851 calls him \"rabbin\", so the title itself is documented; what is missing is where he served and in which synagogue. The consistory’s rabbi in the 1850s was Lazare Cohen, so Messaoud was probably a community rabbi or a judge and not the chief rabbi.",
+  "The generation above Samuel Medioni and Zahra Sayag. I checked the large users’ trees and not one of them gives them parents, so the ceiling is the same everywhere and only a record will break it.",
+  "JewishGen’s list of the rabbis of Algeria holds \"Elmedioni, Yaakov — Tlemcen 1805 to Oran 1867\". He was born at Tlemcen and died at Oran just as our family did, in the very year Zahra Sayag died. Was he a brother of Chaloum and of Rabbi Messaoud? His Oran death record of 1867 would answer it, but it is not in the index and the register has to be read.",
+  "The records of the Jewish community of Jerusalem in the first half of the nineteenth century, where Isaac Cohen may have been born about 1817, with his father Libe and his mother Sara. The name Libe (Leib) is Ashkenazi, so the Ashkenazi kolel registers and the Montefiore censuses are worth searching.",
+  "The marriage record of Isaac Cohen and Hanna Touboul. At the oath of 1884 the family handed in a translation of it, made from the original by Illouz, a sworn interpreter. That translation may still be in the court file at Oran.",
+  "The scan of Nessim Abiksera’s army file, class 1905, number 2465, register 2RM107. The archive’s image server does not give it. The file will name his parents, and turn Abraham Abihassira and Esther Amar from likely into documented.",
+  "Whatever can be found of Moïse Touboul and Farhi Touboul, the parents of Hana. They were already dead in October 1858, and their daughter was born at Oran, so the family was in the town by the first decades of the century at the latest.",
+  "How Joseph El Medioni, who married at Oran in 1852 and declared the death of Rabbi Messaoud in 1851, is related to Chaloum. He was born at Tlemcen about 1824, son of Massaoud El Medioni and Zahra bent Yessim, both dead by 1852, and that is a different Zahra from Chaloum’s mother.",
   "The marriage record itself of Isaac Ben Mouha and Messaouda Sananes, Tétouan 1885. Only the year is known from a record, the birth of their son Raoul.",
-  "Clothilde Abekacera’s birth record. It is not at the date Geneanet gives; she may be under her mother’s name, Schoukroun.",
-  "The full birth record of Alice Aziza Bendahan (Oran, 1906, number 424), which will name her parents.",
-  "Eight military files that the archive lists but whose scans do not open yet, among them Jacob Ben Mouha’s. They are among the records, each with its link.",
   "The birth certificates of Georges and Sylviane.",
-  "The location of the graves in Toulouse.",
-  "The birth or marriage record of Chaloum Medioni of Bou-Tlélis, probably born on 15 September 1873, to settle whether he was the son of Eliaou and Rachel.",
   "Enny Bendahan, born at Oran in 1909, may be Alice Aziza’s sister. Her birth record would settle it.",
   "Other brothers and sisters of Georges and of Sylviane.",
-  "Further children born at Misserghin in 1905 and 1906. Some scans would not load from the archive’s site.",
-  "Jacques, an uncle the family remembers. It is not known whether he was Georges’s brother, Sylviane’s brother or another relative. One candidate: Jacques Lucien Mouha (Sidi-Bel-Abbès 1924, Paris 2012), perhaps a son of Nessim Ben Mouha.",
   "The way Georges and Sylviane travelled in 1962, and the city where they married.",
-  "The ten documents in tracing case 959.088 at the Arolsen Archives, which can be requested from them. They may show who enquired about Esther in the 1960s.",
   "The marriage record of Georges and Sylviane. The family says they married in Algeria, with the city still unknown; the record is held by the central civil status service at Nantes.",
   "The full 2025 death records of Georges and Sylviane. We hold only the act numbers.",
+  "What became of Moïse Ben Hamou after he was called up in September 1939. I went through the Paris death indexes for the 9th and the 11th arrondissements, 1955 to 1974, and no Moïse Benhamou is in them, and he is in no database of Shoah victims. What is left: the Paris probate files, and the death records of his two sons.",
+  "More children of Ichoua Cohen and Farget Medioni. The elder Rachel (1905) and Jacob (1916) were found tonight; Esther (1910) and Elie (1911) still rest on family trees alone, and their records at Oran have not been opened.",
+  "The ten documents in tracing case 959.088 at the Arolsen Archives, which can be requested from them. They may show who enquired about Esther in the 1960s.",
+  "Who Isaac Medioni, 1927 to 2002, buried in the same plot as Messaoud and Alice, actually was. His age fits an eldest son born the year after their marriage in 1926, but no record ties him to them. In the same plot lies Zahra Benhamou, 1897 to 1995, and both names run in the family.",
+  "Who asked the court in 1963 to declare Esther dead, and the entry made after it in the register of Paris 9 on 8 May 1963. The case file of the regional court of the Seine and the entry itself may say who asked, and with it whether Moïse was alive then.",
+  "Who the Chaloum Benhamou of 1958 was. The index of the 11th arrondissement holds a Chaloum Benhamou, born at Tlemcen on 21 September 1879, who died there on 18 October 1958. Act 1739 reads: son of Salomon Benhamou and Semha Benichou, widower of Cécile Lévy, resident at Tlemcen. His parents are not Moïse’s parents, so he is not a brother and he does not go into the tree. He may be a more distant relative.",
+  "Two personal files in Esther’s name at the military archive in Caen: AC 21 P 246160 and AC 21 P 423506. Both are catalogue records, neither is digitised, and both have to be asked for. They may hold her deportation file, and perhaps something about her husband.",
+  "Whether Esther’s name is cut into the wall of names at the Paris Shoah museum. The family speaks of the wall of the deportees, and the museum’s own database would show it.",
+  "Is the Moise Benhamou buried at Bagneux, in the Bikur Cholim de Montmartre plot, our Moïse Ben Hamou? The cemetery office can say who lies in the plot and when.",
+  "Eight military files that the archive lists but whose scans do not open yet, among them Jacob Ben Mouha’s. They are among the records, each with its link.",
   "Jacob’s death record, entered on 7 October 1916 in the register of Boukanéfis.",
-  "The marriage record of Chaloum Medioni and Esther Sayac, about 1848 to 1853. It is not in the Oran index, and the marriage may have been rabbinical only and never registered.",
-  "The birth record of Joseph Medioni at Misserghin, December 1877, and with it a check for other children of Eliaou and Rachel Touboul born there.",
-  "Who Chaloum Ben Mouha, born 1905 and died 1959, buried in the Paris cemetery of Pantin, was. The years fit a brother or a cousin of Raoul, and no link is documented yet.",
-  "The birth record of Samuel Medioni, Oran 18 April 1850, act 349, which would give his father Messaoud’s age and perhaps the grandparents’ names.",
-  "The two death records in the name of Samuel Medioni at Oran in 1847, one of which may be Chaloum’s father: act 229 and act 922. Both pages are missing from ANOM’s scan and are on the list sent to the archive.",
   "The death record of Jacob Medioni, son of Eliaou, whom a family tree dates to 1915. His army file is number 795 of the class of 1909.",
   "The scans of the army files of the two Jacob Medioni who fell in 1915: file 795 of the class of 1909 for Eliaou’s son, and file 1994 of the class of 1906 for Samuel’s son. Both entries are in the ANOM index, but the images themselves do not open.",
   "The entry of the court judgment on the death of Jacob the son of Samuel, 18 March 1921, in the mixed commune of Frenda.",
-  "Why the casualty record of Isaac Medioni says 24 November 1918 while the Misserghin register, which I read, says 24 September. His army file, number 3194 of the class of 1915, does not open and is on the list sent to ANOM. A photograph of his grave in the war cemetery at Cormicy is still missing too.",
-  "The burial places of the family members who died in Algeria. The Jewish cemeteries of Oran, Misserghin and Sidi-Bel-Abbès are barely photographed in the open databases, so what is needed is photograph collections, the burial society’s registers, or the associations of people from Oran.",
-  "The lists of rabbis and the registers of the Oran community in the 1830s and 1840s, where it can be checked whether Messaoud Medioni was a rabbi there. What is known is that the consistory’s rabbi in the 1850s was Lazare Cohen; Messaoud is called a rabbi in family trees, and no record says it yet.",
-  "Who Isaac Medioni, 1927 to 2002, buried in the same plot as Messaoud and Alice, actually was. His age fits an eldest son born the year after their marriage in 1926, but no record ties him to them.",
-  "Six Medioni graves in the old Jewish cemetery of Portet-sur-Garonne, near Toulouse, from 1971 to 2009. The grandparents lived at Toulouse, so it is worth finding out whether these are family.",
-  "A photograph of the stones at Bondy. Neither the burial registry nor Geneanet holds one, and it can be asked for from Geneanet’s volunteer service or from the cemetery office.",
-  "Who asked the court in 1963 to declare Esther dead, and the entry made after it in the register of Paris 9 on 8 May 1963. The case file of the regional court of the Seine and the entry itself may say who asked, and with it whether Moïse was alive then.",
-  "Who the Chaloum Benhamou of 1958 was. The index of the 11th arrondissement holds a Chaloum Benhamou, born at Tlemcen on 21 September 1879, who died there on 18 October 1958. Act 1739 reads: son of Salomon Benhamou and Semha Benichou, widower of Cécile Lévy, resident at Tlemcen. His parents are not Moïse’s parents, so he is not a brother and he does not go into the tree. He may be a more distant relative.",
+  "Why MémorialGenWeb’s casualty record for Isaac Medioni writes 24 November 1918. Three sources write 24 September: {{d111|the Misserghin register}}, the \"Mort pour la France\" card and {{d179|the cemetery register of Cormicy}}. His army file, number 3194 of the class of 1915, does not open, and it is on the list sent to ANOM.",
   "The names of the five brothers and sisters of grandfather Nehamia Georges. David Gordon’s tree shows six children for Messaoud Georges and Alice and hides their names. Isaac Medioni, 1927 to 2002, buried in the same plot at Bondy, fits the eldest of them.",
-  "Two personal files in Esther’s name at the military archive in Caen: AC 21 P 246160 and AC 21 P 423506. Both are catalogue records, neither is digitised, and both have to be asked for. They may hold her deportation file, and perhaps something about her husband.",
-  "Whether Esther’s name is cut into the wall of names at the Paris Shoah museum. The family speaks of the wall of the deportees, and the museum’s own database would show it.",
+  "A photograph of Isaac Medioni’s grave, 5530 at Cormicy. Geneawiki’s plan shows that only graves 1 to about 1,660 have been photographed, so a photograph has to be asked of Geneanet’s volunteers or of the town hall.",
+  "The death record of Eliaou Isaac Medioni, in the 5th arrondissement of Paris, in the first days of January 1938. The Thiais burial register gives the burial and the age; the record will give his parents’ names and close the identification.",
+  "The location of the graves in Toulouse.",
+  "The burial places of the family members who died in Algeria. The Jewish cemeteries of Oran, Misserghin and Sidi-Bel-Abbès are barely photographed in the open databases, so what is needed is photograph collections, the burial society’s registers, or the associations of people from Oran.",
+  "Six Medioni graves in the old Jewish cemetery of Portet-sur-Garonne, near Toulouse, from 1971 to 2009. The grandparents lived at Toulouse, so it is worth finding out whether these are family.",
+  "A photograph of the gravestones at Bondy and of Lucien’s grave at Bagneux. There is none in the burial registers or on Geneanet; we wrote to both cemetery offices on 26 December 2026 and are waiting for an answer.",
+  "The birth or marriage record of Chaloum Medioni of Bou-Tlélis, probably born on 15 September 1873, to settle whether he was the son of Eliaou and Rachel.",
+  "Jacques, an uncle the family remembers. It is not known whether he was Georges’s brother, Sylviane’s brother or another relative. One candidate: Jacques Lucien Mouha (Sidi-Bel-Abbès 1924, Paris 2012), perhaps a son of Nessim Ben Mouha.",
+  "The birth record of Joseph Medioni at Misserghin, December 1877, and with it a check for other children of Eliaou and Rachel Touboul born there.",
   "The full death record of Paulette, Paris 2025, which would give the parents’ names and turn the family’s word into a record.",
-  "The generation above Samuel Medioni and Zahra Sayag. I checked the large users’ trees and not one of them gives them parents, so the ceiling is the same everywhere and only a record will break it.",
   "Simone’s marriage record with Jean Sonigo, which would give her parents’ names and prove she is Sylviane’s sister.",
   "The marriage or death record of Youssef Ayache and Ferahi bent Ben Sadoun, who were at Tlemcen about 1840.",
   "The birth record of Semha Ayache, Tlemcen, 20 January 1873, and the death record of her mother Hassouna Touati.",
-  "A Zahra Benhamou, 1897 to 1995, lies in the same Bagneux cemetery. The name Zahra runs in the family and the age fits a sister of Moïse (son of Braham and Semha, born 1891). Is she his sister? The Tlemcen birth index of 1892 to 1900 can answer it.",
-  "Is the Moise Benhamou buried at Bagneux, in the Bikur Cholim de Montmartre plot, our Moïse Ben Hamou? The cemetery office can say who lies in the plot and when.",
   "The presidential dispensation of 7 October 1895 was most likely printed in the French official journal. A search there would give its wording and perhaps more detail.",
   "The death record of Semha Ayache, Tlemcen, 15 August 1893: worth reading itself, since it may give the cause and the declarants.",
   "Did Braham and Ferahi have children after 1895? Half-brothers and sisters of Moïse would be in the Tlemcen birth registers.",
   "One witness of the 1895 marriage is Mardochée Touaty, 24, a merchant of Aïn-Témouchent. Touaty is the surname of Hassouna Touati, the bride’s mother, and Aïn-Témouchent is where her father died. Is he a relative of hers?",
-  "JewishGen’s list of the rabbis of Algeria holds \"Elmedioni, Yaakov — Tlemcen 1805 to Oran 1867\". He was born at Tlemcen and died at Oran just as our family did, in the very year Zahra Sayag died. Was he a brother of Chaloum and of Rabbi Messaoud? His Oran death record of 1867 would answer it, but it is not in the index and the register has to be read."
+  "The marriage record of Samuel Medioni and his first wife Semha bent Labouse, at Mascara about 1870. Their daughter Messaouda was born there in May 1871, when her mother was seventeen."
  ],
  "fr": [
-  "Ce qu’est devenu Moïse Ben Hamou après son rappel de septembre 1939. J’ai dépouillé les tables de décès de Paris, 9e et 11e, de 1955 à 1974 : aucun Moïse Benhamou, et il ne figure dans aucune base de victimes de la Shoah. Restent les dossiers de succession parisiens et les actes de décès de ses deux fils.",
+  "L’acte de mariage de Chaloum Medioni et d’Esther Sayac, vers 1848-1853. Il ne figure pas à l’index d’Oran : le mariage a peut-être été seulement rabbinique et jamais enregistré.",
+  "Qui était Chaloum Ben Mouha, né en 1905, mort en 1959, inhumé au cimetière parisien de Pantin. Les dates conviendraient à un frère ou un cousin de Raoul ; aucun lien n’est encore établi.",
+  "Les registres de la communauté d’Oran des années 1830 et 1840. {{d100|L’acte de décès de Messaoud Médioni}}, en 1851, le dit « rabbin » : le titre lui-même est donc documenté ; ce qui manque, c’est où il officiait et dans quelle synagogue. Le rabbin du consistoire dans les années 1850 était Lazare Cohen : Messaoud était donc sans doute un rabbin de communauté ou un juge, et non le grand rabbin.",
+  "La génération au-dessus de Samuel Medioni et Zahra Sayag. J’ai vérifié les grands arbres d’utilisateurs : aucun ne leur donne de parents. Le plafond est partout le même ; seul un acte le percera.",
+  "La liste JewishGen des rabbins d’Algérie porte « Elmedioni, Yaakov — Tlemcen 1805 à Oran 1867 ». Né à Tlemcen et mort à Oran comme notre famille, et l’année même de la mort de Zahra Sayag. Était-il un frère de Chaloum et du rabbin Messaoud ? Son acte de décès à Oran en 1867 le dirait, mais il n’est pas à l’index et il faut lire le registre.",
+  "Les registres de la communauté juive de Jérusalem dans la première moitié du XIXe siècle, où Isaac Cohen serait né vers 1817, de son père Libe et de sa mère Sara. Le prénom Libe (Leib) est ashkénaze : les registres du kolel ashkénaze et les recensements Montefiore méritent d’être cherchés.",
+  "L’acte de mariage d’Isaac Cohen et de Hanna Touboul. Lors du serment de 1884 la famille a remis une traduction faite de l’original par Illouz, interprète assermenté. Cette traduction est peut-être encore au dossier du tribunal d’Oran.",
+  "Le scan du dossier militaire de Nessim Abiksera, classe 1905, numéro 2465, registre 2RM107. Le serveur d’images de l’archive ne le délivre pas. Le dossier nommera ses parents et fera passer Abraham Abihassira et Esther Amar de probable à documenté.",
+  "Tout ce que l’on peut trouver sur Moïse Touboul et Farhi Touboul, les parents de Hana. Ils étaient déjà morts en octobre 1858, et leur fille est née à Oran : la famille était donc dans la ville au plus tard dans les premières décennies du siècle.",
+  "Comment Joseph El Médioni, marié à Oran en 1852 et déclarant du décès du rabbin Messaoud en 1851, se rattache à Chaloum. Né à Tlemcen vers 1824, fils de Massaoud El Médioni et de Zahra bent Yessim, tous deux morts avant 1852, et c’est une autre Zahra que la mère de Chaloum.",
   "L’acte de mariage lui-même d’Isaac Ben Mouha et de Messaouda Sananes, Tétouan 1885. Seule l’année est attestée, par l’acte de naissance de leur fils Raoul.",
-  "L’acte de naissance de Clothilde Abekacera, absent à la date donnée par Geneanet ; peut-être sous le nom de sa mère, Schoukroun.",
-  "L’acte de naissance complet d’Alice Aziza Bendahan (Oran, 1906, numéro 424), qui nommera ses parents.",
-  "Les actes de naissance de Georges et de Sylviane, conservés au Service central d’état civil de Nantes.",
   "Huit registres matricules que les archives recensent mais dont les images ne s’ouvrent pas encore, dont celui de Jacob Ben Mouha. Ils figurent parmi les documents, chacun avec son lien.",
-  "L’emplacement des tombes à Toulouse.",
-  "L’acte de naissance ou de mariage de Chaloum Medioni de Bou-Tlélis, probablement né le 15 septembre 1873, pour établir s’il était le fils d’Eliaou et de Rachel.",
   "Enny Bendahan, née à Oran en 1909, est peut-être la sœur d’Alice Aziza. Son acte de naissance trancherait.",
   "D’autres frères et sœurs de Georges et de Sylviane.",
-  "D’autres enfants nés à Misserghin en 1905 et 1906. Certaines numérisations ne se chargeaient pas sur le site des archives.",
-  "Jacques, un oncle dont la famille se souvient. On ignore s’il était le frère de Georges, celui de Sylviane ou un autre parent. Un candidat : Jacques Lucien Mouha (Sidi-Bel-Abbès 1924, Paris 2012), peut-être un fils de Nessim Ben Mouha.",
   "Le chemin pris par Georges et Sylviane en 1962, et dans quelle ville ils se sont mariés.",
-  "Les dix documents du dossier de recherche 959.088 aux Arolsen Archives, que l’on peut leur demander. Ils pourraient révéler qui s’est renseigné sur Esther dans les années 1960.",
   "L’acte de mariage de Georges et Sylviane. La famille dit qu’ils se sont mariés en Algérie, la ville restant inconnue ; l’acte est conservé au Service central d’état civil à Nantes.",
   "Les actes de décès complets de Georges et de Sylviane, en 2025. Nous n’avons que les numéros.",
+  "Ce qu’est devenu Moïse Ben Hamou après son rappel de septembre 1939. J’ai dépouillé les tables de décès de Paris, 9e et 11e, de 1955 à 1974 : aucun Moïse Benhamou, et il ne figure dans aucune base de victimes de la Shoah. Restent les dossiers de succession parisiens et les actes de décès de ses deux fils.",
+  "D’autres enfants d’Ichoua Cohen et de Farget Médioni. Rachel l’aînée (1905) et Jacob (1916) ont été trouvés cette nuit ; Esther (1910) et Elie (1911) ne reposent encore que sur des arbres généalogiques, et leurs actes à Oran n’ont pas été ouverts.",
+  "Les dix documents du dossier de recherche 959.088 aux Arolsen Archives, que l’on peut leur demander. Ils pourraient révéler qui s’est renseigné sur Esther dans les années 1960.",
+  "Qui était Isaac Medioni, 1927-2002, inhumé dans la même concession que Messaoud et Alice. Son âge conviendrait à un fils aîné né l’année suivant leur mariage de 1926, mais aucun acte ne l’y rattache. Dans le même carré repose Zahra Benhamou, 1897 à 1995, et les deux prénoms reviennent dans la famille.",
+  "Qui a demandé au tribunal, en 1963, de déclarer le décès d’Esther, et la transcription qui a suivi au registre de Paris 9e le 8 mai 1963. Le dossier du tribunal de la Seine et la transcription elle-même peuvent dire qui l’a demandée, et donc si Moïse était alors en vie.",
+  "Qui était le Chaloum Benhamou de 1958. La table du 11e arrondissement porte un Chaloum Benhamou, né à Tlemcen le 21 septembre 1879, décédé dans cet arrondissement le 18 octobre 1958. L’acte n° 1739 le dit fils de Salomon Benhamou et de Semha Benichou, veuf de Cécile Lévy, domicilié à Tlemcen. Ses parents ne sont pas ceux de Moïse : il n’est donc pas son frère et n’entre pas dans l’arbre.",
+  "Deux dossiers individuels au nom d’Esther au service historique de Caen : AC 21 P 246160 et AC 21 P 423506. Tous deux sont de simples notices non numérisées qu’il faut demander. Ils peuvent contenir son dossier de déportation, et peut-être des éléments sur son mari.",
+  "Si le nom d’Esther figure sur le Mur des Noms au Mémorial de la Shoah à Paris. La famille évoque le mur des déportés ; la base du Mémorial permettrait de le vérifier.",
+  "Le Moise Benhamou enterré à Bagneux, dans la concession Bikur Cholim de Montmartre, est-il notre Moïse Ben Hamou ? Le bureau du cimetière peut dire qui repose dans la concession et depuis quand.",
+  "Les actes de naissance de Georges et de Sylviane, conservés au Service central d’état civil de Nantes.",
   "L’acte de décès de Jacob, transcrit le 7 octobre 1916 sur le registre de Boukanéfis.",
-  "L’acte de mariage de Chaloum Medioni et d’Esther Sayac, vers 1848-1853. Il ne figure pas à l’index d’Oran : le mariage a peut-être été seulement rabbinique et jamais enregistré.",
-  "L’acte de naissance de Joseph Medioni à Misserghin, décembre 1877, et avec lui la recherche d’autres enfants d’Eliaou et de Rachel Touboul nés là.",
-  "Qui était Chaloum Ben Mouha, né en 1905, mort en 1959, inhumé au cimetière parisien de Pantin. Les dates conviendraient à un frère ou un cousin de Raoul ; aucun lien n’est encore établi.",
-  "L’acte de naissance de Samuel Medioni, Oran, 18 avril 1850, acte 349, qui donnerait l’âge de son père Messaoud et peut-être le nom des grands-parents.",
-  "Les deux actes de décès au nom de Samuel Medioni à Oran en 1847, dont l’un pourrait être le père de Chaloum : l’acte 229 et l’acte 922. Les deux pages manquent à la numérisation de l’ANOM et figurent sur la liste envoyée aux archives.",
   "L’acte de décès de Jacob Medioni, fils d’Eliaou, qu’un arbre date de 1915. Son registre matricule porte le numéro 795, classe 1909.",
   "Les images des deux registres matricules des deux Jacob Medioni tombés en 1915 : le n° 795 de la classe 1909 pour le fils d’Eliaou, et le n° 1994 de la classe 1906 pour le fils de Samuel. Les deux fiches sont à l’index de l’ANOM, mais les vues ne s’ouvrent pas.",
   "La transcription du jugement déclaratif de décès de Jacob, fils de Samuel, le 18 mars 1921, à la commune mixte de Frenda.",
-  "Pourquoi la fiche de mort pour la France d’Isaac Medioni porte le 24 novembre 1918 alors que le registre de Misserghin, que j’ai lu, porte le 24 septembre. Son registre matricule, n° 3194 de la classe 1915, ne s’ouvre pas et figure sur la liste envoyée à l’ANOM. Une photographie de sa tombe à la nécropole de Cormicy manque également.",
-  "Les lieux de sépulture des membres de la famille morts en Algérie. Les cimetières juifs d’Oran, de Misserghin et de Sidi-Bel-Abbès sont à peine photographiés dans les bases ouvertes : il faut donc des collections de photographies, les registres de la hevra kadisha ou les associations d’Oranais.",
-  "Les listes de rabbins et les registres de la communauté d’Oran dans les années 1830 et 1840, où l’on pourrait vérifier si Messaoud Medioni y fut rabbin. On sait que le rabbin du consistoire dans les années 1850 était Lazare Cohen ; le titre de rabbin donné à Messaoud vient des arbres et n’est encore attesté par aucun acte.",
-  "Qui était Isaac Medioni, 1927-2002, inhumé dans la même concession que Messaoud et Alice. Son âge conviendrait à un fils aîné né l’année suivant leur mariage de 1926, mais aucun acte ne l’y rattache.",
-  "Six tombes Medioni à l’ancien cimetière israélite de Portet-sur-Garonne, près de Toulouse, de 1971 à 2009. Les grands-parents vivaient à Toulouse : il vaut la peine de savoir s’il s’agit de parents.",
-  "Une photographie des pierres de Bondy. Ni le registre des sépultures ni Geneanet n’en conserve, et elle peut être demandée au service de bénévoles de Geneanet ou au bureau du cimetière.",
-  "Qui a demandé au tribunal, en 1963, de déclarer le décès d’Esther, et la transcription qui a suivi au registre de Paris 9e le 8 mai 1963. Le dossier du tribunal de la Seine et la transcription elle-même peuvent dire qui l’a demandée, et donc si Moïse était alors en vie.",
-  "Qui était le Chaloum Benhamou de 1958. La table du 11e arrondissement porte un Chaloum Benhamou, né à Tlemcen le 21 septembre 1879, décédé dans cet arrondissement le 18 octobre 1958. L’acte n° 1739 le dit fils de Salomon Benhamou et de Semha Benichou, veuf de Cécile Lévy, domicilié à Tlemcen. Ses parents ne sont pas ceux de Moïse : il n’est donc pas son frère et n’entre pas dans l’arbre.",
+  "Pourquoi la fiche de MémorialGenWeb pour Isaac Médioni écrit le 24 novembre 1918. Trois sources écrivent le 24 septembre : {{d111|le registre de Misserghin}}, la fiche « Mort pour la France » et {{d179|le registre du cimetière de Cormicy}}. Son dossier militaire, numéro 3194 de la classe 1915, ne s’ouvre pas, et il figure sur la liste envoyée à l’ANOM.",
   "Les noms des cinq frères et sœurs du grand-père Nehamia Georges. L’arbre de David Gordon montre six enfants à Messaoud Georges et Alice et en masque les noms. Isaac Medioni, 1927-2002, enterré dans la même concession à Bondy, conviendrait à l’aîné d’entre eux.",
-  "Deux dossiers individuels au nom d’Esther au service historique de Caen : AC 21 P 246160 et AC 21 P 423506. Tous deux sont de simples notices non numérisées qu’il faut demander. Ils peuvent contenir son dossier de déportation, et peut-être des éléments sur son mari.",
-  "Si le nom d’Esther figure sur le Mur des Noms au Mémorial de la Shoah à Paris. La famille évoque le mur des déportés ; la base du Mémorial permettrait de le vérifier.",
+  "Une photographie de la tombe d’Isaac Médioni, la 5530 à Cormicy. Le plan de Geneawiki montre que seules les tombes 1 à 1 660 environ ont été photographiées : il faut donc demander une photo aux bénévoles de Geneanet ou à la mairie.",
+  "L’acte de décès d’Eliaou Isaac Medioni, dans le 5e arrondissement de Paris, les premiers jours de janvier 1938. Le registre d’inhumation de Thiais donne l’inhumation et l’âge ; l’acte donnera les noms des parents et fermera l’identification.",
+  "L’emplacement des tombes à Toulouse.",
+  "Les lieux de sépulture des membres de la famille morts en Algérie. Les cimetières juifs d’Oran, de Misserghin et de Sidi-Bel-Abbès sont à peine photographiés dans les bases ouvertes : il faut donc des collections de photographies, les registres de la hevra kadisha ou les associations d’Oranais.",
+  "Six tombes Medioni à l’ancien cimetière israélite de Portet-sur-Garonne, près de Toulouse, de 1971 à 2009. Les grands-parents vivaient à Toulouse : il vaut la peine de savoir s’il s’agit de parents.",
+  "Une photographie des pierres tombales de Bondy et de la tombe de Lucien à Bagneux. Il n’y en a ni dans les registres d’inhumation ni sur Geneanet ; nous avons écrit aux deux conservations le 26 décembre 2026 et attendons leur réponse.",
+  "L’acte de naissance ou de mariage de Chaloum Medioni de Bou-Tlélis, probablement né le 15 septembre 1873, pour établir s’il était le fils d’Eliaou et de Rachel.",
+  "Jacques, un oncle dont la famille se souvient. On ignore s’il était le frère de Georges, celui de Sylviane ou un autre parent. Un candidat : Jacques Lucien Mouha (Sidi-Bel-Abbès 1924, Paris 2012), peut-être un fils de Nessim Ben Mouha.",
+  "L’acte de naissance de Joseph Medioni à Misserghin, décembre 1877, et avec lui la recherche d’autres enfants d’Eliaou et de Rachel Touboul nés là.",
   "L’acte de décès complet de Paulette, Paris 2025, qui donnerait le nom des parents et transformerait la parole de la famille en acte.",
-  "La génération au-dessus de Samuel Medioni et Zahra Sayag. J’ai vérifié les grands arbres d’utilisateurs : aucun ne leur donne de parents. Le plafond est partout le même ; seul un acte le percera.",
   "L’acte de mariage de Simone avec Jean Sonigo, qui donnerait le nom de ses parents et prouverait qu’elle est la sœur de Sylviane.",
   "L’acte de mariage ou de décès de Youssef Ayache et de Ferahi bent Ben Sadoun, à Tlemcen vers 1840.",
   "L’acte de naissance de Semha Ayache, Tlemcen, 20 janvier 1873, et l’acte de décès de sa mère Hassouna Touati.",
-  "Une Zahra Benhamou, 1897 à 1995, repose dans le même cimetière de Bagneux. Le prénom Zahra revient dans la famille et l’âge conviendrait à une sœur de Moïse (fils de Braham et Semha, né en 1891). Est-elle sa sœur ? L’index des naissances de Tlemcen de 1892 à 1900 peut y répondre.",
-  "Le Moise Benhamou enterré à Bagneux, dans la concession Bikur Cholim de Montmartre, est-il notre Moïse Ben Hamou ? Le bureau du cimetière peut dire qui repose dans la concession et depuis quand.",
   "La dispense présidentielle du 7 octobre 1895 a très probablement été publiée au Journal officiel. Une recherche y donnerait son texte et peut-être d’autres détails.",
   "L’acte de décès de Semha Ayache, Tlemcen, 15 août 1893 : à lire lui-même, car il peut donner la cause et les déclarants.",
   "Braham et Ferahi ont-ils eu des enfants après 1895 ? Les demi-frères et sœurs de Moïse figureraient aux registres des naissances de Tlemcen.",
   "Un témoin du mariage de 1895 est Mardochée Touaty, 24 ans, négociant à Aïn-Témouchent. Touaty est le nom de Hassouna Touati, la mère de l’épouse, et c’est à Aïn-Témouchent que son père est mort. Est-il un de ses parents ?",
-  "La liste JewishGen des rabbins d’Algérie porte « Elmedioni, Yaakov — Tlemcen 1805 à Oran 1867 ». Né à Tlemcen et mort à Oran comme notre famille, et l’année même de la mort de Zahra Sayag. Était-il un frère de Chaloum et du rabbin Messaoud ? Son acte de décès à Oran en 1867 le dirait, mais il n’est pas à l’index et il faut lire le registre."
+  "L’acte de mariage de Samuel Médioni et de sa première femme Semha bent Labouse, à Mascara vers 1870. Leur fille Messaouda y est née en mai 1871, sa mère ayant dix-sept ans."
  ]
 };
 const NTR={};
@@ -20359,19 +26114,19 @@ const LOG={
     "fr": "Arbres sur Geneanet"
    },
    "q": {
-    "he": "dgordon, lelia11, vcaliselevy",
-    "en": "dgordon, lelia11, vcaliselevy",
-    "fr": "dgordon, lelia11, vcaliselevy"
+    "he": "כל שמות המשפחה בכל הכתיבים, בכל האוספים: אילנות, פנקסי ארכיון, בתי קברות ואנדרטאות, מפתחות שיתופיים ועיתונות",
+    "en": "Every surname in every spelling, in all its collections: trees, archive registers, cemeteries and memorials, collaborative indexes and the press",
+    "fr": "Tous les noms dans toutes les orthographes, dans toutes ses collections : arbres, registres d’archives, cimetières et mémoriaux, relevés collaboratifs et presse"
    },
    "res": {
-    "he": "כיווני חיפוש בלבד; אנשים מוסתרים ממי שאינו רשום",
-    "en": "Leads only; people are hidden from visitors",
-    "fr": "Des pistes seulement ; les personnes sont masquées aux visiteurs"
+    "he": "האוסף הפורה ביותר עד כה: עשרות תעודות מפנקסי אוראן, Misserghin, Sidi-Bel-Abbès ו-Mascara, מצבתו של Jacob ב-Albert, הדוח משדה הקרב ב-Maricourt ופנקס בית הקברות של Cormicy",
+    "en": "The richest collection so far: dozens of records from the registers of Oran, Misserghin, Sidi-Bel-Abbès and Mascara, Jacob’s gravestone at Albert, the battlefield report at Maricourt and the cemetery register of Cormicy",
+    "fr": "La collection la plus riche à ce jour : des dizaines d’actes des registres d’Oran, Misserghin, Sidi-Bel-Abbès et Mascara, la stèle de Jacob à Albert, le procès-verbal de Maricourt et le registre du cimetière de Cormicy"
    },
    "st": {
-    "he": "פתוח: צריך חשבון חינמי",
-    "en": "Open: a free account is needed",
-    "fr": "Ouvert : il faut un compte gratuit"
+    "he": "פתוח: הפנקסים של אוראן מ-1905 עד 1918 אינם במפתח ונפתחים עמוד אחר עמוד",
+    "en": "Open: the Oran registers from 1905 to 1918 are not indexed and have to be opened page by page",
+    "fr": "Ouvert : les registres d’Oran de 1905 à 1918 ne sont pas indexés et s’ouvrent page par page"
    }
   },
   {
@@ -20386,14 +26141,14 @@ const LOG={
     "fr": "Moïse Ben Hamou, de 1939 à 1945"
    },
    "res": {
-    "he": "האתר לא נפתח",
-    "en": "The site would not open",
-    "fr": "Le site ne s’est pas ouvert"
+    "he": "כרטיס \"מת למען צרפת\" של Jacob Ben Mouha, עם לידתו ב-26 באוקטובר 1890",
+    "en": "The \"Mort pour la France\" card of Jacob Ben Mouha, with his birth on 26 October 1890",
+    "fr": "La fiche « Mort pour la France » de Jacob Ben Mouha, avec sa naissance le 26 octobre 1890"
    },
    "st": {
-    "he": "פתוח: לנסות ביום אחר",
-    "en": "Open: try another day",
-    "fr": "Ouvert : à réessayer un autre jour"
+    "he": "פתוח: נותרו הכרטיסים של Isaac Medioni ושל שני Jacob Medioni",
+    "en": "Open: the cards of Isaac Medioni and of the two Jacob Medioni are still to be fetched",
+    "fr": "Ouvert : restent les fiches d’Isaac Médioni et des deux Jacob Médioni"
    }
   },
   {
@@ -20438,6 +26193,94 @@ const LOG={
     "he": "פתוח: ממתינים לתשובה",
     "en": "Open: waiting for an answer",
     "fr": "Ouvert : en attente de réponse"
+   }
+  },
+  {
+   "src": {
+    "he": "MyHeritage",
+    "en": "MyHeritage",
+    "fr": "MyHeritage"
+   },
+   "q": {
+    "he": "העץ המתועד שלנו הועלה כעץ נפרד, ועברנו על כל ההתאמות שהאתר הציע",
+    "en": "Our documented tree was uploaded as a separate tree, and every match the site offered was gone through",
+    "fr": "Notre arbre documenté y a été chargé comme arbre à part, et toutes les correspondances proposées ont été examinées"
+   },
+   "res": {
+    "he": "רוב ההתאמות הן למסמכים שכבר בידינו. אחת הביאה קרוב משפחה חי, Norbert Benaiche, שצאצא מ-Samuel Medioni ומ-Zahra Sayag",
+    "en": "Most of the matches are to records we already hold. One brought a living relative, Norbert Benaiche, descended from Samuel Medioni and Zahra Sayag",
+    "fr": "La plupart des correspondances portent sur des actes déjà en main. L’une a fait apparaître un parent vivant, Norbert Benaiche, descendant de Samuel Médioni et de Zahra Sayag"
+   },
+   "st": {
+    "he": "פתוח: ההתאמות לאילנות של אחרים נפתחות רק במינוי נוסף",
+    "en": "Open: the matches to other people’s trees open only with a further subscription",
+    "fr": "Ouvert : les correspondances avec les arbres d’autres personnes n’ouvrent qu’avec un abonnement supplémentaire"
+   }
+  },
+  {
+   "src": {
+    "he": "Geni, FamilySearch ו-JewishGen",
+    "en": "Geni, FamilySearch and JewishGen",
+    "fr": "Geni, FamilySearch et JewishGen"
+   },
+   "q": {
+    "he": "כל שמות המשפחה, בעצים המשותפים, באוספי התעודות ובמפתחות הקבורה והמפקדים",
+    "en": "Every surname, in the shared trees, the record collections and the burial and census indexes",
+    "fr": "Tous les noms, dans les arbres partagés, les collections d’actes et les relevés de sépultures et de recensements"
+   },
+   "res": {
+    "he": "אין בהם דור מעל Samuel Medioni ו-Zahra Sayag, ואין בהם קברי משפחה באלג׳יריה",
+    "en": "None of them holds a generation above Samuel Medioni and Zahra Sayag, and none holds family graves in Algeria",
+    "fr": "Aucun ne porte de génération au-dessus de Samuel Médioni et Zahra Sayag, ni de tombes de la famille en Algérie"
+   },
+   "st": {
+    "he": "סגור לעת עתה: מה שיש בהם כבר בידינו",
+    "en": "Closed for now: what they hold we already have",
+    "fr": "Clos pour l’instant : ce qu’ils portent, nous l’avons déjà"
+   }
+  },
+  {
+   "src": {
+    "he": "Gallica, הספרייה הלאומית של צרפת",
+    "en": "Gallica, the National Library of France",
+    "fr": "Gallica, la Bibliothèque nationale de France"
+   },
+   "q": {
+    "he": "עיתוני אלג׳יריה לפי שם, לפי רחוב ולפי מקצוע",
+    "en": "The newspapers of Algeria by name, by street and by trade",
+    "fr": "Les journaux d’Algérie par nom, par rue et par métier"
+   },
+   "res": {
+    "he": "הודעת האירוסין של Raoul ו-Clothilde בשני עיתוני המחוז, אפריל 1930, ומודעת אבל מ-1918 שמונה יחד את משפחות Medioni, Beddok ו-Cohen",
+    "en": "The engagement notice of Raoul and Clothilde in the region’s two newspapers, April 1930, and a death notice of 1918 that names the Medioni, Beddok and Cohen families together",
+    "fr": "L’annonce des fiançailles de Raoul et Clothilde dans les deux journaux de la région, avril 1930, et un avis de décès de 1918 qui nomme ensemble les familles Médioni, Beddok et Cohen"
+   },
+   "st": {
+    "he": "פתוח: עיתוני אוראן עצמם סגורים מאחורי מינוי בתשלום",
+    "en": "Open: the Oran newspapers themselves are behind a paid subscription",
+    "fr": "Ouvert : les journaux d’Oran eux-mêmes sont derrière un abonnement payant"
+   }
+  },
+  {
+   "src": {
+    "he": "WikiTree, Filae, Gedbas, SephardicGen ו-ANU",
+    "en": "WikiTree, Filae, Gedbas, SephardicGen and ANU",
+    "fr": "WikiTree, Filae, Gedbas, SephardicGen et ANU"
+   },
+   "q": {
+    "he": "כל שמות המשפחה",
+    "en": "Every surname",
+    "fr": "Tous les noms de famille"
+   },
+   "res": {
+    "he": "אין בהם דבר על המשפחות שלנו",
+    "en": "None of them holds anything on our families",
+    "fr": "Aucun ne porte rien sur nos familles"
+   },
+   "st": {
+    "he": "סגור",
+    "en": "Closed",
+    "fr": "Clos"
    }
   }
  ]
