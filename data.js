@@ -11706,7 +11706,7 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Chaloum Medioni",
-  "life": "1894–",
+  "life": "1894–?",
   "conf": "documented",
   "parents": [
    "q1",
@@ -22268,7 +22268,7 @@ const EVENTS=[
   {
    "he": "Chaloum Medioni נולד ב-Tlemcen. השנה אינה ידועה: התעודות נותנות גילים הפרושים מ-1814 עד 1825.",
    "en": "Chaloum Medioni is born at Tlemcen. The year is not known: the records give ages spread between 1814 and 1825.",
-   "fr": "Naissance de Chaloum Médioni à Tlemcen. L’année est inconnue : les actes donnent des âges allant de 1814 à 1825."
+   "fr": "Naissance de Chaloum Medioni à Tlemcen. L’année est inconnue : les actes donnent des âges allant de 1814 à 1825."
   },
   {
    "d": [],
@@ -22350,7 +22350,7 @@ const EVENTS=[
   {
    "he": "לידת Eliaou Medioni.",
    "en": "Birth of Eliaou Medioni.",
-   "fr": "Naissance : Eliaou Medioni."
+   "fr": "Naissance d’Eliaou Medioni."
   },
   {
    "d": [
@@ -22474,7 +22474,7 @@ const EVENTS=[
   "oran",
   "birth",
   {
-   "he": "נולד/ה: Joseph Benleb Cohen.",
+   "he": "לידת Joseph Benleb Cohen.",
    "en": "Joseph Benleb Cohen is born.",
    "fr": "Naissance de Joseph Benleb Cohen."
   },
@@ -22494,7 +22494,7 @@ const EVENTS=[
   {
    "he": "לידת Esther Robas.",
    "en": "Birth of Esther Robas.",
-   "fr": "Naissance : Esther Robas."
+   "fr": "Naissance d’Esther Robas."
   },
   {
    "d": [
@@ -22598,7 +22598,7 @@ const EVENTS=[
   null,
   "birth",
   {
-   "he": "נולד/ה: Messaoud Medioni.",
+   "he": "לידת Messaoud Medioni.",
    "en": "Messaoud Medioni is born.",
    "fr": "Naissance de Messaoud Medioni."
   },
@@ -22650,7 +22650,7 @@ const EVENTS=[
   "mascara",
   "birth",
   {
-   "he": "נולד/ה: Messaouda Medioni.",
+   "he": "לידת Messaouda Medioni.",
    "en": "Messaouda Medioni is born.",
    "fr": "Naissance de Messaouda Medioni."
   },
@@ -22704,7 +22704,7 @@ const EVENTS=[
   "oran",
   "birth",
   {
-   "he": "נולד/ה: Samuel Cohen.",
+   "he": "לידת Samuel Cohen.",
    "en": "Samuel Cohen is born.",
    "fr": "Naissance de Samuel Cohen."
   },
@@ -22722,7 +22722,7 @@ const EVENTS=[
   "mascara",
   "birth",
   {
-   "he": "נולד/ה: Messaoud Medioni.",
+   "he": "לידת Messaoud Medioni.",
    "en": "Messaoud Medioni is born.",
    "fr": "Naissance de Messaoud Medioni."
   },
@@ -22755,30 +22755,12 @@ const EVENTS=[
  ],
  [
   1877,
-  "14.02.1877",
-  "zah",
-  "misserghin",
-  "marriage",
-  {
-   "he": "Zahra, בתם של Chaloum ושל Esther, נישאה ל-Maklouf Lasry",
-   "en": "Zahra, daughter of Chaloum and Esther, married Maklouf Lasry",
-   "fr": "Zahra, fille de Chaloum et d’Esther, épouse Maklouf Lasry"
-  },
-  {
-   "d": [
-    "d145"
-   ],
-   "w": []
-  }
- ],
- [
-  1877,
   "05.08.1877",
   "s77",
   "mascara",
   "birth",
   {
-   "he": "נולד/ה: Zahra Medioni.",
+   "he": "לידת Zahra Medioni.",
    "en": "Zahra Medioni is born.",
    "fr": "Naissance de Zahra Medioni."
   },
@@ -22850,7 +22832,7 @@ const EVENTS=[
   "misserghin",
   "birth",
   {
-   "he": "נולד/ה: Joseph Medioni.",
+   "he": "לידת Joseph Medioni.",
    "en": "Joseph Medioni is born.",
    "fr": "Naissance de Joseph Medioni."
   },
@@ -22906,7 +22888,7 @@ const EVENTS=[
   {
    "he": "לידת Farget Medioni.",
    "en": "Birth of Farget Medioni.",
-   "fr": "Naissance : Farget Medioni."
+   "fr": "Naissance de Farget Medioni."
   },
   {
    "d": [
@@ -22922,7 +22904,7 @@ const EVENTS=[
   "mascara",
   "birth",
   {
-   "he": "נולד/ה: Zaara Medioni.",
+   "he": "לידת Zaara Medioni.",
    "en": "Zaara Medioni is born.",
    "fr": "Naissance de Zaara Medioni."
   },
@@ -22980,7 +22962,7 @@ const EVENTS=[
   {
    "he": "לידת Esther Medioni.",
    "en": "Birth of Esther Medioni.",
-   "fr": "Naissance : Esther Medioni."
+   "fr": "Naissance d’Esther Medioni."
   },
   {
    "d": [
@@ -23034,7 +23016,7 @@ const EVENTS=[
   {
    "he": "לידת Abraham Medioni.",
    "en": "Birth of Abraham Medioni.",
-   "fr": "Naissance : Abraham Medioni."
+   "fr": "Naissance d’Abraham Medioni."
   },
   {
    "d": [
@@ -23053,24 +23035,6 @@ const EVENTS=[
    "he": "בנישואיו נשבעים Joseph Benleb Cohen ואמו שתעודת הפטירה שבידיהם אינה של אביהם, ומגישים תרגום מושבע של כתובת הנישואין של ההורים.",
    "en": "At his wedding Joseph Benleb Cohen and his mother swear that the death record they hold is not their father’s, and hand in a sworn translation of their parents’ marriage contract.",
    "fr": "À son mariage, Joseph Benleb Cohen et sa mère jurent que l’acte de décès qu’ils détiennent n’est pas celui de leur père, et produisent la traduction assermentée du contrat de mariage de leurs parents."
-  },
-  {
-   "d": [
-    "d154"
-   ],
-   "w": []
-  }
- ],
- [
-  1884,
-  "13.02.1884",
-  "jbc",
-  "oran",
-  "marriage",
-  {
-   "he": "נישואי Joseph Benleb Cohen.",
-   "en": "Joseph Benleb Cohen marries.",
-   "fr": "Mariage de Joseph Benleb Cohen."
   },
   {
    "d": [
@@ -23122,9 +23086,9 @@ const EVENTS=[
   "mascara",
   "birth",
   {
-   "he": "נולד/ה: Esther Medioni.",
+   "he": "לידת Esther Medioni.",
    "en": "Esther Medioni is born.",
-   "fr": "Naissance de Esther Medioni."
+   "fr": "Naissance d’Esther Medioni."
   },
   {
    "d": [
@@ -23142,7 +23106,7 @@ const EVENTS=[
   {
    "he": "פטירת Esther Medioni.",
    "en": "Death of Esther Medioni.",
-   "fr": "Décès de Esther Medioni."
+   "fr": "Décès d’Esther Medioni."
   },
   {
    "d": [
@@ -23196,7 +23160,7 @@ const EVENTS=[
   null,
   "birth",
   {
-   "he": "נולד/ה: Carmel Medioni.",
+   "he": "לידת Carmel Medioni.",
    "en": "Carmel Medioni is born.",
    "fr": "Naissance de Carmel Medioni."
   },
@@ -23232,7 +23196,7 @@ const EVENTS=[
   "mascara",
   "birth",
   {
-   "he": "נולד/ה: Jacob Medioni.",
+   "he": "לידת Jacob Medioni.",
    "en": "Jacob Medioni is born.",
    "fr": "Naissance de Jacob Medioni."
   },
@@ -23270,7 +23234,7 @@ const EVENTS=[
   {
    "he": "לידת Eliaou Isaac Medioni.",
    "en": "Birth of Eliaou Isaac Medioni.",
-   "fr": "Naissance : Eliaou Isaac Medioni."
+   "fr": "Naissance d’Eliaou Isaac Medioni."
   },
   {
    "d": [
@@ -23340,7 +23304,7 @@ const EVENTS=[
   "mascara",
   "birth",
   {
-   "he": "נולד/ה: Zahra Medioni.",
+   "he": "לידת Zahra Medioni.",
    "en": "Zahra Medioni is born.",
    "fr": "Naissance de Zahra Medioni."
   },
@@ -23358,9 +23322,9 @@ const EVENTS=[
   "sba",
   "birth",
   {
-   "he": "נולד/ה: Alia Abecassera.",
+   "he": "לידת Alia Abecassera.",
    "en": "Alia Abecassera is born.",
-   "fr": "Naissance de Alia Abecassera."
+   "fr": "Naissance d’Alia Abecassera."
   },
   {
    "d": [
@@ -23378,7 +23342,7 @@ const EVENTS=[
   {
    "he": "לידת Jacob Medioni.",
    "en": "Birth of Jacob Medioni.",
-   "fr": "Naissance : Jacob Medioni."
+   "fr": "Naissance de Jacob Medioni."
   },
   {
    "d": [
@@ -23468,7 +23432,7 @@ const EVENTS=[
   "sba",
   "birth",
   {
-   "he": "נולד/ה: Moïse Abecassera.",
+   "he": "לידת Moïse Abecassera.",
    "en": "Moïse Abecassera is born.",
    "fr": "Naissance de Moïse Abecassera."
   },
@@ -23486,7 +23450,7 @@ const EVENTS=[
   "mascara",
   "birth",
   {
-   "he": "נולד/ה: Joseph Medioni.",
+   "he": "לידת Joseph Medioni.",
    "en": "Joseph Medioni is born.",
    "fr": "Naissance de Joseph Medioni."
   },
@@ -23504,7 +23468,7 @@ const EVENTS=[
   "oran",
   "birth",
   {
-   "he": "נולד/ה: Messaoud Beddoh.",
+   "he": "לידת Messaoud Beddoh.",
    "en": "Messaoud Beddoh is born.",
    "fr": "Naissance de Messaoud Beddoh."
   },
@@ -23524,7 +23488,7 @@ const EVENTS=[
   {
    "he": "פטירת Abraham Medioni.",
    "en": "Death of Abraham Medioni.",
-   "fr": "Décès de Abraham Medioni."
+   "fr": "Décès d’Abraham Medioni."
   },
   {
    "d": [
@@ -23540,7 +23504,7 @@ const EVENTS=[
   "misserghin",
   "birth",
   {
-   "he": "נולד/ה: Félicité Medioni.",
+   "he": "לידת Félicité Medioni.",
    "en": "Félicité Medioni is born.",
    "fr": "Naissance de Félicité Medioni."
   },
@@ -23592,9 +23556,9 @@ const EVENTS=[
   "oran",
   "birth",
   {
-   "he": "נולד/ה: Esther Beddoh.",
+   "he": "לידת Esther Beddoh.",
    "en": "Esther Beddoh is born.",
-   "fr": "Naissance de Esther Beddoh."
+   "fr": "Naissance d’Esther Beddoh."
   },
   {
    "d": [
@@ -23630,7 +23594,7 @@ const EVENTS=[
   "mascara",
   "birth",
   {
-   "he": "נולד/ה: Joséphine Medioni.",
+   "he": "לידת Joséphine Medioni.",
    "en": "Joséphine Medioni is born.",
    "fr": "Naissance de Joséphine Medioni."
   },
@@ -23684,9 +23648,9 @@ const EVENTS=[
   "sba",
   "birth",
   {
-   "he": "נולד/ה: Aicha Abecassera.",
+   "he": "לידת Aicha Abecassera.",
    "en": "Aicha Abecassera is born.",
-   "fr": "Naissance de Aicha Abecassera."
+   "fr": "Naissance d’Aicha Abecassera."
   },
   {
    "d": [
@@ -23722,7 +23686,7 @@ const EVENTS=[
   {
    "he": "לידת Abraham Medioni.",
    "en": "Birth of Abraham Medioni.",
-   "fr": "Naissance : Abraham Medioni."
+   "fr": "Naissance d’Abraham Medioni."
   },
   {
    "d": [
@@ -23868,7 +23832,7 @@ const EVENTS=[
   {
    "he": "לידת Israël Medioni.",
    "en": "Birth of Israël Medioni.",
-   "fr": "Naissance : Israël Medioni."
+   "fr": "Naissance d’Israël Medioni."
   },
   {
    "d": [
@@ -23884,7 +23848,7 @@ const EVENTS=[
   "tenira",
   "birth",
   {
-   "he": "נולד/ה: Salomon Abecassera.",
+   "he": "לידת Salomon Abecassera.",
    "en": "Salomon Abecassera is born.",
    "fr": "Naissance de Salomon Abecassera."
   },
@@ -23904,7 +23868,7 @@ const EVENTS=[
   {
    "he": "לידת David Medioni.",
    "en": "Birth of David Medioni.",
-   "fr": "Naissance : David Medioni."
+   "fr": "Naissance de David Medioni."
   },
   {
    "d": [
@@ -23920,7 +23884,7 @@ const EVENTS=[
   "misserghin",
   "birth",
   {
-   "he": "נולד/ה: Joséphine Medioni.",
+   "he": "לידת Joséphine Medioni.",
    "en": "Joséphine Medioni is born.",
    "fr": "Naissance de Joséphine Medioni."
   },
@@ -23940,7 +23904,7 @@ const EVENTS=[
   {
    "he": "לידת Joseph Medioni.",
    "en": "Birth of Joseph Medioni.",
-   "fr": "Naissance : Joseph Medioni."
+   "fr": "Naissance de Joseph Medioni."
   },
   {
    "d": [
@@ -24016,7 +23980,7 @@ const EVENTS=[
   {
    "he": "לידת Cécile Medioni.",
    "en": "Birth of Cécile Medioni.",
-   "fr": "Naissance : Cécile Medioni."
+   "fr": "Naissance de Cécile Medioni."
   },
   {
    "d": [
@@ -24142,7 +24106,7 @@ const EVENTS=[
   {
    "he": "לידת Elie Medioni.",
    "en": "Birth of Elie Medioni.",
-   "fr": "Naissance : Elie Medioni."
+   "fr": "Naissance d’Elie Medioni."
   },
   {
    "d": [
@@ -24176,7 +24140,7 @@ const EVENTS=[
   "boutlelis",
   "birth",
   {
-   "he": "נולד/ה: Moïse Beddok.",
+   "he": "לידת Moïse Beddok.",
    "en": "Moïse Beddok is born.",
    "fr": "Naissance de Moïse Beddok."
   },
@@ -24196,7 +24160,7 @@ const EVENTS=[
   {
    "he": "לידת Elie Medioni.",
    "en": "Birth of Elie Medioni.",
-   "fr": "Naissance : Elie Medioni."
+   "fr": "Naissance d’Elie Medioni."
   },
   {
    "d": [
@@ -24230,7 +24194,7 @@ const EVENTS=[
   "misserghin",
   "birth",
   {
-   "he": "נולד/ה: Rachel Cohen.",
+   "he": "לידת Rachel Cohen.",
    "en": "Rachel Cohen is born.",
    "fr": "Naissance de Rachel Cohen."
   },
@@ -24284,7 +24248,7 @@ const EVENTS=[
   "boutlelis",
   "birth",
   {
-   "he": "נולד/ה: Marie Beddok.",
+   "he": "לידת Marie Beddok.",
    "en": "Marie Beddok is born.",
    "fr": "Naissance de Marie Beddok."
   },
@@ -24320,7 +24284,7 @@ const EVENTS=[
   "boutlelis",
   "birth",
   {
-   "he": "נולד/ה: Rachel Marcelle Medioni.",
+   "he": "לידת Rachel Marcelle Medioni.",
    "en": "Rachel Marcelle Medioni is born.",
    "fr": "Naissance de Rachel Marcelle Medioni."
   },
@@ -24392,7 +24356,7 @@ const EVENTS=[
   "sba",
   "birth",
   {
-   "he": "נולד/ה: Fortunée Abekacera.",
+   "he": "לידת Fortunée Abekacera.",
    "en": "Fortunée Abekacera is born.",
    "fr": "Naissance de Fortunée Abekacera."
   },
@@ -24448,7 +24412,7 @@ const EVENTS=[
   "sba",
   "birth",
   {
-   "he": "נולד/ה: Fortunée Abiksera.",
+   "he": "לידת Fortunée Abiksera.",
    "en": "Fortunée Abiksera is born.",
    "fr": "Naissance de Fortunée Abiksera."
   },
@@ -24468,7 +24432,7 @@ const EVENTS=[
   {
    "he": "נישואי Jacob Medioni ו-Farhi Teboul ב-Frenda.",
    "en": "Jacob Medioni marries Farhi Teboul at Frenda.",
-   "fr": "Mariage de Jacob Médioni et de Farhi Teboul à Frenda."
+   "fr": "Mariage de Jacob Medioni et de Farhi Teboul à Frenda."
   },
   {
    "d": [
@@ -24504,7 +24468,7 @@ const EVENTS=[
   {
    "he": "Jacob Medioni, בנו של Eliaou, נהרג בחזית.",
    "en": "Jacob Medioni, son of Eliaou, is killed at the front.",
-   "fr": "Jacob Médioni, fils d’Eliaou, est tué au front."
+   "fr": "Jacob Medioni, fils d’Eliaou, est tué au front."
   },
   {
    "d": [
@@ -24522,7 +24486,7 @@ const EVENTS=[
   {
    "he": "Jacob Medioni, בנו של Samuel, נהרג ב-Ablain-Saint-Nazaire, שלושה-עשר חודשים אחרי חתונתו.",
    "en": "Jacob Medioni, son of Samuel, is killed at Ablain-Saint-Nazaire, thirteen months after his wedding.",
-   "fr": "Jacob Médioni, fils de Samuel, est tué à Ablain-Saint-Nazaire, treize mois après son mariage."
+   "fr": "Jacob Medioni, fils de Samuel, est tué à Ablain-Saint-Nazaire, treize mois après son mariage."
   },
   {
    "d": [
@@ -24601,22 +24565,6 @@ const EVENTS=[
    "d": [
     "d205"
    ],
-   "w": []
-  }
- ],
- [
-  1918,
-  "1918",
-  "ism",
-  null,
-  "death",
-  {
-   "he": "Isaac Medioni נפטר, בגיל 22 או 23.",
-   "en": "Isaac Medioni dies, aged 22 or 23.",
-   "fr": "Isaac Medioni meurt à 22 ou 23 ans."
-  },
-  {
-   "d": [],
    "w": []
   }
  ],
@@ -25248,26 +25196,6 @@ const EVENTS=[
   }
  ],
  [
-  1943,
-  "02.11.1943",
-  "es",
-  "auschwitz",
-  "death",
-  {
-   "he": "Esther Medioni נרצחה ב-Auschwitz-Birkenau, בת ארבעים.",
-   "en": "Esther Medioni is murdered at Auschwitz-Birkenau, aged forty.",
-   "fr": "Esther Medioni est assassinée à Auschwitz-Birkenau, à quarante ans."
-  },
-  {
-   "d": [
-    "d61",
-    "d110",
-    "d117"
-   ],
-   "w": []
-  }
- ],
- [
   1945,
   "02.07.1945",
   "esa",
@@ -25486,7 +25414,7 @@ const EVENTS=[
   {
    "he": "פטירת Esther Abekacera.",
    "en": "Death of Esther Abekacera.",
-   "fr": "Décès de Esther Abekacera."
+   "fr": "Décès d’Esther Abekacera."
   },
   {
    "d": [
@@ -25666,24 +25594,6 @@ const EVENTS=[
   },
   {
    "d": [],
-   "w": []
-  }
- ],
- [
-  2026,
-  "26.12.2026",
-  "ja2",
-  "ablain",
-  "burial",
-  {
-   "he": "קבורת Jacob Medioni.",
-   "en": "Jacob Medioni is buried.",
-   "fr": "Inhumation de Jacob Medioni."
-  },
-  {
-   "d": [
-    "d147"
-   ],
    "w": []
   }
  ]

@@ -304,7 +304,7 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
  <div class="mbody" id="mbody"></div>
 </div>
 
-<script src="data.js?v=5cd913dfe4"></script>
+<script src="data.js?v=adffd9acd1"></script>
 <script src="stories.js?v=41fc655cd3"></script>
 <script src="read.js?v=5b56241b7d"></script>
 <script src="map.js?v=1a5cb1863b"></script>
@@ -681,11 +681,14 @@ function mapSVG(nodes,route){
  for(let i=0;i<200;i++)for(const a of Nn)for(const b of Nn)if(a!==b){const dx=b.x-a.x||.1,dy=b.y-a.y||.1,d=Math.hypot(dx,dy),need=a.r+b.r+6;if(d<need){const m=(need-d)/2;a.x-=dx/d*m;a.y-=dy/d*m;b.x+=dx/d*m;b.y+=dy/d*m}}
  for(const q of Nn){q.x=Math.max(q.r+4,Math.min(W-q.r-4,q.x));q.y=Math.max(q.r+22,Math.min(H-q.r-8,q.y))}
  const boxes=Nn.map(q=>[q.x-q.r,q.y-q.r,q.x+q.r,q.y+q.r]);
- const pins=Nn.map(q=>{const w=q.p.name.length*9.4,{x,y,r}=q;
-  const c=[['start',x+r+7,y+6,x+r+7],['end',x-r-7,y+6,x-r-7-w],['middle',x,y-r-9,x-w/2],['middle',x,y+r+20,x-w/2]].map(v=>[...v,[v[3],v[2]-15,v[3]+w,v[2]+4]]);
-  const over=v=>(v[4][0]<4||v[4][2]>W-4||v[4][1]<0||v[4][3]>H?9:0)+boxes.filter(b=>b[0]<v[4][2]&&b[2]>v[4][0]&&b[1]<v[4][3]&&b[3]>v[4][1]).length;
-  const v=c.slice().sort((a,b)=>over(a)-over(b))[0];boxes.push(v[4]);
-  return '<g class="pin" data-pl="'+q.p.id+'"><circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+r.toFixed(1)+'"/><text x="'+x.toFixed(1)+'" y="'+(y+5.4).toFixed(1)+'">'+esc(q.p.label)+'</text><text class="plabel" style="direction:ltr;text-anchor:'+v[0]+';paint-order:stroke;stroke:#fffdf9;stroke-width:4px;stroke-linejoin:round" x="'+v[1].toFixed(1)+'" y="'+v[2].toFixed(1)+'">'+esc(q.p.name)+'</text></g>'}).join('');
+ const near=q=>Nn.filter(o=>o!==q&&Math.hypot(o.x-q.x,o.y-q.y)<110).length,names=[];
+ for(const q of Nn.slice().sort((a,b)=>near(b)-near(a))){const w=q.p.name.length*8.8,{x,y,r}=q,s=[];
+  for(const [dy,far] of [[6,0],[-r-9,0],[r+20,0],[-r*.7-4,0],[r*.7+14,0],[-r-28,1],[r+39,1],[-r-47,2],[r+58,2]])for(const [an,dx] of Math.abs(dy)>r+8?[['middle',0],['start',-r],['end',r],['start',r],['end',-r]]:[['start',r+7],['end',-r-7]])s.push([an,x+dx,y+dy,far]);
+  const bx=v=>{const l=v[0]==='start'?v[1]:v[0]==='end'?v[1]-w:v[1]-w/2;return[l,v[2]-14,l+w,v[2]+4]};
+  const cost=v=>{const c=bx(v);let k=v[3]*60+(c[0]<4||c[2]>W-4||c[1]<0||c[3]>H?9999:0);for(const b of boxes){const i=Math.min(c[2],b[2])-Math.max(c[0],b[0]),j=Math.min(c[3],b[3])-Math.max(c[1],b[1]);if(i>0&&j>0)k+=40+i*j}return k};
+  let v=s[0],m=1/0;for(const c of s){const k=cost(c);if(k<m){m=k;v=c}}
+  boxes.push(bx(v));names.push('<g class="pin" data-pl="'+q.p.id+'">'+(v[3]?'<path d="M'+x.toFixed(1)+' '+(y+(v[2]<y?-r:r)).toFixed(1)+'L'+x.toFixed(1)+' '+(v[2]<y?v[2]+5:v[2]-15).toFixed(1)+'" stroke="#8a7f6c" stroke-width="1.2"/>':'')+'<text class="plabel" data-box="'+bx(v).map(Math.round)+'" style="direction:ltr;text-anchor:'+v[0]+';paint-order:stroke;stroke:#fffdf9;stroke-width:4px;stroke-linejoin:round" x="'+v[1].toFixed(1)+'" y="'+v[2].toFixed(1)+'">'+esc(q.p.name)+'</text></g>')}
+ const pins=Nn.map(q=>'<g class="pin" data-pl="'+q.p.id+'"><circle cx="'+q.x.toFixed(1)+'" cy="'+q.y.toFixed(1)+'" r="'+q.r.toFixed(1)+'"/><text x="'+q.x.toFixed(1)+'" y="'+(q.y+5.4).toFixed(1)+'">'+esc(q.p.label)+'</text></g>').join('')+names.join('');
  let rt='';if(route){const at=Object.fromEntries(Nn.map(q=>[q.p.id,q]));for(let i=1;i<route.length;i++){const a=at[route[i-1]],b=at[route[i]];if(a===b)continue;const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1;rt+='<path d="M'+a.x.toFixed(1)+' '+a.y.toFixed(1)+'Q'+((a.x+b.x)/2-dy*.12).toFixed(1)+' '+((a.y+b.y)/2+dx*.12).toFixed(1)+' '+b.x.toFixed(1)+' '+b.y.toFixed(1)+'" fill="none" stroke="#8d3b2f" stroke-width="2.4" stroke-dasharray="7 5"/>'}}
  return '<div class="map"><svg viewBox="0 0 '+W+' '+H+'" role="img"><path d="'+land+'" fill="#f7f2e7" stroke="#c9bfa9" stroke-width="1"/>'+rt+pins+'</svg></div>';
 }
@@ -705,7 +708,7 @@ function drawPlaces(){
   const cnt=p=>EVENTS.filter(e=>e[3]===p.id).length,used=PLACES.filter(cnt);
   for(const rg of ['na','fr','pl','il']){const g=used.filter(p=>p.region===rg);if(!g.length)continue;
    h+='<div class="sect">'+esc(REG[rg][L])+'</div>'+(g.length>1?mapSVG(g.map(p=>({...p,label:cnt(p),r:12+Math.sqrt(cnt(p))*2.4}))):'')+
-    g.sort((x,y)=>cnt(y)-cnt(x)).map(p=>'<details class="tale" data-at="'+p.id+'"><summary style="padding:12px 16px"><h2 style="font-size:18px"><bdi>'+esc(p.name)+'</bdi></h2><span class="y">'+cnt(p)+' '+esc(u('events'))+'</span></summary><div class="txt" style="font-size:16px">'+(p.now||p.note?'<p class="chk">'+(p.now?esc(u('today'))+' <bdi>'+esc(p.now)+'</bdi>. ':'')+(p.note?B(p.note[L]):'')+'</p>':'')+EVENTS.filter(e=>e[3]===p.id).map(evRow).join('')+'</div></details>').join('')}
+    g.sort((x,y)=>cnt(y)-cnt(x)).map(p=>'<details class="tale" data-at="'+p.id+'"><summary style="padding:12px 16px"><h2 style="font-size:18px"><bdi>'+esc(p.name)+'</bdi></h2><span class="y">'+(cnt(p)>1?cnt(p)+' '+esc(u('events')):esc({he:'אירוע אחד',en:'1 event',fr:'1 événement'}[L]))+'</span></summary><div class="txt" style="font-size:16px">'+(p.now||p.note?'<p class="chk">'+(p.now?esc(u('today'))+' <bdi>'+esc(p.now)+'</bdi>. ':'')+(p.note?B(p.note[L]):'')+'</p>':'')+EVENTS.filter(e=>e[3]===p.id).map(evRow).join('')+'</div></details>').join('')}
  }
  a.innerHTML=h;wire(a);$('who').onchange=e=>{WHO=e.target.value;drawPlaces()};
  a.querySelectorAll('.pin').forEach(g=>g.onclick=()=>{const d=a.querySelector('[data-at="'+g.dataset.pl+'"]');if(d){d.open=true;d.scrollIntoView({block:'center',behavior:'smooth'})}});
@@ -847,9 +850,10 @@ function go(v){VIEW=v;try{localStorage.setItem('ft_view',v)}catch(e){}
  $('zoom').style.display=(v==='tree'&&VW==='tree')?'':'none';$('viewbar').style.display=(FANON&&v==='tree')?'':'none';
  if(v==='tree'){if(VW==='fan')drawFan();else requestAnimationFrame(lines);}
 }
+function underLine(){const y=$('edline').getBoundingClientRect().bottom+8+'px';for(const i of ['zoom','treebar','viewbar'])$(i).style.top=y}
 function render(){
  $('edline').textContent=u(EDITION==='full'?'edFull':'edSafe');
- $('edline').className='edline'+(EDITION==='full'?' full':'');
+ $('edline').className='edline'+(EDITION==='full'?' full':'');underLine();
 
  document.documentElement.lang=L;
  document.documentElement.dir=L==='he'?'rtl':'ltr';
@@ -866,7 +870,7 @@ function render(){
 $('dx').onclick=closePerson;$('scrim').onclick=()=>{closeSheet();closePerson()};
 $('mx').onclick=closeDoc;
 addEventListener('keydown',e=>{if(e.key==='Escape'){$('sheet').classList.contains('on')?closeSheet():0;document.body.classList.remove('fixmode');$('modal').classList.remove('on');closePerson();}});
-addEventListener('resize',()=>{if(VIEW==='tree')lines();});
+addEventListener('resize',()=>{underLine();if(VIEW==='tree')lines();});
 /* ---------------- how two people are related ---------------- */
 const R2={
  step:{up:{he:'ילד/ה של',en:'child of',fr:'enfant de'},down:{he:'הורה של',en:'parent of',fr:'parent de'},wed:{he:'בן/בת זוג של',en:'partner of',fr:'conjoint(e) de'}},
