@@ -1,0 +1,22 @@
+# Archives Medioni
+
+עץ משפחה מתועד: Medioni, Ben Mouha, Cohen, Bendahan ו-Abekacera, מ-Oran, Misserghin, Sidi-Bel-Abbès, Tlemcen ו-Tétouan. העץ מתחיל ב-Nehamia Georges Medioni, ב-Sylviane Ben Mouha ובאחיהם, והולך אחורה בזמן. לכל פרט מצורף המקור שלו, ולצדו כתוב אם הוא מתועד, סביר או לא ודאי.
+
+A documented family tree in Hebrew, English and French. It starts with Nehamia Georges Medioni, Sylviane Ben Mouha and their brothers and sisters, and goes back in time.
+
+Un arbre généalogique documenté, en hébreu, en anglais et en français. Il part de Nehamia Georges Medioni, de Sylviane Ben Mouha et de leurs frères et sœurs, et remonte le temps.
+
+## מה יש כאן
+
+- `index.html`: האתר עצמו. אפשר גם להוריד את התיקייה ולפתוח אותו במחשב.
+- [`SOURCES.md`](SOURCES.md): כל המסמכים, עם קישור למקום שבו כל אחד נשמר.
+- `scans/`: סריקות של התעודות. `photos/`: תמונות מהאוסף של המשפחה.
+
+## Credits / Crédits
+
+- Archives nationales d'outre-mer (France): civil registers and military registers of Algeria. The date and reference of each record are in the site and in `SOURCES.md`.
+- Archives de Paris: census of 1936, deaths of the 9th arrondissement, 1963.
+- Mémoire des hommes, ministère des Armées (France).
+- Family photographs: private collection. Please ask before reusing them.
+
+Transcriptions, translations and notes are ours, and may hold mistakes.
