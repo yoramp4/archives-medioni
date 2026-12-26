@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl">
+<html lang="fr" dir="ltr" translate="no">
 <head>
+<meta name="google" content="notranslate">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Archives Medioni</title>
@@ -312,7 +313,7 @@ const $=id=>document.getElementById(id);
 let L='fr';try{L=localStorage.getItem('ft_lang')||'fr'}catch(e){}
 /* A few date strings carry a Hebrew word inside them. Show that word in the language the reader chose. */
 const DWORD={'לפני':{he:'לפני',en:'before',fr:'avant'},'בערך':{he:'בערך',en:'about',fr:'vers'}};
-const DT=v=>String(v||'').replace(/לפני|בערך/g,m=>DWORD[m][L]);
+const DT=v=>String((v&&v[L])||(typeof v==='object'?'':v)||'').replace(/לפני|בערך/g,m=>DWORD[m][L]);
 let VIEW='tree', PID=null, TAB='story';
 const U={
  focus:{he:'רק המשפחה הקרובה',en:'Just the close family',fr:'La famille proche'},

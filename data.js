@@ -183,7 +183,9 @@ const DOCS=[
   },
   "ark": "ark:/61561/1d3cbf6f0dd9103835eec5548ef6e9f6",
   "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/1d3cbf6f0dd9103835eec5548ef6e9f6",
-  "people": [],
+  "people": [
+   "pm"
+  ],
   "conf": "ruledOut",
   "transcript": {
    "he": "קריאה חלקית, לא תמלול מלא. רישום 970. 18 באפריל 1900. Abraham El Medioni, בן 43, פקיד מסחר, boulevard Charlemagne, אוראן, הצהיר על בן שנולד כנראה ב-16 באפריל בשעה אחת בצהריים, מנישואיו ל-Esther Ben Olliel, בת 29. השמות: Messaoud, Georges. עדים: Amram Akriche (קריאה משוערת), בן 34, סוחר, ו-Jacob Darmon, סוכן מסחרי.",
@@ -191,9 +193,9 @@ const DOCS=[
    "fr": "Lecture partielle, non une transcription intégrale. Acte 970. 18 avril 1900. Abraham El Medioni, 43 ans, employé de commerce, boulevard Charlemagne, Oran, déclare un fils né probablement le 16 avril à une heure du soir de son union avec Esther Ben Olliel, 29 ans. Prénoms : Messaoud, Georges. Témoins : Amram Akriche (lecture incertaine), 34 ans, commerçant, et Jacob Darmon, représentant de commerce."
   },
   "note": {
-   "he": "אדם אחר: אותה שנה ושם דומה, אבל נולד באוראן להורים אחרים, Abraham El Medioni ו-Esther Ben Olliel.",
-   "en": "Another man: the same year and a similar name, but born at Oran to other parents, Abraham El Medioni and Esther Ben Olliel.",
-   "fr": "Un autre homme : même année et nom proche, mais né à Oran d’autres parents, Abraham El Medioni et Esther Ben Olliel."
+   "he": "אדם אחר: אותה שנה ושם דומה, אבל נולד באוראן להורים אחרים, Abraham El Medioni ו-Esther Ben Olliel. הרשומה הזאת אינה שלו: ההורים בה אחרים. היא נשמרת כאן מפני שהיא עלתה בחיפוש אחר השם Georges ונבדקה ונפסלה.",
+   "en": "Another man: the same year and a similar name, but born at Oran to other parents, Abraham El Medioni and Esther Ben Olliel. This record is not his: the parents in it are other people. It is kept here because it came up in the search for the name Georges, and was checked and set aside.",
+   "fr": "Un autre homme : même année et nom proche, mais né à Oran d’autres parents, Abraham El Medioni et Esther Ben Olliel. Cet acte n’est pas le sien : les parents y sont d’autres personnes. Il est conservé ici parce qu’il est apparu dans la recherche du prénom Georges, et qu’il a été vérifié puis écarté."
   },
   "img": [
    "scans/oran-1900-970-top.jpg",
@@ -2704,9 +2706,9 @@ const DOCS=[
    "fr": "Notice de l’archive : Chaloum Ben Mouha, né à Tlemcen le 26 décembre 1904. Matricule 2252, classe 1924, bureau d’Oran, registre 2RM225."
   },
   "note": {
-   "he": "לא ידוע אם הוא קשור למשפחה, ולכן אינו מופיע בעץ.",
-   "en": "It is not known whether he is related, so he is not in the tree.",
-   "fr": "On ignore s’il est apparenté ; il ne figure donc pas dans l’arbre."
+   "he": "לא ידוע אם הוא קשור למשפחה, ולכן אינו מופיע בעץ. הרשומה הזאת עומדת בפני עצמה: לא ידוע אם האיש קשור למשפחה. השם והשנים מתאימים לענף של Isaac Ben Mouha, ואין לכך עדיין תעודה.",
+   "en": "It is not known whether he is related, so he is not in the tree. This entry stands on its own: whether the man belongs to the family is not known. The name and the years fit Isaac Ben Mouha’s branch, and no record says so yet.",
+   "fr": "On ignore s’il est apparenté ; il ne figure donc pas dans l’arbre. Cette fiche reste isolée : on ignore si cet homme appartient à la famille. Le nom et les années conviennent à la branche d’Isaac Ben Mouha, mais aucun acte ne l’établit."
   },
   "pending": "25.12.2026"
  },
@@ -2760,7 +2762,9 @@ const DOCS=[
   },
   "ark": "ark:/61561/d0ecf1c90ebf09bbe57c10c62351f5a2",
   "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/d0ecf1c90ebf09bbe57c10c62351f5a2",
-  "people": [],
+  "people": [
+   "elm"
+  ],
   "conf": "uncertain",
   "transcript": {
    "he": "26 תמונות, ורק הראשונה נפתחת.",
@@ -2791,7 +2795,9 @@ const DOCS=[
   },
   "ark": "ark:/61561/67f4bab763764836ddb7ab3edbda9d04",
   "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/67f4bab763764836ddb7ab3edbda9d04",
-  "people": [],
+  "people": [
+   "elm"
+  ],
   "conf": "uncertain",
   "transcript": {
    "he": "39 תמונות, וכחצי מהן נפתחות. בעמודים שנפתחו לא רשום איש ממשפחות Medioni ו-Lasry.",
@@ -3495,6 +3501,7 @@ const DOCS=[
   "people": [
    "jpi",
    "ra",
+   "pau",
    "pau"
   ],
   "repo": {
@@ -3798,7 +3805,9 @@ const DOCS=[
   "kind": "death",
   "conf": "documented",
   "place": "oran",
-  "people": [],
+  "people": [
+   "smd"
+  ],
   "repo": {
    "he": "Geneanet, עותק של פנקס הפטירות של אוראן 1847",
    "en": "Geneanet, a copy of the Oran death register of 1847",
@@ -3816,9 +3825,9 @@ const DOCS=[
    "fr": "Le 6 décembre 1847 à une heure de relevée, devant Charles Pascal Lesseps, maire d’Oran, ont comparu le père, israélite demeurant à Oran, place Blanche n° 11, et Eliézer Haggo, israélite âgé de cinquante-cinq ans, portefaix, demeurant à Oran, rue Napoléon. Ils ont déclaré qu’hier cinq décembre, à six heures du soir, est décédé dans l’habitation de ses auteurs, à l’âge de neuf mois, le nommé Samuel, israélite natif d’Oran, fils légitime du premier déclarant et de Meriem Kennoun, israélite native d’Oran, âgée de seize ans, sans profession, son épouse. Le père de l’enfant a déclaré ne savoir écrire."
   },
   "note": {
-   "he": "ANOM מסרב כבר ימים לפתוח את שתי הסריקות של 1847, ועכשיו ברור גם למה הן שתיים: זו אותה תעודה בשני העותקים של הפנקס, ולא שתי פטירות. את העמוד עצמו קראנו בעותק של Geneanet, והתעודה נפרשת על שני עמודים, 334 ו-335. את שמו הפרטי של האב לא הצלחנו לקרוא בבירור. התינוק הזה כנראה אינו מהמשפחה שלנו: אמו Meriem Kennoun, ולא Esther Sayac ולא Zahra.",
-   "en": "ANOM has refused for days to open the two scans of 1847, and it is now clear why there are two: it is the same record in the two copies of the register, not two deaths. We read the page itself in Geneanet’s copy, where the act runs across pages 334 and 335. We could not read the father’s given name clearly. This infant is probably not of our family: his mother is Meriem Kennoun, not Esther Sayac and not Zahra.",
-   "fr": "L’ANOM refuse depuis des jours d’ouvrir les deux scans de 1847, et l’on voit maintenant pourquoi il y en a deux : c’est le même acte dans les deux exemplaires du registre, non deux décès. Nous avons lu la page dans la copie de Geneanet, où l’acte court sur les pages 334 et 335. Le prénom du père n’a pu être lu avec certitude. Ce nourrisson n’est probablement pas de notre famille : sa mère est Meriem Kennoun, et non Esther Sayac ni Zahra."
+   "he": "ANOM מסרב כבר ימים לפתוח את שתי הסריקות של 1847, ועכשיו ברור גם למה הן שתיים: זו אותה תעודה בשני העותקים של הפנקס, ולא שתי פטירות. את העמוד עצמו קראנו בעותק של Geneanet, והתעודה נפרשת על שני עמודים, 334 ו-335. את שמו הפרטי של האב לא הצלחנו לקרוא בבירור. התינוק הזה כנראה אינו מהמשפחה שלנו: אמו Meriem Kennoun, ולא Esther Sayac ולא Zahra. התינוק הזה אינו אביו של Chaloum, שכן מת בן ימים. זו אחת משתי תעודות הפטירה על השם ב-1847, והיא נבדקה ונפסלה.",
+   "en": "ANOM has refused for days to open the two scans of 1847, and it is now clear why there are two: it is the same record in the two copies of the register, not two deaths. We read the page itself in Geneanet’s copy, where the act runs across pages 334 and 335. We could not read the father’s given name clearly. This infant is probably not of our family: his mother is Meriem Kennoun, not Esther Sayac and not Zahra. This infant is not Chaloum’s father, since he died days old. It is one of the two death records in that name in 1847, checked and set aside.",
+   "fr": "L’ANOM refuse depuis des jours d’ouvrir les deux scans de 1847, et l’on voit maintenant pourquoi il y en a deux : c’est le même acte dans les deux exemplaires du registre, non deux décès. Nous avons lu la page dans la copie de Geneanet, où l’acte court sur les pages 334 et 335. Le prénom du père n’a pu être lu avec certitude. Ce nourrisson n’est probablement pas de notre famille : sa mère est Meriem Kennoun, et non Esther Sayac ni Zahra. Ce nourrisson n’est pas le père de Chaloum, puisqu’il est mort à quelques jours. C’est l’un des deux actes de décès à ce nom en 1847, vérifié puis écarté."
   }
  },
  {
@@ -4151,9 +4160,9 @@ const DOCS=[
    "fr": "Deux lignes de l’index : « Medioni Jacob, 795, Oran, classe 1909, né le 20-06-1889 » et « Medioni Jacob, 1994, Oran, classe 1906, né le 06-02-1886 ». Le même index compte onze autres Jacob Medioni pour toute l’Algérie, dont El Medioni Jacob, 289, Oran, classe 1906, né le 31-07-1886."
   },
   "note": {
-   "he": "שני התיקים הצבאיים של שני בני הדודים קיימים, ומספרי התיק ותאריכי הלידה תואמים בדיוק את מה שידענו: 795 לבן של Eliaou, שנולד ב-20 ביוני 1889, ו-1994 לבן של Samuel, שנולד ב-6 בפברואר 1886. זה מאשר ממקור עצמאי את ההפרדה בין השניים, ואת התיקון של MémorialGenWeb, שלפיו כרטיס מאגר הצבא של זה מ-1886 נושא בטעות את תאריך הלידה של זה מ-1889. את התיקים עצמם לא ניתן לפתוח: ANOM מחזיר שגיאה לכל הסריקות של פנקסי הגיוס, בכל הגדלים. הם נכללים בפנייה שכבר נשלחה לארכיון. את הסריקה עצמה ANOM אינו מגיש, ולכן אין כאן קישור: מגיעים אליה דרך חיפוש פנקסי הגיוס באתר ANOM, לפי לשכת אוראן, המחזור ומספר התיק שלמעלה.",
-   "en": "Both cousins’ army files exist, and the file numbers and birth dates match exactly what we knew: 795 for Eliaou’s son, born 20 June 1889, and 1994 for Samuel’s son, born 6 February 1886. This confirms from an independent source that the two are separate men, and it backs MémorialGenWeb’s correction that the army database card of the one born in 1886 carries the birth date of the one born in 1889. The files themselves cannot be opened: ANOM returns an error for every scan of the recruitment registers, at every size. They are part of the request already sent to the archive. ANOM does not serve the image itself, so there is no link here: it is reached through the recruitment-register search on the ANOM site, by the Oran office, the class and the file number above.",
-   "fr": "Les deux dossiers militaires des cousins existent, et les numéros et dates de naissance correspondent exactement à ce que nous savions : 795 pour le fils d’Eliaou, né le 20 juin 1889, et 1994 pour le fils de Samuel, né le 6 février 1886. Cela confirme par une source indépendante qu’il s’agit de deux hommes distincts, et appuie la correction de MémorialGenWeb selon laquelle la fiche de celui né en 1886 porte la date de naissance de celui né en 1889. Les dossiers eux-mêmes restent inaccessibles : ANOM renvoie une erreur pour toutes les vues des registres matricules, à toutes les tailles. Ils figurent dans la demande déjà adressée à l’archive. ANOM ne fournit pas l’image elle-même, il n’y a donc pas de lien ici : on y accède par la recherche des registres matricules sur le site de l’ANOM, avec le bureau d’Oran, la classe et le numéro de dossier ci-dessus."
+   "he": "שני התיקים הצבאיים של שני בני הדודים קיימים, ומספרי התיק ותאריכי הלידה תואמים בדיוק את מה שידענו: 795 לבן של Eliaou, שנולד ב-20 ביוני 1889, ו-1994 לבן של Samuel, שנולד ב-6 בפברואר 1886. זה מאשר ממקור עצמאי את ההפרדה בין השניים, ואת התיקון של MémorialGenWeb, שלפיו כרטיס מאגר הצבא של זה מ-1886 נושא בטעות את תאריך הלידה של זה מ-1889. את התיקים עצמם לא ניתן לפתוח: ANOM מחזיר שגיאה לכל הסריקות של פנקסי הגיוס, בכל הגדלים. הם נכללים בפנייה שכבר נשלחה לארכיון. את הסריקה עצמה ANOM אינו מגיש, ולכן אין כאן קישור: מגיעים אליה דרך חיפוש פנקסי הגיוס באתר ANOM, לפי לשכת אוראן, המחזור ומספר התיק שלמעלה. הרשומות נקראו באינדקס הגיוס של ANOM, ואין להן כתובת משלהן: מגיעים אליהן בחיפוש בפנקסי הגיוס, לשכת אוראן, מחזור 1909 תיק 795 ומחזור 1906 תיק 1994. הסריקות עצמן אינן נפתחות.",
+   "en": "Both cousins’ army files exist, and the file numbers and birth dates match exactly what we knew: 795 for Eliaou’s son, born 20 June 1889, and 1994 for Samuel’s son, born 6 February 1886. This confirms from an independent source that the two are separate men, and it backs MémorialGenWeb’s correction that the army database card of the one born in 1886 carries the birth date of the one born in 1889. The files themselves cannot be opened: ANOM returns an error for every scan of the recruitment registers, at every size. They are part of the request already sent to the archive. ANOM does not serve the image itself, so there is no link here: it is reached through the recruitment-register search on the ANOM site, by the Oran office, the class and the file number above. The entries were read in ANOM’s recruitment index and have no address of their own: they are reached by searching the recruitment registers, bureau of Oran, class of 1909 file 795 and class of 1906 file 1994. The scans themselves do not open.",
+   "fr": "Les deux dossiers militaires des cousins existent, et les numéros et dates de naissance correspondent exactement à ce que nous savions : 795 pour le fils d’Eliaou, né le 20 juin 1889, et 1994 pour le fils de Samuel, né le 6 février 1886. Cela confirme par une source indépendante qu’il s’agit de deux hommes distincts, et appuie la correction de MémorialGenWeb selon laquelle la fiche de celui né en 1886 porte la date de naissance de celui né en 1889. Les dossiers eux-mêmes restent inaccessibles : ANOM renvoie une erreur pour toutes les vues des registres matricules, à toutes les tailles. Ils figurent dans la demande déjà adressée à l’archive. ANOM ne fournit pas l’image elle-même, il n’y a donc pas de lien ici : on y accède par la recherche des registres matricules sur le site de l’ANOM, avec le bureau d’Oran, la classe et le numéro de dossier ci-dessus. Les fiches ont été lues dans l’index des matricules de l’ANOM et n’ont pas d’adresse propre : on y accède par la recherche dans les registres matricules, bureau d’Oran, classe 1909 n° 795 et classe 1906 n° 1994. Les vues elles-mêmes ne s’ouvrent pas."
   }
  },
  {
@@ -4181,9 +4190,9 @@ const DOCS=[
    "fr": "La ligne d’index : « Medioni Messaoud, 2717, Oran, classe 1920, né le 23-12-1900 ». Dans la même classe et le même bureau figure une seconde ligne : « El-Medioni Messaoud Georges, 1966, Oran, classe 1920, né le 16-04-1900 »."
   },
   "note": {
-   "he": "תאריך הלידה בשורה הראשונה זהה לתעודת הלידה שלו, 23 בדצמבר 1900, אז זה התיק הצבאי שלו. יש לו עוד משמעות: בשורה השנייה יש אדם אחר לגמרי, Messaoud Georges El-Medioni, שנולד ב-16 באפריל 1900 ונרשם באותה לשכה ובאותו מחזור. המשפחה זכרה את אביו של Georges Nehamia בשם Prosper או Georges, והשם Georges נשען עד כה רק על אילן יוחסין אחד. כאן, ברישום רשמי, Messaoud שלנו נרשם בלי Georges, ואילו אדם אחר בן אותה שנה ואותה עיר נושא בדיוק את השם הזה. החלק המתועד הוא שברישום שלו עצמו אין Georges, וזה מחזק את ההחלטה להציג אותו כ-Messaoud Medioni בלבד. מאיפה הגיע השם באילן עדיין לא ידוע, והאיש השני הוא עובדה לצידו, לא הסבר לו. את הסריקה אי אפשר לפתוח, כמו בכל פנקסי הגיוס. את הסריקה עצמה ANOM אינו מגיש, ולכן אין כאן קישור: מגיעים אליה דרך חיפוש פנקסי הגיוס באתר ANOM, לפי לשכת אוראן, המחזור ומספר התיק שלמעלה.",
-   "en": "The birth date on the first line is the same as his birth record, 23 December 1900, so this is his army file. It carries a second meaning: the other line is a quite different man, Messaoud Georges El-Medioni, born 16 April 1900 and registered at the same office in the same class. The family remembered Georges Nehamia’s father as Prosper or Georges, and the name Georges has so far rested on one family tree alone. Here, in an official register, our Messaoud is recorded without Georges, while another man of the same year and the same town carries exactly that name. The documented part is that his own record carries no Georges, which supports showing him as Messaoud Medioni only. Where the name in the family tree came from is still unknown, and the other man stands beside that question rather than answering it. The scan cannot be opened, as with every recruitment register. ANOM does not serve the image itself, so there is no link here: it is reached through the recruitment-register search on the ANOM site, by the Oran office, the class and the file number above.",
-   "fr": "La date de naissance de la première ligne est celle de son acte, le 23 décembre 1900 : c’est donc son dossier militaire. Elle porte un second sens : l’autre ligne désigne un tout autre homme, Messaoud Georges El-Medioni, né le 16 avril 1900 et inscrit au même bureau dans la même classe. La famille se souvenait du père de Georges Nehamia comme Prosper ou Georges, et ce prénom ne reposait jusqu’ici que sur un seul arbre. Ici, dans un registre officiel, notre Messaoud est inscrit sans Georges, tandis qu’un autre homme de la même année et de la même ville porte précisément ce nom. La partie documentée est que son propre acte ne porte pas Georges, ce qui conforte le choix de l’afficher comme Messaoud Medioni seulement. D’où vient ce prénom dans l’arbre reste inconnu : cet autre homme accompagne la question sans y répondre. La vue est inaccessible, comme pour tous les registres matricules. ANOM ne fournit pas l’image elle-même, il n’y a donc pas de lien ici : on y accède par la recherche des registres matricules sur le site de l’ANOM, avec le bureau d’Oran, la classe et le numéro de dossier ci-dessus."
+   "he": "תאריך הלידה בשורה הראשונה זהה לתעודת הלידה שלו, 23 בדצמבר 1900, אז זה התיק הצבאי שלו. יש לו עוד משמעות: בשורה השנייה יש אדם אחר לגמרי, Messaoud Georges El-Medioni, שנולד ב-16 באפריל 1900 ונרשם באותה לשכה ובאותו מחזור. המשפחה זכרה את אביו של Georges Nehamia בשם Prosper או Georges, והשם Georges נשען עד כה רק על אילן יוחסין אחד. כאן, ברישום רשמי, Messaoud שלנו נרשם בלי Georges, ואילו אדם אחר בן אותה שנה ואותה עיר נושא בדיוק את השם הזה. החלק המתועד הוא שברישום שלו עצמו אין Georges, וזה מחזק את ההחלטה להציג אותו כ-Messaoud Medioni בלבד. מאיפה הגיע השם באילן עדיין לא ידוע, והאיש השני הוא עובדה לצידו, לא הסבר לו. את הסריקה אי אפשר לפתוח, כמו בכל פנקסי הגיוס. את הסריקה עצמה ANOM אינו מגיש, ולכן אין כאן קישור: מגיעים אליה דרך חיפוש פנקסי הגיוס באתר ANOM, לפי לשכת אוראן, המחזור ומספר התיק שלמעלה. הרשומה נקראה באינדקס הגיוס של ANOM, ואין לה כתובת משלה: מגיעים אליה בחיפוש בפנקסי הגיוס, לשכת אוראן, מחזור 1920, תיק 2717. הסריקה עצמה אינה נפתחת.",
+   "en": "The birth date on the first line is the same as his birth record, 23 December 1900, so this is his army file. It carries a second meaning: the other line is a quite different man, Messaoud Georges El-Medioni, born 16 April 1900 and registered at the same office in the same class. The family remembered Georges Nehamia’s father as Prosper or Georges, and the name Georges has so far rested on one family tree alone. Here, in an official register, our Messaoud is recorded without Georges, while another man of the same year and the same town carries exactly that name. The documented part is that his own record carries no Georges, which supports showing him as Messaoud Medioni only. Where the name in the family tree came from is still unknown, and the other man stands beside that question rather than answering it. The scan cannot be opened, as with every recruitment register. ANOM does not serve the image itself, so there is no link here: it is reached through the recruitment-register search on the ANOM site, by the Oran office, the class and the file number above. The entry was read in ANOM’s recruitment index and has no address of its own: it is reached by searching the recruitment registers, bureau of Oran, class of 1920, file 2717. The scan itself does not open.",
+   "fr": "La date de naissance de la première ligne est celle de son acte, le 23 décembre 1900 : c’est donc son dossier militaire. Elle porte un second sens : l’autre ligne désigne un tout autre homme, Messaoud Georges El-Medioni, né le 16 avril 1900 et inscrit au même bureau dans la même classe. La famille se souvenait du père de Georges Nehamia comme Prosper ou Georges, et ce prénom ne reposait jusqu’ici que sur un seul arbre. Ici, dans un registre officiel, notre Messaoud est inscrit sans Georges, tandis qu’un autre homme de la même année et de la même ville porte précisément ce nom. La partie documentée est que son propre acte ne porte pas Georges, ce qui conforte le choix de l’afficher comme Messaoud Medioni seulement. D’où vient ce prénom dans l’arbre reste inconnu : cet autre homme accompagne la question sans y répondre. La vue est inaccessible, comme pour tous les registres matricules. ANOM ne fournit pas l’image elle-même, il n’y a donc pas de lien ici : on y accède par la recherche des registres matricules sur le site de l’ANOM, avec le bureau d’Oran, la classe et le numéro de dossier ci-dessus. La fiche a été lue dans l’index des matricules de l’ANOM et n’a pas d’adresse propre : on y accède par la recherche dans les registres matricules, bureau d’Oran, classe 1920, n° 2717. La vue elle-même ne s’ouvre pas."
   }
  },
  {
@@ -4306,19 +4315,15 @@ const DOCS=[
    "fr": "Sous Medioni figurent 17 sépultures : seize au cimetière israélite d’Oran et à celui de Saint-Eugène, et une à Tlemcen, « MEDIONI, Elgali, autres noms BEN SUSSAN et DAHAN, décédé le 3 novembre 1881, né en 1828, âgé de 53 ans ». Sous Bendahan, deux, toutes deux à Oran : Albert, 1886–1907, et Moïse, 1881–1956. Sous Sayag, Abekacera, Sananes, Teboul, Azerad et Ben Mouha, rien."
   },
   "note": {
-   "he": "אף אחד מהקברים האלה אינו שלנו בוודאות, אבל הממצא עצמו חשוב: בית הקברות היהודי של אוראן, שבו נקברו Chaloum, Esther Sayac, Zahra ו-Messaoud, מאונדקס ונגיש. שני קברי Bendahan באוראן שייכים לדור של אביה של Alice Aziza ולדור שלפניו, ושווה לבדוק אותם. הקבר מתלמסאן מעניין מסיבה אחרת: Elgali הוא El Ghali, ובתלמסאן של אותן שנים כבר זיהינו בית אב של Ghali Medioni, ושמות המשפחה הנוספים Ben Sussan ו-Dahan קושרים גם את בית האב של Moïse Medioni שאשתו Johar bent Sussan.",
-   "en": "None of these graves is certainly ours, but the find itself matters: the Jewish cemetery of Oran, where Chaloum, Esther Sayac, Zahra and Messaoud were buried, is indexed and reachable. The two Bendahan graves at Oran belong to the generation of Alice Aziza’s father and the one before it, and are worth checking. The Tlemcen grave is interesting for another reason: Elgali is El Ghali, and in the Tlemcen of those years we have already identified a household of Ghali Medioni, while the other surnames Ben Sussan and Dahan also tie in the household of Moïse Medioni, whose wife was Johar bent Sussan.",
-   "fr": "Aucune de ces sépultures n’est certainement la nôtre, mais la trouvaille compte : le cimetière israélite d’Oran, où furent enterrés Chaloum, Esther Sayac, Zahra et Messaoud, est indexé et accessible. Les deux sépultures Bendahan d’Oran appartiennent à la génération du père d’Alice Aziza et à la précédente : elles méritent un examen. Celle de Tlemcen intéresse pour une autre raison : Elgali est El Ghali, et dans le Tlemcen de ces années nous avons déjà repéré un foyer de Ghali Medioni, tandis que les autres noms Ben Sussan et Dahan rattachent aussi le foyer de Moïse Medioni, dont l’épouse était Johar bent Sussan."
+   "he": "אף אחד מהקברים האלה אינו שלנו בוודאות, אבל הממצא עצמו חשוב: בית הקברות היהודי של אוראן, שבו נקברו Chaloum, Esther Sayac, Zahra ו-Messaoud, מאונדקס ונגיש. שני קברי Bendahan באוראן שייכים לדור של אביה של Alice Aziza ולדור שלפניו, ושווה לבדוק אותם. הקבר מתלמסאן מעניין מסיבה אחרת: Elgali הוא El Ghali, ובתלמסאן של אותן שנים כבר זיהינו בית אב של Ghali Medioni, ושמות המשפחה הנוספים Ben Sussan ו-Dahan קושרים גם את בית האב של Moïse Medioni שאשתו Johar bent Sussan. הרשומה הזאת היא תוצאת חיפוש ולא תעודה של אדם: היא מראה מה יש ומה אין במאגר על בית הקברות עצמו.",
+   "en": "None of these graves is certainly ours, but the find itself matters: the Jewish cemetery of Oran, where Chaloum, Esther Sayac, Zahra and Messaoud were buried, is indexed and reachable. The two Bendahan graves at Oran belong to the generation of Alice Aziza’s father and the one before it, and are worth checking. The Tlemcen grave is interesting for another reason: Elgali is El Ghali, and in the Tlemcen of those years we have already identified a household of Ghali Medioni, while the other surnames Ben Sussan and Dahan also tie in the household of Moïse Medioni, whose wife was Johar bent Sussan. This entry is the result of a search and not a person’s record: it shows what the registry holds, and what it does not, about the cemetery itself.",
+   "fr": "Aucune de ces sépultures n’est certainement la nôtre, mais la trouvaille compte : le cimetière israélite d’Oran, où furent enterrés Chaloum, Esther Sayac, Zahra et Messaoud, est indexé et accessible. Les deux sépultures Bendahan d’Oran appartiennent à la génération du père d’Alice Aziza et à la précédente : elles méritent un examen. Celle de Tlemcen intéresse pour une autre raison : Elgali est El Ghali, et dans le Tlemcen de ces années nous avons déjà repéré un foyer de Ghali Medioni, tandis que les autres noms Ben Sussan et Dahan rattachent aussi le foyer de Moïse Medioni, dont l’épouse était Johar bent Sussan. Cette fiche est le résultat d’une recherche et non l’acte d’une personne : elle montre ce que le registre contient, et ce qu’il ne contient pas, sur le cimetière lui-même."
   }
  },
  {
   "id": "d121",
   "kind": "other",
-  "date": {
-   "he": "נרשם במאגר, מאי 2025",
-   "en": "recorded in the registry, May 2025",
-   "fr": "relevé au registre, mai 2025"
-  },
+  "date": "2025",
   "title": {
    "he": "פנקס הקבורה היהודי העולמי: קברי Medioni בצרפת",
    "en": "JewishGen Online Worldwide Burial Registry: the Medioni graves in France",
@@ -4356,11 +4361,7 @@ const DOCS=[
   "id": "d122",
   "kind": "death",
   "conf": "documented",
-  "date": {
-   "he": "8 במאי 1963",
-   "en": "8 May 1963",
-   "fr": "8 mai 1963"
-  },
+  "date": "1963-05-08",
   "place": {
    "he": "פריז, הרובע התשיעי",
    "en": "Paris, the ninth arrondissement",
@@ -4470,6 +4471,42 @@ const DOCS=[
   "people": [
    "es",
    "mbh"
+  ]
+ },
+ {
+  "id": "d126",
+  "kind": "tree",
+  "conf": "likely",
+  "date": "2026",
+  "place": "",
+  "ark": "",
+  "repo": {
+   "he": "MyHeritage",
+   "en": "MyHeritage",
+   "fr": "MyHeritage"
+  },
+  "title": {
+   "he": "אילנות של משתמשים ב-MyHeritage על Chaloum Medioni ועל הוריו",
+   "en": "Users’ trees on MyHeritage for Chaloum Medioni and his parents",
+   "fr": "Arbres d’utilisateurs sur MyHeritage pour Chaloum Medioni et ses parents"
+  },
+  "url": "https://www.myheritage.com/research/category/family-trees/catid-5000",
+  "transcript": {
+   "he": "חיפוש באוספי אילנות היוחסין. אילן Geni העולמי ואילן AGUENOU מוסרים את Chaloum כיליד 1814 במחוז Tlemcen, נפטר ב-24 ביוני 1892 באוראן, בנם של Samuel El Medioni ושל Zahra לבית Sayag, נשוי ל-Esther לבית Sayag, ולהם שמונה ילדים. אילן MAZAN מוסר אותו כיליד 1819 ב-Tlemcen, אותו תאריך פטירה, אותם הורים, ומונה לו אח בשם Messaoud. אילן Gonella מוסר את Zahra לבית Sayag, 1771 עד 1867, ואת בנה Chaloum, בלי הורים. בדף Geni של Samuel El Medioni רשומים אשתו ובנו בלבד, בלי הורים.",
+   "en": "A search of the family-tree collections. The Geni world tree and the AGUENOU tree give Chaloum as born in 1814 in the Tlemcen district, died 24 June 1892 at Oran, son of Samuel El Medioni and Zahra née Sayag, married to Esther née Sayag, with eight children. The MAZAN tree gives him as born in 1819 at Tlemcen, the same death date, the same parents, and names a brother Messaoud. The Gonella tree gives Zahra née Sayag, 1771 to 1867, and her son Chaloum, with no parents. The Geni page for Samuel El Medioni holds his wife and his son only, with no parents.",
+   "fr": "Une recherche dans les collections d’arbres. L’arbre mondial Geni et l’arbre AGUENOU donnent Chaloum né en 1814 dans la région de Tlemcen, mort le 24 juin 1892 à Oran, fils de Samuel El Medioni et de Zahra née Sayag, marié à Esther née Sayag, huit enfants. L’arbre MAZAN le donne né en 1819 à Tlemcen, même date de décès, mêmes parents, et lui donne un frère, Messaoud. L’arbre Gonella donne Zahra née Sayag, 1771-1867, et son fils Chaloum, sans parents. La fiche Geni de Samuel El Medioni ne porte que sa femme et son fils, sans parents."
+  },
+  "note": {
+   "he": "שלושה אילנות שאינם תלויים זה בזה מוסרים את אותו זוג הורים ואת אותו תאריך פטירה שקראנו בתעודה מ-1892, ואילן אחד מוסר גם את האח Messaoud, שאותו מצאנו בתעודות. חשוב מזה מה שאין: בשום אילן אין דור מעל Samuel ו-Zahra. התקרה אחת בכל מקום, ולכן רק פנקסי Tlemcen, כתובות או פנקסי קהילה יפרצו אותה. באילן Geni מופיע גם \"Messaoud Prosper Asher\" כאחד מבניו של Chaloum, וייתכן שמשם בא השם Prosper שבמשפחה חשבו שהוא שמו של אבי הסב.",
+   "en": "Three trees that do not depend on one another give the same pair of parents and the same death date that we read in the record of 1892, and one of them also gives the brother Messaoud, whom we found in records. What matters more is what is missing: no tree holds a generation above Samuel and Zahra. The ceiling is the same everywhere, so only the Tlemcen registers, ketubot or community registers will break it. The Geni tree also carries \"Messaoud Prosper Asher\" as one of Chaloum’s sons, which may be where the name Prosper came from that the family took for the grandfather’s father’s name.",
+   "fr": "Trois arbres indépendants donnent le même couple de parents et la même date de décès que l’acte de 1892, et l’un d’eux donne aussi le frère Messaoud, que les actes nous avaient déjà donné. Plus important : aucun arbre ne porte de génération au-dessus de Samuel et Zahra. Le plafond est partout le même ; seuls les registres de Tlemcen, les ketoubot ou les registres communautaires le perceront. L’arbre Geni porte également « Messaoud Prosper Asher » parmi les fils de Chaloum : c’est peut-être de là que vient le prénom Prosper que la famille prêtait au père du grand-père."
+  },
+  "people": [
+   "c1a",
+   "c1b",
+   "smd",
+   "zhs",
+   "mes"
   ]
  }
 ];
@@ -5056,6 +5093,12 @@ const PEOPLE=[
    ],
    [
     "d107"
+   ],
+   [
+    "d72"
+   ],
+   [
+    "d73"
    ]
   ],
   "parents": [
@@ -5085,7 +5128,9 @@ const PEOPLE=[
    "d36",
    "d93",
    "d103",
-   "d107"
+   "d107",
+   "d72",
+   "d73"
   ]
  },
  {
@@ -5126,10 +5171,6 @@ const PEOPLE=[
     [
      "נישואין",
      "3 בפברואר 1926, אוראן, עם Alice Aziza Bendahan"
-    ],
-    [
-     "פטירה",
-     "1972, לפי אילן ב-Geneanet"
     ],
     [
      "עיסוק",
@@ -5270,6 +5311,9 @@ const PEOPLE=[
    ],
    [
     "d121"
+   ],
+   [
+    "d2"
    ]
   ],
   "docs": [
@@ -5277,7 +5321,8 @@ const PEOPLE=[
    "d57",
    "d78",
    "d116",
-   "d121"
+   "d121",
+   "d2"
   ],
   "ext": [
    [
@@ -5347,10 +5392,6 @@ const PEOPLE=[
     [
      "אם",
      "Cota (Ben Lezerak) Azerad"
-    ],
-    [
-     "פטירה",
-     "1980 בערך"
     ],
     [
      "נפטרה",
@@ -5654,6 +5695,9 @@ const PEOPLE=[
    ],
    [
     "d104"
+   ],
+   [
+    "d126"
    ]
   ],
   "ext": [
@@ -5677,7 +5721,8 @@ const PEOPLE=[
    "d100",
    "d101",
    "d102",
-   "d104"
+   "d104",
+   "d126"
   ],
   "parents": [
    "smd",
@@ -5789,6 +5834,9 @@ const PEOPLE=[
    ],
    [
     "d102"
+   ],
+   [
+    "d126"
    ]
   ],
   "ext": [
@@ -5807,7 +5855,8 @@ const PEOPLE=[
    "d89",
    "d91",
    "d101",
-   "d102"
+   "d102",
+   "d126"
   ],
   "parents": [
    "nsy",
@@ -9223,6 +9272,9 @@ const PEOPLE=[
    ],
    [
     "d91"
+   ],
+   [
+    "d126"
    ]
   ],
   "ext": [
@@ -9235,7 +9287,8 @@ const PEOPLE=[
    "d7",
    "d18",
    "d19",
-   "d91"
+   "d91",
+   "d126"
   ],
   "spouse": [
    "gab"
@@ -12440,7 +12493,9 @@ const PEOPLE=[
   ],
   "docs": [
    "d89",
-   "d90"
+   "d90",
+   "d126",
+   "d105"
   ],
   "src": [
    [
@@ -12448,6 +12503,12 @@ const PEOPLE=[
    ],
    [
     "d90"
+   ],
+   [
+    "d126"
+   ],
+   [
+    "d105"
    ]
   ],
   "f": {
@@ -12507,7 +12568,8 @@ const PEOPLE=[
   ],
   "docs": [
    "d89",
-   "d90"
+   "d90",
+   "d126"
   ],
   "src": [
    [
@@ -12515,6 +12577,9 @@ const PEOPLE=[
    ],
    [
     "d90"
+   ],
+   [
+    "d126"
    ]
   ],
   "f": {
@@ -12707,7 +12772,9 @@ const PEOPLE=[
    "ra",
    "cl"
   ],
-  "spouse": [],
+  "spouse": [
+   "isw"
+  ],
   "docs": [
    "d92",
    "d96",
@@ -12741,6 +12808,10 @@ const PEOPLE=[
     [
      "קשר",
      "אחותה הבכורה של Sylviane, לפי עדות המשפחה"
+    ],
+    [
+     "נישואין",
+     "ל-Israel, לפי אילן ב-Geneanet; סביר"
     ]
    ],
    "en": [
@@ -12755,6 +12826,10 @@ const PEOPLE=[
     [
      "Link",
      "Sylviane’s eldest sister, according to the family"
+    ],
+    [
+     "Married",
+     "to a man named Israel, from a Geneanet tree; likely"
     ]
    ],
    "fr": [
@@ -12769,13 +12844,17 @@ const PEOPLE=[
     [
      "Lien",
      "Sœur aînée de Sylviane, d’après la famille"
+    ],
+    [
+     "Mariage",
+     "avec un nommé Israel, d’après un arbre Geneanet ; probable"
     ]
    ]
   },
   "bio": {
-   "he": "אחותה הבכורה של Sylviane. הקשר עומד על עדות המשפחה מ-26 בדצמבר 2026. בקובץ הפטירות הצרפתי היא רשומה כילידת מחוז אוראן ב-1934, והיא חיה בפריז עד סוף ימיה. תעודת הפטירה המלאה שלה עוד תיתן את שמות ההורים.",
-   "en": "Sylviane’s eldest sister. The link rests on the family’s testimony of 26 December 2026. The French death file records her as born in the department of Oran in 1934, and she lived in Paris to the end of her life. Her full death record would still give the parents’ names.",
-   "fr": "Sœur aînée de Sylviane. Le lien repose sur le témoignage de la famille du 26 décembre 2026. Le fichier des décès la donne née dans le département d’Oran en 1934 ; elle a vécu à Paris jusqu’à sa mort. Son acte de décès complet donnerait encore le nom des parents."
+   "he": "אחותה הבכורה של Sylviane. הקשר עומד על עדות המשפחה מ-26 בדצמבר 2026. בקובץ הפטירות הצרפתי היא רשומה כילידת מחוז אוראן ב-1934, והיא חיה בפריז עד סוף ימיה. תעודת הפטירה המלאה שלה עוד תיתן את שמות ההורים.\nבאילן של vcaliselevy ב-Geneanet מופיעות שתי בנות של Raoul ששמן מוסתר: אחת נשואה ל-Jean Sonigo והשנייה לאדם בשם Israel. סימון היא אשתו של Sonigo, ולכן השנייה היא פולט. זו מסקנה שלי ולא תעודה.",
+   "en": "Sylviane’s eldest sister. The link rests on the family’s testimony of 26 December 2026. The French death file records her as born in the department of Oran in 1934, and she lived in Paris to the end of her life. Her full death record would still give the parents’ names.\nThe vcaliselevy tree on Geneanet shows two daughters of Raoul whose names are hidden, one married to Jean Sonigo and the other to a man named Israel. Simone is Sonigo’s wife, so the other is Paulette. That is my inference and not a record.",
+   "fr": "Sœur aînée de Sylviane. Le lien repose sur le témoignage de la famille du 26 décembre 2026. Le fichier des décès la donne née dans le département d’Oran en 1934 ; elle a vécu à Paris jusqu’à sa mort. Son acte de décès complet donnerait encore le nom des parents.\nL’arbre vcaliselevy sur Geneanet montre deux filles de Raoul au prénom masqué, l’une mariée à Jean Sonigo et l’autre à un nommé Israel. Simone étant l’épouse de Sonigo, l’autre est Paulette. C’est une déduction de ma part, non un acte."
   }
  },
  {
@@ -12914,33 +12993,6 @@ const PEOPLE=[
   ]
  },
  {
-  "id": "bti",
-  "row": "gp",
-  "gen": "gp",
-  "name": "? Ben Mouha",
-  "life": "",
-  "conf": "likely",
-  "f": {
-   "he": [],
-   "en": [],
-   "fr": []
-  },
-  "bio": {
-   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
-   "en": "Details of people who may be alive are not shown.",
-   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
-  },
-  "docs": [],
-  "src": [],
-  "parents": [
-   "ra",
-   "cl"
-  ],
-  "spouse": [
-   "isw"
-  ]
- },
- {
   "id": "isw",
   "row": "gp",
   "gen": "gp",
@@ -12961,7 +13013,7 @@ const PEOPLE=[
   "src": [],
   "parents": [],
   "spouse": [
-   "bti"
+   "pau"
   ]
  },
  {
@@ -16168,8 +16220,7 @@ const STORY={
 };
 const MISSING={
  "he": [
-  "מה עלה בגורלו של Moïse Ben Hamou אחרי שגויס בספטמבר 1939, ותעודות הפטירה של שני הבנים, כדי לאשר את ההתאמה.",
-  "תיק הגירוש של Esther (AC 21 P 423506).",
+  "מה עלה בגורלו של Moïse Ben Hamou אחרי שגויס בספטמבר 1939. בדקתי את מפתחות הפטירות של פריז ברובע התשיעי ובאחד-עשר, 1955 עד 1974, ואין בהם Moïse Benhamou. גם במאגרי קורבנות השואה אין לו זכר. נותרו תיקי הירושה של פריז, ותעודות הפטירה של שני בניו.",
   "תעודת הנישואין עצמה של Isaac Ben Mouha ו-Messaouda Sananes, Tétouan 1885. היום ידועה רק השנה, מתעודת הלידה של בנם Raoul.",
   "תעודת הלידה של Clothilde Abekacera. לא נמצאה בתאריך ש-Geneanet נותן; אולי נרשמה בשם אמה, Schoukroun.",
   "תעודת הלידה המלאה של Alice Aziza Bendahan (אוראן, 1906, מספר 424), שתראה את שמות הוריה.",
@@ -16186,45 +16237,38 @@ const MISSING={
   "תעודת הנישואין של Georges ו-Sylviane. לפי עדות המשפחה נישאו באלג׳יריה, והעיר עוד לא ידועה; התעודה שמורה בשירות המרכזי למעמד אישי בנאנט.",
   "תעודות הפטירה המלאות של Georges ושל Sylviane מ-2025. בידינו רק מספרי הרישום.",
   "תעודת הפטירה של Jacob, שנרשמה ב-7 באוקטובר 1916 בפנקס של Boukanéfis.",
-  "מי הן שתי האחיות של Sylviane. אילן ב-Geneanet מראה ל-Raoul ארבעה ילדים: Jean Pierre Isaac, שתי בנות ששמן מוסתר כי היו בחיים, וילד שנפטר, שאולי הוא Sylviane עצמה.",
   "תעודת הנישואין של Chaloum Medioni ו-Esther Sayac, בערך 1848 עד 1853. אינה במפתח של אוראן, וייתכן שהנישואין נערכו רק בבית הדין הרבני ולא נרשמו.",
   "תעודת הלידה של Samuel Medioni, אוראן 18 באפריל 1850, מעשה 349, שתיתן את גילו של אביו Messaoud ואולי את שמות הסבים.",
   "שתי תעודות פטירה של Samuel Medioni באוראן ב-1847: אחת מהן אולי של אביו של Chaloum.",
   "שתי תעודות הפטירה של Samuel Medioni באוראן ב-1847 אינן נפתחות: שני העמודים חסרים בסריקות של ANOM, בשני העותקים (סליל 00S229 תמונה 0506 וסליל 00S230 תמונה 0195). אולי אחת מהן של אביו של Chaloum.",
+  "שתי תעודות הפטירה על שם Samuel Medioni באוראן ב-1847, שאחת מהן אולי של אביו של Chaloum: מעשה 229 ומעשה 922. שני העמודים חסרים מהסריקה של ANOM, והם ברשימה שנשלחה לארכיון.",
   "תעודת הפטירה של Jacob Medioni, בנו של Eliaou, שאילן יוחסין מתארך ל-1915. התיק הצבאי שלו הוא מספר 795 ממחזור 1909.",
-  "מי היו רבני אוראן בשנות ה-30 וה-40 של המאה ה-19, והאם Messaoud Medioni מופיע ברשימות הקונסיסטוריה או בפנקסי הקהילה.",
-  "הרשומות הצבאיות של שני Jacob Medioni שנפלו ב-1915: תיק 795 ממחזור 1909 לבנו של Eliaou, ותיק 1994 מאוראן לבנו של Samuel. האתר הצבאי לא נפתח אצלנו.",
+  "הסריקות של שני תיקי הגיוס של שני Jacob Medioni שנפלו ב-1915: תיק 795 ממחזור 1909 לבנו של Eliaou, ותיק 1994 ממחזור 1906 לבנו של Samuel. שתי הרשומות נמצאו באינדקס של ANOM, אבל התמונות עצמן אינן נפתחות.",
   "הרישום של פסק הדין על מותו של Jacob בן Samuel, 18 במרס 1921, בקומונה המעורבת של Frenda.",
-  "הרשומה הצבאית של Isaac Medioni, שנפטר ב-24 בנובמבר 1918, ותצלום של קברו בבית הקברות הצבאי ב-Cormicy.",
-  "מקומות הקבורה של שאר בני המשפחה: בתי הקברות היהודיים של אוראן, Misserghin ו-Sidi-Bel-Abbès, ובצרפת Pantin ו-Bagneux.",
-  "הרישום של פטירתו של Isaac Medioni בפנקס של Misserghin, 3 בדצמבר 1919, והתיק הצבאי שלו, מספר 3194 מאוראן, שיגיד מה באמת קרה ב-24 בנובמבר 1918.",
-  "הרישום של פטירתה של Esther בפנקס של פריז 9, 8 במאי 1963, ומי ביקש אותו. הוא עשוי לומר אם Moïse היה אז בחיים.",
-  "מדוע רשומת הנופלים של Isaac Medioni כותבת 24 בנובמבר 1918 בעוד הפנקס כותב 24 בספטמבר. הכרטיס במאגר הצבאי הצרפתי יכריע.",
-  "בתי הקברות היהודיים של אוראן, Misserghin ו-Sidi-Bel-Abbès כמעט אינם מצולמים, ולכן קברי בני המשפחה שנפטרו באלג'יריה עוד לא נמצאו.",
-  "רשימות הרבנים והפנקסים של קהילת אוראן בשנות ה-30 וה-40 של המאה ה-19, שבהם אמור להופיע Messaoud Medioni.",
-  "הסריקות של שני תיקי הגיוס, 795 ו-1994, ש-ANOM אינו מגיש.",
+  "מדוע רשומת הנופלים של Isaac Medioni כותבת 24 בנובמבר 1918 בעוד הפנקס של Misserghin, שקראתי, כותב 24 בספטמבר. התיק הצבאי שלו, מספר 3194 ממחזור 1915, אינו נפתח, והוא ברשימה שנשלחה ל-ANOM. גם צילום של קברו בבית הקברות הצבאי ב-Cormicy עוד חסר.",
+  "מקומות הקבורה של בני המשפחה שנפטרו באלג׳יריה. בתי הקברות היהודיים של אוראן, Misserghin ו-Sidi-Bel-Abbès כמעט אינם מצולמים במאגרים הפתוחים, ולכן דרושים אוספי צילומים, פנקסי החברה קדישא או עמותות של יוצאי אוראן.",
+  "רשימות הרבנים והפנקסים של קהילת אוראן בשנות ה-30 וה-40 של המאה ה-19, שבהם אפשר לבדוק אם Messaoud Medioni היה רב שם. הידוע הוא שרב הקונסיסטואר בשנות ה-50 היה Lazare Cohen; כינויו של Messaoud כרב בא מאילנות ועוד אין לו תעודה.",
   "מי הוא Isaac Medioni, 1927 עד 2002, הקבור באותה חלקה עם Messaoud ו-Alice. גילו מתאים לבן בכור שנולד שנה אחרי נישואיהם ב-1926, אבל שום רישום אינו קושר אותו אליהם.",
   "שישה קברי Medioni בבית הקברות היהודי הישן של Portet-sur-Garonne, ליד טולוז, משנות 1971 עד 2009. הסבא והסבתא חיו בטולוז, ולכן כדאי לברר אם אלה בני משפחה.",
   "צילום של המצבות ב-Bondy. אין צילום לא בפנקס הקבורה ולא ב-Geneanet, ואפשר לבקש אותו משירות המתנדבים של Geneanet או ממשרד בית הקברות.",
-  "מי ביקש מבית המשפט ב-1963 להכריז על פטירתה של Esther. תיק המשפט של בית המשפט המחוזי של הסֶן, פסק דין מ-22 בפברואר 1963, יגיד מי פנה, וזה כנראה Moïse עצמו או אחד הבנים.",
-  "מה עלה בגורלו של Moïse Ben Hamou. נקראו מפתחות הפטירות של פריז לרובע התשיעי ולרובע האחד-עשר, 1955 עד 1974, והוא איננו באף אחד מהם. גם במאגר הפטירות הארצי, שמתחיל ב-1970, הוא איננו. המקור השלם היחיד לשנים 1943 עד 1953 הוא פנקסי הפטירות והירושות של מס העיזבון, שאינם ממופתחים לפי שם, ובקשה לבדוק בהם נשלחה לארכיון פריז.",
+  "מי ביקש מבית המשפט ב-1963 להכריז על פטירתה של Esther, והרישום שנעשה בעקבות זאת בפנקס של פריז 9 ב-8 במאי 1963. התיק של בית המשפט המחוזי של הסן והרישום עצמו עשויים לומר מי ביקש, וממילא אם Moïse היה אז בחיים.",
   "מי היה Chaloum Benhamou, יליד תלמסאן ב-21 בספטמבר 1879, שנפטר ברובע האחד-עשר של פריז ב-18 באוקטובר 1958. מעשה 1739 נקרא: בנם של Salomon Benhamou ושל Semha Benichou, אלמן של Cécile Lévy, ומקום מגוריו תלמסאן. הוריו אינם הוריו של Moïse, ולכן הוא אינו אחיו ואינו נכנס לעץ. ייתכן שהוא בן משפחה רחוק יותר.",
   "שמות חמשת אחיו ואחיותיו של סבא Nehamia Georges. אילן היוחסין של David Gordon מראה שישה ילדים ל-Messaoud Georges ול-Alice ומסתיר את שמותיהם. Isaac Medioni, 1927 עד 2002, הקבור באותה חלקה ב-Bondy, מתאים לבכור שבהם.",
   "בן רביעי ל-Samuel Medioni ול-Esther Robas. רשימת הענפים של David Gordon מונה Charles Medioni בלי תאריכים, לצד Semha, Anna ו-Sultana שכבר נמצאו בפנקסים. לא מצאתי לו לידה במפתח של ANOM, ודף האדם באילן עצמו אינו מונה אותו.",
-  "התיק האישי של Esther בקאן, סימן AC 21 P 246160. הוא אינו סרוק ויש לבקש אותו, והוא המקום הסביר ביותר למכתב מ-Moïse או מאחד הבנים, ולכן לגורלו של Moïse.",
+  "שני תיקים אישיים על שם Esther בארכיון הצבאי בקאן: AC 21 P 246160 ו-AC 21 P 423506. שניהם רשומים בקטלוג ואינם סרוקים, ויש לבקש אותם. הם יכולים להחזיק את תיק הגירוש, ואולי גם פרטים על בעלה.",
   "האם שמה של Esther חקוק על קיר השמות במוזיאון השואה בפריז. המשפחה מדברת על קיר המגורשים, ואפשר לבדוק זאת במאגר של המוזיאון.",
-  "תעודת הפטירה המלאה של פולט, פריז 2025, שתיתן את שמות ההורים ותהפוך את עדות המשפחה לתעודה."
+  "תעודת הפטירה המלאה של פולט, פריז 2025, שתיתן את שמות ההורים ותהפוך את עדות המשפחה לתעודה.",
+  "הדור שמעל Samuel Medioni ו-Zahra Sayag. בדקתי את אילנות המשתמשים הגדולים, ובאף אחד מהם אין להם הורים, ולכן התקרה אחת בכל מקום ורק תעודה תפרוץ אותה.",
+  "תעודת הנישואין של Simone עם Jean Sonigo, שתיתן את שמות הוריה ותוכיח שהיא אחותה של Sylviane."
  ],
  "en": [
-  "What became of Moïse Ben Hamou after he was called up in September 1939, and the death records of the two sons, to confirm the match.",
-  "Esther’s deportation file (AC 21 P 423506).",
+  "What became of Moïse Ben Hamou after he was called up in September 1939. I went through the Paris death indexes for the 9th and the 11th arrondissements, 1955 to 1974, and no Moïse Benhamou is in them, and he is in no database of Shoah victims. What is left: the Paris probate files, and the death records of his two sons.",
   "The marriage record itself of Isaac Ben Mouha and Messaouda Sananes, Tétouan 1885. Only the year is known from a record, the birth of their son Raoul.",
   "Clothilde Abekacera’s birth record. It is not at the date Geneanet gives; she may be under her mother’s name, Schoukroun.",
   "The full birth record of Alice Aziza Bendahan (Oran, 1906, number 424), which will name her parents.",
   "Eight military files that the archive lists but whose scans do not open yet, among them Jacob Ben Mouha’s. They are among the records, each with its link.",
   "The birth certificates of Georges and Sylviane.",
   "The location of the graves in Toulouse.",
-  "Photographs of family members and gravestones. None found in open databases.",
   "The birth or marriage record of Chaloum Medioni of Bou-Tlélis, probably born on 15 September 1873, to settle whether he was the son of Eliaou and Rachel.",
   "Enny Bendahan, born at Oran in 1909, may be Alice Aziza’s sister. Her birth record would settle it.",
   "Other brothers and sisters of Georges and of Sylviane.",
@@ -16235,85 +16279,71 @@ const MISSING={
   "The marriage record of Georges and Sylviane. The family says they married in Algeria, with the city still unknown; the record is held by the central civil status service at Nantes.",
   "The full 2025 death records of Georges and Sylviane. We hold only the act numbers.",
   "Jacob’s death record, entered on 7 October 1916 in the register of Boukanéfis.",
-  "Who Sylviane’s two sisters are. A Geneanet tree shows four children for Raoul: Jean Pierre Isaac, two daughters whose names are hidden because they were living, and one child who had died, who may be Sylviane herself.",
   "The marriage record of Chaloum Medioni and Esther Sayac, about 1848 to 1853. It is not in the Oran index, and the marriage may have been rabbinical only and never registered.",
   "The birth record of Joseph Medioni at Misserghin, December 1877, and with it a check for other children of Eliaou and Rachel Touboul born there.",
   "Who Chaloum Ben Mouha, born 1905 and died 1959, buried in the Paris cemetery of Pantin, was. The years fit a brother or a cousin of Raoul, and no link is documented yet.",
   "The birth record of Samuel Medioni, Oran 18 April 1850, act 349, which would give his father Messaoud’s age and perhaps the grandparents’ names.",
-  "Two death records for a Samuel Medioni at Oran in 1847: one of them may be Chaloum’s father.",
-  "The two death records for Samuel Medioni at Oran in 1847 do not open: both pages are missing from ANOM’s scans, in both copies (reel 00S229 image 0506 and reel 00S230 image 0195). One of them may be Chaloum’s father.",
+  "The two death records in the name of Samuel Medioni at Oran in 1847, one of which may be Chaloum’s father: act 229 and act 922. Both pages are missing from ANOM’s scan and are on the list sent to the archive.",
   "The death record of Jacob Medioni, son of Eliaou, whom a family tree dates to 1915. His army file is number 795 of the class of 1909.",
-  "Who the rabbis of Oran were in the 1830s and 1840s, and whether Messaoud Medioni appears in the consistory’s lists or the community registers.",
-  "The army records of the two Jacob Medioni who fell in 1915: file 795 of the class of 1909 for Eliaou’s son, and file 1994 of Oran for Samuel’s son. The army’s website does not open for us.",
+  "The scans of the army files of the two Jacob Medioni who fell in 1915: file 795 of the class of 1909 for Eliaou’s son, and file 1994 of the class of 1906 for Samuel’s son. Both entries are in the ANOM index, but the images themselves do not open.",
   "The entry of the court judgment on the death of Jacob the son of Samuel, 18 March 1921, in the mixed commune of Frenda.",
-  "The army record of Isaac Medioni, who died on 24 November 1918, and a photograph of his grave in the war cemetery at Cormicy.",
-  "The burial places of the rest of the family: the Jewish cemeteries of Oran, Misserghin and Sidi-Bel-Abbès, and in France Pantin and Bagneux.",
-  "The entry of Isaac Medioni’s death in the Misserghin register, 3 December 1919, and his army file, number 3194 of Oran, which would say what really happened on 24 November 1918.",
-  "The entry of Esther’s death in the register of Paris 9, 8 May 1963, and who asked for it. It may say whether Moïse was then living.",
-  "Why the casualty record of Isaac Medioni says 24 November 1918 while the register says 24 September. The card in the French army database would settle it.",
-  "The Jewish cemeteries of Oran, Misserghin and Sidi-Bel-Abbès are barely photographed, so the graves of the family who died in Algeria have not been found.",
-  "The lists of rabbis and the registers of the Oran community in the 1830s and 1840s, where Messaoud Medioni should appear.",
-  "The scans of the two army files, 795 and 1994, which ANOM does not serve.",
+  "Why the casualty record of Isaac Medioni says 24 November 1918 while the Misserghin register, which I read, says 24 September. His army file, number 3194 of the class of 1915, does not open and is on the list sent to ANOM. A photograph of his grave in the war cemetery at Cormicy is still missing too.",
+  "The burial places of the family members who died in Algeria. The Jewish cemeteries of Oran, Misserghin and Sidi-Bel-Abbès are barely photographed in the open databases, so what is needed is photograph collections, the burial society’s registers, or the associations of people from Oran.",
+  "The lists of rabbis and the registers of the Oran community in the 1830s and 1840s, where it can be checked whether Messaoud Medioni was a rabbi there. What is known is that the consistory’s rabbi in the 1850s was Lazare Cohen; Messaoud is called a rabbi in family trees, and no record says it yet.",
   "Who Isaac Medioni, 1927 to 2002, buried in the same plot as Messaoud and Alice, actually was. His age fits an eldest son born the year after their marriage in 1926, but no record ties him to them.",
   "Six Medioni graves in the old Jewish cemetery of Portet-sur-Garonne, near Toulouse, from 1971 to 2009. The grandparents lived at Toulouse, so it is worth finding out whether these are family.",
   "A photograph of the stones at Bondy. Neither the burial registry nor Geneanet holds one, and it can be asked for from Geneanet’s volunteer service or from the cemetery office.",
-  "Who asked the court in 1963 to declare Esther dead. The case file of the regional court of the Seine, judgment of 22 February 1963, would name the petitioner, and that is likely to be Moïse himself or one of the sons.",
-  "What became of Moïse Ben Hamou. The Paris death indexes for the 9th and the 11th arrondissements, 1955 to 1974, were read through and he is in neither. He is not in the national death file either, which begins in 1970. The one complete source for 1943 to 1953 is the registration office’s tables of deaths and successions, which carry no name index; a request to search them has gone to the Archives de Paris.",
+  "Who asked the court in 1963 to declare Esther dead, and the entry made after it in the register of Paris 9 on 8 May 1963. The case file of the regional court of the Seine and the entry itself may say who asked, and with it whether Moïse was alive then.",
   "Who the Chaloum Benhamou of 1958 was. The index of the 11th arrondissement holds a Chaloum Benhamou, born at Tlemcen on 21 September 1879, who died there on 18 October 1958. Act 1739 reads: son of Salomon Benhamou and Semha Benichou, widower of Cécile Lévy, resident at Tlemcen. His parents are not Moïse’s parents, so he is not a brother and he does not go into the tree. He may be a more distant relative.",
   "The names of the five brothers and sisters of grandfather Nehamia Georges. David Gordon’s tree shows six children for Messaoud Georges and Alice and hides their names. Isaac Medioni, 1927 to 2002, buried in the same plot at Bondy, fits the eldest of them.",
   "A fourth child for Samuel Medioni and Esther Robas. David Gordon’s branch list names a Charles Medioni with no dates, beside Semha, Anna and Sultana, who are already found in the registers. I found no birth for him in the ANOM index, and the tree’s own person page does not list him.",
-  "Esther’s personal file at Caen, reference AC 21 P 246160. It is not digitised and has to be asked for, and it is the likeliest place for a letter from Moïse or from one of the sons, and so for what became of Moïse.",
+  "Two personal files in Esther’s name at the military archive in Caen: AC 21 P 246160 and AC 21 P 423506. Both are catalogue records, neither is digitised, and both have to be asked for. They may hold her deportation file, and perhaps something about her husband.",
   "Whether Esther’s name is cut into the wall of names at the Paris Shoah museum. The family speaks of the wall of the deportees, and the museum’s own database would show it.",
-  "The full death record of Paulette, Paris 2025, which would give the parents’ names and turn the family’s word into a record."
+  "The full death record of Paulette, Paris 2025, which would give the parents’ names and turn the family’s word into a record.",
+  "The generation above Samuel Medioni and Zahra Sayag. I checked the large users’ trees and not one of them gives them parents, so the ceiling is the same everywhere and only a record will break it.",
+  "Simone’s marriage record with Jean Sonigo, which would give her parents’ names and prove she is Sylviane’s sister."
  ],
  "fr": [
-  "Ce qu’est devenu Moïse Ben Hamou après son rappel en septembre 1939, et les actes de décès des deux fils, pour confirmer le rapprochement.",
-  "Le dossier de déportation d’Esther (AC 21 P 423506).",
+  "Ce qu’est devenu Moïse Ben Hamou après son rappel de septembre 1939. J’ai dépouillé les tables de décès de Paris, 9e et 11e, de 1955 à 1974 : aucun Moïse Benhamou, et il ne figure dans aucune base de victimes de la Shoah. Restent les dossiers de succession parisiens et les actes de décès de ses deux fils.",
   "L’acte de mariage lui-même d’Isaac Ben Mouha et de Messaouda Sananes, Tétouan 1885. Seule l’année est attestée, par l’acte de naissance de leur fils Raoul.",
   "L’acte de naissance de Clothilde Abekacera, absent à la date donnée par Geneanet ; peut-être sous le nom de sa mère, Schoukroun.",
   "L’acte de naissance complet d’Alice Aziza Bendahan (Oran, 1906, numéro 424), qui nommera ses parents.",
+  "Les actes de naissance de Georges et de Sylviane, conservés au Service central d’état civil de Nantes.",
   "Huit registres matricules que les archives recensent mais dont les images ne s’ouvrent pas encore, dont celui de Jacob Ben Mouha. Ils figurent parmi les documents, chacun avec son lien.",
   "L’emplacement des tombes à Toulouse.",
-  "Des photographies des membres de la famille et des tombes. Aucune trouvée dans les bases ouvertes.",
   "L’acte de naissance ou de mariage de Chaloum Medioni de Bou-Tlélis, probablement né le 15 septembre 1873, pour établir s’il était le fils d’Eliaou et de Rachel.",
   "Enny Bendahan, née à Oran en 1909, est peut-être la sœur d’Alice Aziza. Son acte de naissance trancherait.",
   "D’autres frères et sœurs de Georges et de Sylviane.",
   "D’autres enfants nés à Misserghin en 1905 et 1906. Certaines numérisations ne se chargeaient pas sur le site des archives.",
   "Jacques, un oncle dont la famille se souvient. On ignore s’il était le frère de Georges, celui de Sylviane ou un autre parent. Un candidat : Jacques Lucien Mouha (Sidi-Bel-Abbès 1924, Paris 2012), peut-être un fils de Nessim Ben Mouha.",
+  "Le chemin pris par Georges et Sylviane en 1962, et dans quelle ville ils se sont mariés.",
   "Les dix documents du dossier de recherche 959.088 aux Arolsen Archives, que l’on peut leur demander. Ils pourraient révéler qui s’est renseigné sur Esther dans les années 1960.",
   "L’acte de mariage de Georges et Sylviane. La famille dit qu’ils se sont mariés en Algérie, la ville restant inconnue ; l’acte est conservé au Service central d’état civil à Nantes.",
   "Les actes de décès complets de Georges et de Sylviane, en 2025. Nous n’avons que les numéros.",
   "L’acte de décès de Jacob, transcrit le 7 octobre 1916 sur le registre de Boukanéfis.",
-  "Qui sont les deux sœurs de Sylviane. Un arbre Geneanet donne quatre enfants à Raoul : Jean Pierre Isaac, deux filles dont les prénoms sont masqués parce qu’elles vivaient, et un enfant décédé, peut-être Sylviane elle-même.",
   "L’acte de mariage de Chaloum Medioni et d’Esther Sayac, vers 1848-1853. Il ne figure pas à l’index d’Oran : le mariage a peut-être été seulement rabbinique et jamais enregistré.",
   "L’acte de naissance de Joseph Medioni à Misserghin, décembre 1877, et avec lui la recherche d’autres enfants d’Eliaou et de Rachel Touboul nés là.",
   "Qui était Chaloum Ben Mouha, né en 1905, mort en 1959, inhumé au cimetière parisien de Pantin. Les dates conviendraient à un frère ou un cousin de Raoul ; aucun lien n’est encore établi.",
   "L’acte de naissance de Samuel Medioni, Oran, 18 avril 1850, acte 349, qui donnerait l’âge de son père Messaoud et peut-être le nom des grands-parents.",
-  "Deux actes de décès au nom de Samuel Medioni à Oran en 1847 : l’un pourrait être le père de Chaloum.",
-  "Les deux actes de décès de Samuel Medioni à Oran en 1847 ne s’ouvrent pas : les deux vues manquent dans les numérisations de l’ANOM, dans les deux exemplaires (bobine 00S229 vue 0506 et bobine 00S230 vue 0195). L’un d’eux pourrait être le père de Chaloum.",
+  "Les deux actes de décès au nom de Samuel Medioni à Oran en 1847, dont l’un pourrait être le père de Chaloum : l’acte 229 et l’acte 922. Les deux pages manquent à la numérisation de l’ANOM et figurent sur la liste envoyée aux archives.",
   "L’acte de décès de Jacob Medioni, fils d’Eliaou, qu’un arbre date de 1915. Son registre matricule porte le numéro 795, classe 1909.",
-  "Qui étaient les rabbins d’Oran dans les années 1830 et 1840, et si Messaoud Medioni figure dans les listes du consistoire ou les registres communautaires.",
-  "Les fiches militaires des deux Jacob Medioni tombés en 1915 : registre 795, classe 1909, pour le fils d’Eliaou, et matricule 1994 d’Oran pour le fils de Samuel. Le site de l’armée ne s’ouvre pas chez nous.",
+  "Les images des deux registres matricules des deux Jacob Medioni tombés en 1915 : le n° 795 de la classe 1909 pour le fils d’Eliaou, et le n° 1994 de la classe 1906 pour le fils de Samuel. Les deux fiches sont à l’index de l’ANOM, mais les vues ne s’ouvrent pas.",
   "La transcription du jugement déclaratif de décès de Jacob, fils de Samuel, le 18 mars 1921, à la commune mixte de Frenda.",
-  "La fiche militaire d’Isaac Medioni, mort le 24 novembre 1918, et une photographie de sa tombe à la nécropole de Cormicy.",
-  "Les lieux de sépulture du reste de la famille : les cimetières juifs d’Oran, de Misserghin et de Sidi-Bel-Abbès, et en France Pantin et Bagneux.",
-  "La transcription du décès d’Isaac Medioni au registre de Misserghin, le 3 décembre 1919, et sa fiche matricule n° 3194 d’Oran, qui dirait ce qui s’est réellement passé le 24 novembre 1918.",
-  "La transcription du décès d’Esther au registre de Paris 9e, le 8 mai 1963, et qui l’a demandée. Elle pourrait dire si Moïse vivait encore.",
-  "Pourquoi la fiche de mort pour la France d’Isaac Medioni porte le 24 novembre 1918 quand le registre porte le 24 septembre. La fiche de Mémoire des hommes trancherait.",
-  "Les cimetières juifs d’Oran, de Misserghin et de Sidi-Bel-Abbès sont à peine photographiés : les tombes des membres de la famille morts en Algérie restent introuvables.",
-  "Les listes de rabbins et les registres de la communauté d’Oran dans les années 1830 et 1840, où Messaoud Medioni devrait figurer.",
-  "Les vues des deux dossiers matricules, 795 et 1994, que l’ANOM ne délivre pas.",
+  "Pourquoi la fiche de mort pour la France d’Isaac Medioni porte le 24 novembre 1918 alors que le registre de Misserghin, que j’ai lu, porte le 24 septembre. Son registre matricule, n° 3194 de la classe 1915, ne s’ouvre pas et figure sur la liste envoyée à l’ANOM. Une photographie de sa tombe à la nécropole de Cormicy manque également.",
+  "Les lieux de sépulture des membres de la famille morts en Algérie. Les cimetières juifs d’Oran, de Misserghin et de Sidi-Bel-Abbès sont à peine photographiés dans les bases ouvertes : il faut donc des collections de photographies, les registres de la hevra kadisha ou les associations d’Oranais.",
+  "Les listes de rabbins et les registres de la communauté d’Oran dans les années 1830 et 1840, où l’on pourrait vérifier si Messaoud Medioni y fut rabbin. On sait que le rabbin du consistoire dans les années 1850 était Lazare Cohen ; le titre de rabbin donné à Messaoud vient des arbres et n’est encore attesté par aucun acte.",
   "Qui était Isaac Medioni, 1927-2002, inhumé dans la même concession que Messaoud et Alice. Son âge conviendrait à un fils aîné né l’année suivant leur mariage de 1926, mais aucun acte ne l’y rattache.",
   "Six tombes Medioni à l’ancien cimetière israélite de Portet-sur-Garonne, près de Toulouse, de 1971 à 2009. Les grands-parents vivaient à Toulouse : il vaut la peine de savoir s’il s’agit de parents.",
   "Une photographie des pierres de Bondy. Ni le registre des sépultures ni Geneanet n’en conserve, et elle peut être demandée au service de bénévoles de Geneanet ou au bureau du cimetière.",
-  "Qui a demandé au tribunal, en 1963, de déclarer le décès d’Esther. Le dossier du tribunal de grande instance de la Seine, jugement du 22 février 1963, nommerait le requérant, probablement Moïse lui-même ou l’un des fils.",
-  "Ce qu’est devenu Moïse Ben Hamou. Les tables décennales des décès des 9e et 11e arrondissements, 1955-1974, ont été dépouillées : il n’y figure pas, pas plus que dans le fichier national des décès qui commence en 1970. La seule source complète pour 1943-1953 est les tables des décès et successions de l’enregistrement, sans index nominatif ; une demande a été adressée aux Archives de Paris.",
+  "Qui a demandé au tribunal, en 1963, de déclarer le décès d’Esther, et la transcription qui a suivi au registre de Paris 9e le 8 mai 1963. Le dossier du tribunal de la Seine et la transcription elle-même peuvent dire qui l’a demandée, et donc si Moïse était alors en vie.",
   "Qui était le Chaloum Benhamou de 1958. La table du 11e arrondissement porte un Chaloum Benhamou, né à Tlemcen le 21 septembre 1879, décédé dans cet arrondissement le 18 octobre 1958. L’acte n° 1739 le dit fils de Salomon Benhamou et de Semha Benichou, veuf de Cécile Lévy, domicilié à Tlemcen. Ses parents ne sont pas ceux de Moïse : il n’est donc pas son frère et n’entre pas dans l’arbre.",
   "Les noms des cinq frères et sœurs du grand-père Nehamia Georges. L’arbre de David Gordon montre six enfants à Messaoud Georges et Alice et en masque les noms. Isaac Medioni, 1927-2002, enterré dans la même concession à Bondy, conviendrait à l’aîné d’entre eux.",
   "Un quatrième enfant pour Samuel Medioni et Esther Robas. La liste des branches de David Gordon cite un Charles Medioni sans dates, à côté de Semha, Anna et Sultana, déjà retrouvées dans les registres. Je n’ai trouvé aucune naissance à son nom dans l’index de l’ANOM, et la fiche de l’arbre elle-même ne le mentionne pas.",
-  "Le dossier individuel d’Esther à Caen, cote AC 21 P 246160. Non numérisé, il faut le demander : c’est l’endroit le plus probable pour une lettre de Moïse ou d’un des fils, et donc pour savoir ce qu’il est devenu.",
+  "Deux dossiers individuels au nom d’Esther au service historique de Caen : AC 21 P 246160 et AC 21 P 423506. Tous deux sont de simples notices non numérisées qu’il faut demander. Ils peuvent contenir son dossier de déportation, et peut-être des éléments sur son mari.",
   "Si le nom d’Esther figure sur le Mur des Noms au Mémorial de la Shoah à Paris. La famille évoque le mur des déportés ; la base du Mémorial permettrait de le vérifier.",
-  "L’acte de décès complet de Paulette, Paris 2025, qui donnerait le nom des parents et transformerait la parole de la famille en acte."
+  "L’acte de décès complet de Paulette, Paris 2025, qui donnerait le nom des parents et transformerait la parole de la famille en acte.",
+  "La génération au-dessus de Samuel Medioni et Zahra Sayag. J’ai vérifié les grands arbres d’utilisateurs : aucun ne leur donne de parents. Le plafond est partout le même ; seul un acte le percera.",
+  "L’acte de mariage de Simone avec Jean Sonigo, qui donnerait le nom de ses parents et prouverait qu’elle est la sœur de Sylviane."
  ]
 };
 const NTR={};
