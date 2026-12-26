@@ -19,6 +19,7 @@ Un arbre généalogique documenté, en hébreu, en anglais et en français. Il p
 - Mémoire des hommes, ministère des Armées (France).
 - Service historique de la Défense (France): catalogue entries.
 - gallica.bnf.fr / Bibliothèque nationale de France: history of the 9th Zouaves, 1921.
+- Photograph of the grave of Jacob Ben Mouha at Albert: cl1949, Geneanet, [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/). The second picture is a detail of it.
 - Family photographs: private collection. Please ask before reusing them.
 
 Where an archive's terms do not allow its picture to be shown again, the record holds a link and our transcription only.

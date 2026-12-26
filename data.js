@@ -2223,14 +2223,14 @@ const DOCS=[
   ],
   "conf": "documented",
   "transcript": {
-   "he": "44 rue Basfroi, הרובע ה-11, משק בית 3. Moïse Benhamou, נולד ב-1891 באוראן, חייט. Esther, נולדה ב-1903 באוראן, אשתו. אחריהם רשומים שני בנים, Paul ו-Lucien. ייתכן שהם חיים, ולכן השורות שלהם אינן מוצגות כאן.",
-   "en": "44 rue Basfroi, 11th arrondissement, household 3. Moïse Benhamou, born 1891, Oran, tailor. Esther, born 1903, Oran, his wife. Two sons, Paul and Lucien, are listed below them. They may still be alive, so their lines are not shown here.",
-   "fr": "44 rue Basfroi, 11e arrondissement, ménage 3. Moïse Benhamou, né en 1891, Oran, tailleur. Esther, née en 1903, Oran, son épouse. Deux fils, Paul et Lucien, sont inscrits à la suite. Ils sont peut-être encore en vie ; leurs lignes ne sont donc pas montrées ici."
+   "he": "44 rue Basfroi, הרובע ה-11, משק בית 3. Moïse Benhamou, נולד ב-1891 באוראן, חייט. Esther, נולדה ב-1903 באוראן, אשתו. אחריהם רשומים שני בנים, Paul ו-Lucien.",
+   "en": "44 rue Basfroi, 11th arrondissement, household 3. Moïse Benhamou, born 1891, Oran, tailor. Esther, born 1903, Oran, his wife. Two sons, Paul and Lucien, are listed below them.",
+   "fr": "44 rue Basfroi, 11e arrondissement, ménage 3. Moïse Benhamou, né en 1891, Oran, tailleur. Esther, née en 1903, Oran, son épouse. Deux fils, Paul et Lucien, sont inscrits à la suite."
   },
   "note": {
-   "he": "משפחתה של Esther Medioni. התיק הצבאי של Moïse Ben Hamou נותן את אותה שנת לידה, את אותו מקצוע ואת המעבר ל-rue Basfroi בספטמבר 1935. גם כאן אין כתובת קבועה לדף: מגיעים דרך \"recensements de population\" באתר ארכיון פריז, רובע 11, 1936, ומחפשים את הרחוב. צילום: הארכיון של פריז.",
-   "en": "The family of Esther Medioni. The army file of Moïse Ben Hamou gives the same year of birth, the same trade, and the move to rue Basfroi in September 1935. Here too a page has no permanent address: one goes through \"recensements de population\" on the Paris archives site, the 11th arrondissement, 1936, and looks for the street. Image: the Archives de Paris.",
-   "fr": "La famille d’Esther Medioni. Le registre matricule de Moïse Ben Hamou donne la même année de naissance, le même métier et l’installation rue Basfroi en septembre 1935. Ici non plus une page n’a d’adresse permanente : on passe par « recensements de population » sur le site des Archives de Paris, 11e arrondissement, 1936, puis on cherche la rue. Image : les Archives de Paris."
+   "he": "משפחתה של Esther Medioni. התיק הצבאי של Moïse Ben Hamou נותן את אותה שנת לידה, את אותו מקצוע ואת המעבר ל-rue Basfroi בספטמבר 1935. גם כאן אין כתובת קבועה לדף: מגיעים דרך \"recensements de population\" באתר ארכיון פריז, רובע 11, 1936, ומחפשים את הרחוב. שניהם נפטרו מאז: Paul ב-2000 ו-Lucien ב-1996, לפי מרשם הפטירות. צילום: הארכיון של פריז.",
+   "en": "The family of Esther Medioni. The army file of Moïse Ben Hamou gives the same year of birth, the same trade, and the move to rue Basfroi in September 1935. Here too a page has no permanent address: one goes through \"recensements de population\" on the Paris archives site, the 11th arrondissement, 1936, and looks for the street. Both have since died: Paul in 2000 and Lucien in 1996, by the death file. Image: the Archives de Paris.",
+   "fr": "La famille d’Esther Medioni. Le registre matricule de Moïse Ben Hamou donne la même année de naissance, le même métier et l’installation rue Basfroi en septembre 1935. Ici non plus une page n’a d’adresse permanente : on passe par « recensements de population » sur le site des Archives de Paris, 11e arrondissement, 1936, puis on cherche la rue. Tous deux sont morts depuis : Paul en 2000 et Lucien en 1996, d’après le fichier des décès. Image : les Archives de Paris."
   },
   "img": [
    "scans/recensement-paris-1936-moise-esther.jpg"
@@ -3182,9 +3182,9 @@ const DOCS=[
    "fr": "BEN MOUHA Jacob, sergent, 9e zouaves de marche. N° 32257 au corps, classe 1911, n° 1441 au recrutement d’Oran. Mort pour la France le 20 juillet 1916 à Maricourt (Somme), tué à l’ennemi. Né en octobre 1890 à Sidi-Bel-Abbès, département d’Oran. Acte transcrit le 7 octobre 1916 à Boukanéfis (Oran)."
   },
   "note": {
-   "he": "צילום של הכרטיס, מתוך Mémoire des hommes, שהגיע מהמשפחה. זהו כרטיס של הצבא ולא תעודת פטירה. יום הלידה בכתב היד נקרא 26 או 28 באוקטובר; תעודת הלידה, שכתובה במילים, אומרת עשרים ושישה, וכך גם רשימת הגיוס, ולכן באתר כתוב 26. לכרטיס הזה אין כאן קישור ישיר. מגיעים אליו בחיפוש השם Ben Mouha במאגר \"Morts pour la France 1914-1918\" שבאתר. צילום: Mémoire des hommes, משרד ההגנה של צרפת.",
-   "en": "A photograph of the card from Mémoire des hommes, sent by the family. It is the army’s own card, not a death certificate. The day of birth in the handwriting reads as 26 or 28 October; the birth record, which writes it out in words, says the twenty-sixth, and so does the recruiting index, so the site keeps 26. There is no direct link to this card here. It is reached by searching the name Ben Mouha in the site’s \"Morts pour la France 1914-1918\" database. Image: Mémoire des hommes, the French ministry of defence.",
-   "fr": "Photographie de la fiche de Mémoire des hommes, envoyée par la famille. C’est la fiche de l’armée, non un acte de décès. Le jour de naissance se lit 26 ou 28 octobre ; l’acte de naissance, écrit en toutes lettres, dit le vingt-six, de même que le registre matricule, d’où le 26 retenu ici. Cette fiche n’a pas ici de lien direct. On y accède en cherchant le nom Ben Mouha dans la base « Morts pour la France 1914-1918 » du site. Image : Mémoire des hommes, ministère des Armées."
+   "he": "צילום של הכרטיס, מתוך Mémoire des hommes, שהגיע מהמשפחה. זהו כרטיס של הצבא ולא תעודת פטירה. יום הלידה בכתב היד נקרא 26 או 28 באוקטובר; תעודת הלידה, שכתובה במילים, אומרת עשרים ושישה, וכך גם רשימת הגיוס, ולכן באתר כתוב 26. לכרטיס הזה אין כאן קישור ישיר. מגיעים אליו בחיפוש השם Ben Mouha במאגר \"Morts pour la France 1914-1918\" שבאתר. הצילום כאן הוא זה שהמשפחה שלחה. צילום: Mémoire des hommes, משרד ההגנה של צרפת.",
+   "en": "A photograph of the card from Mémoire des hommes, sent by the family. It is the army’s own card, not a death certificate. The day of birth in the handwriting reads as 26 or 28 October; the birth record, which writes it out in words, says the twenty-sixth, and so does the recruiting index, so the site keeps 26. There is no direct link to this card here. It is reached by searching the name Ben Mouha in the site’s \"Morts pour la France 1914-1918\" database. The picture here is the one the family sent. Image: Mémoire des hommes, the French ministry of defence.",
+   "fr": "Photographie de la fiche de Mémoire des hommes, envoyée par la famille. C’est la fiche de l’armée, non un acte de décès. Le jour de naissance se lit 26 ou 28 octobre ; l’acte de naissance, écrit en toutes lettres, dit le vingt-six, de même que le registre matricule, d’où le 26 retenu ici. Cette fiche n’a pas ici de lien direct. On y accède en cherchant le nom Ben Mouha dans la base « Morts pour la France 1914-1918 » du site. L’image ici est celle qu’a envoyée la famille. Image : Mémoire des hommes, ministère des Armées."
   }
  },
  {
@@ -3277,16 +3277,16 @@ const DOCS=[
    "en": "A mention: Nehamia Dahan as a witness at a marriage, 1919",
    "fr": "Mention : Nehamia Dahan témoin à un mariage, 1919"
   },
-  "url": "https://gw.geneanet.org/lelia11",
+  "url": "https://gw.geneanet.org/lelia11?lang=fr&m=N&v=DAHAN",
   "transcript": {
    "he": "האילן רושם אצלו: 1919, עד בנישואין של Eliaou Sebaoun (גם Sebban, Seboun, Siboun), יליד 1872, ועם Donna Aoudai, ילידת 1883. אין שם יום, אין מקום ואין הפניה למקור.",
    "en": "The tree lists under him: 1919, witness at the marriage of Eliaou Sebaoun (also Sebban, Seboun, Siboun), born 1872, and Donna Aoudai, born 1883. No day, no place and no source are given there.",
    "fr": "L’arbre indique chez lui : 1919, témoin au mariage d’Eliaou Sebaoun (aussi Sebban, Seboun, Siboun), né en 1872, et de Donna Aoudai, née en 1883. Ni jour, ni lieu, ni source n’y figurent."
   },
   "note": {
-   "he": "התעודה עצמה עוד לא נראתה, ולכן זהו אזכור בלבד. אותו דף באילן כותב עליו \"חרט על נחושת, רווק\", ורווק אינו מתאים לאדם שנשוי ושבתו נולדה ב-1906, ולכן ייתכן שהמקצוע ושנת הלידה שייכים לאדם אחר באותו שם. אנחנו מחפשים את תעודת הנישואין של 1919 עצמה. הקישור פותח את הדף הראשון של האילן. משם מחפשים את השם Dahan.",
-   "en": "The record itself has not been seen, so this is a mention only. The same page in that tree calls him “copper engraver, bachelor”, and a bachelor does not fit a married man whose daughter was born in 1906, so the trade and the year of birth may belong to another man of the same name. We are looking for the 1919 marriage record itself. The link opens the tree’s front page. From there, search for the name Dahan.",
-   "fr": "L’acte lui-même n’a pas été vu : ce n’est donc qu’une mention. La même page de cet arbre le dit « graveur sur cuivre, célibataire », ce qui ne convient pas à un homme marié dont la fille naît en 1906 ; le métier et l’année de naissance pourraient donc appartenir à un homonyme. Nous cherchons l’acte de mariage de 1919 lui-même. Le lien ouvre la première page de l’arbre. De là, chercher le nom Dahan."
+   "he": "התעודה עצמה עוד לא נראתה, ולכן זהו אזכור בלבד. אותו דף באילן כותב עליו \"חרט על נחושת, רווק\", ורווק אינו מתאים לאדם שנשוי ושבתו נולדה ב-1906, ולכן ייתכן שהמקצוע ושנת הלידה שייכים לאדם אחר באותו שם. אנחנו מחפשים את תעודת הנישואין של 1919 עצמה.",
+   "en": "The record itself has not been seen, so this is a mention only. The same page in that tree calls him “copper engraver, bachelor”, and a bachelor does not fit a married man whose daughter was born in 1906, so the trade and the year of birth may belong to another man of the same name. We are looking for the 1919 marriage record itself.",
+   "fr": "L’acte lui-même n’a pas été vu : ce n’est donc qu’une mention. La même page de cet arbre le dit « graveur sur cuivre, célibataire », ce qui ne convient pas à un homme marié dont la fille naît en 1906 ; le métier et l’année de naissance pourraient donc appartenir à un homonyme. Nous cherchons l’acte de mariage de 1919 lui-même."
   }
  },
  {
@@ -3521,16 +3521,16 @@ const DOCS=[
    "en": "A second Geneanet tree",
    "fr": "Un second arbre Geneanet"
   },
-  "url": "https://gw.geneanet.org/ethanm7",
+  "url": "https://gw.geneanet.org/ethanm7?lang=fr&m=N&v=ben+mouha",
   "transcript": {
    "he": "Isaac Ben Mouha, יליד 1851 בערך ב-Tétouan, סנדלר, נשא ב-5 במרץ 1885 ב-Tétouan את Messaouada Sananes, ילידת 1866 בערך. ילדיהם: Rachel 1886–1892, Jacob 1890–1916 בערך, Salomon 1894–1894, Nissim 1895, ו-Raoul Messaoud 1900–1957. Raoul נולד ב-20 בדצמבר 1900 באוראן, נשא ב-20 באוגוסט 1930 ב-Sidi-Bel-Abbès את Clothilde Abekacera, נפטר ב-9 בפברואר 1957 ונקבר ב-Sidi-Bel-Abbès.",
    "en": "Isaac Ben Mouha, born about 1851 at Tétouan, a shoemaker, married on 5 March 1885 at Tétouan Messaouada Sananes, born about 1866. Their children: Rachel 1886–1892, Jacob 1890–about 1916, Salomon 1894–1894, Nissim 1895, and Raoul Messaoud 1900–1957. Raoul was born on 20 December 1900 at Oran, married Clothilde Abekacera on 20 August 1930 at Sidi-Bel-Abbès, died on 9 February 1957 and was buried at Sidi-Bel-Abbès.",
    "fr": "Isaac Ben Mouha, né vers 1851 à Tétouan, cordonnier, épouse le 5 mars 1885 à Tétouan Messaouada Sananes, née vers 1866. Leurs enfants : Rachel 1886-1892, Jacob 1890-vers 1916, Salomon 1894-1894, Nissim 1895 et Raoul Messaoud 1900-1957. Raoul naît le 20 décembre 1900 à Oran, épouse Clothilde Abekacera le 20 août 1930 à Sidi-Bel-Abbès, meurt le 9 février 1957 et est enterré à Sidi-Bel-Abbès."
   },
   "note": {
-   "he": "אילן שני, נפרד מזה שהכרנו, והוא מוסר את אותם תאריכים: הנישואין ב-Tétouan ב-1885 ובסידי-בל-עבאס ב-1930, וחמשת ילדיהם של Isaac ו-Messaouda. שני אילנות שאינם מעתיקים זה מזה ואומרים אותו דבר מחזקים את מה שידענו, ועדיין אין תעודה לנישואי 1885. הקישור פותח את הדף הראשון של האילן. משם מחפשים את השם Ben Mouha.",
-   "en": "A second tree, separate from the one we knew, and it gives the same dates: the marriages at Tétouan in 1885 and at Sidi-Bel-Abbès in 1930, and the five children of Isaac and Messaouda. Two trees that do not copy each other and say the same thing strengthen what we had, and the 1885 marriage still has no record. The link opens the tree’s front page. From there, search for the name Ben Mouha.",
-   "fr": "Un second arbre, distinct de celui que nous connaissions, et il donne les mêmes dates : les mariages de Tétouan en 1885 et de Sidi-Bel-Abbès en 1930, et les cinq enfants d’Isaac et Messaouda. Deux arbres indépendants qui concordent renforcent ce que nous savions, et le mariage de 1885 reste sans acte. Le lien ouvre la première page de l’arbre. De là, chercher le nom Ben Mouha."
+   "he": "אילן שני, נפרד מזה שהכרנו, והוא מוסר את אותם תאריכים: הנישואין ב-Tétouan ב-1885 ובסידי-בל-עבאס ב-1930, וחמשת ילדיהם של Isaac ו-Messaouda. שני אילנות שאינם מעתיקים זה מזה ואומרים אותו דבר מחזקים את מה שידענו, ועדיין אין תעודה לנישואי 1885.",
+   "en": "A second tree, separate from the one we knew, and it gives the same dates: the marriages at Tétouan in 1885 and at Sidi-Bel-Abbès in 1930, and the five children of Isaac and Messaouda. Two trees that do not copy each other and say the same thing strengthen what we had, and the 1885 marriage still has no record.",
+   "fr": "Un second arbre, distinct de celui que nous connaissions, et il donne les mêmes dates : les mariages de Tétouan en 1885 et de Sidi-Bel-Abbès en 1930, et les cinq enfants d’Isaac et Messaouda. Deux arbres indépendants qui concordent renforcent ce que nous savions, et le mariage de 1885 reste sans acte."
   }
  },
  {
@@ -3553,16 +3553,16 @@ const DOCS=[
    "en": "The descendancy chart of Raoul Ben Mouha on Geneanet",
    "fr": "L’arbre de descendance de Raoul Ben Mouha sur Geneanet"
   },
-  "url": "https://gw.geneanet.org/vcaliselevy",
+  "url": "https://gw.geneanet.org/vcaliselevy?lang=en&n=ben+mouha&p=raoul+messaoud",
   "transcript": {
    "he": "לזוג Raoul Ben Mouha ו-Clothilde Abekacera רשומים ארבעה ילדים: Jean Pierre Isaac Mauban, נשוי ל-Marlène Fortunée Boazis; בת ששמה מוסתר, נשואה לאדם בשם Israel; בת נוספת ששמה מוסתר, נשואה ל-Jean Sonigo; וילד רביעי ששמו מוסתר והוא כבר נפטר.",
    "en": "Raoul Ben Mouha and Clothilde Abekacera are given four children: Jean Pierre Isaac Mauban, married to Marlène Fortunée Boazis; a daughter whose name is hidden, married to a man named Israel; another daughter whose name is hidden, married to Jean Sonigo; and a fourth child whose name is hidden and who has died.",
    "fr": "Raoul Ben Mouha et Clothilde Abekacera ont quatre enfants : Jean Pierre Isaac Mauban, marié à Marlène Fortunée Boazis ; une fille au prénom masqué, mariée à un Israel ; une autre fille au prénom masqué, mariée à Jean Sonigo ; et un quatrième enfant au prénom masqué, décédé."
   },
   "note": {
-   "he": "הילד הרביעי, שנפטר ושמו מוסתר, עשוי להיות Sylviane עצמה. אחרת היא אינה באילן הזה אף שהייתה בתו של Raoul, ולכן הוא מראה ארבעה מילדיו ולא את כולם. לפי עדות המשפחה מ-26 בדצמבר 2026, שתי הבנות המוסתרות הן פולט וסימון, וסימון היא הנשואה ל-Jean Sonigo. זהו אילן של משתמש, לא מסמך. הקישור פותח את הדף הראשון של האילן. משם מחפשים את השם Ben Mouha.",
-   "en": "The fourth child, who has died and whose name is hidden, may be Sylviane herself. Otherwise she is not in this tree, though she was Raoul’s daughter, so it shows four of his children and not all of them. By the family’s word of 26 December 2026 the two hidden daughters are Paulette and Simone, and Simone is the one married to Jean Sonigo. It is a user’s tree, not a record. The link opens the tree’s front page. From there, search for the name Ben Mouha.",
-   "fr": "Le quatrième enfant, décédé et au prénom masqué, pourrait être Sylviane elle-même. Sinon elle ne figure pas dans cet arbre, bien qu’elle fût la fille de Raoul : il montre donc quatre de ses enfants et non tous. D’après la famille, le 26 décembre 2026, les deux filles masquées sont Paulette et Simone, et c’est Simone qui a épousé Jean Sonigo. C’est l’arbre d’un utilisateur, non un acte. Le lien ouvre la première page de l’arbre. De là, chercher le nom Ben Mouha."
+   "he": "הילד הרביעי, שנפטר ושמו מוסתר, עשוי להיות Sylviane עצמה. אחרת היא אינה באילן הזה אף שהייתה בתו של Raoul, ולכן הוא מראה ארבעה מילדיו ולא את כולם. לפי עדות המשפחה מ-26 בדצמבר 2026, שתי הבנות המוסתרות הן פולט וסימון, וסימון היא הנשואה ל-Jean Sonigo. זהו אילן של משתמש, לא מסמך.",
+   "en": "The fourth child, who has died and whose name is hidden, may be Sylviane herself. Otherwise she is not in this tree, though she was Raoul’s daughter, so it shows four of his children and not all of them. By the family’s word of 26 December 2026 the two hidden daughters are Paulette and Simone, and Simone is the one married to Jean Sonigo. It is a user’s tree, not a record.",
+   "fr": "Le quatrième enfant, décédé et au prénom masqué, pourrait être Sylviane elle-même. Sinon elle ne figure pas dans cet arbre, bien qu’elle fût la fille de Raoul : il montre donc quatre de ses enfants et non tous. D’après la famille, le 26 décembre 2026, les deux filles masquées sont Paulette et Simone, et c’est Simone qui a épousé Jean Sonigo. C’est l’arbre d’un utilisateur, non un acte."
   }
  },
  {
@@ -3583,23 +3583,23 @@ const DOCS=[
    "en": "Simone Ben Moha, the wife of Jean Sonigo",
    "fr": "Simone Ben Moha, épouse de Jean Sonigo"
   },
-  "url": "https://gw.geneanet.org/smesguich",
+  "url": "https://gw.geneanet.org/smesguich?lang=fr&n=sonigo&p=jean",
   "transcript": {
    "he": "בשני אילנות נפרדים, של Sam Mesguich ושל Barbara Prose, רשומה Simone Ben Moha כאשתו של Jean Sonigo, בנם של Armand Sonigo, יליד 1907, ושל Nadine Fortunée Oukrate, ילידת 1911. אין בשני האילנות תאריכים ל-Simone ואין לה הורים.",
    "en": "In two separate trees, Sam Mesguich’s and Barbara Prose’s, Simone Ben Moha is given as the wife of Jean Sonigo, son of Armand Sonigo, born 1907, and Nadine Fortunée Oukrate, born 1911. Neither tree gives Simone any dates or parents.",
    "fr": "Dans deux arbres distincts, celui de Sam Mesguich et celui de Barbara Prose, Simone Ben Moha est l’épouse de Jean Sonigo, fils d’Armand Sonigo, né en 1907, et de Nadine Fortunée Oukrate, née en 1911. Aucun des deux arbres ne lui donne de dates ni de parents."
   },
   "note": {
-   "he": "עץ הצאצאים של Raoul מראה בת ששמה מוסתר, נשואה ל-Jean Sonigo. הצירוף הזה נדיר, ולכן סביר ש-Simone היא אותה בת, כלומר אחותה של Sylviane. אין לכך עדיין תעודה: בשני האילנות אין ל-Simone הורים ואין תאריכים, ולכן זו עדיין השערה. הקישור פותח את הדף הראשון של האילן. משם מחפשים את השם Sonigo.",
-   "en": "The descendancy chart of Raoul shows a daughter whose name is hidden, married to Jean Sonigo. That pairing is rare, so Simone is probably that daughter, and so a sister of Sylviane. No record shows it yet: neither tree gives Simone parents or dates, so it stays a theory. The link opens the tree’s front page. From there, search for the name Sonigo.",
-   "fr": "L’arbre de descendance de Raoul montre une fille au prénom masqué, mariée à Jean Sonigo. Ce couple est rare : Simone est donc probablement cette fille, et une sœur de Sylviane. Aucun acte ne l’établit : ni l’un ni l’autre arbre ne lui donne de parents ou de dates, cela reste une hypothèse. Le lien ouvre la première page de l’arbre. De là, chercher le nom Sonigo."
+   "he": "עץ הצאצאים של Raoul מראה בת ששמה מוסתר, נשואה ל-Jean Sonigo. הצירוף הזה נדיר, ולכן סביר ש-Simone היא אותה בת, כלומר אחותה של Sylviane. אין לכך עדיין תעודה: בשני האילנות אין ל-Simone הורים ואין תאריכים, ולכן זו עדיין השערה.",
+   "en": "The descendancy chart of Raoul shows a daughter whose name is hidden, married to Jean Sonigo. That pairing is rare, so Simone is probably that daughter, and so a sister of Sylviane. No record shows it yet: neither tree gives Simone parents or dates, so it stays a theory.",
+   "fr": "L’arbre de descendance de Raoul montre une fille au prénom masqué, mariée à Jean Sonigo. Ce couple est rare : Simone est donc probablement cette fille, et une sœur de Sylviane. Aucun acte ne l’établit : ni l’un ni l’autre arbre ne lui donne de parents ou de dates, cela reste une hypothèse."
   }
  },
  {
   "id": "d98",
   "date": "1916",
   "kind": "army",
-  "conf": "likely",
+  "conf": "documented",
   "people": [
    "jb"
   ],
@@ -3613,17 +3613,22 @@ const DOCS=[
    "en": "War grave: Jacob Ben Mouha, the national cemetery of Albert",
    "fr": "Sépulture de guerre : Jacob Ben Mouha, nécropole nationale d’Albert"
   },
-  "url": "https://en.geneanet.org/fonds/individus/?go=1&nom=BEN+MOUHA",
+  "url": "https://www.geneanet.org/cimetieres/view/7217165",
   "transcript": {
-   "he": "BEN-MOUHA Jacob, נפטר ב-1916, בית הקברות הצבאי הלאומי של Albert שב-Somme. רשומה נוספת מקשרת אותו לקבוצת האלונקאים של הדיוויזיה ה-163 ב-Maricourt שב-Somme, 1916.",
-   "en": "BEN-MOUHA Jacob, died 1916, the national war cemetery of Albert in the Somme. A further entry links him to the stretcher-bearer group of the 163rd Division at Maricourt in the Somme, 1916.",
-   "fr": "BEN-MOUHA Jacob, mort en 1916, nécropole nationale d’Albert dans la Somme. Une autre fiche le rattache au groupe de brancardiers de la 163e division à Maricourt, Somme, 1916."
+   "he": "על הלוח כתוב: BEN-MOUHA JACOB, SERGENT 9me ZOUAVES, MORT POUR LA FRANCE, 20-7-1916. מעל הלוח חרוטות האותיות פ\"נ ומגן דוד. בפינה השמאלית התחתונה של הלוח חרוט מספר, ונראה שהוא 1027 או 1047.",
+   "en": "The plate reads: BEN-MOUHA JACOB, SERGENT 9me ZOUAVES, MORT POUR LA FRANCE, 20-7-1916. Above it the stone carries the Hebrew letters pe and nun around a Star of David. A number is cut into the plate’s lower left corner, and it reads 1027 or 1047.",
+   "fr": "La plaque porte : BEN-MOUHA JACOB, SERGENT 9me ZOUAVES, MORT POUR LA FRANCE, 20-7-1916. Au-dessus, la stèle porte les lettres hébraïques pé et noun de part et d’autre d’une étoile de David. Un numéro est gravé dans le coin inférieur gauche de la plaque : il se lit 1027 ou 1047."
   },
   "note": {
-   "he": "כנראה מקום קבורתו של Jacob, שנפל ב-20 ביולי 1916 באזור Maricourt. Albert נמצאת כ-20 קילומטר משם. זה עדיין לא אושר מול מאגר קברי המלחמה הצרפתי, שחסום בפנינו בבדיקת \"אני לא רובוט\".",
-   "en": "Probably the burial place of Jacob, who fell on 20 July 1916 in the Maricourt area. Albert is about 20 kilometres away. It is not yet confirmed against the French war graves database, which is closed to us behind a “prove you are human” check.",
-   "fr": "Probablement le lieu de sépulture de Jacob, tombé le 20 juillet 1916 vers Maricourt. Albert est à une vingtaine de kilomètres. Cela reste à confirmer dans la base des sépultures de guerre, fermée par un contrôle « prouvez que vous n’êtes pas un robot »."
-  }
+   "he": "השם, הדרגה, הגדוד והתאריך זהים לכרטיס \"מת למען צרפת\" ולספר הזהב של Boukanefis, ולכן זה קברו. בית הקברות הוא הנקרופוליס הלאומי של Albert שב-Somme, בנקודה 49.9964, 2.6629. מספר הקבר נקרא מהלוח בלבד ועוד לא אושר במקור שני. התמונה השנייה היא פרט מוגדל של אותו לוח.",
+   "en": "The name, rank, regiment and date are the same as on his \"Mort pour la France\" card and in the Boukanefis roll of honour, so this is his grave. The cemetery is the Albert national necropolis in the Somme, at 49.9964, 2.6629. The grave number is read from the plate alone and is not yet confirmed by a second source. The second picture is a detail of the same plate.",
+   "fr": "Le nom, le grade, le régiment et la date sont ceux de sa fiche « Mort pour la France » et du livre d’or de Boukanefis : c’est donc bien sa tombe. Le cimetière est la nécropole nationale d’Albert, dans la Somme, au point 49.9964, 2.6629. Le numéro de tombe vient de la seule plaque et n’est pas encore confirmé par une seconde source. La seconde image est un détail de la même plaque."
+  },
+  "img": [
+   "scans/tombe-albert-jacob-ben-mouha.jpg",
+   "scans/tombe-albert-jacob-ben-mouha-plaque.jpg"
+  ],
+  "credit": "Photo : cl1949, Geneanet, CC BY-NC-SA 2.0"
  },
  {
   "id": "d99",
@@ -3924,16 +3929,16 @@ const DOCS=[
    "en": "The pierrebenoliel family tree: the family of Samuel Medioni and the children of Eliaou",
    "fr": "L’arbre pierrebenoliel : la famille de Samuel Medioni et les enfants d’Eliaou"
   },
-  "url": "https://gw.geneanet.org/pierrebenoliel",
+  "url": "https://gw.geneanet.org/pierrebenoliel?lang=en&n=el+medioni&p=chaloum",
   "transcript": {
    "he": "האילן מוסר ש-Samuel Medioni, יליד 1850 באוראן, נשא תחילה את Semha Labouse ואחר כך, ב-1874, את Nedjma Ben Saïd. ילדיו לפי האילן: Messaouda 1871, Messaoud 1876, Zahra 1877–1878, Zaara 1879–1881, Esther 1884, Jacob 1886–1915, Zahra 1888–1893, Joseph 1891 ו-Joséphine 1893. בדף של Jacob נכתב שהיה רב\"ט ברגימנט הזואבים השני, שנהרג ב-11 במאי 1915 ב-Bois de la Folie, ושנישא ב-8 באפריל 1914 ב-Frendah ל-Farhi (Berthe) Teboul. בדף של Jacob בנו של Eliaou נכתב שנולד ב-20 ביוני 1889 ב-Misserghin, שהיה חייל בקבוצת התותחנים השנייה של אפריקה, ושנהרג ב-23 באפריל 1915 בתעלת האיזר בבלגיה. בין ילדיו של Eliaou מופיעים גם Carmel 1885 ו-Félicité, 23 בדצמבר 1892 ב-Misserghin, וכן Abraham 1883 שנפטר ב-1891 ו-Esther 1881 שנפטרה ב-1916. האילן מציין את המאגר הצבאי הצרפתי ואת Paul Medioni כמקורותיו.",
    "en": "The tree says that Samuel Medioni, born 1850 at Oran, married first Semha Labouse and then, in 1874, Nedjma Ben Saïd. His children, per the tree: Messaouda 1871, Messaoud 1876, Zahra 1877–1878, Zaara 1879–1881, Esther 1884, Jacob 1886–1915, Zahra 1888–1893, Joseph 1891 and Joséphine 1893. Jacob’s page there says he was a corporal in the 2nd Zouaves, killed on 11 May 1915 at the Bois de la Folie, and married on 8 April 1914 at Frendah to Farhi (Berthe) Teboul. The page of Jacob the son of Eliaou says he was born on 20 June 1889 at Misserghin, was a soldier in the 2nd Groupe d’Artillerie d’Afrique, and was killed on 23 April 1915 at the Yser canal in Belgium. Among Eliaou’s children the tree also has Carmel 1885 and Félicité, 23 December 1892 at Misserghin, as well as Abraham 1883 who died in 1891 and Esther 1881 who died in 1916. The tree names the French army database and Paul Medioni as its sources.",
    "fr": "L’arbre indique que Samuel Medioni, né en 1850 à Oran, épousa d’abord Semha Labouse puis, en 1874, Nedjma Ben Saïd. Ses enfants, selon l’arbre : Messaouda 1871, Messaoud 1876, Zahra 1877-1878, Zaara 1879-1881, Esther 1884, Jacob 1886-1915, Zahra 1888-1893, Joseph 1891 et Joséphine 1893. La fiche de Jacob le dit caporal au 2e zouaves, tué le 11 mai 1915 au bois de la Folie, et marié le 8 avril 1914 à Frendah à Farhi (Berthe) Teboul. La fiche de Jacob, fils d’Eliaou, le dit né le 20 juin 1889 à Misserghin, soldat au 2e groupe d’artillerie d’Afrique, tué le 23 avril 1915 au canal de l’Yser, en Belgique. Parmi les enfants d’Eliaou, l’arbre porte aussi Carmel 1885 et Félicité, 23 décembre 1892 à Misserghin, ainsi qu’Abraham 1883 mort en 1891 et Esther 1881 morte en 1916. L’arbre cite la base militaire française et Paul Medioni comme sources."
   },
   "note": {
-   "he": "האילן מוסר את ילדיו של Samuel ואת אשתו הראשונה, ועוד שני ילדים של Eliaou שלא היו אצלנו. זה אילן שמשתמש בנה, ולכן כל מה שנשען רק עליו מסומן כסביר. את תעודות הלידה של הילדים האלה עוד לא קראנו. הקישור פותח את הדף הראשון של האילן. משם מחפשים את השם Medioni.",
-   "en": "The tree gives Samuel’s children and his first wife, and two more children of Eliaou that we did not have. It is a tree built by a user, so anything that rests on it alone is marked as likely. We have not yet read these children’s birth records. The link opens the tree’s front page. From there, search for the name Medioni.",
-   "fr": "L’arbre donne les enfants de Samuel et sa première femme, ainsi que deux autres enfants d’Eliaou qui nous manquaient. C’est un arbre construit par un utilisateur : tout ce qui n’y repose que sur lui est marqué comme probable. Nous n’avons pas encore lu les actes de naissance de ces enfants. Le lien ouvre la première page de l’arbre. De là, chercher le nom Medioni."
+   "he": "האילן מוסר את ילדיו של Samuel ואת אשתו הראשונה, ועוד שני ילדים של Eliaou שלא היו אצלנו. זה אילן שמשתמש בנה, ולכן כל מה שנשען רק עליו מסומן כסביר. את תעודות הלידה של הילדים האלה עוד לא קראנו.",
+   "en": "The tree gives Samuel’s children and his first wife, and two more children of Eliaou that we did not have. It is a tree built by a user, so anything that rests on it alone is marked as likely. We have not yet read these children’s birth records.",
+   "fr": "L’arbre donne les enfants de Samuel et sa première femme, ainsi que deux autres enfants d’Eliaou qui nous manquaient. C’est un arbre construit par un utilisateur : tout ce qui n’y repose que sur lui est marqué comme probable. Nous n’avons pas encore lu les actes de naissance de ces enfants."
   }
  },
  {
@@ -4094,9 +4099,9 @@ const DOCS=[
    "fr": "Sous le nom MEDIONI, la collection compte 34 sépultures, dont aucune n’est celle d’une personne de notre arbre. La plupart sont au cimetière du Montparnasse à Paris, d’autres à Bagneux, au Vésinet, à Antibes, à Sceaux, à Thonon-les-Bains, à Port-la-Nouvelle, à Galapian, à Fayet, à Pully en Suisse, au cimetière juif de Fès au Maroc et au cimetière européen de Saint-Eugène à Alger. L’une est proche géographiquement : Etoile Medioni, 1910-2009, épouse d’un Touboul, inhumée au cimetière juif de Portet-sur-Garonne, près de Toulouse. Sous le nom BEN MOUHA, six sépultures, toutes militaires : Jacob à Albert (Somme), mort en 1916 ; Mohamed et Saïd à Haubourdin, 1940 ; Salah et Barka à Rougemont, 1940 et 1944 ; et Mouha ben Hammou à Haubourdin, 1940."
   },
   "note": {
-   "he": "הסריקה מאשרת את קברו של Jacob Ben Mouha ב-Albert ממקור שני, ומראה שאין באוסף הזה קבר של אף אחד אחר מהעץ. זה לא אומר שאין להם קבר: האוסף נבנה בידי מתנדבים שמצלמים בתי קברות בצרפת, ובתי הקברות היהודיים של אוראן, Misserghin ו-Sidi-Bel-Abbès כמעט אינם בו. Etoile Medioni אינה קשורה אלינו בשום תעודה, והיא נרשמת כאן רק מפני שנקברה ליד טולוז, שבה חיו Georges Nehamia ו-Sylviane. זו תוצאה של חיפוש, ואין לה כתובת קבועה. מגיעים אליה בחיפוש שם המשפחה באוסף הקברים של Geneanet.",
-   "en": "The sweep confirms Jacob Ben Mouha’s grave at Albert from a second source, and shows that this collection holds no grave of anyone else in the tree. That does not mean they have none: the collection is built by volunteers photographing cemeteries in France, and the Jewish cemeteries of Oran, Misserghin and Sidi-Bel-Abbès are barely in it. Etoile Medioni is tied to us by no record, and she is noted here only because she was buried beside Toulouse, where Georges Nehamia and Sylviane lived. This is the result of a search and has no permanent address. It is reached by searching the surname in Geneanet’s collection of graves.",
-   "fr": "Le balayage confirme la tombe de Jacob Ben Mouha à Albert par une seconde source et montre que cette collection ne contient la sépulture d’aucune autre personne de l’arbre. Cela ne veut pas dire qu’ils n’en ont pas : la collection est bâtie par des bénévoles photographiant les cimetières de France, et les cimetières juifs d’Oran, de Misserghin et de Sidi-Bel-Abbès y figurent à peine. Etoile Medioni ne nous est liée par aucun acte ; elle n’est notée ici que parce qu’elle repose près de Toulouse, où vécurent Georges Nehamia et Sylviane. C’est le résultat d’une recherche, sans adresse permanente. On y accède en cherchant le nom dans la collection de tombes de Geneanet."
+   "he": "הסריקה מאשרת את קברו של Jacob Ben Mouha ב-Albert ממקור שני, ומראה שאין באוסף הזה קבר של אף אחד אחר מהעץ. זה לא אומר שאין להם קבר: האוסף נבנה בידי מתנדבים שמצלמים בתי קברות בצרפת, ובתי הקברות היהודיים של אוראן, Misserghin ו-Sidi-Bel-Abbès כמעט אינם בו. Etoile Medioni אינה קשורה אלינו בשום תעודה, והיא נרשמת כאן רק מפני שנקברה ליד טולוז, שבה חיו Georges Nehamia ו-Sylviane. בחיפוש הזה נתתי את שמות המשפחה שלנו באוסף הקברים של Geneanet. זאת תוצאת חיפוש ולא רשומה, ולכן אין לה כתובת קבועה.",
+   "en": "The sweep confirms Jacob Ben Mouha’s grave at Albert from a second source, and shows that this collection holds no grave of anyone else in the tree. That does not mean they have none: the collection is built by volunteers photographing cemeteries in France, and the Jewish cemeteries of Oran, Misserghin and Sidi-Bel-Abbès are barely in it. Etoile Medioni is tied to us by no record, and she is noted here only because she was buried beside Toulouse, where Georges Nehamia and Sylviane lived. In this search I put our family names into Geneanet’s cemetery collection. It is a search result and not a record, so it has no permanent address.",
+   "fr": "Le balayage confirme la tombe de Jacob Ben Mouha à Albert par une seconde source et montre que cette collection ne contient la sépulture d’aucune autre personne de l’arbre. Cela ne veut pas dire qu’ils n’en ont pas : la collection est bâtie par des bénévoles photographiant les cimetières de France, et les cimetières juifs d’Oran, de Misserghin et de Sidi-Bel-Abbès y figurent à peine. Etoile Medioni ne nous est liée par aucun acte ; elle n’est notée ici que parce qu’elle repose près de Toulouse, où vécurent Georges Nehamia et Sylviane. Dans cette recherche j’ai porté nos patronymes dans la collection des cimetières de Geneanet. C’est un résultat de recherche et non une fiche : il n’a pas d’adresse permanente."
   }
  },
  {
@@ -4291,9 +4296,9 @@ const DOCS=[
    "fr": "Une recherche sur le nom Benhamou avec le prénom Moise, synonymes compris : aucun résultat. Une recherche par déposant, Benhamou Lucien : un seul résultat, la Feuille de Témoignage pour Esther."
   },
   "note": {
-   "he": "אלה שתי תוצאות ריקות, והן אומרות משהו. Moïse אינו במאגר הגדול בעולם של קורבנות השואה, וגם לא במאגר המגורשים של מוזיאון השואה בפריז, שנבדק קודם. ועוד: כשבנו Lucien בא ב-1992 להנציח, הוא מילא דף אחד בלבד, על אמו. אילו גם אביו נספה, סביר שהיה ממלא גם עליו. זו ראיה שלילית ולא הוכחה, אבל שלוש בדיקות נפרדות מצביעות לאותו כיוון: Moïse לא נספה בשואה. השאלה מה עלה בגורלו נשארת פתוחה, ומקומה עכשיו ברישומי הפטירה והירושה של פריז ולא ברשימות הגירוש. אותו הדבר נכון ל-Paul. זו תוצאה של חיפוש, ואין לה כתובת קבועה. מגיעים אליה בחיפוש השם Benhamou במאגר השמות של יד ושם.",
-   "en": "These are two empty results, and they say something. Moïse is not in the largest database of Shoah victims in the world, nor in the deportee database of the Paris Shoah museum, which was checked earlier. And when his son Lucien came in 1992 to commemorate, he filled in one page only, for his mother. Had his father also perished, he would most likely have filled in one for him too. This is negative evidence and not proof, but three separate checks point the same way: Moïse did not die in the Shoah. What became of him stays open, and the place to look is now the death and succession records of Paris rather than the deportation lists. The same holds for Paul. This is the result of a search and has no permanent address. It is reached by searching the name Benhamou in Yad Vashem’s database of names.",
-   "fr": "Ce sont deux résultats vides, et ils disent quelque chose. Moïse ne figure pas dans la plus grande base de victimes de la Shoah au monde, ni dans celle des déportés du Mémorial de la Shoah, vérifiée plus tôt. De plus, lorsque son fils Lucien est venu en 1992 pour la mémoire, il n’a rempli qu’une seule feuille, celle de sa mère. Si son père avait péri lui aussi, il en aurait très probablement rempli une pour lui. C’est une preuve négative et non une certitude, mais trois vérifications distinctes vont dans le même sens : Moïse n’est pas mort dans la Shoah. Ce qu’il est devenu reste ouvert, et c’est désormais dans les actes de décès et de succession de Paris qu’il faut chercher, non dans les listes de déportation. Il en va de même pour Paul. C’est le résultat d’une recherche, sans adresse permanente. On y accède en cherchant le nom Benhamou dans la base des noms de Yad Vashem."
+   "he": "אלה שתי תוצאות ריקות, והן אומרות משהו. Moïse אינו במאגר הגדול בעולם של קורבנות השואה, וגם לא במאגר המגורשים של מוזיאון השואה בפריז, שנבדק קודם. ועוד: כשבנו Lucien בא ב-1992 להנציח, הוא מילא דף אחד בלבד, על אמו. אילו גם אביו נספה, סביר שהיה ממלא גם עליו. זו ראיה שלילית ולא הוכחה, אבל שלוש בדיקות נפרדות מצביעות לאותו כיוון: Moïse לא נספה בשואה. השאלה מה עלה בגורלו נשארת פתוחה, ומקומה עכשיו ברישומי הפטירה והירושה של פריז ולא ברשימות הגירוש. אותו הדבר נכון ל-Paul. זאת תוצאת חיפוש במאגר השמות של יד ושם ולא רשומה אחת. מגיעים אליה בחיפוש שם המשפחה במאגר.",
+   "en": "These are two empty results, and they say something. Moïse is not in the largest database of Shoah victims in the world, nor in the deportee database of the Paris Shoah museum, which was checked earlier. And when his son Lucien came in 1992 to commemorate, he filled in one page only, for his mother. Had his father also perished, he would most likely have filled in one for him too. This is negative evidence and not proof, but three separate checks point the same way: Moïse did not die in the Shoah. What became of him stays open, and the place to look is now the death and succession records of Paris rather than the deportation lists. The same holds for Paul. This is a search in Yad Vashem’s names database and not a single record. It is reached by searching the surname there.",
+   "fr": "Ce sont deux résultats vides, et ils disent quelque chose. Moïse ne figure pas dans la plus grande base de victimes de la Shoah au monde, ni dans celle des déportés du Mémorial de la Shoah, vérifiée plus tôt. De plus, lorsque son fils Lucien est venu en 1992 pour la mémoire, il n’a rempli qu’une seule feuille, celle de sa mère. Si son père avait péri lui aussi, il en aurait très probablement rempli une pour lui. C’est une preuve négative et non une certitude, mais trois vérifications distinctes vont dans le même sens : Moïse n’est pas mort dans la Shoah. Ce qu’il est devenu reste ouvert, et c’est désormais dans les actes de décès et de succession de Paris qu’il faut chercher, non dans les listes de déportation. Il en va de même pour Paul. Il s’agit d’une recherche dans la base des noms de Yad Vashem et non d’une fiche unique. On y accède en cherchant le patronyme."
   }
  },
  {
@@ -4350,9 +4355,9 @@ const DOCS=[
    "fr": "Sous Medioni figurent 17 sépultures : seize au cimetière israélite d’Oran et à celui de Saint-Eugène, et une à Tlemcen, « MEDIONI, Elgali, autres noms BEN SUSSAN et DAHAN, décédé le 3 novembre 1881, né en 1828, âgé de 53 ans ». Sous Bendahan, deux, toutes deux à Oran : Albert, 1886–1907, et Moïse, 1881–1956. Sous Sayag, Abekacera, Sananes, Teboul, Azerad et Ben Mouha, rien."
   },
   "note": {
-   "he": "אף אחד מהקברים האלה אינו שלנו בוודאות, אבל הממצא עצמו חשוב: בית הקברות היהודי של אוראן, שבו נקברו Chaloum, Esther Sayac, Zahra ו-Messaoud, מאונדקס ונגיש. שני קברי Bendahan באוראן שייכים לדור של אביה של Alice Aziza ולדור שלפניו, ושווה לבדוק אותם. הקבר מתלמסאן מעניין מסיבה אחרת: Elgali הוא El Ghali, ובתלמסאן של אותן שנים כבר זיהינו בית אב של Ghali Medioni, ושמות המשפחה הנוספים Ben Sussan ו-Dahan קושרים גם את בית האב של Moïse Medioni שאשתו Johar bent Sussan. הרשומה הזאת היא תוצאת חיפוש ולא תעודה של אדם: היא מראה מה יש ומה אין במאגר על בית הקברות עצמו. אין לה כתובת קבועה. מגיעים אליה בחיפוש השמות Medioni ו-Bendahan ברישום הקבורה היהודי העולמי (JOWBR) של JewishGen.",
-   "en": "None of these graves is certainly ours, but the find itself matters: the Jewish cemetery of Oran, where Chaloum, Esther Sayac, Zahra and Messaoud were buried, is indexed and reachable. The two Bendahan graves at Oran belong to the generation of Alice Aziza’s father and the one before it, and are worth checking. The Tlemcen grave is interesting for another reason: Elgali is El Ghali, and in the Tlemcen of those years we have already identified a household of Ghali Medioni, while the other surnames Ben Sussan and Dahan also tie in the household of Moïse Medioni, whose wife was Johar bent Sussan. This entry is the result of a search and not a person’s record: it shows what the registry holds, and what it does not, about the cemetery itself. It has no permanent address. It is reached by searching the names Medioni and Bendahan in JewishGen’s worldwide burial registry (JOWBR).",
-   "fr": "Aucune de ces sépultures n’est certainement la nôtre, mais la trouvaille compte : le cimetière israélite d’Oran, où furent enterrés Chaloum, Esther Sayac, Zahra et Messaoud, est indexé et accessible. Les deux sépultures Bendahan d’Oran appartiennent à la génération du père d’Alice Aziza et à la précédente : elles méritent un examen. Celle de Tlemcen intéresse pour une autre raison : Elgali est El Ghali, et dans le Tlemcen de ces années nous avons déjà repéré un foyer de Ghali Medioni, tandis que les autres noms Ben Sussan et Dahan rattachent aussi le foyer de Moïse Medioni, dont l’épouse était Johar bent Sussan. Cette fiche est le résultat d’une recherche et non l’acte d’une personne : elle montre ce que le registre contient, et ce qu’il ne contient pas, sur le cimetière lui-même. Elle n’a pas d’adresse permanente. On y accède en cherchant les noms Medioni et Bendahan dans le registre mondial des sépultures (JOWBR) de JewishGen."
+   "he": "אף אחד מהקברים האלה אינו שלנו בוודאות, אבל הממצא עצמו חשוב: בית הקברות היהודי של אוראן, שבו נקברו Chaloum, Esther Sayac, Zahra ו-Messaoud, מאונדקס ונגיש. שני קברי Bendahan באוראן שייכים לדור של אביה של Alice Aziza ולדור שלפניו, ושווה לבדוק אותם. הקבר מתלמסאן מעניין מסיבה אחרת: Elgali הוא El Ghali, ובתלמסאן של אותן שנים כבר זיהינו בית אב של Ghali Medioni, ושמות המשפחה הנוספים Ben Sussan ו-Dahan קושרים גם את בית האב של Moïse Medioni שאשתו Johar bent Sussan. הרשומה הזאת היא תוצאת חיפוש ולא תעודה של אדם: היא מראה מה יש ומה אין במאגר על בית הקברות עצמו. זאת תוצאת חיפוש ברשם הקברים של JewishGen. מגיעים אליה בחיפוש שם המשפחה או שם בית הקברות.",
+   "en": "None of these graves is certainly ours, but the find itself matters: the Jewish cemetery of Oran, where Chaloum, Esther Sayac, Zahra and Messaoud were buried, is indexed and reachable. The two Bendahan graves at Oran belong to the generation of Alice Aziza’s father and the one before it, and are worth checking. The Tlemcen grave is interesting for another reason: Elgali is El Ghali, and in the Tlemcen of those years we have already identified a household of Ghali Medioni, while the other surnames Ben Sussan and Dahan also tie in the household of Moïse Medioni, whose wife was Johar bent Sussan. This entry is the result of a search and not a person’s record: it shows what the registry holds, and what it does not, about the cemetery itself. This is a search in JewishGen’s burial registry. It is reached by searching the surname or the cemetery’s name.",
+   "fr": "Aucune de ces sépultures n’est certainement la nôtre, mais la trouvaille compte : le cimetière israélite d’Oran, où furent enterrés Chaloum, Esther Sayac, Zahra et Messaoud, est indexé et accessible. Les deux sépultures Bendahan d’Oran appartiennent à la génération du père d’Alice Aziza et à la précédente : elles méritent un examen. Celle de Tlemcen intéresse pour une autre raison : Elgali est El Ghali, et dans le Tlemcen de ces années nous avons déjà repéré un foyer de Ghali Medioni, tandis que les autres noms Ben Sussan et Dahan rattachent aussi le foyer de Moïse Medioni, dont l’épouse était Johar bent Sussan. Cette fiche est le résultat d’une recherche et non l’acte d’une personne : elle montre ce que le registre contient, et ce qu’il ne contient pas, sur le cimetière lui-même. Il s’agit d’une recherche dans le registre des sépultures de JewishGen. On y accède par le patronyme ou le nom du cimetière."
   }
  },
  {
@@ -4533,9 +4538,9 @@ const DOCS=[
    "fr": "Une recherche dans les collections d’arbres. L’arbre mondial Geni et l’arbre AGUENOU donnent Chaloum né en 1814 dans la région de Tlemcen, mort le 24 juin 1892 à Oran, fils de Samuel El Medioni et de Zahra née Sayag, marié à Esther née Sayag, huit enfants. L’arbre MAZAN le donne né en 1819 à Tlemcen, même date de décès, mêmes parents, et lui donne un frère, Messaoud. L’arbre Gonella donne Zahra née Sayag, 1771-1867, et son fils Chaloum, sans parents. La fiche Geni de Samuel El Medioni ne porte que sa femme et son fils, sans parents."
   },
   "note": {
-   "he": "שלושה אילנות שאינם תלויים זה בזה מוסרים את אותו זוג הורים ואת אותו תאריך פטירה שקראנו בתעודה מ-1892, ואילן אחד מוסר גם את האח Messaoud, שאותו מצאנו בתעודות. חשוב מזה מה שאין: בשום אילן אין דור מעל Samuel ו-Zahra. התקרה אחת בכל מקום, ולכן רק פנקסי Tlemcen, כתובות או פנקסי קהילה יפרצו אותה. באילן Geni מופיע גם \"Messaoud Prosper Asher\" כאחד מבניו של Chaloum, וייתכן שמשם בא השם Prosper שבמשפחה חשבו שהוא שמו של אבי הסב. זו תוצאה של חיפוש, ואין לה כתובת קבועה. מגיעים אליה בחיפוש השם Chaloum Medioni באילנות היוחסין של MyHeritage.",
-   "en": "Three trees that do not depend on one another give the same pair of parents and the same death date that we read in the record of 1892, and one of them also gives the brother Messaoud, whom we found in records. What matters more is what is missing: no tree holds a generation above Samuel and Zahra. The ceiling is the same everywhere, so only the Tlemcen registers, ketubot or community registers will break it. The Geni tree also carries \"Messaoud Prosper Asher\" as one of Chaloum’s sons, which may be where the name Prosper came from that the family took for the grandfather’s father’s name. This is the result of a search and has no permanent address. It is reached by searching the name Chaloum Medioni in MyHeritage’s family trees.",
-   "fr": "Trois arbres indépendants donnent le même couple de parents et la même date de décès que l’acte de 1892, et l’un d’eux donne aussi le frère Messaoud, que les actes nous avaient déjà donné. Plus important : aucun arbre ne porte de génération au-dessus de Samuel et Zahra. Le plafond est partout le même ; seuls les registres de Tlemcen, les ketoubot ou les registres communautaires le perceront. L’arbre Geni porte également « Messaoud Prosper Asher » parmi les fils de Chaloum : c’est peut-être de là que vient le prénom Prosper que la famille prêtait au père du grand-père. C’est le résultat d’une recherche, sans adresse permanente. On y accède en cherchant le nom Chaloum Medioni dans les arbres de MyHeritage."
+   "he": "שלושה אילנות שאינם תלויים זה בזה מוסרים את אותו זוג הורים ואת אותו תאריך פטירה שקראנו בתעודה מ-1892, ואילן אחד מוסר גם את האח Messaoud, שאותו מצאנו בתעודות. חשוב מזה מה שאין: בשום אילן אין דור מעל Samuel ו-Zahra. התקרה אחת בכל מקום, ולכן רק פנקסי Tlemcen, כתובות או פנקסי קהילה יפרצו אותה. באילן Geni מופיע גם \"Messaoud Prosper Asher\" כאחד מבניו של Chaloum, וייתכן שמשם בא השם Prosper שבמשפחה חשבו שהוא שמו של אבי הסב. זאת רשימת ההתאמות שהאתר מציע לעץ שלנו, והיא משתנה.",
+   "en": "Three trees that do not depend on one another give the same pair of parents and the same death date that we read in the record of 1892, and one of them also gives the brother Messaoud, whom we found in records. What matters more is what is missing: no tree holds a generation above Samuel and Zahra. The ceiling is the same everywhere, so only the Tlemcen registers, ketubot or community registers will break it. The Geni tree also carries \"Messaoud Prosper Asher\" as one of Chaloum’s sons, which may be where the name Prosper came from that the family took for the grandfather’s father’s name. This is the list of matches the site offers our tree, and it changes.",
+   "fr": "Trois arbres indépendants donnent le même couple de parents et la même date de décès que l’acte de 1892, et l’un d’eux donne aussi le frère Messaoud, que les actes nous avaient déjà donné. Plus important : aucun arbre ne porte de génération au-dessus de Samuel et Zahra. Le plafond est partout le même ; seuls les registres de Tlemcen, les ketoubot ou les registres communautaires le perceront. L’arbre Geni porte également « Messaoud Prosper Asher » parmi les fils de Chaloum : c’est peut-être de là que vient le prénom Prosper que la famille prêtait au père du grand-père. C’est la liste des correspondances que le site propose à notre arbre, et elle change."
   },
   "people": [
    "c1a",
@@ -4614,9 +4619,9 @@ const DOCS=[
    "fr": "Lucien Benhamou. Naissance 1931. Décès 1996. Sépulture : cimetière parisien de Bagneux, Bagneux, France. Notes : Bikur Cholim de Montmartre."
   },
   "note": {
-   "he": "הרישום נותן את מקום קבורתו: בית הקברות של בניו, בחלקה של חברת Bikur Cholim de Montmartre. מה שמקשר אותו ל-Lucien שלנו הוא השם ושתי השנים, 1931 ו-1996, שמתאימות בדיוק, והעובדה שנפטר בפריז, כך שקבורה בבית קברות פריזאי מתבקשת. הרישום עצמו לא נותן שמות הורים, ולכן הזיהוי סביר ולא מוכח. באותה חלקה רשום גם Moise Benhamou, בלי תאריכים, והוא עשוי להיות אביו. לרישום אין כתובת קבועה. מגיעים אליו בחיפוש השם Benhamou ברישום הקבורה היהודי העולמי (JOWBR) של JewishGen, צרפת.",
-   "en": "The entry gives his burial place: the Paris cemetery of Bagneux, in the plot of the Bikur Cholim de Montmartre society. What ties it to our Lucien is the name and both years, 1931 and 1996, which match exactly, and his death at Paris, which makes a Paris cemetery the natural place. The entry itself names no parents, so the identification is likely and not proven. A Moise Benhamou, with no dates, is listed in the same plot and may be his father. The entry has no permanent address. It is reached by searching the name Benhamou in JewishGen’s worldwide burial registry (JOWBR), France.",
-   "fr": "La fiche donne le lieu de sa sépulture : le cimetière parisien de Bagneux, dans la concession de la société Bikur Cholim de Montmartre. Ce qui la rattache à notre Lucien, c’est le nom et les deux années, 1931 et 1996, qui concordent exactement, ainsi que son décès à Paris, qui rend naturel un cimetière parisien. La fiche elle-même ne nomme aucun parent : l’identification est probable et non prouvée. La fiche n’a pas d’adresse permanente. On y accède en cherchant le nom Benhamou dans le registre mondial des sépultures (JOWBR) de JewishGen, France."
+   "he": "הרישום נותן את מקום קבורתו: בית הקברות של בניו, בחלקה של חברת Bikur Cholim de Montmartre. מה שמקשר אותו ל-Lucien שלנו הוא השם ושתי השנים, 1931 ו-1996, שמתאימות בדיוק, והעובדה שנפטר בפריז, כך שקבורה בבית קברות פריזאי מתבקשת. הרישום עצמו לא נותן שמות הורים, ולכן הזיהוי סביר ולא מוכח. באותה חלקה רשום גם Moise Benhamou, בלי תאריכים, והוא עשוי להיות אביו. רשומת הקבורה עצמה נפתחת רק מתוך חיפוש ברשם, ולכן אין לה כתובת קבועה. מחפשים Ben Hamou בבית הקברות Bagneux.",
+   "en": "The entry gives his burial place: the Paris cemetery of Bagneux, in the plot of the Bikur Cholim de Montmartre society. What ties it to our Lucien is the name and both years, 1931 and 1996, which match exactly, and his death at Paris, which makes a Paris cemetery the natural place. The entry itself names no parents, so the identification is likely and not proven. A Moise Benhamou, with no dates, is listed in the same plot and may be his father. The burial entry itself opens only from a search in the registry, so it has no permanent address. One searches Ben Hamou in the Bagneux cemetery.",
+   "fr": "La fiche donne le lieu de sa sépulture : le cimetière parisien de Bagneux, dans la concession de la société Bikur Cholim de Montmartre. Ce qui la rattache à notre Lucien, c’est le nom et les deux années, 1931 et 1996, qui concordent exactement, ainsi que son décès à Paris, qui rend naturel un cimetière parisien. La fiche elle-même ne nomme aucun parent : l’identification est probable et non prouvée. La fiche de sépulture ne s’ouvre que depuis une recherche dans le registre : elle n’a pas d’adresse permanente. On cherche Ben Hamou au cimetière de Bagneux."
   },
   "people": [
    "lbh",
@@ -5127,6 +5132,55 @@ const DOCS=[
   "people": [
    "chc"
   ]
+ },
+ {
+  "id": "d143",
+  "kind": "tree",
+  "conf": "likely",
+  "date": "2026",
+  "place": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "repo": {
+   "he": "MyHeritage: התאמות לעצים של Geni ושל Filae",
+   "en": "MyHeritage: matches to trees on Geni and Filae",
+   "fr": "MyHeritage : correspondances avec des arbres de Geni et de Filae"
+  },
+  "title": {
+   "he": "ההתאמות שהאתר הציע לעץ שלנו, 26 בדצמבר 2026",
+   "en": "The matches the site offered our tree, 26 December 2026",
+   "fr": "Les correspondances proposées à notre arbre, le 26 décembre 2026"
+  },
+  "transcript": {
+   "he": "מתוך ההתאמות: Zahra Medioni נולדה ב-16 ביולי 1858 ונפטרה ב-1943 באוראן. Farget נפטרה ב-12 בינואר 1962 ב-Misserghin. Hanna נולדה ב-20 ביוני 1861, ובתה Esther Beddock. Zaharah Cohen נולדה ב-28 במרץ 1867. David נולד ב-26 באוקטובר 1897 ונפטר ב-5 באוגוסט 1899 באוראן. Abraham יליד 1883 נפטר ב-25 באוקטובר 1891. Abraham יליד 1894 נשא את Thamar Achour. Esther ילידת 1881 נישאה ל-Messaoud Prosper Bedouck. Eliaou Isaac נשא את Élise Ben Hammou. ל-Chaloum יליד 1873 ולאשתו נולדו Emma, Elie ו-Cécile. Esther ילידת 1896 נישאה ל-Chaloum Beddoh. Rachel ילידת 1896 נפטרה ב-26 במאי 1968. Israël נפטר ב-1933 ונשא את Sultana Achach; Joseph נפטר ב-1935 ונשא את Maria Remedios Sanchez; להם אח בשם Messaoud Cazorla. ל-Esther Sayac אח בשם Joseph Sayag. Messaoud, 1900 עד 1972, נפטר ב-Bondy.",
+   "en": "From the matches: Zahra Medioni was born 16 July 1858 and died in 1943 at Oran. Farget died 12 January 1962 at Misserghin. Hanna was born 20 June 1861 and had a daughter, Esther Beddock. Zaharah Cohen was born 28 March 1867. David was born 26 October 1897 and died 5 August 1899 at Oran. The Abraham born 1883 died 25 October 1891. The Abraham born 1894 married Thamar Achour. The Esther born 1881 married Messaoud Prosper Bedouck. Eliaou Isaac married Élise Ben Hammou. The Chaloum born 1873 and his wife had Emma, Elie and Cécile. The Esther born 1896 married Chaloum Beddoh. The Rachel born 1896 died 26 May 1968. Israël died in 1933 and married Sultana Achach; Joseph died in 1935 and married Maria Remedios Sanchez; they had a brother, Messaoud Cazorla. Esther Sayac had a brother, Joseph Sayag. Messaoud, 1900 to 1972, died at Bondy.",
+   "fr": "D’après les correspondances : Zahra Medioni est née le 16 juillet 1858 et morte en 1943 à Oran. Farget est morte le 12 janvier 1962 à Misserghin. Hanna est née le 20 juin 1861 et a eu une fille, Esther Beddock. Zaharah Cohen est née le 28 mars 1867. David est né le 26 octobre 1897 et mort le 5 août 1899 à Oran. L’Abraham né en 1883 est mort le 25 octobre 1891. L’Abraham né en 1894 a épousé Thamar Achour. L’Esther née en 1881 a épousé Messaoud Prosper Bedouck. Eliaou Isaac a épousé Élise Ben Hammou. Le Chaloum né en 1873 et sa femme ont eu Emma, Elie et Cécile. L’Esther née en 1896 a épousé Chaloum Beddoh. La Rachel née en 1896 est morte le 26 mai 1968. Israël est mort en 1933, marié à Sultana Achach ; Joseph en 1935, marié à Maria Remedios Sanchez ; ils avaient un frère, Messaoud Cazorla. Esther Sayac avait un frère, Joseph Sayag. Messaoud, 1900 à 1972, est mort à Bondy."
+  },
+  "note": {
+   "he": "אלה עצים שאנשים בנו, לא תעודות, ולכן כל מה שבא מכאן מסומן כסביר ולא כמתועד. אלה הצעות של האתר, ואין להן כתובת קבועה. מה שאפשר לבדוק מול תעודה, ייבדק.",
+   "en": "These are trees that people built, not records, so everything from here is marked likely and not documented. They are suggestions made by the site and have no permanent address. Whatever can be checked against a record will be.",
+   "fr": "Ce sont des arbres construits par des particuliers, non des actes : tout ce qui en vient est donné comme probable et non comme documenté. Ce sont des suggestions du site, sans adresse permanente. Ce qui peut être vérifié sur un acte le sera."
+  },
+  "people": [
+   "zah",
+   "far",
+   "han",
+   "q2",
+   "ee4",
+   "ab1",
+   "ee3",
+   "ee1",
+   "ee2",
+   "ch3",
+   "esm",
+   "ram",
+   "isr",
+   "jsp",
+   "c1b",
+   "pm"
+  ]
  }
 ];
 const PLACES=[
@@ -5522,6 +5576,10 @@ const PEOPLE=[
     [
      "נישואין",
      "22 במרץ 1893, אוראן"
+    ],
+    [
+     "לידה",
+     "28 במרץ 1867, אוראן"
     ]
    ],
    "en": [
@@ -5532,6 +5590,10 @@ const PEOPLE=[
     [
      "Married",
      "22 March 1893, Oran"
+    ],
+    [
+     "Born",
+     "28 March 1867, Oran"
     ]
    ],
    "fr": [
@@ -5542,6 +5604,10 @@ const PEOPLE=[
     [
      "Mariage",
      "22 mars 1893, Oran"
+    ],
+    [
+     "Naissance",
+     "28 mars 1867, Oran"
     ]
    ]
   },
@@ -5565,6 +5631,9 @@ const PEOPLE=[
    ],
    [
     "d15"
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [
@@ -5814,6 +5883,10 @@ const PEOPLE=[
     [
      "ילדים",
      "שישה, לפי אילן היוחסין של David Gordon; שמותיהם מוסתרים בו"
+    ],
+    [
+     "מקום הפטירה",
+     "Bondy, לפי העצים, וזה מתאים לקבר שם"
     ]
    ],
    "en": [
@@ -5860,6 +5933,10 @@ const PEOPLE=[
     [
      "Children",
      "six, according to David Gordon’s tree, whose names it hides"
+    ],
+    [
+     "Where he died",
+     "Bondy, by the trees, which fits the grave there"
     ]
    ],
    "fr": [
@@ -5906,6 +5983,10 @@ const PEOPLE=[
     [
      "Enfants",
      "six, d’après l’arbre de David Gordon, qui en masque les noms"
+    ],
+    [
+     "Lieu du décès",
+     "Bondy, d’après les arbres, ce qui s’accorde avec la tombe"
     ]
    ]
   },
@@ -5933,6 +6014,9 @@ const PEOPLE=[
    ],
    [
     "d2"
+   ],
+   [
+    "d143"
    ]
   ],
   "docs": [
@@ -6385,6 +6469,10 @@ const PEOPLE=[
     [
      "פטירה",
      "26 בינואר 1891, אוראן, רובע Saint-Antoine"
+    ],
+    [
+     "אח",
+     "Joseph Sayag, לפי שני עצים"
     ]
    ],
    "en": [
@@ -6403,6 +6491,10 @@ const PEOPLE=[
     [
      "Died",
      "26 January 1891, Oran, Saint-Antoine quarter"
+    ],
+    [
+     "Brother",
+     "Joseph Sayag, in two trees"
     ]
    ],
    "fr": [
@@ -6421,6 +6513,10 @@ const PEOPLE=[
     [
      "Décès",
      "26 janvier 1891, Oran, quartier Saint-Antoine"
+    ],
+    [
+     "Frère",
+     "Joseph Sayag, d’après deux arbres"
     ]
    ]
   },
@@ -6456,6 +6552,9 @@ const PEOPLE=[
    ],
    [
     "d126"
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [
@@ -6786,7 +6885,11 @@ const PEOPLE=[
     ],
     [
      "קבורה",
-     "כנראה בבית הקברות הצבאי הלאומי של Albert שב-Somme"
+     "הנקרופוליס הלאומי של Albert, Somme; מספר הקבר על הלוח נראה 1027 או 1047"
+    ],
+    [
+     "איפה זה",
+     "59 rue du 11 Novembre, Albert, על הדרך D938 לכיוון Péronne; הנקודה 49.9964, 2.6629"
     ]
    ],
    "en": [
@@ -6833,6 +6936,10 @@ const PEOPLE=[
     [
      "Buried",
      "probably in the national war cemetery of Albert in the Somme"
+    ],
+    [
+     "Where it is",
+     "59 rue du 11 Novembre, Albert, on the D938 toward Péronne; the point 49.9964, 2.6629"
     ]
    ],
    "fr": [
@@ -6878,7 +6985,11 @@ const PEOPLE=[
     ],
     [
      "Sépulture",
-     "probablement à la nécropole nationale d’Albert, dans la Somme"
+     "Nécropole nationale d’Albert, Somme ; le numéro sur la plaque se lit 1027 ou 1047"
+    ],
+    [
+     "Où c’est",
+     "59 rue du 11 Novembre, Albert, sur la D938 vers Péronne ; le point 49.9964, 2.6629"
     ]
    ]
   },
@@ -8065,6 +8176,10 @@ const PEOPLE=[
     [
      "קבורה",
      "בית הקברות של בניו, בחלקת חברת Bikur Cholim de Montmartre"
+    ],
+    [
+     "לידה",
+     "8 בינואר 1931, אוראן; שמו המלא Lucien Samuel"
     ]
    ],
    "en": [
@@ -8091,6 +8206,10 @@ const PEOPLE=[
     [
      "Burial",
      "The Paris cemetery of Bagneux, in the Bikur Cholim de Montmartre plot"
+    ],
+    [
+     "Born",
+     "8 January 1931, Oran; his full name was Lucien Samuel"
     ]
    ],
    "fr": [
@@ -8117,6 +8236,10 @@ const PEOPLE=[
     [
      "Sépulture",
      "Cimetière parisien de Bagneux, concession Bikur Cholim de Montmartre"
+    ],
+    [
+     "Naissance",
+     "8 janvier 1931, Oran ; son nom complet était Lucien Samuel"
     ]
    ]
   },
@@ -8141,6 +8264,9 @@ const PEOPLE=[
    ],
    [
     "d92"
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [
@@ -8384,6 +8510,10 @@ const PEOPLE=[
     [
      "פטירה",
      "27 במאי 1887, אוראן"
+    ],
+    [
+     "אחות",
+     "Sultana Enkaoua לבית Roubach, לפי עץ ב-Geni"
     ]
    ],
    "en": [
@@ -8402,6 +8532,10 @@ const PEOPLE=[
     [
      "Died",
      "27 May 1887, Oran"
+    ],
+    [
+     "Sister",
+     "Sultana Enkaoua née Roubach, in a tree on Geni"
     ]
    ],
    "fr": [
@@ -8420,6 +8554,10 @@ const PEOPLE=[
     [
      "Décès",
      "27 mai 1887, Oran"
+    ],
+    [
+     "Sœur",
+     "Sultana Enkaoua née Roubach, d’après un arbre sur Geni"
     ]
    ]
   },
@@ -8446,6 +8584,9 @@ const PEOPLE=[
    [
     "d51",
     ""
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [],
@@ -9339,6 +9480,10 @@ const PEOPLE=[
     [
      "נישואין",
      "14 בפברואר 1877, Misserghin, עם Maklouf Lasry"
+    ],
+    [
+     "לידה ופטירה",
+     "16 ביולי 1858; נפטרה ב-1943 באוראן"
     ]
    ],
    "en": [
@@ -9349,6 +9494,10 @@ const PEOPLE=[
     [
      "Married",
      "14 February 1877, Misserghin, to Maklouf Lasry"
+    ],
+    [
+     "Born and died",
+     "16 July 1858; died 1943 at Oran"
     ]
    ],
    "fr": [
@@ -9359,6 +9508,10 @@ const PEOPLE=[
     [
      "Mariage",
      "14 février 1877, Misserghin, avec Maklouf Lasry"
+    ],
+    [
+     "Naissance et décès",
+     "16 juillet 1858 ; morte en 1943 à Oran"
     ]
    ]
   },
@@ -9383,6 +9536,9 @@ const PEOPLE=[
    [
     "d60",
     ""
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [
@@ -9763,6 +9919,10 @@ const PEOPLE=[
     [
      "נישואין",
      "21 במאי 1890, אוראן, עם Salomon Beddoh"
+    ],
+    [
+     "לידה",
+     "20 ביוני 1861, אוראן"
     ]
    ],
    "en": [
@@ -9773,6 +9933,10 @@ const PEOPLE=[
     [
      "Married",
      "21 May 1890, Oran, to Salomon Beddoh"
+    ],
+    [
+     "Born",
+     "20 June 1861, Oran"
     ]
    ],
    "fr": [
@@ -9783,6 +9947,10 @@ const PEOPLE=[
     [
      "Mariage",
      "21 mai 1890, Oran, avec Salomon Beddoh"
+    ],
+    [
+     "Naissance",
+     "20 juin 1861, Oran"
     ]
    ]
   },
@@ -9795,6 +9963,9 @@ const PEOPLE=[
    [
     "d55",
     ""
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [
@@ -9908,6 +10079,10 @@ const PEOPLE=[
     [
      "פטירה",
      "23 באוקטובר 1900, Misserghin"
+    ],
+    [
+     "שם נוסף",
+     "באחד העצים הוא נקרא Messaoud Prosper Asher Medioni"
     ]
    ],
    "en": [
@@ -9922,6 +10097,10 @@ const PEOPLE=[
     [
      "Died",
      "23 October 1900, Misserghin"
+    ],
+    [
+     "Another name",
+     "One tree calls him Messaoud Prosper Asher Medioni"
     ]
    ],
    "fr": [
@@ -9936,6 +10115,10 @@ const PEOPLE=[
     [
      "Décès",
      "23 octobre 1900, Misserghin"
+    ],
+    [
+     "Autre nom",
+     "Un arbre l’appelle Messaoud Prosper Asher Medioni"
     ]
    ]
   },
@@ -9959,6 +10142,9 @@ const PEOPLE=[
    ],
    [
     "d126"
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [
@@ -10891,6 +11077,9 @@ const PEOPLE=[
   },
   "docs": [
    "d9"
+  ],
+  "spouse": [
+   "chb"
   ]
  },
  {
@@ -10903,6 +11092,9 @@ const PEOPLE=[
   "src": [
    [
     "d9"
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [],
@@ -10915,18 +11107,30 @@ const PEOPLE=[
     [
      "לידה",
      "12 במרץ 1896, Misserghin (תאומה)"
+    ],
+    [
+     "פטירה",
+     "26 במאי 1968"
     ]
    ],
    "en": [
     [
      "Born",
      "12 March 1896, Misserghin (twin)"
+    ],
+    [
+     "Died",
+     "26 May 1968"
     ]
    ],
    "fr": [
     [
      "Naissance",
      "12 mars 1896, Misserghin (jumelle)"
+    ],
+    [
+     "Décès",
+     "26 mai 1968"
     ]
    ]
   },
@@ -11153,6 +11357,9 @@ const PEOPLE=[
   "docs": [
    "d20",
    "d107"
+  ],
+  "spouse": [
+   "mpb"
   ]
  },
  {
@@ -11215,6 +11422,9 @@ const PEOPLE=[
   "docs": [
    "d21",
    "d67"
+  ],
+  "spouse": [
+   "ebh"
   ]
  },
  {
@@ -11285,6 +11495,9 @@ const PEOPLE=[
   },
   "docs": [
    "d14"
+  ],
+  "spouse": [
+   "tac"
   ]
  },
  {
@@ -11297,6 +11510,9 @@ const PEOPLE=[
   "src": [
    [
     "d22"
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [],
@@ -11309,18 +11525,30 @@ const PEOPLE=[
     [
      "לידה",
      "26 באוקטובר 1897, Misserghin"
+    ],
+    [
+     "לידה ופטירה",
+     "26 באוקטובר 1897; נפטר ב-5 באוגוסט 1899 באוראן"
     ]
    ],
    "en": [
     [
      "Born",
      "26 October 1897, Misserghin"
+    ],
+    [
+     "Born and died",
+     "26 October 1897; died 5 August 1899 at Oran"
     ]
    ],
    "fr": [
     [
      "Naissance",
      "26 octobre 1897, Misserghin"
+    ],
+    [
+     "Naissance et décès",
+     "26 octobre 1897 ; mort le 5 août 1899 à Oran"
     ]
    ]
   },
@@ -11442,6 +11670,9 @@ const PEOPLE=[
   "src": [
    [
     "d18"
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [],
@@ -11458,6 +11689,10 @@ const PEOPLE=[
     [
      "נישואין",
      "יולי 1926, אוראן, עם Sultana Achach"
+    ],
+    [
+     "פטירה",
+     "1933, אוראן"
     ]
    ],
    "en": [
@@ -11468,6 +11703,10 @@ const PEOPLE=[
     [
      "Married",
      "July 1926, Oran, to Sultana Achach"
+    ],
+    [
+     "Died",
+     "1933, Oran"
     ]
    ],
    "fr": [
@@ -11478,6 +11717,10 @@ const PEOPLE=[
     [
      "Mariage",
      "juillet 1926, Oran, avec Sultana Achach"
+    ],
+    [
+     "Décès",
+     "1933, Oran"
     ]
    ]
   },
@@ -11488,6 +11731,9 @@ const PEOPLE=[
   },
   "docs": [
    "d18"
+  ],
+  "spouse": [
+   "sac"
   ]
  },
  {
@@ -11500,6 +11746,9 @@ const PEOPLE=[
   "src": [
    [
     "d19"
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [],
@@ -11516,6 +11765,10 @@ const PEOPLE=[
     [
      "נישואין",
      "8 באוגוסט 1923, אוראן, עם Marie Remédios Sanchez"
+    ],
+    [
+     "פטירה",
+     "1935, אוראן"
     ]
    ],
    "en": [
@@ -11526,6 +11779,10 @@ const PEOPLE=[
     [
      "Married",
      "8 August 1923, Oran, to Marie Remédios Sanchez"
+    ],
+    [
+     "Died",
+     "1935, Oran"
     ]
    ],
    "fr": [
@@ -11536,6 +11793,10 @@ const PEOPLE=[
     [
      "Mariage",
      "8 août 1923, Oran, avec Marie Remédios Sanchez"
+    ],
+    [
+     "Décès",
+     "1935, Oran"
     ]
    ]
   },
@@ -11546,6 +11807,9 @@ const PEOPLE=[
   },
   "docs": [
    "d19"
+  ],
+  "spouse": [
+   "mrs"
   ]
  },
  {
@@ -11643,6 +11907,9 @@ const PEOPLE=[
    ],
    [
     "d46"
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [],
@@ -11663,6 +11930,10 @@ const PEOPLE=[
     [
      "פטירה",
      "12 בינואר 1962, Misserghin"
+    ],
+    [
+     "פטירה",
+     "12 בינואר 1962, Misserghin"
     ]
    ],
    "en": [
@@ -11677,6 +11948,10 @@ const PEOPLE=[
     [
      "Died",
      "12 January 1962, Misserghin"
+    ],
+    [
+     "Died",
+     "12 January 1962, Misserghin"
     ]
    ],
    "fr": [
@@ -11687,6 +11962,10 @@ const PEOPLE=[
     [
      "Mariage",
      "21 mars 1900, Misserghin, avec Ichoua Cohen"
+    ],
+    [
+     "Décès",
+     "12 janvier 1962, Misserghin"
     ],
     [
      "Décès",
@@ -11728,6 +12007,9 @@ const PEOPLE=[
    ],
    [
     "d107"
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [],
@@ -11744,6 +12026,10 @@ const PEOPLE=[
     [
      "נפטר",
      "1891, לפי אילן יוחסין"
+    ],
+    [
+     "פטירה",
+     "25 באוקטובר 1891, אוראן, בגיל שמונה"
     ]
    ],
    "en": [
@@ -11754,6 +12040,10 @@ const PEOPLE=[
     [
      "Died",
      "1891, per a family tree"
+    ],
+    [
+     "Died",
+     "25 October 1891, Oran, aged eight"
     ]
    ],
    "fr": [
@@ -11764,6 +12054,10 @@ const PEOPLE=[
     [
      "Décès",
      "1891, selon un arbre"
+    ],
+    [
+     "Décès",
+     "25 octobre 1891, Oran, à huit ans"
     ]
    ]
   },
@@ -11961,6 +12255,9 @@ const PEOPLE=[
    ],
    [
     "d32"
+   ],
+   [
+    "d143"
    ]
   ],
   "ext": [],
@@ -11976,18 +12273,30 @@ const PEOPLE=[
     [
      "לידה",
      "בין 1875 ל-1878 בערך"
+    ],
+    [
+     "שם",
+     "Messaouda, ובצרפתית Fortunée: אותו שם בשתי לשונות"
     ]
    ],
    "en": [
     [
      "Born",
      "between about 1875 and 1878"
+    ],
+    [
+     "Name",
+     "Messaouda, and Fortunée in French: the same name in two tongues"
     ]
    ],
    "fr": [
     [
      "Naissance",
      "entre 1875 et 1878 environ"
+    ],
+    [
+     "Nom",
+     "Messaouda, et Fortunée en français : le même nom en deux langues"
     ]
    ]
   },
@@ -15584,6 +15893,430 @@ const PEOPLE=[
   "docs": [
    "d129"
   ]
+ },
+ {
+  "id": "ebd",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Esther Beddock",
+  "life": "",
+  "conf": "likely",
+  "src": [
+   [
+    "d143"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "han",
+   "sbd"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "קרבה",
+     "בתם של Hanna Medioni ושל Salomon Beddoh"
+    ]
+   ],
+   "en": [
+    [
+     "Relation",
+     "Daughter of Hanna Medioni and Salomon Beddoh"
+    ]
+   ],
+   "fr": [
+    [
+     "Lien",
+     "Fille de Hanna Medioni et de Salomon Beddoh"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
+   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
+   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+  },
+  "docs": []
+ },
+ {
+  "id": "mcz",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Messaoud Cazorla",
+  "life": "",
+  "conf": "likely",
+  "src": [
+   [
+    "d143"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "mes",
+   "gab"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "קרבה",
+     "אחיהם של Israël ושל Joseph; רשום בשם המשפחה של אמו"
+    ]
+   ],
+   "en": [
+    [
+     "Relation",
+     "Brother of Israël and Joseph; registered under his mother’s surname"
+    ]
+   ],
+   "fr": [
+    [
+     "Lien",
+     "Frère d’Israël et de Joseph ; inscrit sous le nom de sa mère"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
+   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
+   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+  },
+  "docs": []
+ },
+ {
+  "id": "sac",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Sultana Achach",
+  "life": "",
+  "conf": "likely",
+  "src": [
+   [
+    "d143"
+   ]
+  ],
+  "ext": [],
+  "parents": [],
+  "spouse": [
+   "isr"
+  ],
+  "f": {
+   "he": [
+    [
+     "נישואין",
+     "אשתו של Israël Medioni"
+    ]
+   ],
+   "en": [
+    [
+     "Married",
+     "Wife of Israël Medioni"
+    ]
+   ],
+   "fr": [
+    [
+     "Mariage",
+     "Épouse d’Israël Medioni"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
+   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
+   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+  },
+  "docs": []
+ },
+ {
+  "id": "mrs",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Maria Remedios Sanchez",
+  "life": "",
+  "conf": "likely",
+  "src": [
+   [
+    "d143"
+   ]
+  ],
+  "ext": [],
+  "parents": [],
+  "spouse": [
+   "jsp"
+  ],
+  "f": {
+   "he": [
+    [
+     "נישואין",
+     "אשתו של Joseph Medioni"
+    ]
+   ],
+   "en": [
+    [
+     "Married",
+     "Wife of Joseph Medioni"
+    ]
+   ],
+   "fr": [
+    [
+     "Mariage",
+     "Épouse de Joseph Medioni"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
+   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
+   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+  },
+  "docs": []
+ },
+ {
+  "id": "mpb",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Messaoud Prosper Bedouck",
+  "life": "",
+  "conf": "likely",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [],
+  "spouse": [
+   "ee1"
+  ]
+ },
+ {
+  "id": "ebh",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Élise Ben Hammou",
+  "life": "",
+  "conf": "likely",
+  "src": [
+   [
+    "d143"
+   ]
+  ],
+  "ext": [],
+  "parents": [],
+  "spouse": [
+   "ee2"
+  ],
+  "f": {
+   "he": [
+    [
+     "נישואין",
+     "אשתו של Eliaou Isaac Medioni"
+    ]
+   ],
+   "en": [
+    [
+     "Married",
+     "Wife of Eliaou Isaac Medioni"
+    ]
+   ],
+   "fr": [
+    [
+     "Mariage",
+     "Épouse d’Eliaou Isaac Medioni"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
+   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
+   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+  },
+  "docs": []
+ },
+ {
+  "id": "tac",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Thamar Achour",
+  "life": "",
+  "conf": "likely",
+  "src": [
+   [
+    "d143"
+   ]
+  ],
+  "ext": [],
+  "parents": [],
+  "spouse": [
+   "ee3"
+  ],
+  "f": {
+   "he": [
+    [
+     "נישואין",
+     "אשתו של Abraham Medioni, יליד 1894"
+    ]
+   ],
+   "en": [
+    [
+     "Married",
+     "Wife of Abraham Medioni, born 1894"
+    ]
+   ],
+   "fr": [
+    [
+     "Mariage",
+     "Épouse d’Abraham Medioni, né en 1894"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
+   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
+   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+  },
+  "docs": []
+ },
+ {
+  "id": "chb",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Chaloum Beddoh",
+  "life": "",
+  "conf": "likely",
+  "src": [
+   [
+    "d143"
+   ]
+  ],
+  "ext": [],
+  "parents": [],
+  "spouse": [
+   "esm"
+  ],
+  "f": {
+   "he": [
+    [
+     "נישואין",
+     "בעלה של Esther Medioni, ילידת 1896"
+    ]
+   ],
+   "en": [
+    [
+     "Married",
+     "Husband of Esther Medioni, born 1896"
+    ]
+   ],
+   "fr": [
+    [
+     "Mariage",
+     "Époux d’Esther Medioni, née en 1896"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
+   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
+   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+  },
+  "docs": []
+ },
+ {
+  "id": "emm",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Emma Medioni",
+  "life": "",
+  "conf": "likely",
+  "src": [
+   [
+    "d143"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "ch3",
+   "mst"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "קרבה",
+     "בתם של Chaloum Medioni ושל Messaouda Teboul"
+    ]
+   ],
+   "en": [
+    [
+     "Relation",
+     "Daughter of Chaloum Medioni and Messaouda Teboul"
+    ]
+   ],
+   "fr": [
+    [
+     "Lien",
+     "Fille de Chaloum Medioni et de Messaouda Teboul"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
+   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
+   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+  },
+  "docs": []
+ },
+ {
+  "id": "jsy",
+  "row": "g6",
+  "gen": "g6",
+  "name": "Joseph Sayag",
+  "life": "",
+  "conf": "likely",
+  "src": [
+   [
+    "d143"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "nsy",
+   "hte"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "קרבה",
+     "אחיה של Esther Sayac, לפי שני עצים נפרדים"
+    ]
+   ],
+   "en": [
+    [
+     "Relation",
+     "Brother of Esther Sayac, in two separate trees"
+    ]
+   ],
+   "fr": [
+    [
+     "Lien",
+     "Frère d’Esther Sayac, dans deux arbres distincts"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
+   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
+   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+  },
+  "docs": []
  }
 ];
 const EVENTS=[
@@ -17762,7 +18495,6 @@ const MISSING={
   "מי ביקש מבית המשפט ב-1963 להכריז על פטירתה של Esther, והרישום שנעשה בעקבות זאת בפנקס של פריז 9 ב-8 במאי 1963. התיק של בית המשפט המחוזי של הסן והרישום עצמו עשויים לומר מי ביקש, וממילא אם Moïse היה אז בחיים.",
   "מי היה Chaloum Benhamou, יליד תלמסאן ב-21 בספטמבר 1879, שנפטר ברובע האחד-עשר של פריז ב-18 באוקטובר 1958. מעשה 1739 נקרא: בנם של Salomon Benhamou ושל Semha Benichou, אלמן של Cécile Lévy, ומקום מגוריו תלמסאן. הוריו אינם הוריו של Moïse, ולכן הוא אינו אחיו ואינו נכנס לעץ. ייתכן שהוא בן משפחה רחוק יותר.",
   "שמות חמשת אחיו ואחיותיו של סבא Nehamia Georges. אילן היוחסין של David Gordon מראה שישה ילדים ל-Messaoud Georges ול-Alice ומסתיר את שמותיהם. Isaac Medioni, 1927 עד 2002, הקבור באותה חלקה ב-Bondy, מתאים לבכור שבהם.",
-  "בן רביעי ל-Samuel Medioni ול-Esther Robas. רשימת הענפים של David Gordon מונה Charles Medioni בלי תאריכים, לצד Semha, Anna ו-Sultana שכבר נמצאו בפנקסים. לא מצאתי לו לידה במפתח של ANOM, ודף האדם באילן עצמו אינו מונה אותו.",
   "שני תיקים אישיים על שם Esther בארכיון הצבאי בקאן: AC 21 P 246160 ו-AC 21 P 423506. שניהם רשומים בקטלוג ואינם סרוקים, ויש לבקש אותם. הם יכולים להחזיק את תיק הגירוש, ואולי גם פרטים על בעלה.",
   "האם שמה של Esther חקוק על קיר השמות במוזיאון השואה בפריז. המשפחה מדברת על קיר המגורשים, ואפשר לבדוק זאת במאגר של המוזיאון.",
   "תעודת הפטירה המלאה של פולט, פריז 2025, שתיתן את שמות ההורים ותהפוך את עדות המשפחה לתעודה.",
@@ -17813,7 +18545,6 @@ const MISSING={
   "Who asked the court in 1963 to declare Esther dead, and the entry made after it in the register of Paris 9 on 8 May 1963. The case file of the regional court of the Seine and the entry itself may say who asked, and with it whether Moïse was alive then.",
   "Who the Chaloum Benhamou of 1958 was. The index of the 11th arrondissement holds a Chaloum Benhamou, born at Tlemcen on 21 September 1879, who died there on 18 October 1958. Act 1739 reads: son of Salomon Benhamou and Semha Benichou, widower of Cécile Lévy, resident at Tlemcen. His parents are not Moïse’s parents, so he is not a brother and he does not go into the tree. He may be a more distant relative.",
   "The names of the five brothers and sisters of grandfather Nehamia Georges. David Gordon’s tree shows six children for Messaoud Georges and Alice and hides their names. Isaac Medioni, 1927 to 2002, buried in the same plot at Bondy, fits the eldest of them.",
-  "A fourth child for Samuel Medioni and Esther Robas. David Gordon’s branch list names a Charles Medioni with no dates, beside Semha, Anna and Sultana, who are already found in the registers. I found no birth for him in the ANOM index, and the tree’s own person page does not list him.",
   "Two personal files in Esther’s name at the military archive in Caen: AC 21 P 246160 and AC 21 P 423506. Both are catalogue records, neither is digitised, and both have to be asked for. They may hold her deportation file, and perhaps something about her husband.",
   "Whether Esther’s name is cut into the wall of names at the Paris Shoah museum. The family speaks of the wall of the deportees, and the museum’s own database would show it.",
   "The full death record of Paulette, Paris 2025, which would give the parents’ names and turn the family’s word into a record.",
@@ -17864,7 +18595,6 @@ const MISSING={
   "Qui a demandé au tribunal, en 1963, de déclarer le décès d’Esther, et la transcription qui a suivi au registre de Paris 9e le 8 mai 1963. Le dossier du tribunal de la Seine et la transcription elle-même peuvent dire qui l’a demandée, et donc si Moïse était alors en vie.",
   "Qui était le Chaloum Benhamou de 1958. La table du 11e arrondissement porte un Chaloum Benhamou, né à Tlemcen le 21 septembre 1879, décédé dans cet arrondissement le 18 octobre 1958. L’acte n° 1739 le dit fils de Salomon Benhamou et de Semha Benichou, veuf de Cécile Lévy, domicilié à Tlemcen. Ses parents ne sont pas ceux de Moïse : il n’est donc pas son frère et n’entre pas dans l’arbre.",
   "Les noms des cinq frères et sœurs du grand-père Nehamia Georges. L’arbre de David Gordon montre six enfants à Messaoud Georges et Alice et en masque les noms. Isaac Medioni, 1927-2002, enterré dans la même concession à Bondy, conviendrait à l’aîné d’entre eux.",
-  "Un quatrième enfant pour Samuel Medioni et Esther Robas. La liste des branches de David Gordon cite un Charles Medioni sans dates, à côté de Semha, Anna et Sultana, déjà retrouvées dans les registres. Je n’ai trouvé aucune naissance à son nom dans l’index de l’ANOM, et la fiche de l’arbre elle-même ne le mentionne pas.",
   "Deux dossiers individuels au nom d’Esther au service historique de Caen : AC 21 P 246160 et AC 21 P 423506. Tous deux sont de simples notices non numérisées qu’il faut demander. Ils peuvent contenir son dossier de déportation, et peut-être des éléments sur son mari.",
   "Si le nom d’Esther figure sur le Mur des Noms au Mémorial de la Shoah à Paris. La famille évoque le mur des déportés ; la base du Mémorial permettrait de le vérifier.",
   "L’acte de décès complet de Paulette, Paris 2025, qui donnerait le nom des parents et transformerait la parole de la famille en acte.",
