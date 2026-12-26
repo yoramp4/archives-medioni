@@ -10755,7 +10755,7 @@ const PEOPLE=[
   "gen": "gg",
   "name": "Clothilde Abekacera",
   "life": "1908–1977",
-  "conf": "likely",
+  "conf": "documented",
   "spouse": [
    "ra"
   ],
@@ -10848,9 +10848,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "נולדה ב-Sidi-Bel-Abbès ב-1908 ונישאה ל-Raoul Ben Mouha ב-1930. ייתכן ששם משפחתה, Abekacera, הוא כתיב של Abouhatzeira, אך הדבר לא הוכח.\nתאריך לידתה מגיע מ-Geneanet. בפנקס הלידות של Sidi-Bel-Abbès אין רישום בשמה סביב 10 בינואר 1908, וגם לא בימים הראשונים של אוקטובר. הוריה לא היו נשואים, ולכן ייתכן שנרשמה בשם אמה.",
-   "en": "Born at Sidi-Bel-Abbès in 1908, she married Raoul Ben Mouha in 1930. Her surname, Abekacera, may be a spelling of Abouhatzeira, but this is unproven.\nHer birth date comes from Geneanet. The Sidi-Bel-Abbès register has no entry under her name around 10 January 1908, nor in the first days of October. Her parents were unmarried, so she may have been registered under her mother’s name.",
-   "fr": "Née à Sidi-Bel-Abbès en 1908, elle épouse Raoul Ben Mouha en 1930. Son nom, Abekacera, est peut-être une graphie d’Abouhatzeira, sans preuve.\nSa date de naissance vient de Geneanet. Le registre de Sidi-Bel-Abbès n’a aucun acte à son nom autour du 10 janvier 1908, ni aux premiers jours d’octobre. Ses parents n’étant pas mariés, elle a pu être déclarée sous le nom de sa mère."
+   "he": "נולדה ב-Sidi-Bel-Abbès ב-8 בדצמבר 1908, ברחוב Flatters 8. אביה, הסנדלר Nessim Abekacera, הציג אותה בעירייה והכיר בה כבתו; הוא ואמה, Yamina Schoukroun, לא היו נשואים אז. עצי משפחה כתבו 10 בינואר, והתעודה מתקנת אותם.\nבסוף מרץ 1930 התארסה ל-Raoul Ben Mouha, ושני עיתונים בישרו על כך. הם נישאו ב-20 באוגוסט 1930.\nייתכן ששם משפחתה, Abekacera, הוא כתיב של Abouhatzeira, אך הדבר לא הוכח.",
+   "en": "Born at Sidi-Bel-Abbès on 8 December 1908, at 8 rue Flatters. Her father, the shoemaker Nessim Abekacera, presented her at the town hall and acknowledged her; he and her mother, Yamina Schoukroun, were not yet married. Family trees gave 10 January, and the record corrects them.\nAt the end of March 1930 she became engaged to Raoul Ben Mouha, and two newspapers announced it. They married on 20 August 1930.\nHer surname, Abekacera, may be a spelling of Abouhatzeira, but this is unproven.",
+   "fr": "Née à Sidi-Bel-Abbès le 8 décembre 1908, au 8 rue Flatters. Son père, le cordonnier Nessim Abekacera, la présente à la mairie et la reconnaît ; il n’est pas encore marié avec sa mère, Yamina Schoukroun. Des arbres donnaient le 10 janvier, et l’acte les corrige.\nFin mars 1930, elle se fiance avec Raoul Ben Mouha, et deux journaux l’annoncent. Ils se marient le 20 août 1930.\nSon nom, Abekacera, est peut-être une graphie d’Abouhatzeira, sans preuve."
   },
   "ext": [
    [
@@ -15448,7 +15448,7 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "David Medioni",
-  "life": "1897–?",
+  "life": "1897–1899",
   "conf": "documented",
   "src": [
    [
@@ -15499,9 +15499,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "בנם של Eliaou ו-Rachel, הצעיר מבין הילדים שנמצאו עד כה.",
-   "en": "Son of Eliaou and Rachel, the youngest of the children found so far.",
-   "fr": "Fils d’Eliaou et de Rachel, le plus jeune des enfants retrouvés à ce jour."
+   "he": "בנם של Eliaou ו-Rachel. הוא נפטר באוראן ב-5 באוגוסט 1899, לפני שמלאו לו שנתיים.",
+   "en": "Son of Eliaou and Rachel. He died at Oran on 5 August 1899, before his second birthday.",
+   "fr": "Fils d’Eliaou et de Rachel. Il meurt à Oran le 5 août 1899, avant ses deux ans."
   },
   "docs": [
    "d22",
@@ -19664,9 +19664,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "מילדיהם של Eliaou Medioni ו-Rachel Touboul, לפי אילן יוחסין. קראנו את פנקס הלידות של Misserghin לסוף דצמבר 1892, מעשים 130 עד 135, ואין בהם Medioni: ב-25 בדצמבר נרשמה Teresa Marti, וסביבה משפחות אחרות. גם במפתח של ANOM אין לידת Medioni ב-Misserghin ב-1892 או ב-1893, ואין Félicité בשום קומונה. לכן התאריך שבאילן עוד לא אושר, וייתכן שנולדה במקום אחר או שהפרט אינו מדויק.",
-   "en": "One of the children of Eliaou Medioni and Rachel Touboul, per a family tree. We read the Misserghin birth register for the end of December 1892, acts 130 to 135, and there is no Medioni among them: on 25 December Teresa Marti was entered, and other families around her. ANOM’s index has no Medioni birth at Misserghin in 1892 or 1893 either, and no Félicité in any commune. So the tree’s date is not confirmed, and she may have been born elsewhere, or the detail may be wrong.",
-   "fr": "Un des enfants d’Eliaou Medioni et de Rachel Touboul, selon un arbre. Nous avons lu le registre des naissances de Misserghin pour la fin de décembre 1892, actes 130 à 135 : aucun Medioni ne s’y trouve ; le 25 décembre y figure Teresa Marti, entourée d’autres familles. L’index de l’ANOM ne porte non plus aucune naissance Medioni à Misserghin en 1892 ni en 1893, ni aucune Félicité dans quelque commune. La date de l’arbre n’est donc pas confirmée : elle est peut-être née ailleurs, ou le détail est inexact."
+   "he": "בתם של Eliaou Medioni ו-Rachel Touboul. אילן יוחסין נתן לה תאריך בדצמבר 1892, ובפנקס של אותה שנה היא לא נמצאה. תעודת הלידה שלה נמצאה שנה קודם לכן: היא נולדה ב-Misserghin ב-24 בדצמבר 1891.",
+   "en": "Daughter of Eliaou Medioni and Rachel Touboul. A family tree gave her a date in December 1892, and that year’s register does not have her. Her birth record stands a year earlier: she was born at Misserghin on 24 December 1891.",
+   "fr": "Fille d’Eliaou Medioni et de Rachel Touboul. Un arbre lui donnait une date de décembre 1892, et le registre de cette année ne la porte pas. Son acte de naissance se trouve un an plus tôt : elle est née à Misserghin le 24 décembre 1891."
   }
  },
  {
@@ -20503,9 +20503,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
-   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
-   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+   "he": "בתם של Hanna Medioni ושל Salomon Beddoh. תעודת הלידה שלה מאוראן נותנת את הוריה, ובשוליה רשומים נישואיה ל-Elie Benhamou ב-1920.",
+   "en": "Daughter of Hanna Medioni and Salomon Beddoh. Her birth record at Oran names her parents, and its margin notes her marriage to Elie Benhamou in 1920.",
+   "fr": "Fille de Hanna Medioni et de Salomon Beddoh. Son acte de naissance à Oran nomme ses parents, et la marge porte son mariage avec Elie Benhamou en 1920."
   },
   "docs": [
    "d173"
@@ -20919,9 +20919,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
-   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
-   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+   "he": "אחיה של Esther Sayac. ב-1858 נפטרה אמם Hanna בביתו באוראן, ברחוב Zurich, והתעודה רושמת אותו כבן ארבעים ואחת.",
+   "en": "Brother of Esther Sayac. In 1858 their mother Hanna died at his home in Oran, rue de Zurich, and the record gives his age as forty-one.",
+   "fr": "Frère d’Esther Sayac. En 1858, leur mère Hanna meurt chez lui à Oran, rue de Zurich, et l’acte lui donne quarante et un ans."
   },
   "docs": [
    "d178",
