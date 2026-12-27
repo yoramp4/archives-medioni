@@ -722,14 +722,14 @@ const DOCS=[
    "scans/anom-d16-page.jpg"
   ],
   "transcript": {
-   "he": "קריאה חלקית. Chaloum MEDIONI, בן 31, גנן, תושב שכונת Karguentah באוראן, הצהיר על הבן Samuel, שנולד ב-17 בנובמבר 1855 בארבע אחר הצהריים. האם: Esther SAIAG, בת 27.",
-   "en": "Partial reading. Chaloum MEDIONI, 31, gardener, living in the Karguentah district of Oran, declared his son Samuel, born on 17 November 1855 at four in the afternoon. Mother: Esther SAIAG, 27.",
-   "fr": "Lecture partielle. Chaloum MEDIONI, 31 ans, jardinier, demeurant au faubourg de Karguentah à Oran, déclare son fils Samuel, né le 17 novembre 1855 à quatre heures du soir. Mère : Esther SAIAG, 27 ans."
+   "he": "שנת 1855, ב-19 בנובמבר בתשע וחצי בבוקר, לפני Gustave Alfred CARITÉ, סגן ראש העיר הראשון של אוראן, פקיד מרשם האוכלוסין, בנוכחות Joseph Alban, המתורגמן של העירייה, התייצב Chaloum MEDIONI, בן שלושים ואחת, גנן, תושב אוראן, הגר בפרוור Karguentah. הוא הצהיר שב-17 בנובמבר, בארבע אחר הצהריים, נולד בביתו בן זכר, שלו ולאשתו Esther SAYAG, בת עשרים ושבע, ללא מקצוע, הגרה עמו, ונתן לילד את השם Samuel. עדים: Eliaou TEBOUL, בן שלושים, קצב, מתגורר ב-rue Mustapha, ו-Moïse COHEN, בן שלושים ושמונה, גנן, מפרוור Karguentah. הנוכחים אמרו שאינם יודעים לכתוב. תעודה 890.",
+   "fr": "L’an mil huit cent cinquante-cinq, le dix-neuf novembre à neuf heures et demie du matin, devant nous Gustave Alfred CARITÉ, premier adjoint au maire de la ville d’Oran, officier de l’état civil, assisté du sieur Joseph Alban, interprète attaché à la mairie, est comparu le nommé Chaloum MEDIONI, âgé de trente et un ans, jardinier, domicilié à Oran, y demeurant au faubourg de Karguentah, lequel nous a déclaré que le dix-sept novembre courant à quatre heures du soir il est né dans son habitation un enfant du sexe masculin, de lui déclarant et de dame Esther SAYAG, âgée de vingt-sept ans, sans profession, son épouse demeurant avec lui ; il donne à l’enfant le prénom de Samuel. Témoins : Eliaou TEBOUL, trente ans, boucher, demeurant rue Mustapha, et Moïse COHEN, trente-huit ans, jardinier, au faubourg de Karguentah. Les comparants ont dit ne savoir écrire. Acte 890.",
+   "en": "In the year 1855, on 19 November at half past nine in the morning, before Gustave Alfred CARITÉ, first deputy mayor of the town of Oran, registrar, assisted by Joseph Alban, the interpreter attached to the town hall, appeared Chaloum MEDIONI, aged thirty-one, gardener, living at Oran in the Karguentah suburb, who declared that on 17 November, at four in the afternoon, a male child was born in his house, of himself and of his wife Esther SAYAG, aged twenty-seven, of no trade, living with him; he gives the child the first name Samuel. Witnesses: Eliaou TEBOUL, thirty, butcher, living in rue Mustapha, and Moïse COHEN, thirty-eight, gardener, of the Karguentah suburb. Those present said they could not write. Act 890."
   },
   "note": {
-   "he": "צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "Image: ANOM, the French overseas archives.",
-   "fr": "Image : ANOM, Archives nationales d’outre-mer."
+   "he": "צילום: ANOM, ארכיון צרפת שמעבר לים. התעודה נושאת שני תאריכים: היא נרשמה ב-19 בנובמבר, והלידה עצמה הייתה ב-17 בנובמבר. תעודת הנישואין של 1879 חוזרת על תאריך הרישום.",
+   "en": "Image: ANOM, the French overseas archives. The act carries two dates: it was drawn up on 19 November and the birth itself was on the 17th. The marriage act of 1879 repeats the date of registration.",
+   "fr": "Image : ANOM, Archives nationales d’outre-mer. L’acte porte deux dates : il a été dressé le 19 novembre et la naissance elle-même a eu lieu le 17. L’acte de mariage de 1879 reprend la date de la déclaration."
   }
  },
  {
@@ -755,7 +755,8 @@ const DOCS=[
    "c1a",
    "c1b",
    "slr",
-   "hdm"
+   "hdm",
+   "mkl"
   ],
   "conf": "documented",
   "img": [
@@ -5412,7 +5413,7 @@ const DOCS=[
   "note": {
    "he": "זאת תעודת הפטירה של אביה של Zaharah. היא נותנת את אשתו בשמה, את גיל שישים (כלומר לידה בערך ב-1817) ואת עיר הולדתו: ירושלים.\nהמילה \"commissionnaire\" ציינה אז גם שליח או סבל להשכרה וגם סוחר בעמלה. התעודות הקודמות קוראות לו סבל ופועל יומי, ולכן אנחנו קוראים כאן שליח. זו קריאה שלנו, והתעודה אינה מפרשת.\nאת הפטירה הצהירו Eliaou KHALIFA, בן שישים ושניים, מרפד מזרנים, ו-Mardochée BOUNAN (קריאה משוערת), בן ארבעים, מוכר דגים, שניהם מאוראן. התצלום בא משרת התמונות של ANOM עצמו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
    "en": "This is the death record of Zaharah’s father. It gives his wife by name, the age sixty (so born about 1817) and his birthplace: Jerusalem.\nThe word \"commissionnaire\" then meant either a messenger or porter for hire, or a trader on commission. His earlier records call him a porter and a day labourer, so we take it as messenger. That is our reading; the act does not say more.\nThe death was declared by Eliaou KHALIFA, sixty-two, mattress-maker, and Mardochée BOUNAN (reading uncertain), forty, a fish seller, both of Oran. The picture comes from ANOM’s own image server. Image: ANOM, the French overseas archives.",
-   "fr": "C’est l’acte de décès du père de Zaharah. Il nomme sa femme, donne l’âge de soixante ans (naissance vers 1817) et sa ville natale : Jérusalem.\nLe mot « commissionnaire » désignait alors soit un coursier ou porteur à louer, soit un marchand à la commission. Les actes précédents le disent portefaix et journalier : nous comprenons donc coursier. C’est notre lecture, l’acte n’en dit pas plus.\nLe décès a été déclaré par Eliaou KHALIFA, soixante-deux ans, matelassier, et Mardochée BOUNAN (lecture incertaine), quarante ans, revendeur de poissons, tous deux d’Oran. L’image vient du serveur d’images de l’ANOM. Image : ANOM, Archives nationales d’outre-mer."
+   "fr": "C’est l’acte de décès du père de Zaharah. Il nomme sa femme, donne l’âge de soixante ans (naissance vers 1817) et sa ville natale : Jérusalem.\nLe mot « commissionnaire » désignait alors soit un coursier ou porteur à louer, soit un marchand à la commission. Les actes précédents le disent portefaix et journalier : nous comprenons donc coursier. C’est notre lecture, l’acte n’en dit pas plus.\nLe décès a été déclaré par Eliaou KHALIFA, soixante-deux ans, matelassier, et Mardochée BOUNAN (lecture incertaine), quarante ans, revendeur de poissons ; tous deux domiciliés à Oran. L’image vient du serveur d’images de l’ANOM. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "ico",
@@ -9728,9 +9729,9 @@ const DOCS=[
    "en": "Act 273. On 29 August 1888, at a quarter to five in the evening, at the town hall of Oran. The groom: Abraham EL MÉDIONI, a commercial employee, aged thirty-one, living at Oran and born at Oran on 28 January 1857, of age, son of Joseph EL MÉDIONI, who died at Oran on 23 July 1863, and of dame Rachel GABISSON, no profession, living at Oran, present and consenting to her son’s marriage. The bride: Esther BEN OLLIEL, no profession, aged seventeen years and eleven months, living at Oran and born at Oran on 3 September 1870, a minor, daughter of Makhlouf BEN OLLIEL, who died at Oran on 15 January 1887, and of dame Guenouna BEN HAÏM, no profession, living at Oran, present and consenting to her daughter’s marriage. The banns were posted on Sunday 19 and Sunday 26 August, without opposition. Witnesses: Makhlouf LASCAR, merchant, fifty-five; David LÉVY Valensy, merchant, sixty; Moïse BENOLIEL, merchant, sixty-one; and Samuel ENKAOUA, merchant, fifty-six, all living at Oran. The spouses and the witnesses signed; the mothers of the spouses said they could not sign."
   },
   "note": {
-   "he": "התעודה פותחת ענף שלם שלא היה אצלנו. היא נותנת ל-Joseph EL MEDIONI, בנו של הרב Messaoud ואחיינו של Chaloum, תאריך פטירה: 23 ביולי 1863 ב-Oran. היא מוסיפה בן, Abraham, יליד Oran 1857, ומראה ש-Rachel GABISSON הייתה בחיים ב-1888 ונכחה בנישואי בנה. התעודה נקראה מן הצילום. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "L’acte ouvre une branche que nous n’avions pas. Il donne à Joseph EL MÉDIONI, fils du rabbin Messaoud et neveu de Chaloum, une date de décès : le 23 juillet 1863 à Oran. Il ajoute un fils, Abraham, né à Oran en 1857, et montre que Rachel GABISSON vivait encore en 1888 et assistait au mariage de son fils. Lecture faite sur l’image. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The act opens a branch we did not have. It gives Joseph EL MÉDIONI, the rabbi Messaoud’s son and Chaloum’s nephew, a date of death: 23 July 1863 at Oran. It adds a son, Abraham, born at Oran in 1857, and it shows that Rachel GABISSON was alive in 1888 and attended her son’s marriage. Read from the picture. Image: ANOM, the French overseas archives."
+   "he": "התעודה פותחת ענף שלם שלא היה אצלנו. היא נותנת ל-Joseph EL MEDIONI, בנו של הרב Messaoud ואחיינו של Chaloum, תאריך פטירה: 23 ביולי 1863 ב-Oran. היא מוסיפה בן, Abraham, יליד Oran 1857, ומראה ש-Rachel GABISSON הייתה בחיים ב-1888 ונכחה בנישואי בנה. התעודה נקראה מן הצילום. בשורה האחרונה, לצד החתימות בעברית, כתוב בכתב לטיני שם שנקרא Zahrebe או Rahele GABISSON, ולידו חתימת סגן ראש העיר. התעודה עצמה אומרת שהאמהות הצהירו שאינן יודעות לחתום, ולכן כנראה אין זו חתימתה של Rachel GABISSON אלא שמה שנכתב בידי אחר, או אדם אחר מאותה משפחה. אין בזה ראיה שידעה לכתוב. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte ouvre une branche que nous n’avions pas. Il donne à Joseph EL MÉDIONI, fils du rabbin Messaoud et neveu de Chaloum, une date de décès : le 23 juillet 1863 à Oran. Il ajoute un fils, Abraham, né à Oran en 1857, et montre que Rachel GABISSON vivait encore en 1888 et assistait au mariage de son fils. Lecture faite sur l’image. À la dernière ligne, à côté des signatures en hébreu, un nom est écrit en lettres latines : il se lit Zahrebe ou Rahele GABISSON, et la signature de l’adjoint suit. L’acte dit lui-même que les mères ont déclaré ne savoir signer ; ce n’est donc sans doute pas la signature de Rachel GABISSON, mais son nom tracé par un autre, ou bien une autre personne de cette famille. Rien là ne prouve qu’elle savait écrire. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act opens a branch we did not have. It gives Joseph EL MÉDIONI, the rabbi Messaoud’s son and Chaloum’s nephew, a date of death: 23 July 1863 at Oran. It adds a son, Abraham, born at Oran in 1857, and it shows that Rachel GABISSON was alive in 1888 and attended her son’s marriage. Read from the picture. On the last row, beside the signatures in Hebrew letters, a name is written in Latin letters: it reads Zahrebe, or Rahele, GABISSON, and the deputy’s signature follows. The act itself says the mothers declared they could not sign, so this is probably not Rachel GABISSON’s own signature but her name written by someone else, or another person of that family. It is no proof that she could write. Image: ANOM, the French overseas archives."
   },
   "people": [
    "jel",
@@ -10384,7 +10385,7 @@ const DOCS=[
    "en": "On 22 October 1859, at two in the afternoon, before Gustave Alfred CARITÉ, first deputy mayor of Oran, assisted by Joseph SALAS, sworn interpreter, appeared Salomon ROBAS, aged twenty-eight, pedlar, living at Oran, rue Napoléon, who declared that on 20 October, at eight in the morning, a daughter was born in his house, of himself and of his wife Hanna DARMON, aged twenty-five, no profession, living with him, and that he gives the child the name Maria. Witnesses: Judas EMZELLEK, twenty-seven, tailor, rue Napoléon, and Messaoud DARMON, twenty-four, pedlar, rue Wagram. The act was read in French and in Arabic by the interpreter; those present said they could not write, and the registrar and the interpreter signed."
   },
   "note": {
-   "he": "זו התעודה הראשונה שבידינו שבה Salomon ROBAS ו-Hanna DARMON מופיעים בעצמם, עם גילם, מקצועו וכתובתם. הגילים נותנים לידה בערך ב-1831 ובערך ב-1834. תעודת הנישואין של Esther ROBAS מ-1879, שאליה צורפה תמצית מתעודת לידתה, נותנת לה את אותם הורים ואת התאריך 22 באוקטובר 1859, שהוא יום הרישום של התעודה הזאת. לכן קרוב לוודאי שזו היא, רשומה בשם Maria. זו מסקנה שלנו ולא עובדה בתעודה. העד Messaoud DARMON, רוכל בן 24, הוא כנראה אחיה של Hanna. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "he": "זו התעודה הראשונה שבידינו שבה Salomon ROBAS ו-Hanna DARMON מופיעים בעצמם, עם גילם, מקצועו וכתובתם. הגילים נותנים לידה בערך ב-1831 ובערך ב-1834. תעודת הנישואין של Esther ROBAS מ-1879, שאליה צורפה תמצית מתעודת לידתה, נותנת לה את אותם הורים ואת התאריך 22 באוקטובר 1859, שהוא יום הרישום של התעודה הזאת. לכן קרוב לוודאי שזו היא, רשומה בשם Maria. זו מסקנה שלנו ולא עובדה בתעודה. העד Messaoud DARMON, רוכל בן 24, הוא כנראה אחיה של Hanna.  צילום: ANOM, ארכיון צרפת שמעבר לים.",
    "fr": "C’est le premier acte où Salomon ROBAS et Hanna DARMON paraissent eux-mêmes, avec leur âge, son métier et leur adresse. Les âges donnent une naissance vers 1831 et vers 1834. L’acte de mariage d’Esther ROBAS, en 1879, établi sur son extrait de naissance, lui donne les mêmes parents et la date du 22 octobre 1859, qui est le jour de l’enregistrement de cet acte : c’est donc très probablement elle, inscrite sous le prénom de Maria. C’est une conclusion de notre part et non ce que dit l’acte. Le témoin Messaoud DARMON, colporteur de vingt quatre ans, est vraisemblablement le frère de Hanna. Image : ANOM, Archives nationales d’outre-mer.",
    "en": "This is the first record in which Salomon ROBAS and Hanna DARMON appear themselves, with their ages, his trade and their address. The ages give births about 1831 and about 1834. Esther ROBAS’s marriage act of 1879, drawn up from the extract of her birth, gives her the same parents and the date 22 October 1859, which is this act’s day of registration, so she is most likely the child, entered under the name Maria. That is our conclusion and not what the act says. The witness Messaoud DARMON, a pedlar of twenty-four, is likely Hanna’s brother. Image: ANOM, the French overseas archives."
   },
@@ -10991,7 +10992,7 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "17 בנובמבר 1855, אוראן"
+     "17 בנובמבר 1855, אוראן, בארבע אחר הצהריים; נרשם ב-19 בנובמבר (תעודה 890). תעודת הנישואין של 1879 נוקבת ב-19, יום הרישום"
     ],
     [
      "נישואין",
@@ -11017,7 +11018,7 @@ const PEOPLE=[
    "en": [
     [
      "Born",
-     "17 November 1855, Oran"
+     "17 November 1855, Oran, at four in the afternoon; registered on 19 November (act 890). The marriage act of 1879 gives the 19th, which is the day of registration"
     ],
     [
      "Married",
@@ -11043,7 +11044,7 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "17 novembre 1855, Oran"
+     "17 novembre 1855, Oran, à quatre heures du soir ; déclaré le 19 novembre (acte 890). L’acte de mariage de 1879 donne le 19, qui est le jour de la déclaration"
     ],
     [
      "Mariage",
@@ -16893,7 +16894,8 @@ const PEOPLE=[
    "d145",
    "d53",
    "d54",
-   "d60"
+   "d60",
+   "d17"
   ],
   "f": {
    "he": [
@@ -16908,6 +16910,10 @@ const PEOPLE=[
     [
      "עיסוק",
      "פועל יומי, גנן, סוחר (1877)"
+    ],
+    [
+     "בתעודה של 1879",
+     "עד בנישואי Samuel ב-1879, \"גנן, בן עשרים וארבע\": כנראה הוא, לפי הגיל והמקצוע ולפי קרבת המשפחה"
     ]
    ],
    "en": [
@@ -16922,6 +16928,10 @@ const PEOPLE=[
     [
      "Occupation",
      "day labourer, gardener, merchant (1877)"
+    ],
+    [
+     "In the act of 1879",
+     "A witness at Samuel’s marriage in 1879, \"gardener, twenty-four\": probably him, by the age, the trade and the kinship"
     ]
    ],
    "fr": [
@@ -16936,6 +16946,10 @@ const PEOPLE=[
     [
      "Profession",
      "journalier, jardinier, commerçant (1877)"
+    ],
+    [
+     "Dans l’acte de 1879",
+     "Témoin au mariage de Samuel en 1879, « jardinier, vingt-quatre ans » : sans doute lui, par l’âge, le métier et la parenté"
     ]
    ]
   },
@@ -16960,6 +16974,9 @@ const PEOPLE=[
    [
     "d60",
     ""
+   ],
+   [
+    "d17"
    ]
   ],
   "res": [
@@ -31041,7 +31058,11 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "10 באפריל 1901 לפי אילן ב-Geni; עדיין לא נמצאה תעודה"
+     "10 באפריל 1901, אוראן, לפי עץ ב-Geni בלבד; באינדקס של ANOM לא נמצאה תעודה"
+    ],
+    [
+     "חיה ב-1879",
+     "בת ארבעים וחמש בתעודת הנישואין של בתה, תושבת אוראן, נוכחת ומסכימה לנישואין; ולכן נולדה בערך ב-1834"
     ]
    ],
    "fr": [
@@ -31059,7 +31080,11 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "10 avril 1901 d’après un arbre sur Geni ; aucun acte trouvé pour l’instant"
+     "10 avril 1901, Oran, d’après un arbre sur Geni seulement ; aucun acte trouvé dans l’index de l’ANOM"
+    ],
+    [
+     "Vivante en 1879",
+     "quarante-cinq ans dans l’acte de mariage de sa fille, domiciliée à Oran, présente et consentant au mariage ; donc née vers 1834"
     ]
    ],
    "en": [
@@ -31077,7 +31102,11 @@ const PEOPLE=[
     ],
     [
      "Death",
-     "10 April 1901 by a tree on Geni; no record found yet"
+     "10 April 1901, Oran, by a tree on Geni only; no record found in ANOM’s index"
+    ],
+    [
+     "Alive in 1879",
+     "forty-five in her daughter’s marriage act, living at Oran, present and consenting to the marriage; so born about 1834"
     ]
    ]
   },
@@ -36812,12 +36841,12 @@ const EVENTS=[
   1901,
   "10.04.1901",
   "hdm",
-  null,
+  "oran",
   "death",
   {
-   "he": "פטירת Hanna DARMON: 10 באפריל 1901 לפי אילן ב-Geni; עדיין לא נמצאה תעודה.",
-   "en": "Death of Hanna DARMON: 10 April 1901 by a tree on Geni; no record found yet.",
-   "fr": "Décès de Hanna DARMON : 10 avril 1901 d’après un arbre sur Geni ; aucun acte trouvé pour l’instant."
+   "he": "פטירת Hanna DARMON, לפי עץ משפחה.",
+   "en": "Death of Hanna DARMON, from a family tree.",
+   "fr": "Décès de Hanna DARMON, d’après un arbre."
   },
   {
    "d": [],
