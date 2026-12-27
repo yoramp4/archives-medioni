@@ -423,7 +423,7 @@ const N=s=>'<bdi>'+esc((typeof NTR!=='undefined'&&NTR[s]&&NTR[s][L])||s)+'</bdi>
    so that cousins do not look like one person entered twice. SX says who is a son and who a
    daughter, as the records do; anybody not listed gets wording that fits both. */
 const SX=(()=>{const o={};'q1 smd sm2 smm pm mes mdr s76 c1a chm ch2 ch3 mbh mbz nat nm1 ico iac ibc ee2 ee0 ee3 ab1 eli el2 jsp jo7 s91 jel ja1 ja2 joc jbc sc4 sbc moi elm mt8 lib bra ich jab aem jel jo9 mm6 mg0 jo0 ch9'.split(' ').forEach(i=>o[i]='m');
- 'es esm ee1 s84 ann han zar zah s77 s79 s88 hto hte jos s93 anc abc rac rc5 mac mbc ftb fh8 c1b q2 erb zhs zbh zb2 rto for az gab nd2 sml mst sea sra far mse rgb ebo ra9 al8 gl1 dj2 re3 eh9 ra1 rn1'.split(' ').forEach(i=>o[i]='f');return o})();
+ 'es esm ram ee1 s84 ann han zar zah s77 s79 s88 hto hte jos s93 anc abc rac rc5 mac mbc ftb fh8 c1b q2 erb zhs zbh zb2 rto for az gab nd2 sml mst sea sra far mse rgb ebo ra9 al8 gl1 dj2 re3 eh9 ra1 rn1'.split(' ').forEach(i=>o[i]='f');return o})();
 const givenOf=s=>{const w=s.split(' '),k=w.findIndex(x=>x.length>1&&x===x.toUpperCase()&&/[A-Z]/.test(x));return k>0?w.slice(0,k).join(' '):s};
 const sameKey=s=>{const z=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,''),g=givenOf(s);if(g===s)return '';
  return z(g).toLowerCase().replace(/h/g,'').replace(/(.)\1+/g,'$1').split(' ').sort().join(' ')+'|'+z(s.slice(g.length+1)).replace(/^(EL|BENLEB) /,'').toLowerCase().replace(/[kgq]/g,'c').replace(/[aeiouy\s-]/g,'').replace(/(.)\1+/g,'$1')};
