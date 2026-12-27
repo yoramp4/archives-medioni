@@ -604,14 +604,14 @@ const DOCS=[
    "scans/anom-d13-page.jpg"
   ],
   "transcript": {
-   "he": "קריאה חלקית. Isaac COHEN, ללא עיסוק, רווק, בן 60, יליד Beni Snouss (מרוקו), בנם של Saïd ו-Meriem Alzen (קריאה משוערת) המנוחים, נפטר בביתו באוראן, rue d’Austerlitz 18, ב-1 בינואר 1879 בשמונה בערב.",
-   "en": "Partial reading. Isaac COHEN, no occupation, unmarried, 60, born at Beni Snouss (Morocco), son of the late Saïd and the late Meriem Alzen (tentative reading), died at home in Oran, 18 rue d’Austerlitz, on 1 January 1879 at eight in the evening.",
-   "fr": "Lecture partielle. Isaac COHEN, sans profession, célibataire, 60 ans, né à Beni Snouss (Maroc), fils de feu Saïd et de feue Meriem Alzen (lecture incertaine), décédé à son domicile à Oran, 18 rue d’Austerlitz, le 1er janvier 1879 à huit heures du soir."
+   "he": "קריאה חלקית. Isaac COHEN, ללא עיסוק, רווק, בן 60, יליד Beni Snouss (מרוקו), בנם של Saïd ו-Meriem ALZEN (קריאה משוערת) המנוחים, נפטר בביתו באוראן, rue d’Austerlitz 18, ב-1 בינואר 1879 בשמונה בערב.",
+   "en": "Partial reading. Isaac COHEN, no occupation, unmarried, 60, born at Beni Snouss (Morocco), son of the late Saïd and the late Meriem ALZEN (tentative reading), died at home in Oran, 18 rue d’Austerlitz, on 1 January 1879 at eight in the evening.",
+   "fr": "Lecture partielle. Isaac COHEN, sans profession, célibataire, 60 ans, né à Beni Snouss (Maroc), fils de feu Saïd et de feue Meriem ALZEN (lecture incertaine), décédé à son domicile à Oran, 18 rue d’Austerlitz, le 1er janvier 1879 à huit heures du soir."
   },
   "note": {
-   "he": "התעודה הזאת אינה של אביה של Zaharah. האיש שבה רווק, יליד Beni Snouss, בנם של Saïd ו-Meriem Alzen. אביה של Zaharah היה נשוי ל-Hanna TOUBOUL, נולד בירושלים ונפטר ב-13 בנובמבר 1877.\nהמשפחה קיבלה את התמצית הזאת בטעות, ולכן נשבעו בנו Joseph ואמו ב-1884 שהכתוב בה שגוי. אותה תמצית חוזרת גם בתעודת הנישואין של Zaharah ב-1893. ההסבר שהוחלפו שני גברים בשם אחד הוא מסקנה שלנו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "This record is not that of Zaharah’s father. The man in it is unmarried, born at Beni Snouss, son of Saïd and Meriem Alzen. Zaharah’s father was married to Hanna TOUBOUL, was born at Jerusalem and died on 13 November 1877.\nThe family was given this extract by mistake, which is why his son Joseph and his mother swore in 1884 that what it said was wrong. The same extract comes back in Zaharah’s marriage record of 1893. That two men of one name were mixed up is our own explanation. Image: ANOM, the French overseas archives.",
-   "fr": "Cet acte n’est pas celui du père de Zaharah. L’homme qu’il décrit est célibataire, né à Beni Snouss, fils de Saïd et de Meriem Alzen. Le père de Zaharah était marié à Hanna TOUBOUL, né à Jérusalem, et mort le 13 novembre 1877.\nLa famille a reçu cet extrait par erreur : c’est pourquoi son fils Joseph et sa mère ont juré en 1884 que ce qui y était écrit était faux. Le même extrait revient dans l’acte de mariage de Zaharah en 1893. Que deux hommes du même nom aient été confondus est notre explication. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "התעודה הזאת אינה של אביה של Zaharah. האיש שבה רווק, יליד Beni Snouss, בנם של Saïd ו-Meriem ALZEN. אביה של Zaharah היה נשוי ל-Hanna TOUBOUL, נולד בירושלים ונפטר ב-13 בנובמבר 1877.\nהמשפחה קיבלה את התמצית הזאת בטעות, ולכן נשבעו בנו Joseph ואמו ב-1884 שהכתוב בה שגוי. אותה תמצית חוזרת גם בתעודת הנישואין של Zaharah ב-1893. ההסבר שהוחלפו שני גברים בשם אחד הוא מסקנה שלנו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "This record is not that of Zaharah’s father. The man in it is unmarried, born at Beni Snouss, son of Saïd and Meriem ALZEN. Zaharah’s father was married to Hanna TOUBOUL, was born at Jerusalem and died on 13 November 1877.\nThe family was given this extract by mistake, which is why his son Joseph and his mother swore in 1884 that what it said was wrong. The same extract comes back in Zaharah’s marriage record of 1893. That two men of one name were mixed up is our own explanation. Image: ANOM, the French overseas archives.",
+   "fr": "Cet acte n’est pas celui du père de Zaharah. L’homme qu’il décrit est célibataire, né à Beni Snouss, fils de Saïd et de Meriem ALZEN. Le père de Zaharah était marié à Hanna TOUBOUL, né à Jérusalem, et mort le 13 novembre 1877.\nLa famille a reçu cet extrait par erreur : c’est pourquoi son fils Joseph et sa mère ont juré en 1884 que ce qui y était écrit était faux. Le même extrait revient dans l’acte de mariage de Zaharah en 1893. Que deux hommes du même nom aient été confondus est notre explication. Image : ANOM, Archives nationales d’outre-mer."
   }
  },
  {
@@ -3627,9 +3627,9 @@ const DOCS=[
   },
   "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F000936%2FDAFANCAOM02_ALGEC000936_0234.jpg/full/2171,/0/default.jpg",
   "transcript": {
-   "he": "ב-2 בספטמבר 1874 בשלוש וחצי אחר הצהריים, בעיריית אוראן. החתן: Samuel MEDIONI, סוחר, הגר ב-Mascara שבמחוז אוראן, יליד אוראן ב-18 באפריל 1850, מעשה 349, בנם החוקי של Messaoud MEDIONI, שנפטר באוראן ב-1 ביוני 1851, מעשה 395, ושל Zahra YAHIJAH, בלי מקצוע, הגרה ב-Mascara, שנכחה ונתנה את הסכמתה לנישואי בנה. הכלה: Nedjma bent Jacob BEN SAÏD, בלי מקצוע, ילידת אוראן ב-13 באוגוסט 1850, מעשה 630, בתם של Jacob BEN SAÏD, שנפטר באוראן ב-25 באפריל 1858, מעשה 367, ושל Zahra COHEN, שנפטרה באוראן ב-16 בדצמבר 1858, מעשה 1089. הוצגה תעודת פרסום מראש העיר של Mascara. הזוג הצהיר שאינם קרובים בדרגה אסורה, שלא נישאו קודם, ושערכו חוזה נישואין אצל הנוטריון MOUTADIER באוראן ב-2 בספטמבר. ואז בא התיקון: \"בטעות נכתב בתעודת הפטירה של אבי החתן שהיה בעלה של Zahra Darmon, במקום Zahra Yahyah\", ולכן הוצגה תעודה מהפרקליט שהתירה לפקיד להשיא אותם למרות הפגם. העדים: Moïse ben Saïd, סוחר בן 34, אחי הכלה; Nathan DJIAN, מורה בן 60; Simon LEBBAN, סוחר ירקות בן 50; ו-Chaloum MEDIONI, גנן בן 55, דודו של החתן מצד האב. כולם מאוראן. התעודה הוקראה והוסברה בערבית על ידי Jacob MOUTY, מתורגמן. החתימות: בעברית, ולצידן Samuel MEDIONI, Moïse ben Saïd ו-Nathan de Aaron DJIAN.",
-   "en": "On 2 September 1874 at half past three in the afternoon, at the Oran town hall. The groom: Samuel MEDIONI, merchant, living at Mascara in the department of Oran, born at Oran on 18 April 1850, act 349, the legitimate son of Messaoud MEDIONI, who died at Oran on 1 June 1851, act 395, and of Zahra YAHIJAH, without profession, living at Mascara, present and consenting to her son’s marriage. The bride: Nedjma bent Jacob BEN SAÏD, without profession, born at Oran on 13 August 1850, act 630, daughter of Jacob BEN SAÏD, who died at Oran on 25 April 1858, act 367, and of Zahra COHEN, who died at Oran on 16 December 1858, act 1089. A certificate of publication from the mayor of Mascara was produced. The couple declared that they were not related within a forbidden degree, had never been married, and had made a marriage contract before Maître MOUTADIER, notary at Oran, on 2 September. Then comes the correction: “it is by mistake that the death record of the groom’s father says he was the husband of Zahra Darmon instead of Zahra Yahyah”, and a certificate from the public prosecutor was produced allowing the registrar to proceed in spite of the flaw. The witnesses: Moïse ben Saïd, merchant, 34, the bride’s brother; Nathan DJIAN, schoolmaster, 60; Simon LEBBAN, greengrocer, 50; and Chaloum MEDIONI, gardener, 55, the groom’s paternal uncle. All lived at Oran. The act was read and explained in Arabic by Jacob MOUTY, interpreter. Signatures: in Hebrew, beside them Samuel MEDIONI, Moïse ben Saïd and Nathan de Aaron DJIAN.",
-   "fr": "Le 2 septembre 1874 à trois heures et demie du soir, à la mairie d’Oran. L’époux : Samuel MÉDIONI, commerçant, domicilié à Mascara, département d’Oran, né à Oran le 18 avril 1850, acte 349, fils légitime et majeur de Messaoud MÉDIONI, décédé à Oran le 1er juin 1851, acte 395, et de Zahra YAHIJAH, sans profession, domiciliée à Mascara, présente et donnant consentement au mariage de son fils. L’épouse : Nedjma bent Jacob ben Saïd, sans profession, née à Oran le 13 août 1850, acte 630, fille légitime de Jacob ben Saïd, décédé à Oran le 25 avril 1858, acte 367, et de Zahra COHEN, décédée à Oran le 16 décembre 1858, acte 1089. Vu le certificat de publication délivré par le maire de Mascara. Les époux ont déclaré n’être point parents à un degré quelconque de prohibition, n’avoir jamais été mariés et avoir réglé les conventions civiles de leur union par contrat passé devant Me MOUTADIER, notaire à Oran, le 2 septembre courant. Puis vient la rectification : « c’est par erreur que dans l’acte de décès du père du futur il est dit qu’il était époux de Zahra Darmon au lieu de Zahra Yahyah », et il est présenté un certificat de M. le Procureur de la République autorisant l’officier de l’état civil à passer outre malgré cette irrégularité. Les témoins : Moïse ben Saïd, commerçant, 34 ans, frère de la future ; Nathan DJIAN, instituteur, 60 ans ; Simon LEBBAN, marchand de légumes, 50 ans ; et Chaloum MÉDIONI, jardinier, oncle paternel du futur, 55 ans. Tous domiciliés à Oran. Lecture faite et traduite en langue arabe par Jacob MOUTY, interprète. Signatures : en hébreu, et à côté Samuel MÉDIONI, Moïse ben Saïd et Nathan de Aaron DJIAN."
+   "he": "ב-2 בספטמבר 1874 בשלוש וחצי אחר הצהריים, בעיריית אוראן. החתן: Samuel MEDIONI, סוחר, הגר ב-Mascara שבמחוז אוראן, יליד אוראן ב-18 באפריל 1850, מעשה 349, בנם החוקי של Messaoud MEDIONI, שנפטר באוראן ב-1 ביוני 1851, מעשה 395, ושל Zahra YAHIJAH, בלי מקצוע, הגרה ב-Mascara, שנכחה ונתנה את הסכמתה לנישואי בנה. הכלה: Nedjma bent Jacob BEN SAÏD, בלי מקצוע, ילידת אוראן ב-13 באוגוסט 1850, מעשה 630, בתם של Jacob BEN SAÏD, שנפטר באוראן ב-25 באפריל 1858, מעשה 367, ושל Zahra COHEN, שנפטרה באוראן ב-16 בדצמבר 1858, מעשה 1089. הוצגה תעודת פרסום מראש העיר של Mascara. הזוג הצהיר שאינם קרובים בדרגה אסורה, שלא נישאו קודם, ושערכו חוזה נישואין אצל הנוטריון MOUTADIER באוראן ב-2 בספטמבר. ואז בא התיקון: \"בטעות נכתב בתעודת הפטירה של אבי החתן שהיה בעלה של Zahra Darmon, במקום Zahra Yahyah\", ולכן הוצגה תעודה מהפרקליט שהתירה לפקיד להשיא אותם למרות הפגם. העדים: Moïse BEN SAÏD, סוחר בן 34, אחי הכלה; Nathan DJIAN, מורה בן 60; Simon LEBBAN, סוחר ירקות בן 50; ו-Chaloum MEDIONI, גנן בן 55, דודו של החתן מצד האב. כולם מאוראן. התעודה הוקראה והוסברה בערבית על ידי Jacob MOUTY, מתורגמן. החתימות: בעברית, ולצידן Samuel MEDIONI, Moïse BEN SAÏD ו-Nathan de Aaron DJIAN.",
+   "en": "On 2 September 1874 at half past three in the afternoon, at the Oran town hall. The groom: Samuel MEDIONI, merchant, living at Mascara in the department of Oran, born at Oran on 18 April 1850, act 349, the legitimate son of Messaoud MEDIONI, who died at Oran on 1 June 1851, act 395, and of Zahra YAHIJAH, without profession, living at Mascara, present and consenting to her son’s marriage. The bride: Nedjma bent Jacob BEN SAÏD, without profession, born at Oran on 13 August 1850, act 630, daughter of Jacob BEN SAÏD, who died at Oran on 25 April 1858, act 367, and of Zahra COHEN, who died at Oran on 16 December 1858, act 1089. A certificate of publication from the mayor of Mascara was produced. The couple declared that they were not related within a forbidden degree, had never been married, and had made a marriage contract before Maître MOUTADIER, notary at Oran, on 2 September. Then comes the correction: “it is by mistake that the death record of the groom’s father says he was the husband of Zahra Darmon instead of Zahra Yahyah”, and a certificate from the public prosecutor was produced allowing the registrar to proceed in spite of the flaw. The witnesses: Moïse BEN SAÏD, merchant, 34, the bride’s brother; Nathan DJIAN, schoolmaster, 60; Simon LEBBAN, greengrocer, 50; and Chaloum MEDIONI, gardener, 55, the groom’s paternal uncle. All lived at Oran. The act was read and explained in Arabic by Jacob MOUTY, interpreter. Signatures: in Hebrew, beside them Samuel MEDIONI, Moïse BEN SAÏD and Nathan de Aaron DJIAN.",
+   "fr": "Le 2 septembre 1874 à trois heures et demie du soir, à la mairie d’Oran. L’époux : Samuel MÉDIONI, commerçant, domicilié à Mascara, département d’Oran, né à Oran le 18 avril 1850, acte 349, fils légitime et majeur de Messaoud MÉDIONI, décédé à Oran le 1er juin 1851, acte 395, et de Zahra YAHIJAH, sans profession, domiciliée à Mascara, présente et donnant consentement au mariage de son fils. L’épouse : Nedjma bent Jacob BEN SAÏD, sans profession, née à Oran le 13 août 1850, acte 630, fille légitime de Jacob BEN SAÏD, décédé à Oran le 25 avril 1858, acte 367, et de Zahra COHEN, décédée à Oran le 16 décembre 1858, acte 1089. Vu le certificat de publication délivré par le maire de Mascara. Les époux ont déclaré n’être point parents à un degré quelconque de prohibition, n’avoir jamais été mariés et avoir réglé les conventions civiles de leur union par contrat passé devant Me MOUTADIER, notaire à Oran, le 2 septembre courant. Puis vient la rectification : « c’est par erreur que dans l’acte de décès du père du futur il est dit qu’il était époux de Zahra Darmon au lieu de Zahra Yahyah », et il est présenté un certificat de M. le Procureur de la République autorisant l’officier de l’état civil à passer outre malgré cette irrégularité. Les témoins : Moïse BEN SAÏD, commerçant, 34 ans, frère de la future ; Nathan DJIAN, instituteur, 60 ans ; Simon LEBBAN, marchand de légumes, 50 ans ; et Chaloum MÉDIONI, jardinier, oncle paternel du futur, 55 ans. Tous domiciliés à Oran. Lecture faite et traduite en langue arabe par Jacob MOUTY, interprète. Signatures : en hébreu, et à côté Samuel MÉDIONI, Moïse BEN SAÏD et Nathan de Aaron DJIAN."
   },
   "note": {
    "he": "התעודה החשובה ביותר בעץ כולו: היא כותבת במפורש ש-Chaloum MEDIONI הוא \"דודו של החתן מצד האב\", כלומר אחיו של Messaoud הרב. הקשר בין שני האחים אינו עוד מסקנה אלא כתוב. בנוסף היא מתקנת את שם אשתו של הרב, ונותנת לכלה תאריך לידה.\nתאריך הלידה של הכלה נקרא מחדש על התמונה המלאה: הפקיד כותב \"treize avut\", כלומר 13 באוגוסט, ולא אפריל. באותה תעודה הוא כותב על הפרסומים \"neuf et seize avut dernier\", באותה כתיבה. שני העדים האחרונים הם Simon SEBBAN, בן חמישים, ו-Chaloum MEDIONI, גנן, בן חמישים וחמש, \"דודו של החתן מצד האב\". צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -6465,14 +6465,14 @@ const DOCS=[
    "fr": "Acte de naissance : Joseph MEDIONI, Mascara 1891"
   },
   "transcript": {
-   "he": "נולד ב-15 במרץ 1891, והאקט נערך למחרת בעשר בבוקר, Mascara, rue de Frenda, \"maison Salah\", תעודה 62. בנם החוקי של Samuel MEDIONI, fripier, בן ארבעים ואחת, ושל Nedjma ben Saïd, בת שלושים ושמונה. עדים: Scipion RAZEAU, סוחר, בן שלושים ושלוש, ו-Makhlouf MARCIANO, יצרן סיגרים, בן ארבעים ואחת.",
-   "fr": "Né le 15 mars 1891, l’acte dressé le lendemain à dix heures du matin, Mascara, rue de Frenda, « maison Salah », acte 62. Fils légitime de Samuel MÉDIONI, fripier, quarante et un ans, et de Nedjma ben Saïd, trente-huit ans. Témoins : Scipion RAZEAU, négociant, trente-trois ans, et Makhlouf MARCIANO, cigarier, quarante et un ans.",
-   "en": "Born 15 March 1891, the act drawn up the next day at ten in the morning, Mascara, rue de Frenda, \"maison Salah\", act 62. Legitimate son of Samuel MEDIONI, dealer in second-hand clothes, forty-one, and Nedjma ben Saïd, thirty-eight. Witnesses: Scipion RAZEAU, merchant, thirty-three, and Makhlouf MARCIANO, cigar maker, forty-one."
+   "he": "נולד ב-15 במרץ 1891, והאקט נערך למחרת בעשר בבוקר, Mascara, rue de Frenda, \"maison Salah\", תעודה 62. בנם החוקי של Samuel MEDIONI, fripier, בן ארבעים ואחת, ושל Nedjma BEN SAÏD, בת שלושים ושמונה. עדים: Scipion RAZEAU, סוחר, בן שלושים ושלוש, ו-Makhlouf MARCIANO, יצרן סיגרים, בן ארבעים ואחת.",
+   "fr": "Né le 15 mars 1891, l’acte dressé le lendemain à dix heures du matin, Mascara, rue de Frenda, « maison Salah », acte 62. Fils légitime de Samuel MÉDIONI, fripier, quarante et un ans, et de Nedjma BEN SAÏD, trente-huit ans. Témoins : Scipion RAZEAU, négociant, trente-trois ans, et Makhlouf MARCIANO, cigarier, quarante et un ans.",
+   "en": "Born 15 March 1891, the act drawn up the next day at ten in the morning, Mascara, rue de Frenda, \"maison Salah\", act 62. Legitimate son of Samuel MEDIONI, dealer in second-hand clothes, forty-one, and Nedjma BEN SAÏD, thirty-eight. Witnesses: Scipion RAZEAU, merchant, thirty-three, and Makhlouf MARCIANO, cigar maker, forty-one."
   },
   "note": {
-   "he": "Joseph נולד ב-15 במרץ 1891 בשלוש לפנות בוקר, ברחוב Frenda, maison Salah שב-Mascara, והאקט נערך למחרת בעשר בבוקר. האב Samuel MEDIONI בן 41, האם Nedjma ben Saïd בת 38. על התמונה מן הארכיון כתוב \"fripier\", סוחר בגדים משומשים, כמו בשאר תעודות המשפחה, ולא \"bourrelier\". חתמו MEDIONI, RAZEAU, MARCIANO והסגן RUET Émile. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "Joseph est né le 15 mars 1891 à trois heures du matin, rue de Frenda, maison Salah, à Mascara ; l’acte a été dressé le lendemain à dix heures du matin. Le père, Samuel MÉDIONI, a 41 ans, la mère, Nedjma ben Saïd, 38 ans. Sur l’image de l’archive la profession du père se lit « fripier », comme dans les autres actes de la famille, et non « bourrelier ». Ont signé MÉDIONI, RAZEAU, MARCIANO et l’adjoint RUET Émile. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "Joseph was born on 15 March 1891 at three in the morning, in the rue de Frenda, maison Salah, Mascara, and the act was drawn up the next day at ten in the morning. The father, Samuel MEDIONI, was 41 and the mother, Nedjma ben Saïd, 38. On the archive’s own image the father’s trade reads \"fripier\", a dealer in second-hand clothes, as in the family’s other acts, and not \"bourrelier\". MEDIONI, RAZEAU, MARCIANO and the deputy mayor RUET Émile signed. Image: ANOM, the French overseas archives."
+   "he": "Joseph נולד ב-15 במרץ 1891 בשלוש לפנות בוקר, ברחוב Frenda, maison Salah שב-Mascara, והאקט נערך למחרת בעשר בבוקר. האב Samuel MEDIONI בן 41, האם Nedjma BEN SAÏD בת 38. על התמונה מן הארכיון כתוב \"fripier\", סוחר בגדים משומשים, כמו בשאר תעודות המשפחה, ולא \"bourrelier\". חתמו MEDIONI, RAZEAU, MARCIANO והסגן RUET Émile. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Joseph est né le 15 mars 1891 à trois heures du matin, rue de Frenda, maison Salah, à Mascara ; l’acte a été dressé le lendemain à dix heures du matin. Le père, Samuel MÉDIONI, a 41 ans, la mère, Nedjma BEN SAÏD, 38 ans. Sur l’image de l’archive la profession du père se lit « fripier », comme dans les autres actes de la famille, et non « bourrelier ». Ont signé MÉDIONI, RAZEAU, MARCIANO et l’adjoint RUET Émile. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "Joseph was born on 15 March 1891 at three in the morning, in the rue de Frenda, maison Salah, Mascara, and the act was drawn up the next day at ten in the morning. The father, Samuel MEDIONI, was 41 and the mother, Nedjma BEN SAÏD, 38. On the archive’s own image the father’s trade reads \"fripier\", a dealer in second-hand clothes, as in the family’s other acts, and not \"bourrelier\". MEDIONI, RAZEAU, MARCIANO and the deputy mayor RUET Émile signed. Image: ANOM, the French overseas archives."
   },
   "people": [
    "s91",
@@ -7186,9 +7186,9 @@ const DOCS=[
    "fr": "Née le 10 décembre 1884 à neuf heures et demie du matin, acte 290."
   },
   "note": {
-   "he": "Esther נולדה ב-10 בדצמבר 1884 בתשע וחצי בבוקר, בבית המשפחה ברובע l’Argoub, maison Salah ב-Mascara, והלידה נרשמה ב-12 בדצמבר. האב Samuel MEDIONI, fripier, בן 34; האם Nedjma ben Saïd, בת 32. העדים: Michel MARMOITON, porteur de contraintes, בן 47, ו-Joseph BEN AMOUR, פקיד, בן 22. התעודה אינה מופיעה באינדקס השמות של ANOM, ומצאנו אותה בדפדוף בסליל. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "Esther est née le 10 décembre 1884 à neuf heures et demie du matin, dans l’habitation de ses parents au quartier de l’Argoub, maison Salah, à Mascara ; la naissance a été déclarée le 12. Le père, Samuel MÉDIONI, fripier, a 34 ans ; la mère, Nedjma ben Saïd, 32 ans. Témoins : Michel MARMOITON, porteur de contraintes, 47 ans, et Joseph BEN AMOUR, employé, 22 ans. L’acte ne figure pas dans l’index nominatif de l’ANOM ; nous l’avons trouvé en feuilletant la bobine. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "Esther was born on 10 December 1884 at half past nine in the morning, at the family’s home in the Argoub quarter, maison Salah, Mascara, and the birth was registered on the 12th. The father, Samuel MEDIONI, dealer in second-hand clothes, was 34; the mother, Nedjma ben Saïd, 32. The witnesses were Michel MARMOITON, a process server, 47, and Joseph BEN AMOUR, a clerk, 22. The act is not in ANOM’s name index; we found it by paging through the reel. Image: ANOM, the French overseas archives."
+   "he": "Esther נולדה ב-10 בדצמבר 1884 בתשע וחצי בבוקר, בבית המשפחה ברובע l’Argoub, maison Salah ב-Mascara, והלידה נרשמה ב-12 בדצמבר. האב Samuel MEDIONI, fripier, בן 34; האם Nedjma BEN SAÏD, בת 32. העדים: Michel MARMOITON, porteur de contraintes, בן 47, ו-Joseph BEN AMOUR, פקיד, בן 22. התעודה אינה מופיעה באינדקס השמות של ANOM, ומצאנו אותה בדפדוף בסליל. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Esther est née le 10 décembre 1884 à neuf heures et demie du matin, dans l’habitation de ses parents au quartier de l’Argoub, maison Salah, à Mascara ; la naissance a été déclarée le 12. Le père, Samuel MÉDIONI, fripier, a 34 ans ; la mère, Nedjma BEN SAÏD, 32 ans. Témoins : Michel MARMOITON, porteur de contraintes, 47 ans, et Joseph BEN AMOUR, employé, 22 ans. L’acte ne figure pas dans l’index nominatif de l’ANOM ; nous l’avons trouvé en feuilletant la bobine. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "Esther was born on 10 December 1884 at half past nine in the morning, at the family’s home in the Argoub quarter, maison Salah, Mascara, and the birth was registered on the 12th. The father, Samuel MEDIONI, dealer in second-hand clothes, was 34; the mother, Nedjma BEN SAÏD, 32. The witnesses were Michel MARMOITON, a process server, 47, and Joseph BEN AMOUR, a clerk, 22. The act is not in ANOM’s name index; we found it by paging through the reel. Image: ANOM, the French overseas archives."
   },
   "people": [
    "s84",
@@ -7406,9 +7406,9 @@ const DOCS=[
    "en": "Born 27 March 1893 at two in the morning, rue de Frenda, \"maison Salah\", act 77."
   },
   "note": {
-   "he": "Joséphine נולדה ב-27 במרץ 1893 בשתיים לפנות בוקר, ברחוב Frenda, maison Salah ב-Mascara, והלידה נרשמה ב-29 בו. האב Samuel MEDIONI, fripier, בן 43; האם Nedjma ben Saïd, בת 40. העדים: Salomon BOASIS, רוכל, בן 46, ו-Judah TOBELEM, יצרן סיגרים, בן 27, שחותם TOBELEM. בתחתית התעודה חתם האב, ולידו חתימה באותיות עבריות. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "Joséphine est née le 27 mars 1893 à deux heures du matin, rue de Frenda, maison Salah, à Mascara ; la naissance a été déclarée le 29. Le père, Samuel MÉDIONI, fripier, a 43 ans ; la mère, Nedjma ben Saïd, 40 ans. Témoins : Salomon BOASIS, colporteur, 46 ans, et Judah TOBELEM, cigarier, 27 ans. Le père a signé au bas de l’acte, et à côté de sa signature figure une signature en caractères hébreux. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "Joséphine was born on 27 March 1893 at two in the morning, in the rue de Frenda, maison Salah, Mascara, and the birth was registered on the 29th. The father, Samuel MEDIONI, dealer in second-hand clothes, was 43; the mother, Nedjma ben Saïd, 40. The witnesses were Salomon BOASIS, a pedlar, 46, and Judah TOBELEM, a cigar maker, 27. The father signed at the foot of the act, and beside his name there is a signature in Hebrew letters. Image: ANOM, the French overseas archives."
+   "he": "Joséphine נולדה ב-27 במרץ 1893 בשתיים לפנות בוקר, ברחוב Frenda, maison Salah ב-Mascara, והלידה נרשמה ב-29 בו. האב Samuel MEDIONI, fripier, בן 43; האם Nedjma BEN SAÏD, בת 40. העדים: Salomon BOASIS, רוכל, בן 46, ו-Judah TOBELEM, יצרן סיגרים, בן 27, שחותם TOBELEM. בתחתית התעודה חתם האב, ולידו חתימה באותיות עבריות. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Joséphine est née le 27 mars 1893 à deux heures du matin, rue de Frenda, maison Salah, à Mascara ; la naissance a été déclarée le 29. Le père, Samuel MÉDIONI, fripier, a 43 ans ; la mère, Nedjma BEN SAÏD, 40 ans. Témoins : Salomon BOASIS, colporteur, 46 ans, et Judah TOBELEM, cigarier, 27 ans. Le père a signé au bas de l’acte, et à côté de sa signature figure une signature en caractères hébreux. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "Joséphine was born on 27 March 1893 at two in the morning, in the rue de Frenda, maison Salah, Mascara, and the birth was registered on the 29th. The father, Samuel MEDIONI, dealer in second-hand clothes, was 43; the mother, Nedjma BEN SAÏD, 40. The witnesses were Salomon BOASIS, a pedlar, 46, and Judah TOBELEM, a cigar maker, 27. The father signed at the foot of the act, and beside his name there is a signature in Hebrew letters. Image: ANOM, the French overseas archives."
   },
   "people": [
    "s93",
@@ -7445,9 +7445,9 @@ const DOCS=[
    "fr": "Acte de décès : Joséphine MÉDIONI, Mascara 1893, acte 250"
   },
   "transcript": {
-   "he": "ב-16 בדצמבר 1893 בחמש אחר הצהריים נערך אקט הפטירה של הילדה Joséphine MEDIONI, בת שבעה חודשים, שנולדה ב-Mascara וגרה בה, ומתה בבית המשפחה באותו בוקר בארבע. בתם של Samuel MEDIONI, fripier, בן ארבעים ושלוש, ושל Nedjma ben Saïd, חסרת מקצוע. הצהירו Chaloum BETTAN, ferblantier, בן ארבעים ושבע, ו-David BEN GUIGUI, סורק צמר, בן חמישים ושלוש.",
-   "fr": "Le 16 décembre 1893 à cinq heures du soir, acte de décès de l’enfant Joséphine MÉDIONI, âgée de sept mois, née et domiciliée à Mascara, décédée dans son habitation le matin même à quatre heures. Fille de Samuel MÉDIONI, fripier, quarante-trois ans, et de Nedjma ben Saïd, sans profession. Déclarants : Chaloum BETTAN, ferblantier, quarante-sept ans, et David BEN GUIGUI, cardeur, cinquante-trois ans.",
-   "en": "On 16 December 1893 at five in the afternoon, the death record of the child Joséphine MEDIONI, aged seven months, born and living at Mascara, died at the family’s home that same morning at four. Daughter of Samuel MEDIONI, dealer in second-hand clothes, forty-three, and Nedjma ben Saïd, of no trade. Declared by Chaloum BETTAN, a tinsmith, forty-seven, and David BEN GUIGUI, a wool carder, fifty-three."
+   "he": "ב-16 בדצמבר 1893 בחמש אחר הצהריים נערך אקט הפטירה של הילדה Joséphine MEDIONI, בת שבעה חודשים, שנולדה ב-Mascara וגרה בה, ומתה בבית המשפחה באותו בוקר בארבע. בתם של Samuel MEDIONI, fripier, בן ארבעים ושלוש, ושל Nedjma BEN SAÏD, חסרת מקצוע. הצהירו Chaloum BETTAN, ferblantier, בן ארבעים ושבע, ו-David BEN GUIGUI, סורק צמר, בן חמישים ושלוש.",
+   "fr": "Le 16 décembre 1893 à cinq heures du soir, acte de décès de l’enfant Joséphine MÉDIONI, âgée de sept mois, née et domiciliée à Mascara, décédée dans son habitation le matin même à quatre heures. Fille de Samuel MÉDIONI, fripier, quarante-trois ans, et de Nedjma BEN SAÏD, sans profession. Déclarants : Chaloum BETTAN, ferblantier, quarante-sept ans, et David BEN GUIGUI, cardeur, cinquante-trois ans.",
+   "en": "On 16 December 1893 at five in the afternoon, the death record of the child Joséphine MEDIONI, aged seven months, born and living at Mascara, died at the family’s home that same morning at four. Daughter of Samuel MEDIONI, dealer in second-hand clothes, forty-three, and Nedjma BEN SAÏD, of no trade. Declared by Chaloum BETTAN, a tinsmith, forty-seven, and David BEN GUIGUI, a wool carder, fifty-three."
   },
   "note": {
    "he": "Joséphine מתה בבוקר ה-16 בדצמבר 1893, בת שמונה חודשים וחצי לפי אקט הלידה שלה, אף שהאקט כותב \"שבעה חודשים\". Chaloum BETTAN, הפחח שהצהיר, הוא אותו אדם שהצהיר גם על פטירת אחותה Zahra, ו-David BEN GUIGUI הצהיר גם על פטירת Esther ב-1884: אותם שכנים חוזרים בשלוש הפטירות. צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -20334,7 +20334,7 @@ const PEOPLE=[
     ],
     [
      "Mariage",
-     "2 septembre 1874 à trois heures et demie du soir, Oran, avec Nedjma ben Saïd. Sa mère était présente et donnait son consentement, et son oncle Chaloum fut témoin"
+     "2 septembre 1874 à trois heures et demie du soir, Oran, avec Nedjma BEN SAÏD. Sa mère était présente et donnait son consentement, et son oncle Chaloum fut témoin"
     ],
     [
      "Domicile",
@@ -20454,7 +20454,7 @@ const PEOPLE=[
     ],
     [
      "אחיה",
-     "Moïse ben Saïd, סוחר, בן 34 ב-1874, שהיה עד בחתונתה"
+     "Moïse BEN SAÏD, סוחר, בן 34 ב-1874, שהיה עד בחתונתה"
     ]
    ],
    "en": [
@@ -20472,7 +20472,7 @@ const PEOPLE=[
     ],
     [
      "Her brother",
-     "Moïse ben Saïd, a merchant, 34 in 1874, who was a witness at her wedding"
+     "Moïse BEN SAÏD, a merchant, 34 in 1874, who was a witness at her wedding"
     ]
    ],
    "fr": [
@@ -20482,7 +20482,7 @@ const PEOPLE=[
     ],
     [
      "Parents",
-     "Jacob ben Saïd, décédé le 25 avril 1858, acte 367, et Zahra COHEN, décédée le 16 décembre 1858, acte 1089. Elle les perdit tous deux à huit ans"
+     "Jacob BEN SAÏD, décédé le 25 avril 1858, acte 367, et Zahra COHEN, décédée le 16 décembre 1858, acte 1089. Elle les perdit tous deux à huit ans"
     ],
     [
      "Mariage",
@@ -20490,7 +20490,7 @@ const PEOPLE=[
     ],
     [
      "Son frère",
-     "Moïse ben Saïd, commerçant, 34 ans en 1874, témoin à son mariage"
+     "Moïse BEN SAÏD, commerçant, 34 ans en 1874, témoin à son mariage"
     ]
    ]
   },
@@ -26350,7 +26350,7 @@ const EVENTS=[
   {
    "he": "Samuel, בנו של Messaoud הרב, נושא את Nedjma BEN SAÏD באוראן. דודו Chaloum חותם כעד.",
    "en": "Samuel, the rabbi Messaoud’s son, marries Nedjma BEN SAÏD at Oran. His uncle Chaloum signs as a witness.",
-   "fr": "Samuel, fils du rabbin Messaoud, épouse Nedjma ben Saïd à Oran. Son oncle Chaloum signe comme témoin."
+   "fr": "Samuel, fils du rabbin Messaoud, épouse Nedjma BEN SAÏD à Oran. Son oncle Chaloum signe comme témoin."
   },
   {
    "d": [
@@ -29965,7 +29965,7 @@ const MISSING={
  "he": [
   "תעודת הנישואין של Chaloum MEDIONI ו-Esther SAYAC, בערך 1848 עד 1853. אינה במפתח של אוראן, וייתכן שהנישואין נערכו רק בבית הדין הרבני ולא נרשמו.",
   "מי היה Chaloum BEN MOUHA, יליד 1905 ונפטר ב-1959, הקבור בבית הקברות היהודי של פריז. שמו וגילו מתאימים לאח או לבן דוד של Isaac BEN MOUHA, ועדיין אין תעודה שקושרת אותו אלינו.",
-  "Jacques, דוד שהמשפחה זוכרת. לא ידוע אם היה אחיו של Georges, אחיה של Sylviane, או קרוב אחר. מועמד אחד: Jacques Lucien Mouha (Sidi-Bel-Abbès 1924, פריז 2012), אולי בנו של Nessim BEN MOUHA.",
+  "Jacques, דוד שהמשפחה זוכרת. לא ידוע אם היה אחיו של Georges, אחיה של Sylviane, או קרוב אחר. מועמד אחד: Jacques Lucien MOUHA (Sidi-Bel-Abbès 1924, פריז 2012), אולי בנו של Nessim BEN MOUHA.",
   "פנקסי קהילת אוראן משנות ה-30 וה-40 של המאה התשע-עשרה. {{d100|תעודת הפטירה של Messaoud MEDIONI}} מ-1851 קוראת לו \"rabbin\", ולכן התואר עצמו מתועד; מה שחסר הוא איפה שימש ובאיזה בית כנסת. רב הקונסיסטואר בשנות ה-50 היה Lazare COHEN, ולכן Messaoud היה כנראה רב קהילה או דיין ולא רב ראשי.",
   "הדור שמעל Samuel MEDIONI ו-Zahra SAYAG. בדקתי את אילנות המשתמשים הגדולים, ובאף אחד מהם אין להם הורים, ולכן התקרה אחת בכל מקום ורק תעודה תפרוץ אותה.",
   "ברשימת רבני אלג’יריה של JewishGen מופיע \"Elmedioni, Yaakov — Tlemcen 1805 עד אוראן 1867\". הוא נולד ב-Tlemcen ונפטר באוראן בדיוק כמו המשפחה שלנו, ובאותה שנה שבה נפטרה Zahra SAYAG. האם היה אח של Chaloum ושל הרב Messaoud? מעשה הפטירה שלו באוראן ב-1867 יענה, אבל הוא אינו במפתח ודורש קריאה של הפנקס.",
