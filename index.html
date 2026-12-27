@@ -151,26 +151,6 @@ dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:5px 14px;font-size:1
 dt{color:var(--ink2)} dd{margin:0}
 .x{position:absolute;inset-inline-end:12px;top:12px;width:32px;height:32px;border-radius:50%;
  background:#efe9dd;display:grid;place-items:center;font-size:17px;color:var(--ink2)}
-.yr{padding:3px 2px;margin:-3px 0;color:var(--accent);text-decoration:underline dotted;text-underline-offset:3px;font:inherit}
-.stv{direction:ltr;position:relative;height:min(50vh,440px);overflow:auto;border:1px solid var(--line);border-radius:12px;background:#efe9da;cursor:grab}
-.stv.drag{cursor:grabbing;user-select:none}
-.stp{position:relative}.stp img,.stp svg{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
-.stp polyline{fill:none;stroke:var(--red);stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.42;vector-effect:non-scaling-stroke}
-.stp polyline.on{opacity:.75}
-.stn{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;display:grid;place-items:center;background:none;border:0;padding:0;z-index:1}
-.stn b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font:600 14px/1 system-ui;border:2px solid #fffdf9;box-shadow:0 1px 4px rgba(0,0,0,.4)}
-.stn.area b{border-radius:7px;background:var(--gold)}
-.stn[aria-pressed=true]{z-index:3}.stn[aria-pressed=true] b{background:var(--red);transform:scale(1.22)}
-.stw{position:relative}.stz{position:absolute;top:8px;inset-inline-end:8px;display:flex;flex-direction:column;gap:6px;z-index:4}
-.stz button{width:44px;height:44px;border-radius:50%;background:var(--paper);border:1px solid var(--line);box-shadow:var(--sh);font-size:22px;line-height:1}
-.sth{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:12px 14px;margin:10px 0;font-size:15px;line-height:1.6}
-.sth h3{font-size:18px;margin:0 0 2px}.sth h4{font-size:15px;margin:12px 0 2px;color:var(--ink)}
-.sth .yl{margin:4px 0;display:flex;gap:10px;align-items:baseline}.sth .yl>.yr{flex:none}
-.sth .lk{display:inline-block;padding:3px 0}
-.stl{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 10px}
-.stl button{display:inline-flex;gap:7px;align-items:center;min-height:44px;padding:5px 12px;border:1px solid var(--line);border-radius:99px;background:var(--paper);font-size:14px}
-.stl button[aria-pressed=true]{border-color:var(--red);color:var(--red)}
-.res{margin:0 0 7px}.res small,.resn{display:block;color:var(--ink2);font-size:12.5px;line-height:1.45}
 .linkrow{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:10px;
  margin-bottom:7px;text-decoration:none;color:inherit;font-size:14px}
 
@@ -286,6 +266,26 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
 .fkname{font:inherit;font-size:13px;letter-spacing:0;text-transform:none;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
 .fkrow{display:flex;flex-wrap:wrap;gap:8px}
 .fkrow .card{display:flex;flex-direction:column;gap:3px;padding:9px 12px;cursor:pointer;text-align:start}
+.yr{padding:3px 2px;margin:-3px 0;color:var(--accent);text-decoration:underline dotted;text-underline-offset:3px;font:inherit}
+.stv{direction:ltr;position:relative;height:min(50vh,440px);overflow:auto;border:1px solid var(--line);border-radius:12px;background:#efe9da;cursor:grab}
+.stv.drag{cursor:grabbing;user-select:none}
+.stp{position:relative}.stp img,.stp svg{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.stp polyline{fill:none;stroke:var(--red);stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.42;vector-effect:non-scaling-stroke}
+.stp polyline.on{opacity:.75}
+.stn{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;display:grid;place-items:center;background:none;border:0;padding:0;z-index:1}
+.stn b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font:600 14px/1 system-ui;border:2px solid #fffdf9;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.stn.area b{border-radius:7px;background:var(--gold)}
+.stn[aria-pressed=true]{z-index:3}.stn[aria-pressed=true] b{background:var(--red);transform:scale(1.22)}
+.stw{position:relative}.stz{position:absolute;top:8px;inset-inline-end:8px;display:flex;flex-direction:column;gap:6px;z-index:4}
+.stz button{width:44px;height:44px;border-radius:50%;background:var(--paper);border:1px solid var(--line);box-shadow:var(--sh);font-size:22px;line-height:1}
+.sth{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:12px 14px;margin:10px 0;font-size:15px;line-height:1.6}
+.sth h3{font-size:18px;margin:0 0 2px}.sth h4{font-size:15px;margin:12px 0 2px;color:var(--ink)}
+.sth .yl{margin:4px 0;display:flex;gap:10px;align-items:baseline}.sth .yl>.yr{flex:none}
+.sth .lk{display:inline-block;padding:3px 0}
+.stl{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 10px}
+.stl button{display:inline-flex;gap:7px;align-items:center;min-height:44px;padding:5px 12px;border:1px solid var(--line);border-radius:99px;background:var(--paper);font-size:14px}
+.stl button[aria-pressed=true]{border-color:var(--red);color:var(--red)}
+.res{margin:0 0 7px}.res small,.resn{display:block;color:var(--ink2);font-size:12.5px;line-height:1.45}
 </style>
 </head>
 <body>
@@ -330,11 +330,11 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
  <div class="mbody" id="mbody"></div>
 </div>
 
-<script src="data.js?v=d69478b644"></script>
+<script src="data.js?v=ccc0fda627"></script>
 <script src="stories.js?v=690efc71fb"></script>
 <script src="read.js?v=efde4a4eba"></script>
 <script src="map.js?v=1a5cb1863b"></script>
-<script src="streets.js?v=d2fe40bbd6"></script>
+<script src="streets.js?v=e189b2ac52"></script>
 <script>
 const $=id=>document.getElementById(id);
 let L='fr';try{L=localStorage.getItem('ft_lang')||'fr'}catch(e){}
@@ -414,7 +414,7 @@ const N=s=>'<bdi>'+esc((typeof NTR!=='undefined'&&NTR[s]&&NTR[s][L])||s)+'</bdi>
    so that cousins do not look like one person entered twice. SX says who is a son and who a
    daughter, as the records do; anybody not listed gets wording that fits both. */
 const SX=(()=>{const o={};'q1 smd sm2 smm pm mes mdr s76 c1a chm ch2 ch3 mbh mbz nat nm1 ico iac ibc ee2 ee0 ee3 ab1 eli el2 jsp jo7 s91 jel ja1 ja2 joc jbc sc4 sbc moi elm mt8 lib bra ich jab aem jel jo9 mm6 mg0 jo0 ch9'.split(' ').forEach(i=>o[i]='m');
- 'es esm ee1 s84 ann han zar zah s77 s79 s88 hto hte jos s93 anc abc rac rc5 mac mbc ftb fh8 c1b q2 erb zhs zbh zb2 rto for az gab nd2 sml mst sea sra far mse rgb ebo ra9 al8 gl1 dj2 re3 eh9'.split(' ').forEach(i=>o[i]='f');return o})();
+ 'es esm ee1 s84 ann han zar zah s77 s79 s88 hto hte jos s93 anc abc rac rc5 mac mbc ftb fh8 c1b q2 erb zhs zbh zb2 rto for az gab nd2 sml mst sea sra far mse rgb ebo ra9 al8 gl1 dj2 re3 eh9 ra1 rn1'.split(' ').forEach(i=>o[i]='f');return o})();
 const givenOf=s=>{const w=s.split(' '),k=w.findIndex(x=>x.length>1&&x===x.toUpperCase()&&/[A-Z]/.test(x));return k>0?w.slice(0,k).join(' '):s};
 const sameKey=s=>{const z=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,''),g=givenOf(s);if(g===s)return '';
  return z(g).toLowerCase().replace(/h/g,'').replace(/(.)\1+/g,'$1').split(' ').sort().join(' ')+'|'+z(s.slice(g.length+1)).replace(/^(EL|BENLEB) /,'').toLowerCase().replace(/[kgq]/g,'c').replace(/[aeiouy\s-]/g,'').replace(/(.)\1+/g,'$1')};
@@ -440,7 +440,7 @@ const KEY=['ge','sy'],GROW=5;
 const G=(kids,direct,up)=>({kids,direct,up});
 /* a couple's two units meet in the middle: the left partner is last in its row, the right partner first */
 const TREE=G([],null,[
-  G(['jo0','ra9','gl1','dj2','jo9','mm6','al8','mg0','re3','nm1','rc5','jc6','cec','el2','chc','afb','mac','jsl','lec','elc','esc','rac','ysl','joc','ehz','iac','anc','ibc','sbc','abc','jbr','mbc','pbh','lbh','emm','jla','jo8','fxb','jqm','ldm','sym','ge'],'ge',[
+  G(['jo0','ra1','rn1','ra9','gl1','dj2','jo9','mm6','al8','mg0','re3','nm1','rc5','jc6','cec','el2','chc','afb','mac','jsl','lec','elc','esc','rac','ysl','joc','ehz','iac','anc','ibc','sbc','abc','jbr','mbc','pbh','lbh','emm','jla','jo8','fxb','jqm','ldm','sym','ge'],'ge',[
    G(['jue','ch9','eh9','aem','ebo','s71','s76','s77','s79','s84','ja2','ftb','s88','s91','s93','jsp','mrs','isr','sac','rem','mam','eli','ch2','jos','ram','esm','chb','for','mst','ch3','ee0','jo7','far','ee1','mpb','ab1','e85','ee2','ebh','ja1','e92','ee3','tac','ee4','sal','sdl','isl','chl','dvl','jdm','smh','ann','stn','jab','mbh','ebd','bd1','fa2','mb9','mr9','rm8','mcz','es','ism','chm','pm'],'pm',[
     G(['sml','sm2','nd2','jel','rgb','nat','zar','mkl','zah','sbd','han','gab','mes','moi','rto','elm','erb','q1'],'q1',[G(['jsy','jcs','mdr','zbh','zb2','c1a','c1b'],null,[G(['smd','zhs'],null,[G(['msy','mss'],null)]),G(['nsy','hte'],null,[G(['mt8','fh8'],null)])])]),
     G(['q2','ich','jbc','mse','mc3','sc4','mc2'],'q2',[G(['ico'],'ico',[G(['lib'],'lib'),G(['sra'],'sra')]),G(['hto'],'hto')]),

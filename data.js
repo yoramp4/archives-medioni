@@ -3455,14 +3455,14 @@ const DOCS=[
   },
   "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S156%2FDAFANCAOM02_ALGEC00S156_0089.jpg/full/2171,/0/default.jpg",
   "transcript": {
-   "he": "ב-25 בדצמבר 1877 בעשר ורבע בבוקר התייצבו Elisaou HALIFA, בן 62, רפד, ו-Makhlouf DAHAN, בן 55, בגדים, שניהם מאוראן, והודיעו שאתמול, 24 בדצמבר, בצהריים, נפטר Joseph MÉDIONI, בן שלושה ימים, יליד Misserghin שבמחוז אוראן, בנם של Eliaou MÉDIONI, גנן, ושל Rachel TOUBOUL, בביתם של הוריו ברחוב Wagram באוראן. המודיעים אמרו שאינם יודעים לחתום.",
-   "en": "On 25 December 1877 at a quarter past ten in the morning, Elisaou HALIFA, 62, upholsterer, and Makhlouf DAHAN, 55, fripier, both of Oran, appeared and declared that yesterday, 24 December, at noon, Joseph MÉDIONI, three days old, born at Misserghin in the department of Oran, son of Eliaou MÉDIONI, gardener, and of Rachel TOUBOUL, died at his parents’ home in rue Wagram, Oran. The declarants said they could not sign.",
-   "fr": "Le 25 décembre 1877 à dix heures et quart du matin ont comparu Elisaou HALIFA, 62 ans, matelassier, et Makhlouf DAHAN, 55 ans, fripier, tous deux d’Oran, lesquels ont déclaré qu’hier 24 décembre, à midi, Joseph MÉDIONI, âgé de trois jours, né à Misserghin, département d’Oran, fils d’Eliaou MÉDIONI, jardinier, et de Rachel TOUBOUL, est décédé au domicile de ses parents, rue Wagram, à Oran. Les déclarants ont dit ne savoir signer."
+   "he": "ב-25 בדצמבר 1877 בעשר ורבע בבוקר התייצבו Elisaou HALIFA, בן 62, רפד, ו-Makhlouf DAHAN, בן 55, בגדים, שניהם מאוראן, והודיעו שאתמול, 24 בדצמבר, בצהריים, נפטר Joseph MÉDIONI, בן שלושה ימים, יליד Misserghin שבמחוז אוראן, בנם של Eliaou MÉDIONI, גנן, ושל Rachel TOUBOUL, באוראן, ברחוב Wagram, בבית דודתו. המודיעים אמרו שאינם יודעים לחתום.",
+   "en": "On 25 December 1877 at a quarter past ten in the morning, Elisaou HALIFA, 62, upholsterer, and Makhlouf DAHAN, 55, fripier, both of Oran, appeared and declared that yesterday, 24 December, at noon, Joseph MÉDIONI, three days old, born at Misserghin in the department of Oran, son of Eliaou MÉDIONI, gardener, and of Rachel TOUBOUL, died at Oran, in rue Wagram, at his aunt’s house. The declarants said they could not sign.",
+   "fr": "Le 25 décembre 1877 à dix heures et quart du matin ont comparu Elisaou HALIFA, 62 ans, matelassier, et Makhlouf DAHAN, 55 ans, fripier, tous deux d’Oran, lesquels ont déclaré qu’hier 24 décembre, à midi, Joseph MÉDIONI, âgé de trois jours, né à Misserghin, département d’Oran, fils d’Eliaou MÉDIONI, jardinier, et de Rachel TOUBOUL, est décédé à Oran, rue Wagram, chez sa tante. Les déclarants ont dit ne savoir signer."
   },
   "note": {
-   "he": "בן נוסף של Eliaou ו-Rachel TOUBOUL, שלא ידענו עליו. הוא נולד ב-Misserghin בערך ב-21 בדצמבר 1877 ונפטר באוראן שלושה ימים אחר כך. התעודה אינה במפתח של ANOM תחת שמו, וקראתי את הפנקס לפי התאריך. היא גם מראה שהמשפחה עברה בין Misserghin לאוראן באותן שנים. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "Another son of Eliaou and Rachel TOUBOUL, unknown to us until now. He was born at Misserghin about 21 December 1877 and died at Oran three days later. The record is not in ANOM’s index under his name; it was read in the register by date. It also shows the family moving between Misserghin and Oran in those years. Image: ANOM, the French overseas archives.",
-   "fr": "Un autre fils d’Eliaou et de Rachel TOUBOUL, inconnu jusqu’ici. Né à Misserghin vers le 21 décembre 1877, il meurt à Oran trois jours plus tard. L’acte n’est pas indexé à l’ANOM sous son nom ; il a été lu dans le registre par la date. Il montre aussi que la famille passait de Misserghin à Oran dans ces années. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "בן נוסף של Eliaou ו-Rachel TOUBOUL, שלא ידענו עליו. הוא נולד ב-Misserghin בערך ב-21 בדצמבר 1877 ונפטר באוראן שלושה ימים אחר כך. התעודה אינה במפתח של ANOM תחת שמו, וקראתי את הפנקס לפי התאריך. התעודה אומרת שהתינוק נפטר בבית דודתו ברחוב Wagram, כך שהכתובת היא שלה ולא של הוריו, והיא אינה נקובה בשם. המשפחה עברה אפוא בין Misserghin לאוראן באותן שנים. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Another son of Eliaou and Rachel TOUBOUL, unknown to us until now. He was born at Misserghin about 21 December 1877 and died at Oran three days later. The record is not in ANOM’s index under his name; it was read in the register by date. The act says the child died at his aunt’s house in rue Wagram, so the address is hers and not his parents’, and she is not named in it. The family did move between Misserghin and Oran in those years. Image: ANOM, the French overseas archives.",
+   "fr": "Un autre fils d’Eliaou et de Rachel TOUBOUL, inconnu jusqu’ici. Né à Misserghin vers le 21 décembre 1877, il meurt à Oran trois jours plus tard. L’acte n’est pas indexé à l’ANOM sous son nom ; il a été lu dans le registre par la date. L’acte dit que l’enfant est mort chez sa tante, rue Wagram : l’adresse est la sienne et non celle des parents, et elle n’y est pas nommée. La famille passait donc de Misserghin à Oran dans ces années. Image : ANOM, Archives nationales d’outre-mer."
   },
   "img": [
    "scans/anom-d93-acte.jpg",
@@ -10165,6 +10165,152 @@ const DOCS=[
    "en": "The child carries the name of his uncle Maklouf, Abraham’s brother who died in 1887. The date and the marriage confirm Jean Carcassonne’s tree. Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1896, acte 151 (bobine 00S105, vue 0362)."
+ },
+ {
+  "id": "d269",
+  "kind": "acte",
+  "date": "1895-05-20",
+  "act": "1210",
+  "conf": "documented",
+  "people": [
+   "ra1",
+   "ch9",
+   "eh9"
+  ],
+  "place": "oran",
+  "repo": {
+   "he": "ANOM, פנקסי Oran",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b3b263bf2bc7b4534081e9f35902f3be",
+  "img": [
+   "scans/anom-1895-1210-rachel-el-medioni-acte.jpg",
+   "scans/anom-1895-1210-rachel-el-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה של Rachel EL MEDIONI, בתו של Chaloum, Oran 1895, תעודה 1210",
+   "fr": "Acte de naissance de Rachel EL MÉDIONI, fille de Chaloum, Oran 1895, acte 1210",
+   "en": "Birth act of Rachel EL MÉDIONI, daughter of Chaloum, Oran 1895, act 1210"
+  },
+  "transcript": {
+   "he": "ב-20 במאי 1895, בשתיים וחצי אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Schaloum el MEDIONI, סוחר יליד Oran, מתגורר ב-rue de la Révolution 10, והציג תינוקת שנולדה ב-18 במאי בצהריים מנישואיו עם Djohar HAZIZA, בת עשרים ואחת. שמה Rachel. עדים: Abraham BENHAIM, בעל רכוש, ו-Makhlouf Krief, בן שלושים ושמונה, פקיד, שניהם מ-Oran. חתמו: Chalom MEDIONI, A. BENHAIM, M. Krief. בשוליים: נישאה ב-Oran ב-20 בפברואר 1923 ל-Abraham BEN ATTAR.",
+   "fr": "Le 20 mai 1895, à deux heures et demie du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Schaloum el MEDIONI, négociant né à Oran, demeurant à Oran, rue de la Révolution numéro dix, qui a présenté un enfant du sexe féminin né le dix-huit mai à l’heure de midi, de son union légitime avec dame Djohar HAZIZA, âgée de vingt et un ans ; prénommée Rachel. Témoins : Abraham BENHAIM, propriétaire, et Makhlouf Krief, âgé de trente-huit ans, employé, tous deux domiciliés à Oran. Signé : Chalom MEDIONI, A. BENHAIM, M. Krief. En marge : mariée à Oran le 20 février 1923 avec Abraham BEN ATTAR.",
+   "en": "On 20 May 1895, at half past two in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Schaloum el MEDIONI, a merchant born at Oran, living at Oran, rue de la Révolution number ten, who presented a female child born on 18 May at midday of his lawful union with Djohar HAZIZA, twenty-one; named Rachel. Witnesses: Abraham BENHAIM, a man of property, and Makhlouf Krief, thirty-eight, a clerk, both of Oran. Signed: Chalom MEDIONI, A. BENHAIM, M. Krief. In the margin: married at Oran on 20 February 1923 to Abraham BEN ATTAR."
+  },
+  "note": {
+   "he": "התעודה מוכיחה בת נוספת ל-Chaloum ול-Djohar, שנולדה שנתיים לפני אחיה Joseph. הגיל של האב כתוב \"vingt deux\", עשרים ושתיים, ואי אפשר לקבל אותו: בתעודות 1897 ו-1899 הוא בן שלושים וחמישה ושלושים ושישה, ולכן הפקיד כתב vingt במקום trente. הגיל של Abraham BENHAIM כתוב בצורה לא ברורה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte prouve une autre fille de Chaloum et de Djohar, née deux ans avant son frère Joseph. L’âge du père y est écrit « vingt deux ans », ce qui ne tient pas : les actes de 1897 et de 1899 lui donnent trente-cinq et trente-six ans, et le clerc a donc écrit vingt pour trente. L’âge d’Abraham BENHAIM est écrit de façon peu lisible. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act proves another daughter of Chaloum and Djohar, born two years before her brother Joseph. The father’s age is written \"vingt deux\", twenty-two, which cannot stand: the acts of 1897 and 1899 make him thirty-five and thirty-six, so the clerk wrote vingt for trente. Abraham BENHAIM’s age is written unclearly. Image: ANOM, the French overseas archives."
+  }
+ },
+ {
+  "id": "d270",
+  "kind": "acte",
+  "date": "1899-04-24",
+  "act": "984",
+  "conf": "documented",
+  "people": [
+   "rn1",
+   "ch9",
+   "eh9"
+  ],
+  "place": "oran",
+  "repo": {
+   "he": "ANOM, פנקסי Oran",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/a15ef9bdb0395e5d82b0ff818f00d311",
+  "img": [
+   "scans/anom-1899-984-reinette-el-medioni-acte.jpg",
+   "scans/anom-1899-984-reinette-el-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה של Reinette EL MEDIONI, בתו של Chaloum, Oran 1899, תעודה 984",
+   "fr": "Acte de naissance de Reinette EL MÉDIONI, fille de Chaloum, Oran 1899, acte 984",
+   "en": "Birth act of Reinette EL MÉDIONI, daughter of Chaloum, Oran 1899, act 984"
+  },
+  "transcript": {
+   "he": "ב-24 באפריל 1899, בשלוש ורבע אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Schaloum el MEDIONI, בן שלושים ושישה, יליד Oran, סוחר, מתגורר ב-rue Randon 5, והציג תינוקת שנולדה ב-22 באפריל בתשע בבוקר מנישואיו עם Djohar HAZIZA, בת עשרים וחמש. שמה Reinette. עדים: Salomon Saïman, בן ארבעים ושלושה, פחח, ו-Abraham Bentoudda, בן עשרים וחמישה, רפד, שניהם מ-Oran. חתמו: Chalom MÉDIONI, S. Saïman, Bentoudda.",
+   "fr": "Le 24 avril 1899, à trois heures un quart du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Schaloum el MEDIONI, âgé de trente-six ans, né à Oran, négociant, demeurant à Oran, rue Randon numéro cinq, qui a présenté un enfant du sexe féminin né le vingt-deux avril à neuf heures du matin, de son union légitime avec dame Djohar HAZIZA, âgée de vingt-cinq ans ; prénommée Reinette. Témoins : Salomon Saïman, âgé de quarante-trois ans, ferblantier, et Abraham Bentoudda, âgé de vingt-cinq ans, tapissier, tous deux domiciliés à Oran. Signé : Chalom MÉDIONI, S. Saïman, Bentoudda.",
+   "en": "On 24 April 1899, at a quarter past three in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Schaloum el MEDIONI, thirty-six, born at Oran, a merchant, living at Oran, rue Randon number five, who presented a female child born on 22 April at nine in the morning of his lawful union with Djohar HAZIZA, twenty-five; named Reinette. Witnesses: Salomon Saïman, forty-three, a tinsmith, and Abraham Bentoudda, twenty-five, an upholsterer, both of Oran. Signed: Chalom MÉDIONI, S. Saïman, Bentoudda."
+  },
+  "note": {
+   "he": "הילדה השלישית שאנו מוצאים לזוג, ארבע שנים אחרי Rachel. גיל האב, שלושים ושישה באפריל 1899, מתאים ללידה ב-16 בספטמבר 1862. שם המשפחה של העד השני נקרא בקושי, אולי Bentoudda או Bentouddan. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Le troisième enfant que nous trouvons au couple, quatre ans après Rachel. L’âge du père, trente-six ans en avril 1899, s’accorde avec une naissance le 16 septembre 1862. Le nom du second témoin se lit mal, peut-être Bentoudda ou Bentouddan. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The third child we find for the couple, four years after Rachel. The father’s age, thirty-six in April 1899, agrees with a birth on 16 September 1862. The second witness’s surname is hard to read, perhaps Bentoudda or Bentouddan. Image: ANOM, the French overseas archives."
+  }
+ },
+ {
+  "id": "d271",
+  "kind": "acte",
+  "date": "1897-06-16",
+  "act": "949",
+  "conf": "documented",
+  "people": [
+   "jo0",
+   "ch9",
+   "eh9"
+  ],
+  "place": "oran",
+  "repo": {
+   "he": "ANOM, פנקסי Oran",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b628b3b3ca2cff3277823cf624514c02",
+  "img": [
+   "scans/anom-1897-949-joseph-el-medioni-deces-acte.jpg",
+   "scans/anom-1897-949-joseph-el-medioni-deces-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת פטירה של Joseph EL MEDIONI, בן חודש, Oran 1897, תעודה 949",
+   "fr": "Acte de décès de Joseph EL MÉDIONI, âgé d’un mois, Oran 1897, acte 949",
+   "en": "Death act of Joseph EL MÉDIONI, one month old, Oran 1897, act 949"
+  },
+  "transcript": {
+   "he": "ב-16 ביוני 1897, בעשר בבוקר, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצבו Juan GARCIA, בן עשרים וחמישה, ללא עיסוק, ו-Julio SANCHEZ, בן עשרים וחמישה, ללא עיסוק, שניהם מ-Oran, והודיעו שאתמול, 15 ביוני, בשלוש אחר הצהריים, נפטר Joseph EL MÉDIONI, בן חודש, יליד Oran, בנם של Schaloum ושל Djohar HAZIZA, ב-Oran ברחוב Léoben 17. חתם הפקיד לבדו, כי המודיעים אמרו שאינם יודעים לחתום.",
+   "fr": "Le 16 juin 1897, à dix heures du matin, devant Joseph JOHNER, adjoint au maire d’Oran, ont comparu Juan GARCIA, âgé de vingt-cinq ans, sans profession, et Julio SANCHEZ, âgé de vingt-cinq ans, sans profession, tous deux domiciliés à Oran, lesquels ont déclaré qu’hier, quinze juin, à trois heures du soir, le nommé Joseph EL MÉDIONI, âgé d’un mois, né à Oran, fils de Schaloum et de Djohar HAZIZA, est décédé à Oran, rue de Léoben numéro dix-sept. L’officier a signé seul : les déclarants ont dit ne savoir.",
+   "en": "On 16 June 1897, at ten in the morning, before Joseph JOHNER, deputy mayor of Oran, appeared Juan GARCIA, twenty-five, without a trade, and Julio SANCHEZ, twenty-five, without a trade, both of Oran, who declared that yesterday, 15 June, at three in the afternoon, Joseph EL MÉDIONI, one month old, born at Oran, son of Schaloum and Djohar HAZIZA, died at Oran, rue de Léoben number seventeen. The officer signed alone: the declarants said they could not sign."
+  },
+  "note": {
+   "he": "התעודה מאשרת מה שהאילן של Jean Carcassonne אמר, שהילד נפטר באותה שנה שבה נולד: חודש ויומיים אחרי הלידה ב-13 במאי, באותו בית ברחוב Léoben שבו נולד. המודיעים אינם מהמשפחה, שני שכנים או עוברי אורח. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte confirme ce que disait l’arbre de Jean Carcassonne, que l’enfant est mort l’année même de sa naissance : un mois et deux jours après le 13 mai, dans la maison de la rue de Léoben où il était né. Les déclarants ne sont pas de la famille, deux voisins ou passants. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act confirms what Jean Carcassonne’s tree said, that the child died in the year he was born: a month and two days after 13 May, in the same house in rue de Léoben where he was born. The declarants are not family, two neighbours or passers-by. Image: ANOM, the French overseas archives."
+  }
+ },
+ {
+  "id": "d272",
+  "kind": "acte",
+  "date": "1972-03-05",
+  "act": "12D 522",
+  "conf": "corroborated",
+  "people": [
+   "ra1"
+  ],
+  "place": "paris",
+  "repo": {
+   "he": "Geneanet, מפתח פנקס הפטירות של Paris 12, מקור: Archives de Paris",
+   "fr": "Geneanet, index du registre des décès de Paris 12, d’après les Archives de Paris",
+   "en": "Geneanet, index of the Paris 12 death register, from the Archives de Paris"
+  },
+  "url": "https://en.geneanet.org/archival-registers/view/201708/4",
+  "title": {
+   "he": "רישום פטירתה של Rachel EL MEDIONI, Paris 12, 5 במרץ 1972",
+   "fr": "Relevé du décès de Rachel EL MÉDIONI, Paris 12, 5 mars 1972",
+   "en": "Index entry for the death of Rachel EL MÉDIONI, Paris 12, 5 March 1972"
+  },
+  "transcript": {
+   "he": "סוג הרישום: פטירה. שם משפחה: EL MEDIONI. שם פרטי: Rachel. בן זוג: BEN ATTAR Abraham, שנפטר לפניה. אביה: Schaloum EL MEDIONI. אמה: Djohar HAZIZA. מקום לידה: Oran. תאריך האירוע: 5 במרץ 1972. תאריך לידה: 18 במאי 1896. הפנקס: Paris 12, 12D 522, פטירות מ-2 במרץ עד 10 באפריל 1972.",
+   "fr": "Type d’acte : décès. Nom : EL MEDIONI. Prénom : Rachel. Conjoint : BEN ATTAR Abraham, décédé avant elle. Père : Schaloum EL MEDIONI. Mère : Djohar HAZIZA. Lieu de naissance : Oran. Date de l’événement : 5 mars 1972. Date de naissance : 18 mai 1896. Le registre : Paris 12, 12D 522, décès du 2 mars au 10 avril 1972.",
+   "en": "Type of record: death. Surname: EL MEDIONI. Given name: Rachel. Spouse: BEN ATTAR Abraham, who died before her. Father: Schaloum EL MEDIONI. Mother: Djohar HAZIZA. Place of birth: Oran. Date of the event: 5 March 1972. Date of birth: 18 May 1896. The register: Paris 12, 12D 522, deaths of 2 March to 10 April 1972."
+  },
+  "note": {
+   "he": "שמות ההורים הם בדיוק אלה שבתעודת הלידה שלה מ-1895, ולכן זו היא. שנת הלידה שברישום, 1896, רחוקה שנה מן התעודה, והיום והחודש זהים. הרישום הוא קריאה של מתנדב ב-Geneanet מתוך פנקס הפטירות של הרובע ה-12 בפריז, ולא התעודה עצמה; התעודה שמורה ב-Archives de Paris תחת 12D 522.",
+   "fr": "Les noms des parents sont exactement ceux de son acte de naissance de 1895, c’est donc bien elle. L’année de naissance du relevé, 1896, s’écarte d’un an de l’acte, le jour et le mois étant les mêmes. Le relevé est la lecture d’un bénévole de Geneanet dans le registre des décès du 12e arrondissement, et non l’acte lui-même ; celui-ci est aux Archives de Paris sous la cote 12D 522.",
+   "en": "The parents’ names are exactly those of her 1895 birth act, so this is she. The index’s year of birth, 1896, is a year away from the act, while the day and month are the same. The entry is a Geneanet volunteer’s reading of the 12th arrondissement death register, not the act itself; that is at the Archives de Paris under 12D 522."
+  }
  }
 ];
 const PLACES=[
@@ -30004,7 +30150,7 @@ const PEOPLE=[
   "gen": "gg",
   "name": "Chaloum EL MEDIONI",
   "life": "1862–?",
-  "conf": "corroborated",
+  "conf": "documented",
   "parents": [
    "jel",
    "rgb"
@@ -30013,49 +30159,67 @@ const PEOPLE=[
    "eh9"
   ],
   "children": [
-   "jo0"
+   "jo0",
+   "ra1",
+   "rn1"
   ],
   "docs": [
    "d265",
-   "d259"
+   "d259",
+   "d269",
+   "d270",
+   "d271"
   ],
   "src": [
    [
     "d265"
    ],
    [
+    "d269"
+   ],
+   [
+    "d270"
+   ],
+   [
     "d259"
+   ],
+   [
+    "d271"
    ]
   ],
   "ext": [],
   "bio": {
-   "he": "סוחר ב-Oran, יליד העיר ב-16 בספטמבר 1862, בנם של Joseph ושל Rachel GABISSON. גילו בתעודת לידת בנו ב-1897 מתאים לשנה הזאת, והאילן של Jean Carcassonne מוסיף את התאריך ואת שם אשתו.",
-   "fr": "Négociant à Oran, né dans la ville le 16 septembre 1862, fils de Joseph et de Rachel GABISSON. Son âge dans l’acte de naissance de son fils, en 1897, s’accorde avec cette année, et l’arbre de Jean Carcassonne y ajoute la date et le nom de son épouse.",
-   "en": "A merchant at Oran, born there on 16 September 1862, the son of Joseph and Rachel GABISSON. His age in his son’s birth act of 1897 agrees with that year, and Jean Carcassonne’s tree adds the date and his wife’s name."
+   "he": "סוחר ב-Oran, יליד העיר ב-16 בספטמבר 1862 לפי האילן של Jean Carcassonne, בנם של Joseph ושל Rachel GABISSON. שלוש תעודות של ילדיו, מ-1895, 1897 ו-1899, מראות אותו ואת אשתו Djohar HAZIZA ואת מעברי הדירה שלהם ב-Oran: rue de la Révolution, אחר כך rue de Léoben, ואחר כך rue Randon.",
+   "fr": "Négociant à Oran, né dans la ville le 16 septembre 1862 d’après l’arbre de Jean Carcassonne, fils de Joseph et de Rachel GABISSON. Trois actes de ses enfants, de 1895, 1897 et 1899, le montrent avec sa femme Djohar HAZIZA et suivent leurs déménagements dans Oran : rue de la Révolution, puis rue de Léoben, puis rue Randon.",
+   "en": "A merchant at Oran, born there on 16 September 1862 by Jean Carcassonne’s tree, son of Joseph and Rachel GABISSON. Three acts of his children, of 1895, 1897 and 1899, show him with his wife Djohar HAZIZA and follow their moves within Oran: rue de la Révolution, then rue de Léoben, then rue Randon."
   },
   "f": {
    "he": [
     [
      "לידה",
-     "16 בספטמבר 1862, Oran, לפי האילן של Jean Carcassonne; גילו בתעודת 1897 מתאים"
+     "16 בספטמבר 1862, Oran, לפי האילן של Jean Carcassonne; גילו בתעודות 1897 ו-1899 מתאים"
     ],
     [
      "נישואין",
      "13 בספטמבר 1893, Oran, עם Djohar HAZIZA, לפי אותו אילן"
     ],
     [
-     "מקצוע",
+     "עיסוק",
      "סוחר"
     ],
     [
      "ילדיו",
-     "Rachel 1895, Joseph 1897 שנפטר באותה שנה, ו-Reinette 1899, לפי אותו אילן"
+     "Rachel 1895, Joseph 1897 שנפטר בן חודש, ו-Reinette 1899, שלושתם מתועדים"
+    ],
+    [
+     "הגיל בתעודת 1895",
+     "כתוב עשרים ושתיים, וזו טעות סופר: ב-1897 הוא בן שלושים וחמישה וב-1899 בן שלושים ושישה"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "16 septembre 1862, Oran, d’après l’arbre de Jean Carcassonne ; son âge dans l’acte de 1897 s’y accorde"
+     "16 septembre 1862, Oran, d’après l’arbre de Jean Carcassonne ; son âge dans les actes de 1897 et de 1899 s’y accorde"
     ],
     [
      "Mariage",
@@ -30067,29 +30231,51 @@ const PEOPLE=[
     ],
     [
      "Ses enfants",
-     "Rachel 1895, Joseph 1897 mort la même année, et Reinette 1899, d’après le même arbre"
+     "Rachel 1895, Joseph 1897 mort à un mois, et Reinette 1899, les trois documentés"
+    ],
+    [
+     "L’âge dans l’acte de 1895",
+     "il y est écrit vingt-deux ans, une erreur du clerc : il a trente-cinq ans en 1897 et trente-six en 1899"
     ]
    ],
    "en": [
     [
      "Birth",
-     "16 September 1862, Oran, by Jean Carcassonne’s tree; his age in the 1897 act agrees"
+     "16 September 1862, Oran, from Jean Carcassonne’s tree; his age in the acts of 1897 and 1899 agrees"
     ],
     [
      "Marriage",
-     "13 September 1893, Oran, to Djohar HAZIZA, by the same tree"
+     "13 September 1893, Oran, to Djohar HAZIZA, from the same tree"
     ],
     [
      "Trade",
-     "a merchant"
+     "merchant"
     ],
     [
      "His children",
-     "Rachel 1895, Joseph 1897 who died that year, and Reinette 1899, by the same tree"
+     "Rachel 1895, Joseph 1897 who died at a month old, and Reinette 1899, all three documented"
+    ],
+    [
+     "The age in the 1895 act",
+     "it says twenty-two, a clerk’s slip: he is thirty-five in 1897 and thirty-six in 1899"
     ]
    ]
   },
   "res": [
+   {
+    "s": [
+     [
+      "1895",
+      "d269"
+     ]
+    ],
+    "a": {
+     "he": "10 rue de la Révolution, אוראן",
+     "en": "10 rue de la Révolution, Oran",
+     "fr": "10 rue de la Révolution, Oran"
+    },
+    "at": "oran/rue de la Révolution 10"
+   },
    {
     "s": [
      [
@@ -30104,6 +30290,20 @@ const PEOPLE=[
     },
     "now": "rue Houari Lakhdar",
     "at": "oran/rue Leoben 17"
+   },
+   {
+    "s": [
+     [
+      "1899",
+      "d270"
+     ]
+    ],
+    "a": {
+     "he": "5 rue Randon, אוראן",
+     "en": "5 rue Randon, Oran",
+     "fr": "5 rue Randon, Oran"
+    },
+    "at": "oran/rue Randon 5"
    }
   ]
  },
@@ -30119,51 +30319,199 @@ const PEOPLE=[
    "ch9"
   ],
   "children": [
-   "jo0"
+   "jo0",
+   "ra1",
+   "rn1"
   ],
   "docs": [
-   "d265"
+   "d265",
+   "d269",
+   "d270",
+   "d271"
   ],
   "src": [
    [
     "d265"
+   ],
+   [
+    "d269"
+   ],
+   [
+    "d270"
+   ],
+   [
+    "d271"
    ]
   ],
   "ext": [],
   "bio": {
-   "he": "אשתו של Chaloum EL MEDIONI, שנישאו ב-Oran ב-1893. בתעודת לידת בנם ב-1897 היא בת עשרים ושלוש. שמה נכתב בתעודה בקושי, והאילן של Jean Carcassonne קורא Djohar.",
-   "fr": "Épouse de Chaloum EL MÉDIONI, mariée à Oran en 1893. L’acte de naissance de leur fils, en 1897, lui donne vingt-trois ans. Son prénom est difficile à lire sur l’acte ; l’arbre de Jean Carcassonne lit Djohar.",
-   "en": "The wife of Chaloum EL MÉDIONI, married at Oran in 1893. Their son’s birth act of 1897 makes her twenty-three. Her given name is hard to read on the act; Jean Carcassonne’s tree reads Djohar."
+   "he": "אשתו של Chaloum EL MEDIONI, שנישאו ב-Oran ב-1893. שלוש תעודות של ילדיה נותנות לה שם אחד בשתיים, Djohar, ו-Esther באחת, ואת אותם מספרי גיל: ילידת 1874 בערך.",
+   "fr": "Épouse de Chaloum EL MÉDIONI, mariée à Oran en 1893. Trois actes de ses enfants lui donnent le même prénom dans deux d’entre eux, Djohar, et Esther dans le troisième, et des âges concordants : née vers 1874.",
+   "en": "The wife of Chaloum EL MÉDIONI, married at Oran in 1893. Three acts of her children give her the same name in two of them, Djohar, and Esther in the third, and ages that agree: born about 1874."
   },
   "f": {
    "he": [
     [
      "לידה",
-     "בערך 1874"
+     "בערך 1874. בתעודות ילדיה היא בת עשרים ואחת ב-1895, עשרים ושלוש ב-1897 ועשרים וחמש ב-1899"
     ],
     [
      "נישואין",
      "13 בספטמבר 1893, Oran, עם Chaloum EL MEDIONI"
+    ],
+    [
+     "שמה",
+     "Djohar בתעודות 1895 ו-1899, Esther בתעודת 1897"
+    ],
+    [
+     "ילדיה",
+     "Rachel 1895, Joseph 1897 שנפטר בן חודש, ו-Reinette 1899"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "vers 1874"
+     "vers 1874. Les actes de ses enfants lui donnent vingt et un ans en 1895, vingt-trois en 1897 et vingt-cinq en 1899"
     ],
     [
      "Mariage",
      "13 septembre 1893, Oran, avec Chaloum EL MÉDIONI"
+    ],
+    [
+     "Son prénom",
+     "Djohar dans les actes de 1895 et de 1899, Esther dans celui de 1897"
+    ],
+    [
+     "Ses enfants",
+     "Rachel 1895, Joseph 1897 mort à un mois, et Reinette 1899"
     ]
    ],
    "en": [
     [
      "Birth",
-     "about 1874"
+     "about 1874. Her children’s acts make her twenty-one in 1895, twenty-three in 1897 and twenty-five in 1899"
     ],
     [
      "Marriage",
      "13 September 1893, Oran, to Chaloum EL MÉDIONI"
+    ],
+    [
+     "Her given name",
+     "Djohar in the acts of 1895 and 1899, Esther in the one of 1897"
+    ],
+    [
+     "Her children",
+     "Rachel 1895, Joseph 1897 who died at a month old, and Reinette 1899"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1895",
+      "d269"
+     ]
+    ],
+    "a": {
+     "he": "10 rue de la Révolution, אוראן",
+     "en": "10 rue de la Révolution, Oran",
+     "fr": "10 rue de la Révolution, Oran"
+    },
+    "at": "oran/rue de la Révolution 10",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1897",
+      "d265"
+     ]
+    ],
+    "a": {
+     "he": "17 rue Leoben, אוראן",
+     "en": "17 rue Leoben, Oran",
+     "fr": "17 rue Leoben, Oran"
+    },
+    "now": "rue Houari Lakhdar",
+    "at": "oran/rue Leoben 17",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1899",
+      "d270"
+     ]
+    ],
+    "a": {
+     "he": "5 rue Randon, אוראן",
+     "en": "5 rue Randon, Oran",
+     "fr": "5 rue Randon, Oran"
+    },
+    "at": "oran/rue Randon 5",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "jo0",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Joseph EL MEDIONI",
+  "life": "1897–1897",
+  "conf": "documented",
+  "parents": [
+   "ch9",
+   "eh9"
+  ],
+  "docs": [
+   "d265",
+   "d271"
+  ],
+  "src": [
+   [
+    "d265"
+   ],
+   [
+    "d271"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "נולד ב-Oran ב-13 במאי 1897, בנם של Chaloum ושל Djohar HAZIZA, ונקרא על שם סבו Joseph. נפטר חודש ויומיים אחר כך, ב-15 ביוני 1897, באותו בית ברחוב Léoben.",
+   "fr": "Né à Oran le 13 mai 1897, fils de Chaloum et de Djohar HAZIZA, il porte le prénom de son grand-père Joseph. Il meurt un mois et deux jours plus tard, le 15 juin 1897, dans la même maison de la rue de Léoben.",
+   "en": "Born at Oran on 13 May 1897, son of Chaloum and Djohar HAZIZA, named after his grandfather Joseph. He died a month and two days later, on 15 June 1897, in the same house in rue de Léoben."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "13 במאי 1897, Oran, תעודה 1117"
+    ],
+    [
+     "פטירה",
+     "15 ביוני 1897, Oran, rue de Léoben 17, תעודה 949"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "13 mai 1897, Oran, acte 1117"
+    ],
+    [
+     "Décès",
+     "15 juin 1897, Oran, rue de Léoben numéro 17, acte 949"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "13 May 1897, Oran, act 1117"
+    ],
+    [
+     "Death",
+     "15 June 1897, Oran, rue de Léoben 17, act 949"
     ]
    ]
   },
@@ -30187,77 +30535,179 @@ const PEOPLE=[
   ]
  },
  {
-  "id": "jo0",
+  "id": "ra1",
   "row": "gp",
   "gen": "gp",
-  "name": "Joseph EL MEDIONI",
-  "life": "1897–1897",
+  "name": "Rachel EL MEDIONI",
+  "life": "1895–1972",
   "conf": "documented",
   "parents": [
    "ch9",
    "eh9"
   ],
   "docs": [
-   "d265"
+   "d269",
+   "d272"
   ],
   "src": [
    [
-    "d265"
+    "d269"
+   ],
+   [
+    "d272"
    ]
   ],
   "ext": [],
-  "bio": {
-   "he": "נולד ב-Oran ב-13 במאי 1897, בנם של Chaloum ושל Djohar HAZIZA, ונקרא על שם סבו Joseph. לפי האילן של Jean Carcassonne נפטר עוד באותה שנה, ומפתח ANOM אכן מראה פטירה של Joseph EL MEDIONI ב-Oran ב-1897.",
-   "fr": "Né à Oran le 13 mai 1897, fils de Chaloum et de Djohar HAZIZA, il porte le nom de son grand-père Joseph. D’après l’arbre de Jean Carcassonne il meurt la même année, et l’index de l’ANOM montre en effet un décès de Joseph EL MÉDIONI à Oran en 1897.",
-   "en": "Born at Oran on 13 May 1897, the son of Chaloum and Djohar HAZIZA, he carries his grandfather Joseph’s name. By Jean Carcassonne’s tree he died that same year, and the ANOM index does show a death of Joseph EL MÉDIONI at Oran in 1897."
-  },
   "f": {
    "he": [
     [
      "לידה",
-     "13 במאי 1897, Oran, תעודה 1117"
+     "18 במאי 1895, Oran, תעודה 1210"
+    ],
+    [
+     "נישואין",
+     "20 בפברואר 1923, Oran, עם Abraham BEN ATTAR, לפי הערת השוליים"
     ],
     [
      "פטירה",
-     "1897, Oran, לפי האילן של Jean Carcassonne ולפי מפתח ANOM; התעודה עוד לא נקראה"
+     "5 במרץ 1972, Paris 12, לפי מפתח פנקס הפטירות"
+    ],
+    [
+     "אלמנותה",
+     "בעלה Abraham BEN ATTAR נפטר לפניה"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "13 mai 1897, Oran, acte 1117"
+     "18 mai 1895, Oran, acte 1210"
+    ],
+    [
+     "Mariage",
+     "20 février 1923, Oran, avec Abraham BEN ATTAR, d’après la mention marginale"
     ],
     [
      "Décès",
-     "1897, Oran, d’après l’arbre de Jean Carcassonne et l’index de l’ANOM ; l’acte n’a pas encore été lu"
+     "5 mars 1972, Paris 12, d’après l’index du registre des décès"
+    ],
+    [
+     "Veuvage",
+     "son mari Abraham BEN ATTAR est mort avant elle"
     ]
    ],
    "en": [
     [
      "Birth",
-     "13 May 1897, Oran, act 1117"
+     "18 May 1895, Oran, act 1210"
+    ],
+    [
+     "Marriage",
+     "20 February 1923, Oran, to Abraham BEN ATTAR, by the margin note"
     ],
     [
      "Death",
-     "1897, Oran, by Jean Carcassonne’s tree and the ANOM index; the act has not been read yet"
+     "5 March 1972, Paris 12, from the index of the death register"
+    ],
+    [
+     "Widowed",
+     "her husband Abraham BEN ATTAR died before her"
     ]
    ]
+  },
+  "bio": {
+   "he": "נולדה ב-Oran ב-18 במאי 1895, בתם של Chaloum EL MEDIONI ושל Djohar HAZIZA. נישאה ב-Oran ב-20 בפברואר 1923 ל-Abraham BEN ATTAR. מפתח פנקס הפטירות של הרובע ה-12 בפריז מראה אותה שם ב-5 במרץ 1972, אלמנה, עם שמות הוריה כפי שהם בתעודת הלידה שלה. זהו הקו הראשון של המשפחה הזאת שהגיע לצרפת לעינינו.",
+   "fr": "Née à Oran le 18 mai 1895, fille de Chaloum EL MÉDIONI et de Djohar HAZIZA. Mariée à Oran le 20 février 1923 avec Abraham BEN ATTAR. L’index du registre des décès du 12e arrondissement de Paris la trouve là le 5 mars 1972, veuve, avec les noms de ses parents tels qu’ils figurent sur son acte de naissance. C’est la première de cette branche que nous suivons jusqu’en France.",
+   "en": "Born at Oran on 18 May 1895, daughter of Chaloum EL MÉDIONI and Djohar HAZIZA. She married at Oran on 20 February 1923 to Abraham BEN ATTAR. The index of the death register of the 12th arrondissement of Paris finds her there on 5 March 1972, a widow, with her parents’ names as they stand on her birth act. She is the first of this branch we can follow as far as France."
   },
   "res": [
    {
     "s": [
      [
-      "1897",
-      "d265"
+      "1895",
+      "d269"
      ]
     ],
     "a": {
-     "he": "17 rue Leoben, אוראן",
-     "en": "17 rue Leoben, Oran",
-     "fr": "17 rue Leoben, Oran"
+     "he": "10 rue de la Révolution, אוראן",
+     "en": "10 rue de la Révolution, Oran",
+     "fr": "10 rue de la Révolution, Oran"
     },
-    "now": "rue Houari Lakhdar",
-    "at": "oran/rue Leoben 17",
+    "at": "oran/rue de la Révolution 10",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "rn1",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Reinette EL MEDIONI",
+  "life": "1899–?",
+  "conf": "documented",
+  "parents": [
+   "ch9",
+   "eh9"
+  ],
+  "docs": [
+   "d270"
+  ],
+  "src": [
+   [
+    "d270"
+   ]
+  ],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "22 באפריל 1899, Oran, תעודה 984"
+    ],
+    [
+     "נישואין",
+     "1933, Oran, עם Haïm Émile MADAR, לפי חמישה אילנות ב-Geneanet (pierrebenoliel, hsaudignon, ccf, dgordon, misspeggy); אין תעודה, כי נישואי Oran במפתח ANOM נגמרים ב-1904"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "22 avril 1899, Oran, acte 984"
+    ],
+    [
+     "Mariage",
+     "1933, Oran, avec Haïm Émile Madar, d’après cinq arbres de Geneanet (pierrebenoliel, hsaudignon, ccf, dgordon, misspeggy) ; sans acte, l’index des mariages d’Oran aux ANOM s’arrêtant en 1904"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "22 April 1899, Oran, act 984"
+    ],
+    [
+     "Marriage",
+     "1933, Oran, to Haïm Émile Madar, from five Geneanet trees (pierrebenoliel, hsaudignon, ccf, dgordon, misspeggy); no act, the ANOM index of Oran marriages stopping at 1904"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "נולדה ב-Oran ב-22 באפריל 1899 בתשע בבוקר, בתם של Chaloum EL MEDIONI ושל Djohar HAZIZA. המשפחה גרה אז ב-rue Randon 5. חמישה אילנות ב-Geneanet, ובהם אלה של Jean Carcassonne ושל David GORDON, מוסיפים שנישאה ב-Oran ב-1933 ל-Haïm Émile MADAR. אין לכך תעודה, כי מפתח הנישואין של Oran ב-ANOM נגמר ב-1904.",
+   "fr": "Née à Oran le 22 avril 1899 à neuf heures du matin, fille de Chaloum EL MÉDIONI et de Djohar HAZIZA. La famille habitait alors rue Randon numéro cinq. Cinq arbres de Geneanet, dont ceux de Jean Carcassonne et de David GORDON, ajoutent qu’elle s’est mariée à Oran en 1933 avec Haïm Émile Madar. Aucun acte ne le dit, l’index des mariages d’Oran aux ANOM s’arrêtant en 1904.",
+   "en": "Born at Oran on 22 April 1899 at nine in the morning, daughter of Chaloum EL MÉDIONI and Djohar HAZIZA. The family was then living at rue Randon number five. Five Geneanet trees, among them Jean Carcassonne’s and David GORDON’s, add that she married at Oran in 1933 to Haïm Émile Madar. No act says so, the ANOM index of Oran marriages stopping at 1904."
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1899",
+      "d270"
+     ]
+    ],
+    "a": {
+     "he": "5 rue Randon, אוראן",
+     "en": "5 rue Randon, Oran",
+     "fr": "5 rue Randon, Oran"
+    },
+    "at": "oran/rue Randon 5",
     "k": "h"
    }
   ]
@@ -34611,6 +35061,96 @@ const EVENTS=[
    ],
    "w": []
   }
+ ],
+ [
+  1895,
+  "18.05.1895",
+  "ra1",
+  "oran",
+  "birth",
+  {
+   "he": "Rachel EL MEDIONI נולדה ב-Oran.",
+   "fr": "Naissance de Rachel EL MEDIONI à Oran.",
+   "en": "Rachel EL MÉDIONI is born at Oran."
+  },
+  {
+   "d": [
+    "d269"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1897,
+  "15.06.1897",
+  "jo0",
+  "oran",
+  "death",
+  {
+   "he": "Joseph EL MEDIONI נפטר בן חודש.",
+   "fr": "Mort de Joseph EL MEDIONI, âgé d’un mois.",
+   "en": "Joseph EL MÉDIONI dies at a month old."
+  },
+  {
+   "d": [
+    "d271"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1899,
+  "22.04.1899",
+  "rn1",
+  "oran",
+  "birth",
+  {
+   "he": "Reinette EL MEDIONI נולדה ב-Oran.",
+   "fr": "Naissance de Reinette EL MEDIONI à Oran.",
+   "en": "Reinette EL MÉDIONI is born at Oran."
+  },
+  {
+   "d": [
+    "d270"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1923,
+  "20.02.1923",
+  "ra1",
+  "oran",
+  "marriage",
+  {
+   "he": "Rachel EL MEDIONI נישאה ל-Abraham BEN ATTAR.",
+   "fr": "Mariage de Rachel EL MEDIONI et d’Abraham BEN ATTAR.",
+   "en": "Rachel EL MÉDIONI marries Abraham BEN ATTAR."
+  },
+  {
+   "d": [
+    "d269"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1972,
+  "05.03.1972",
+  "ra1",
+  "paris",
+  "death",
+  {
+   "he": "Rachel EL MEDIONI נפטרה בפריז, ברובע ה-12.",
+   "fr": "Mort de Rachel EL MEDIONI à Paris 12.",
+   "en": "Rachel EL MÉDIONI dies in Paris 12."
+  },
+  {
+   "d": [
+    "d272"
+   ],
+   "w": []
+  }
  ]
 ];
 const STORY={
@@ -34668,7 +35208,8 @@ const STORY={
 };
 const MISSING={
  "he": [
-  "תעודת הפטירה של Joseph EL MEDIONI הקטן, שנפטר ב-Oran ב-1897, ותעודות הלידה של אחיותיו Rachel 1895 ו-Reinette 1899, ילדיהם של Chaloum ושל Djohar HAZIZA. שלושתן מופיעות במפתח של ANOM ועוד לא נקראו.",
+  "מה עלה ב-Reinette EL MEDIONI, ילידת 1899, אחרי נישואיה ב-1933 ל-Haïm Émile MADAR.",
+  "תעודת הפטירה עצמה של Rachel EL MEDIONI, Paris 12, 5 במרץ 1972, ב-Archives de Paris, 12D 522, וילדיה עם Abraham BEN ATTAR.",
   "מה עלה בגורלם של שמונת ילדיהם של Abraham ו-Esther. כל לידותיהם נקראו עכשיו בפנקסי Oran, וחמישה מהנישואין רשומים בשוליים, אבל פטירותיהם וילדיהם עדיין חסרים. איש מהם אינו בקובץ הפטירות הצרפתי, ולכן כנראה נפטרו לפני 1970 או מחוץ לצרפת.",
   "מיהו Chaloum EL MEDIONI האחר, יליד Tlemcen בערך ב-1851, חייט ב-Oran, שנשוי ל-Dona bent Saïd ושבנו Jacob נולד ב-21 במאי 1894 (תעודה 1132). הוא בן גילו של דור הרב Messaoud ויכול להיות קרוב, אך אין עדיין תעודה שקושרת אותו.",
   "צאצאיהם של שמונת הילדים. האילן של Jean Carcassonne עוצר בדור שלהם, ואיש מהם אינו מופיע בקובץ הפטירות הצרפתי, כך שרובם כנראה נפטרו לפני 1970 או מחוץ לצרפת. הכיוון הטוב ביותר הוא שמות הנישואין: BEN BANOUN, BEN HAMOU, GAURHION, SCHEROUN, RESCHES ו-GUITTON.",
@@ -34733,7 +35274,8 @@ const MISSING={
   "באיזה יום של יולי 1863 נפטר Joseph EL MEDIONI: 23 לפי תעודת הנישואין של בנו, 28 לפי האילן של Jean Carcassonne. תעודת הפטירה עצמה, Oran 1863, תכריע."
  ],
  "en": [
-  "The death act of the little Joseph EL MÉDIONI, who died at Oran in 1897, and the birth acts of his sisters Rachel 1895 and Reinette 1899, children of Chaloum and Djohar HAZIZA. All three stand in the ANOM index and have not been read yet.",
+  "What became of Reinette EL MÉDIONI, born 1899, after her 1933 marriage to Haïm Émile Madar.",
+  "The death act itself of Rachel EL MÉDIONI, Paris 12, 5 March 1972, at the Archives de Paris, 12D 522, and her children with Abraham BEN ATTAR.",
   "What became of the eight children of Abraham and Esther. All their births have now been read in the Oran registers and five marriages stand in the margins, but their deaths and their children are still missing. None of them is in the French death file, so they probably died before 1970 or outside France.",
   "Who the other Chaloum EL MÉDIONI is: born at Tlemcen about 1851, a tailor at Oran, married to Dona bent Saïd, whose son Jacob was born on 21 May 1894 (act 1132). His age puts him in the rabbi Messaoud’s generation and he may be a relative, but no act ties him in yet.",
   "The descendants of the eight children. Jean Carcassonne’s tree stops at their generation and none of them is in the French death file, so most probably died before 1970 or outside France. The best lead is the married names: Ben Banoun, BEN HAMOU, Gaurhion, Scheroun, Resches and Guitton.",
@@ -34798,7 +35340,8 @@ const MISSING={
   "Which day in July 1863 Joseph EL MÉDIONI died: the 23rd by his son’s marriage act, the 28th by Jean Carcassonne’s tree. The death act itself, Oran 1863, will settle it."
  ],
  "fr": [
-  "L’acte de décès du petit Joseph EL MÉDIONI, mort à Oran en 1897, et les actes de naissance de ses sœurs Rachel 1895 et Reinette 1899, enfants de Chaloum et de Djohar HAZIZA. Les trois figurent dans l’index de l’ANOM et n’ont pas encore été lus.",
+  "Ce qu’est devenue Reinette EL MÉDIONI, née en 1899, après son mariage de 1933 avec Haïm Émile Madar.",
+  "L’acte de décès lui-même de Rachel EL MÉDIONI, Paris 12, 5 mars 1972, aux Archives de Paris, 12D 522, et ses enfants avec Abraham BEN ATTAR.",
   "Ce que sont devenus les huit enfants d’Abraham et d’Esther. Toutes leurs naissances sont maintenant lues dans les registres d’Oran et cinq mariages figurent en marge, mais leurs décès et leurs enfants manquent encore. Aucun d’eux n’est au fichier des décès français : ils sont sans doute morts avant 1970 ou hors de France.",
   "Qui est l’autre Chaloum EL MÉDIONI, né à Tlemcen vers 1851, tailleur à Oran, marié à Dona bent Saïd, dont le fils Jacob naît le 21 mai 1894 (acte 1132). Son âge le place dans la génération du rabbin Messaoud et il pourrait être un parent, mais aucun acte ne le rattache encore.",
   "Les descendants des huit enfants. L’arbre de Jean Carcassonne s’arrête à leur génération et aucun d’eux ne figure au fichier des décès français, donc la plupart sont sans doute morts avant 1970 ou hors de France. La meilleure piste est les noms de mariage : Ben Banoun, BEN HAMOU, Gaurhion, Scheroun, Resches et Guitton.",

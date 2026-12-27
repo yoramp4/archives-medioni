@@ -1,6 +1,6 @@
 # Sources
 
-256 records. This file is written by the script that builds the site.
+260 records. This file is written by the script that builds the site.
 
 | | Record | Date | People | Kept at | Certainty | Scan |
 |---|---|---|---|---|---|---|
@@ -260,3 +260,7 @@
 | d266 | Birth act of Diamante Jeanne EL MÉDIONI, Oran 1892, act 1309 | 1892-06-14 | Diamante Jeanne EL MEDIONI, Abraham EL MEDIONI, Esther BEN OLLIEL | [ANOM, Oran registers](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/063020f0c2be5d4b2a53059847f52d97>) | Documented | [1](scans/anom-1892-1309-diamante-jeanne-el-medioni-acte.jpg) [2](scans/anom-1892-1309-diamante-jeanne-el-medioni-page.jpg) |
 | d267 | Birth act of Joseph EL MÉDIONI, Oran 1894, act 1833 | 1894-09-20 | Joseph EL MEDIONI, Abraham EL MEDIONI, Esther BEN OLLIEL | [ANOM, Oran registers](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/5f887036d4297783592608df7b2c9a63>) | Documented | [1](scans/anom-1894-1833-joseph-el-medioni-acte.jpg) [2](scans/anom-1894-1833-joseph-el-medioni-page.jpg) |
 | d268 | Birth act of Maklouf Maxime EL MÉDIONI, Oran 1896, act 151 | 1896-01-19 | Maklouf Maxime EL MEDIONI, Abraham EL MEDIONI, Esther BEN OLLIEL | [ANOM, Oran registers](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/e81cd36073bce6fd3756d17256c5d82d>) | Documented | [1](scans/anom-1896-151-maklouf-maxime-el-medioni-acte.jpg) [2](scans/anom-1896-151-maklouf-maxime-el-medioni-page.jpg) |
+| d269 | Birth act of Rachel EL MÉDIONI, daughter of Chaloum, Oran 1895, act 1210 | 1895-05-20 | Rachel EL MEDIONI, Chaloum EL MEDIONI, Djohar HAZIZA | [ANOM, Oran registers](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b3b263bf2bc7b4534081e9f35902f3be>) | Documented | [1](scans/anom-1895-1210-rachel-el-medioni-acte.jpg) [2](scans/anom-1895-1210-rachel-el-medioni-page.jpg) |
+| d270 | Birth act of Reinette EL MÉDIONI, daughter of Chaloum, Oran 1899, act 984 | 1899-04-24 | Reinette EL MEDIONI, Chaloum EL MEDIONI, Djohar HAZIZA | [ANOM, Oran registers](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/a15ef9bdb0395e5d82b0ff818f00d311>) | Documented | [1](scans/anom-1899-984-reinette-el-medioni-acte.jpg) [2](scans/anom-1899-984-reinette-el-medioni-page.jpg) |
+| d271 | Death act of Joseph EL MÉDIONI, one month old, Oran 1897, act 949 | 1897-06-16 | Joseph EL MEDIONI, Chaloum EL MEDIONI, Djohar HAZIZA | [ANOM, Oran registers](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b628b3b3ca2cff3277823cf624514c02>) | Documented | [1](scans/anom-1897-949-joseph-el-medioni-deces-acte.jpg) [2](scans/anom-1897-949-joseph-el-medioni-deces-page.jpg) |
+| d272 | Index entry for the death of Rachel EL MÉDIONI, Paris 12, 5 March 1972 | 1972-03-05 | Rachel EL MEDIONI | [Geneanet, index of the Paris 12 death register, from the Archives de Paris](<https://en.geneanet.org/archival-registers/view/201708/4>) | corroborated |  |
