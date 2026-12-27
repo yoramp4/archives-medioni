@@ -5273,9 +5273,9 @@ const DOCS=[
    "fr": "Le 22 décembre 1877 à dix heures du matin, devant Bernard AUZIMOUR, maire et officier de l’état civil de Misserghin, département d’Oran, a comparu Eliaou MÉDIONI, jardinier, âgé de vingt-sept ans, domicilié à Misserghin, lequel a présenté un enfant du sexe masculin né, dit-il, « ce matin, vingt-deux décembre, à quatre heures », dans sa maison d’habitation à Misserghin, de lui déclarant et de son épouse Rachel TOUBOUL, âgée de vingt-cinq ans, ménagère, domiciliée avec lui. Il a donné à cet enfant le prénom de Joseph. Témoins : Jean Baptiste VIARD, employé, soixante-huit ans, et Charles THIÉBAULT, garde champêtre, cinquante-deux ans, tous deux de Misserghin. Tous ont signé, le père excepté, qui a déclaré ne pas savoir."
   },
   "note": {
-   "he": "הדף אינו נושא מזהה ark, ולכן הקישור מוביל לתמונת הדף עצמו בשרת של הארכיון. גילו של Eliaou בתעודה, עשרים ושבע, מתיישב עם לידתו באוגוסט 1851. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "The page carries no ark identifier, so the link opens the page image itself on the archive’s own server. Eliaou’s age in the act, twenty-seven, fits his birth in August 1851. Image: ANOM, the French overseas archives.",
-   "fr": "La page ne porte pas d’identifiant ark : le lien ouvre donc l’image de la page sur le serveur de l’archive. L’âge d’Eliaou dans l’acte, vingt-sept ans, s’accorde avec sa naissance en août 1851. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "גילו של Eliaou בתעודה, עשרים ושבע, מתיישב עם לידתו באוגוסט 1851. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Eliaou’s age in the act, twenty-seven, fits his birth in August 1851. Image: ANOM, the French overseas archives.",
+   "fr": "L’âge d’Eliaou dans l’acte, vingt-sept ans, s’accorde avec sa naissance en août 1851. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "jo7",
@@ -22333,9 +22333,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "בנם של Eliaou MEDIONI ו-Rachel TOUBOUL, שנולד ב-Misserghin וחי שלושה ימים. אחיו Isaac Eliaou נפטר אף הוא בינקותו, שנה קודם לכן.",
-   "en": "A son of Eliaou MEDIONI and Rachel TOUBOUL, born at Misserghin, who lived three days. His brother Isaac Eliaou also died in infancy, a year earlier.",
-   "fr": "Fils d’Eliaou MEDIONI et de Rachel TOUBOUL, né à Misserghin, mort à trois jours. Son frère Isaac Eliaou était mort en bas âge l’année précédente."
+   "he": "בנם של Eliaou MEDIONI ו-Rachel TOUBOUL, שנולד ב-Misserghin וחי שלושה ימים. אחיו Isaac Eliaou נפטר אף הוא בינקותו, שלושה חודשים וחצי קודם לכן.",
+   "en": "A son of Eliaou MEDIONI and Rachel TOUBOUL, born at Misserghin, who lived three days. His brother Isaac Eliaou had also died in infancy, three and a half months earlier.",
+   "fr": "Fils d’Eliaou MEDIONI et de Rachel TOUBOUL, né à Misserghin, mort à trois jours. Son frère Isaac Eliaou était mort en bas âge trois mois et demi plus tôt."
   },
   "res": [
    {
