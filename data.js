@@ -837,9 +837,9 @@ const DOCS=[
    "scans/anom-d19-page.jpg"
   ],
   "transcript": {
-   "he": "קריאה חלקית. Messaoud Medioni, בן 31, סוחר, הכיר בבנו Joseph, שנולד ב-Misserghin ב-24 בספטמבר 1898. האם: Gabriela Carsolla, בת 37. בשוליים: נישא באוראן ב-8 באוגוסט 1923 ל-Marie Remédios Sanchez.",
-   "en": "Partial reading. Messaoud Medioni, 31, merchant, recognised his son Joseph, born at Misserghin on 24 September 1898. Mother: Gabriela Carsolla, 37. Margin: married at Oran on 8 August 1923 to Marie Remédios Sanchez.",
-   "fr": "Lecture partielle. Messaoud Medioni, 31 ans, commerçant, reconnaît son fils Joseph, né à Misserghin le 24 septembre 1898. Mère : Gabriela Carsolla, 37 ans. En marge : marié à Oran le 8 août 1923 avec Marie Remédios Sanchez."
+   "he": "ב-27 בספטמבר 1898 בעשר בבוקר, לפני Joseph Auzimour, ראש העיר של Misserghin, הופיע Médioni Messaoud, בן 31, סוחר, מ-Misserghin, והציג בן שנולד ב-24 בספטמבר בחמש אחר הצהריים בביתו, בנו הטבעי המוכר של Médioni Messaoud, בן 31, סוחר, ושל Carsolla Gabriela, בת 37, החיה עמו. הילד נקרא Joseph. העדים: Lominet Auguste, שומר שדות, בן 52, ו-Vielle François, פקיד, בן 63, שניהם מן היישוב. המצהיר הצהיר שאינו יודע לחתום. בשוליים: נישא באוראן ב-8 באוגוסט 1923 ל-Sanchez Marie Remédios, רישום הפקיד מ-24 באוגוסט 1923.",
+   "en": "On 27 September 1898 at ten in the morning, before Joseph Auzimour, mayor of Misserghin, Médioni Messaoud, 31, a merchant of Misserghin, presented a boy born on 24 September at five in the evening at his home, his recognised natural son by Carsolla Gabriela, 37, who lived with him. The child was named Joseph. The witnesses were Lominet Auguste, a rural guard, 52, and Vielle François, a clerk, 63, both of the commune; the declarant said he could not sign. Margin: married at Oran on 8 August 1923 to Sanchez Marie Remédios, entered by the clerk on 24 August 1923.",
+   "fr": "Le 27 septembre 1898 à dix heures du matin, devant Joseph Auzimour, maire de Misserghin, a comparu Médioni Messaoud, 31 ans, commerçant, demeurant à Misserghin, qui a présenté un enfant du sexe masculin né le 24 septembre à cinq heures du soir à son domicile, fils naturel reconnu de Médioni Messaoud, 31 ans, commerçant, et de Carsolla Gabriela, 37 ans, demeurant avec lui, auquel il a déclaré donner le prénom de Joseph. Témoins : Lominet Auguste, garde champêtre, 52 ans, et Vielle François, employé, 63 ans, tous deux domiciliés en cette commune ; le déclarant a certifié ne savoir signer. En marge : marié à Oran le 8 août 1923 avec Sanchez Marie Remédios, mention portée par le greffier le 24 août 1923."
   },
   "note": {
    "he": "צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -3500,7 +3500,7 @@ const DOCS=[
    "fr": "Isaac Ben Mouha, né vers 1851 à Tétouan, cordonnier, épouse le 5 mars 1885 à Tétouan Messaouada Sananes, née vers 1866. Leurs enfants : Rachel 1886-1892, Jacob 1890-vers 1916, Salomon 1894-1894, Nissim 1895 et Raoul Messaoud 1900-1957. Raoul naît le 20 décembre 1900 à Oran, épouse Clothilde Abekacera le 20 août 1930 à Sidi-Bel-Abbès, meurt le 9 février 1957 et est enterré à Sidi-Bel-Abbès."
   },
   "note": {
-   "he": "אילן שני, נפרד מזה שהכרנו, והוא מוסר את אותם תאריכים: הנישואין ב-Tétouan ב-1885 ובסידי-בל-עבאס ב-1930, וחמשת ילדיהם של Isaac ו-Messaouda. שני אילנות שאינם מעתיקים זה מזה ואומרים אותו דבר מחזקים את מה שידענו, ועדיין אין תעודה לנישואי 1885.",
+   "he": "אילן שני, נפרד מזה שהכרנו, והוא מוסר את אותם תאריכים: הנישואין ב-Tétouan ב-1885 וב-Sidi-Bel-Abbès ב-1930, וחמשת ילדיהם של Isaac ו-Messaouda. שני אילנות שאינם מעתיקים זה מזה ואומרים אותו דבר מחזקים את מה שידענו, ועדיין אין תעודה לנישואי 1885.",
    "en": "A second tree, separate from the one we knew, and it gives the same dates: the marriages at Tétouan in 1885 and at Sidi-Bel-Abbès in 1930, and the five children of Isaac and Messaouda. Two trees that do not copy each other and say the same thing strengthen what we had, and the 1885 marriage still has no record.",
    "fr": "Un second arbre, distinct de celui que nous connaissions, et il donne les mêmes dates : les mariages de Tétouan en 1885 et de Sidi-Bel-Abbès en 1930, et les cinq enfants d’Isaac et Messaouda. Deux arbres indépendants qui concordent renforcent ce que nous savions, et le mariage de 1885 reste sans acte."
   }
@@ -3651,7 +3651,8 @@ const DOCS=[
   "place": "oran",
   "people": [
    "mdr",
-   "zbh"
+   "zbh",
+   "jel"
   ],
   "repo": {
    "he": "ANOM, פנקסי אוראן",
@@ -4303,7 +4304,7 @@ const DOCS=[
    "fr": "Sous Medioni figurent 17 sépultures : seize au cimetière israélite d’Oran et à celui de Saint-Eugène, et une à Tlemcen, « MEDIONI, Elgali, autres noms BEN SUSSAN et DAHAN, décédé le 3 novembre 1881, né en 1828, âgé de 53 ans ». Sous Bendahan, deux, toutes deux à Oran : Albert, 1886–1907, et Moïse, 1881–1956. Sous Sayag, Abekacera, Sananes, Teboul, Azerad et Ben Mouha, rien."
   },
   "note": {
-   "he": "אף אחד מהקברים האלה אינו שלנו בוודאות, אבל הממצא עצמו חשוב: בית הקברות היהודי של אוראן, שבו נקברו Chaloum, Esther Sayac, Zahra ו-Messaoud, מאונדקס ונגיש. שני קברי Bendahan באוראן שייכים לדור של אביה של Alice Aziza ולדור שלפניו, ושווה לבדוק אותם. הקבר מ-Tlemcen מעניין מסיבה אחרת: Elgali הוא El Ghali, ובTlemcen של אותן שנים כבר זיהינו בית אב של Ghali Medioni, ושמות המשפחה הנוספים Ben Sussan ו-Dahan קושרים גם את בית האב של Moïse Medioni שאשתו Johar bent Sussan. הרשומה הזאת היא תוצאת חיפוש ולא תעודה של אדם: היא מראה מה יש ומה אין במאגר על בית הקברות עצמו. זאת תוצאת חיפוש ברשם הקברים של JewishGen. מגיעים אליה בחיפוש שם המשפחה או שם בית הקברות.",
+   "he": "אף אחד מהקברים האלה אינו שלנו בוודאות, אבל הממצא עצמו חשוב: בית הקברות היהודי של אוראן, שבו נקברו Chaloum, Esther Sayac, Zahra ו-Messaoud, מאונדקס ונגיש. שני קברי Bendahan באוראן שייכים לדור של אביה של Alice Aziza ולדור שלפניו, ושווה לבדוק אותם. הקבר מ-Tlemcen מעניין מסיבה אחרת: Elgali הוא El Ghali, וב-Tlemcen של אותן שנים כבר זיהינו בית אב של Ghali Medioni, ושמות המשפחה הנוספים Ben Sussan ו-Dahan קושרים גם את בית האב של Moïse Medioni שאשתו Johar bent Sussan. הרשומה הזאת היא תוצאת חיפוש ולא תעודה של אדם: היא מראה מה יש ומה אין במאגר על בית הקברות עצמו. זאת תוצאת חיפוש ברשם הקברים של JewishGen. מגיעים אליה בחיפוש שם המשפחה או שם בית הקברות.",
    "en": "None of these graves is certainly ours, but the find itself matters: the Jewish cemetery of Oran, where Chaloum, Esther Sayac, Zahra and Messaoud were buried, is indexed and reachable. The two Bendahan graves at Oran belong to the generation of Alice Aziza’s father and the one before it, and are worth checking. The Tlemcen grave is interesting for another reason: Elgali is El Ghali, and in the Tlemcen of those years we have already identified a household of Ghali Medioni, while the other surnames Ben Sussan and Dahan also tie in the household of Moïse Medioni, whose wife was Johar bent Sussan. This entry is the result of a search and not a person’s record: it shows what the registry holds, and what it does not, about the cemetery itself. This is a search in JewishGen’s burial registry. It is reached by searching the surname or the cemetery’s name.",
    "fr": "Aucune de ces sépultures n’est certainement la nôtre, mais la trouvaille compte : le cimetière israélite d’Oran, où furent enterrés Chaloum, Esther Sayac, Zahra et Messaoud, est indexé et accessible. Les deux sépultures Bendahan d’Oran appartiennent à la génération du père d’Alice Aziza et à la précédente : elles méritent un examen. Celle de Tlemcen intéresse pour une autre raison : Elgali est El Ghali, et dans le Tlemcen de ces années nous avons déjà repéré un foyer de Ghali Medioni, tandis que les autres noms Ben Sussan et Dahan rattachent aussi le foyer de Moïse Medioni, dont l’épouse était Johar bent Sussan. Cette fiche est le résultat d’une recherche et non l’acte d’une personne : elle montre ce que le registre contient, et ce qu’il ne contient pas, sur le cimetière lui-même. Il s’agit d’une recherche dans le registre des sépultures de JewishGen. On y accède par le patronyme ou le nom du cimetière."
   }
@@ -5805,11 +5806,16 @@ const DOCS=[
    "fr": "Misserghin"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 00S256, תמונה 0055",
+   "en": "ANOM, reel 00S256, image 0055",
+   "fr": "ANOM, bobine 00S256, vue 0055"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/343080/27",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S256%2FDAFANCAOM02_ALGEC00S256_0055.jpg/full/2171,/0/default.jpg",
+  "img": [
+   "scans/misserghin-1891-99-felicite-medioni-acte.jpg",
+   "scans/misserghin-1891-99-felicite-medioni-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Misserghin 1891, acte 99",
   "title": {
    "he": "תעודת לידה: Félicité Medioni, Misserghin 1891",
    "en": "Birth record: Félicité Medioni, Misserghin 1891",
@@ -5821,9 +5827,9 @@ const DOCS=[
    "fr": "Née le 24 décembre 1891 à deux heures du soir à Misserghin, enregistrée le lendemain, acte 99. Fille d’Eliaou Medioni, journalier, quarante ans, et de Rachel Touboul. Le prénom y est écrit « Félicitée »."
   },
   "note": {
-   "he": "התעודה מתקנת את מה שעמד באתר, 23 בדצמבר 1892, שבא מאילנות יוחסין, ואת ההערה שהיא איננה בפנקס של Misserghin: היא בפנקס של 1891.",
-   "en": "The record corrects what the site carried, 23 December 1892, which came from family trees, and the note that she is not in the Misserghin register: she is in the register of 1891.",
-   "fr": "L’acte corrige ce que portait le site, le 23 décembre 1892, venu d’arbres généalogiques, et la note disant qu’elle n’est pas au registre de Misserghin : elle est à celui de 1891."
+   "he": "התעודה מתקנת את מה שעמד באתר, 23 בדצמבר 1892, שבא מאילנות יוחסין, ואת ההערה שהיא איננה בפנקס של Misserghin: היא בפנקס של 1891. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The record corrects what the site carried, 23 December 1892, which came from family trees, and the note that she is not in the Misserghin register: she is in the register of 1891. Image: ANOM, the French overseas archives.",
+   "fr": "L’acte corrige ce que portait le site, le 23 décembre 1892, venu d’arbres généalogiques, et la note disant qu’elle n’est pas au registre de Misserghin : elle est à celui de 1891. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "e92",
@@ -5844,11 +5850,16 @@ const DOCS=[
    "fr": "Misserghin"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 00S256, תמונה 281",
+   "en": "ANOM, reel 00S256, image 281",
+   "fr": "ANOM, bobine 00S256, vue 281"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/343077/15",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/3a1ea122ec93f8aab43b37316d43d1ab",
+  "img": [
+   "scans/misserghin-1898-57-josephine-medioni-acte.jpg",
+   "scans/misserghin-1898-57-josephine-medioni-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Misserghin 1898, acte 57",
   "title": {
    "he": "תעודת לידה: Joséphine Medioni, Misserghin 1898",
    "en": "Birth record: Joséphine Medioni, Misserghin 1898",
@@ -5860,9 +5871,9 @@ const DOCS=[
    "fr": "Née le 18 juin 1898 à trois heures du matin à Misserghin, enregistrée le 20 juin, acte 57. Fille naturelle reconnue de Moïse Medioni, trente-deux ans, négociant, et de Fortunée Medioni."
   },
   "note": {
-   "he": "באתר עמד 20 ביוני, שהוא יום הרישום ולא יום הלידה.",
-   "en": "The site carried 20 June, which is the day of registration and not the day of birth.",
-   "fr": "Le site portait le 20 juin, jour de l’enregistrement et non de la naissance."
+   "he": "באתר עמד 20 ביוני, שהוא יום הרישום ולא יום הלידה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The site carried 20 June, which is the day of registration and not the day of birth. Image: ANOM, the French overseas archives.",
+   "fr": "Le site portait le 20 juin, jour de l’enregistrement et non de la naissance. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "jos",
@@ -5883,11 +5894,17 @@ const DOCS=[
    "fr": "Misserghin"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 00S256, תמונה 0205",
+   "en": "ANOM, reel 00S256, image 0205",
+   "fr": "ANOM, bobine 00S256, vue 0205"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/343068/11",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S256%2FDAFANCAOM02_ALGEC00S256_0205.jpg/full/2171,/0/default.jpg",
+  "img": [
+   "scans/misserghin-1896-39-esther-medioni-acte.jpg",
+   "scans/misserghin-1896-40-rachel-medioni-acte.jpg",
+   "scans/misserghin-1896-39-40-jumelles-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Misserghin 1896, actes 39 et 40",
   "title": {
    "he": "תעודות לידה: Esther ו-Rachel Medioni, תאומות, Misserghin 1896",
    "en": "Birth records: Esther and Rachel Medioni, twins, Misserghin 1896",
@@ -5899,9 +5916,9 @@ const DOCS=[
    "fr": "Nées le 12 mars 1896 à six heures du soir à Misserghin, enregistrées le 14 mars. Acte 39 : Esther, « jumelle sortie première » ; acte 40 : Rachel, « jumelle sortie seconde ». Toutes deux filles naturelles reconnues de Moïse Medioni, trente ans, employé, et de Fortunée Medioni, vingt-cinq ans. En marge de l’acte d’Esther : légitimée par le mariage des parents du 21 décembre 1898. Moïse signe."
   },
   "note": {
-   "he": "עד עכשיו לא ידענו מי משתיהן נולדה ראשונה.",
-   "en": "Until now we did not know which of the two was born first.",
-   "fr": "Jusqu’ici nous ne savions pas laquelle des deux était née la première."
+   "he": "עד עכשיו לא ידענו מי משתיהן נולדה ראשונה. הערת השוליים על הלגיטימציה עומדת על שתי התעודות, לא רק על זו של Esther. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Until now we did not know which of the two was born first. The note about the legitimation stands on both acts, not only on Esther’s. Image: ANOM, the French overseas archives.",
+   "fr": "Jusqu’ici nous ne savions pas laquelle des deux était née la première. La mention de légitimation figure sur les deux actes, et non sur celui d’Esther seulement. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "esm",
@@ -6002,11 +6019,16 @@ const DOCS=[
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 00S214, תמונה 395",
+   "en": "ANOM, reel 00S214, image 395",
+   "fr": "ANOM, bobine 00S214, vue 395"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344729/581",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/f5e5a4845f77cee309caac0746e71f57",
+  "img": [
+   "scans/oran-1891-2180-abraham-medioni-deces-acte.jpg",
+   "scans/oran-1891-2180-abraham-medioni-deces-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1891, acte 2180",
   "title": {
    "he": "תעודת פטירה: Abraham Medioni, אוראן 1891",
    "en": "Death record: Abraham Medioni, Oran 1891",
@@ -6018,9 +6040,9 @@ const DOCS=[
    "fr": "Décédé le 25 octobre 1891 à une heure du soir, Oran, rue de Wagram, « maison Medioni », âgé de huit ans, fils d’Eliaou et de Rachel Touboul, acte 2180. Déclaré par son oncle Messaoud Medioni, vingt-quatre ans."
   },
   "note": {
-   "he": "עד עכשיו עמדה פטירתו רק על אילנות יוחסין. התעודה גם מראה שבית המשפחה היה ב-rue de Wagram, וש-Messaoud, יליד 1867, היה דודו.",
-   "en": "Until now his death rested only on family trees. The record also shows that the family house was in rue de Wagram, and that Messaoud, born 1867, was his uncle.",
-   "fr": "Jusqu’ici son décès ne reposait que sur des arbres. L’acte montre aussi que la maison de la famille était rue de Wagram, et que Messaoud, né en 1867, était son oncle."
+   "he": "עד עכשיו עמדה פטירתו רק על אילנות יוחסין. התעודה גם מראה שבית המשפחה היה ב-rue de Wagram, וש-Messaoud, יליד 1867, היה דודו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Until now his death rested only on family trees. The record also shows that the family house was in rue de Wagram, and that Messaoud, born 1867, was his uncle. Image: ANOM, the French overseas archives.",
+   "fr": "Jusqu’ici son décès ne reposait que sur des arbres. L’acte montre aussi que la maison de la famille était rue de Wagram, et que Messaoud, né en 1867, était son oncle. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "ab1",
@@ -6042,11 +6064,16 @@ const DOCS=[
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 00S154, תמונה 486",
+   "en": "ANOM, reel 00S154, image 486",
+   "fr": "ANOM, bobine 00S154, vue 486"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344726/486",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/9aec6652dcdd5bc8ac62ea90e69e990e",
+  "img": [
+   "scans/oran-1885-1832-carmel-medioni-deces-acte.jpg",
+   "scans/oran-1885-1832-carmel-medioni-deces-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1885, acte 1832",
   "title": {
    "he": "תעודת פטירה: Carmel Medioni, אוראן 1885",
    "en": "Death record: Carmel Medioni, Oran 1885",
@@ -6058,9 +6085,9 @@ const DOCS=[
    "fr": "Décédée le 19 novembre 1885 à cinq heures du matin, au domicile des parents, 79 rue de la Révolution, Oran, âgée de huit jours, fille d’Eliaou et de Rachel Teboul, acte 1832."
   },
   "note": {
-   "he": "פטירתה לא הייתה באתר. התעודה גם מאשרת שהייתה בת, כפי שאומרת תעודת הלידה.",
-   "en": "Her death was not on the site. The record also confirms that she was a girl, as her birth record says.",
-   "fr": "Son décès ne figurait pas au site. L’acte confirme aussi que c’était une fille, comme le dit son acte de naissance."
+   "he": "פטירתה לא הייתה באתר. התעודה גם מאשרת שהייתה בת, כפי שאומרת תעודת הלידה. במעשה: בת שמונה ימים, ילידת Misserghin, בתם של Eliaou Medioni ושל Rachel Teboul, נפטרה בבית הוריה באוראן, rue de la Révolution 79. הודיעו Paul Thomas, בן 23, מלצר, ו-Gabriel Talavera, בן 22. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Her death was not on the site. The record also confirms that she was a girl, as her birth record says. The record calls her eight days old, born at Misserghin, daughter of Eliaou Medioni and Rachel Teboul, and says she died at her parents’ home at Oran, 79 rue de la Révolution. Paul Thomas, 23, a café waiter, and Gabriel Talavera, 22, declared the death. Image: ANOM, the French overseas archives.",
+   "fr": "Son décès ne figurait pas au site. L’acte confirme aussi que c’était une fille, comme le dit son acte de naissance. L’acte la dit âgée de huit jours, née à Misserghin, fille d’Eliaou Medioni et de Rachel Teboul, décédée au domicile de ses parents à Oran, 79 rue de la Révolution. Déclarée par Paul Thomas, 23 ans, garçon de café, et Gabriel Talavera, 22 ans. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "e85",
@@ -6081,11 +6108,16 @@ const DOCS=[
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 00S199, תמונה 113",
+   "en": "ANOM, reel 00S199, image 113",
+   "fr": "ANOM, bobine 00S199, vue 113"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344692/313",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/382400a4d3d626881ab7f847765bdfcc",
+  "img": [
+   "scans/oran-1899-1172-josephine-medioni-deces-acte.jpg",
+   "scans/oran-1899-1172-josephine-medioni-deces-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1899, acte 1172",
   "title": {
    "he": "תעודת פטירה: Joséphine Medioni, אוראן 1899",
    "en": "Death record: Joséphine Medioni, Oran 1899",
@@ -6097,9 +6129,9 @@ const DOCS=[
    "fr": "Décédée le 1er juin 1899 à une heure du soir, Oran, 64 rue d’Austerlitz, âgée de onze mois et demi, fille de Moïse et de Fortunée Medioni, acte 1172 du 2 juin. L’un des déclarants est un Moïse Schoukroun, journalier."
   },
   "note": {
-   "he": "עד עכשיו עמדה פטירתה רק על אילנות יוחסין. השם Schoukroun חוזר בצד השני של המשפחה, אצל Yamina Schoukroun.",
-   "en": "Until now her death rested only on family trees. The name Schoukroun comes back on the other side of the family, with Yamina Schoukroun.",
-   "fr": "Jusqu’ici son décès ne reposait que sur des arbres. Le nom Schoukroun revient de l’autre côté de la famille, avec Yamina Schoukroun."
+   "he": "עד עכשיו עמדה פטירתה רק על אילנות יוחסין. השם Schoukroun חוזר בצד השני של המשפחה, אצל Yamina Schoukroun. במעשה: בת אחד-עשר חודשים וחצי, ילידת Misserghin, בתם של Moïse ושל Fortunée Médioni, נפטרה באוראן ברחוב Austerlitz 64. הודיעו Moïse Schoukroun, בן 25, ו-Salomon Akriche, בן 38, שניהם פועלים יומיים. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Until now her death rested only on family trees. The name Schoukroun comes back on the other side of the family, with Yamina Schoukroun. The record calls her eleven and a half months old, born at Misserghin, daughter of Moïse and Fortunée Médioni, and says she died at Oran, 64 rue d’Austerlitz. Moïse Schoukroun, 25, and Salomon Akriche, 38, both day labourers, declared the death. Image: ANOM, the French overseas archives.",
+   "fr": "Jusqu’ici son décès ne reposait que sur des arbres. Le nom Schoukroun revient de l’autre côté de la famille, avec Yamina Schoukroun. L’acte la dit âgée de onze mois et demi, née à Misserghin, fille de Moïse et de Fortunée Médioni, décédée à Oran, 64 rue d’Austerlitz. Déclarée par Moïse Schoukroun, 25 ans, et Salomon Akriche, 38 ans, tous deux journaliers. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "jos",
@@ -6120,11 +6152,16 @@ const DOCS=[
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 00S199, תמונה 216",
+   "en": "ANOM, reel 00S199, image 216",
+   "fr": "ANOM, bobine 00S199, vue 216"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344692/416",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S199%2FDAFANCAOM02_ALGEC00S199_0216.jpg/full/2171,/0/default.jpg",
+  "img": [
+   "scans/oran-1899-1557-david-medioni-deces-acte.jpg",
+   "scans/oran-1899-1557-david-medioni-deces-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1899, acte 1557",
   "title": {
    "he": "תעודת פטירה: David Medioni, אוראן 1899",
    "en": "Death record: David Medioni, Oran 1899",
@@ -6136,9 +6173,9 @@ const DOCS=[
    "fr": "Décédé le 5 août 1899 à neuf heures du matin, Oran, 47 rue de Wagram, âgé de vingt et un mois, fils d’Eliaou et de Rachel Touboul, acte 1557."
   },
   "note": {
-   "he": "עד עכשיו עמדה פטירתו רק על אילנות יוחסין. עכשיו יש גם את מספר הבית ב-rue de Wagram.",
-   "en": "Until now his death rested only on family trees. Now there is the house number in rue de Wagram as well.",
-   "fr": "Jusqu’ici son décès ne reposait que sur des arbres. On a maintenant aussi le numéro de la maison rue de Wagram."
+   "he": "עד עכשיו עמדה פטירתו רק על אילנות יוחסין. עכשיו יש גם את מספר הבית ב-rue de Wagram. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Until now his death rested only on family trees. Now there is the house number in rue de Wagram as well. Image: ANOM, the French overseas archives.",
+   "fr": "Jusqu’ici son décès ne reposait que sur des arbres. On a maintenant aussi le numéro de la maison rue de Wagram. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "ee4",
@@ -6159,11 +6196,16 @@ const DOCS=[
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 00S134, תמונה 75",
+   "en": "ANOM, reel 00S134, image 75",
+   "fr": "ANOM, bobine 00S134, vue 75"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344839/202",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/e1976555cc5888b7f4aa8fe57883f60f",
+  "img": [
+   "scans/oran-1861-655-hanna-el-medioni-acte.jpg",
+   "scans/oran-1861-655-hanna-el-medioni-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1861, acte 655",
   "title": {
    "he": "תעודת לידה: Hanna Medioni, אוראן 1861",
    "en": "Birth record: Hanna Medioni, Oran 1861",
@@ -6175,15 +6217,15 @@ const DOCS=[
    "fr": "Née le 20 juin 1861 à cinq heures du soir, Oran, rue d’Austerlitz ; enregistrée le 22 juin, acte 655. Père Schaloum El Medioni, trente-sept ans, jardinier ; mère Esther Sayac, trente ans. Témoin : « Jacob Sayac, frère de l’accouchée, trente-trois ans, journalier », rue Wagram."
   },
   "note": {
-   "he": "התעודה עושה שני דברים: היא נותנת ל-Hanna את תעודת הלידה שלה, והיא מוכיחה בכתב שהיה ל-Esther Sayac אח בשם Jacob, יליד 1828 בערך. עד עכשיו הוא עמד רק על אילן היוחסין של David Gordon. האב כתוב כאן \"El Medioni\", בשנת 1861.",
-   "en": "The record does two things: it gives Hanna her own birth record, and it proves in writing that Esther Sayac had a brother Jacob, born about 1828. Until now he stood only in David Gordon’s tree. The father is written here \"El Medioni\", in 1861.",
-   "fr": "L’acte fait deux choses : il donne à Hanna son propre acte de naissance, et il prouve par écrit qu’Esther Sayac avait un frère Jacob, né vers 1828. Jusqu’ici il ne figurait que dans l’arbre de David Gordon. Le père y est écrit « El Medioni », en 1861."
+   "he": "התעודה עושה שני דברים: היא נותנת ל-Hanna את תעודת הלידה שלה, והיא מוכיחה בכתב שהיה ל-Esther Sayac אח בשם Jacob, יליד 1828 בערך. עד עכשיו הוא עמד רק על אילן היוחסין של David Gordon. האב כתוב כאן \"El Medioni\", בשנת 1861. במעשה: ב-22 ביוני 1861 הופיע Schaloum El Medioni, בן 37, גנן, מגורים באוראן ברחוב Austerlitz, והצהיר על לידת בת ב-20 ביוני בביתו, ממנו ומאשתו Esther Sayac, בת 30. הבת נקראה Hanna. העדים: Jacob Sayac, אחיה של היולדת, בן 33, פועל, רחוב Wagram, ו-Joseph Roffé, בן 22, חנווני, רחוב Napoléon. שם המשפחה נכתב כאן El Medioni. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The record does two things: it gives Hanna her own birth record, and it proves in writing that Esther Sayac had a brother Jacob, born about 1828. Until now he stood only in David Gordon’s tree. The father is written here \"El Medioni\", in 1861. The record has Schaloum El Medioni, 37, a gardener living at Oran in rue d’Austerlitz, appear on 22 June 1861 and declare a daughter born on 20 June at his home, of himself and his wife Esther Sayac, 30. The child was named Hanna. The witnesses were Jacob Sayac, the mother’s brother, 33, a day labourer of rue de Wagram, and Joseph Roffé, 22, a grocer of rue Napoléon. The surname is written El Medioni here. Image: ANOM, the French overseas archives.",
+   "fr": "L’acte fait deux choses : il donne à Hanna son propre acte de naissance, et il prouve par écrit qu’Esther Sayac avait un frère Jacob, né vers 1828. Jusqu’ici il ne figurait que dans l’arbre de David Gordon. Le père y est écrit « El Medioni », en 1861. L’acte fait comparaître le 22 juin 1861 Schaloum El Medioni, 37 ans, jardinier, domicilié à Oran rue d’Austerlitz, qui déclare une fille née le 20 juin à son domicile, de lui et de son épouse Esther Sayac, 30 ans. L’enfant reçoit le prénom de Hanna. Témoins : Jacob Sayac, frère de l’accouchée, 33 ans, journalier, rue de Wagram, et Joseph Roffé, 22 ans, épicier, rue Napoléon. Le nom est écrit El Medioni. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "han",
    "c1a",
    "c1b",
-   "jsy"
+   "jcs"
   ],
   "pid": "oran"
  },
@@ -6310,32 +6352,37 @@ const DOCS=[
   "kind": "birth",
   "conf": "documented",
   "date": "1891-06-15",
-  "act": "Oran 1891, acte 1208",
+  "act": "Oran 1891, acte 1308",
   "place": {
    "he": "Oran",
    "en": "Oran",
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 00S111, תמונה 20",
+   "en": "ANOM, reel 00S111, image 20",
+   "fr": "ANOM, bobine 00S111, vue 20"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344866/356",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/2f74460d08f561db038fe79e739f71f5",
+  "img": [
+   "scans/oran-1891-1308-messaoud-beddoh-acte.jpg",
+   "scans/oran-1891-1308-messaoud-beddoh-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1891, acte 1308",
   "title": {
    "he": "תעודת לידה: Messaoud Beddoh, אוראן 1891",
    "en": "Birth record: Messaoud Beddoh, Oran 1891",
    "fr": "Acte de naissance : Messaoud Beddoh, Oran 1891"
   },
   "transcript": {
-   "he": "נולד ב-15 ביוני 1891 בשמונה בבוקר, אוראן, rue de Tlemcen 3; נרשם ב-17 ביוני, תעודה 1208. האב סוחר, בן שלושים ושלוש; האם בת שלושים. עד: Joseph Sayag, סוחר, בן עשרים ותשעה.",
-   "en": "Born 15 June 1891 at eight in the morning, Oran, 3 rue de Tlemcen; registered 17 June, act 1208. The father a merchant, thirty-three; the mother thirty. Witness: Joseph Sayag, merchant, twenty-nine.",
-   "fr": "Né le 15 juin 1891 à huit heures du matin, Oran, 3 rue de Tlemcen ; enregistré le 17 juin, acte 1208. Le père négociant, trente-trois ans ; la mère trente ans. Témoin : Joseph Sayag, négociant, vingt-neuf ans."
+   "he": "נולד ב-15 ביוני 1891 בשמונה בבוקר באוראן; נרשם ב-17 ביוני, תעודה 1308. המצהיר: Salomon Beddoh, בן 33, יליד אוראן, סוחר, רחוב Tlemcen 3. האם: Hanna El Medioni, בת 30. העדים: Joseph Sayag, בן 29, סוחר, ו-Messaoud Dahan, בן 36, סוחר, שניהם מאוראן. שלושתם חתמו.",
+   "en": "Born 15 June 1891 at eight in the morning at Oran; registered 17 June, act 1308. The declarant was Salomon Beddoh, 33, born at Oran, a merchant of 3 rue de Tlemcen. The mother was Hanna El Medioni, 30. The witnesses were Joseph Sayag, 29, a merchant, and Messaoud Dahan, 36, a merchant, both of Oran. All three signed.",
+   "fr": "Né le 15 juin 1891 à huit heures du matin à Oran ; enregistré le 17 juin, acte 1308. Déclarant : Salomon Beddoh, 33 ans, né à Oran, négociant, 3 rue de Tlemcen. Mère : Hanna El Medioni, 30 ans. Témoins : Joseph Sayag, 29 ans, négociant, et Messaoud Dahan, 36 ans, négociant, tous deux d’Oran. Les trois ont signé."
   },
   "note": {
-   "he": "בן של Hanna שלא היה בידינו; עד עכשיו עמד רק על אילן היוחסין של David Gordon. את הצילום העלה ל-Geneanet pierrebenoliel מתוך ANOM.",
-   "en": "A child of Hanna we did not have; until now he stood only in David Gordon’s tree. The picture was uploaded to Geneanet by pierrebenoliel from ANOM.",
-   "fr": "Un enfant de Hanna que nous n’avions pas ; jusqu’ici il ne figurait que dans l’arbre de David Gordon. L’image a été déposée sur Geneanet par pierrebenoliel, d’après l’ANOM."
+   "he": "בן של Hanna שלא היה בידינו; עד עכשיו עמד רק על אילן היוחסין של David Gordon. את הצילום העלה ל-Geneanet pierrebenoliel מתוך ANOM. הקריאה מן התמונה של הארכיון תיקנה את מספר התעודה מ-1208 ל-1308. שם האם כתוב גם כאן El Medioni. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "A child of Hanna we did not have; until now he stood only in David Gordon’s tree. The picture was uploaded to Geneanet by pierrebenoliel from ANOM. Reading it on the archive’s image corrected the act number from 1208 to 1308. The mother’s surname is written El Medioni here too. Image: ANOM, the French overseas archives.",
+   "fr": "Un enfant de Hanna que nous n’avions pas ; jusqu’ici il ne figurait que dans l’arbre de David Gordon. L’image a été déposée sur Geneanet par pierrebenoliel, d’après l’ANOM. La lecture sur l’image de l’archive a corrigé le numéro de l’acte, 1308 et non 1208. Le nom de la mère y est écrit El Medioni également. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "bd1",
@@ -6349,32 +6396,37 @@ const DOCS=[
   "kind": "birth",
   "conf": "documented",
   "date": "1893-02-17",
-  "act": "Oran 1893, acte 431",
+  "act": "Oran 1893, acte 451",
   "place": {
    "he": "Oran",
    "en": "Oran",
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 00S108, תמונה 457",
+   "en": "ANOM, reel 00S108, image 457",
+   "fr": "ANOM, bobine 00S108, vue 457"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344856/123",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/17999b8ae67fd17b3cccce3af7bd6a8d",
+  "img": [
+   "scans/oran-1893-451-esther-beddoh-acte.jpg",
+   "scans/oran-1893-451-esther-beddoh-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1893, acte 451",
   "title": {
    "he": "תעודת לידה: Esther Beddoh, אוראן 1893",
    "en": "Birth record: Esther Beddoh, Oran 1893",
    "fr": "Acte de naissance : Esther Beddoh, Oran 1893"
   },
   "transcript": {
-   "he": "נולדה ב-17 בפברואר 1893 באחת-עשרה בלילה באוראן; נרשמה ב-18 בפברואר, תעודה 431. בשוליים: נישאה באוראן ב-30 ביוני 1920 ל-Elie Benhamou.",
-   "en": "Born 17 February 1893 at eleven at night at Oran; registered 18 February, act 431. Margin: married at Oran 30 June 1920 to Elie Benhamou.",
-   "fr": "Née le 17 février 1893 à onze heures du soir à Oran ; enregistrée le 18 février, acte 431. En marge : mariée à Oran le 30 juin 1920 avec Elie Benhamou."
+   "he": "נולדה ב-17 בפברואר 1893 באחת-עשרה בלילה באוראן; נרשמה ב-19 בפברואר, תעודה 451. המצהיר: Salomon Beddoh, בן 34, יליד אוראן, סוחר, רחוב Mac Mahon 10. האם: Hanna El Medioni, בת 31. העדים: Isaac Vidal, בן 30, ו-Jacob Belamich, בן 32, שניהם מגלגלי סיגרים באוראן. בשוליים: נישאה באוראן ב-30 ביוני 1920 ל-Elie Benhamou.",
+   "en": "Born 17 February 1893 at eleven at night at Oran; registered 19 February, act 451. The declarant was Salomon Beddoh, 34, born at Oran, a merchant of rue Mac Mahon 10. The mother was Hanna El Medioni, 31. The witnesses were Isaac Vidal, 30, and Jacob Belamich, 32, both cigar makers at Oran. Margin: married at Oran 30 June 1920 to Elie Benhamou.",
+   "fr": "Née le 17 février 1893 à onze heures du soir à Oran ; enregistrée le 19 février, acte 451. Déclarant : Salomon Beddoh, 34 ans, né à Oran, négociant, rue Mac Mahon numéro dix. Mère : Hanna El Medioni, 31 ans. Témoins : Isaac Vidal, 30 ans, et Jacob Belamich, 32 ans, tous deux cigariers à Oran. En marge : mariée à Oran le 30 juin 1920 avec Elie Benhamou."
   },
   "note": {
-   "he": "התעודה נותנת גם את לידתה וגם את נישואיה, ומעלה אותה מ\"סביר\" למתועד. שמו המלא של הבעל, Eliaou Elie, בא מאילן היוחסין של chantalou6 ונשאר סביר.",
-   "en": "The record gives both her birth and her marriage, and raises her from likely to documented. The husband’s full first name, Eliaou Elie, comes from the tree of chantalou6 and stays likely.",
-   "fr": "L’acte donne sa naissance et son mariage, et la fait passer de probable à documenté. Le prénom complet du mari, Eliaou Elie, vient de l’arbre de chantalou6 et reste probable."
+   "he": "התעודה נותנת גם את לידתה וגם את נישואיה, ומעלה אותה מ\"סביר\" למתועד. שמו המלא של הבעל, Eliaou Elie, בא מאילן היוחסין של chantalou6 ונשאר סביר. הקריאה מן התמונה של הארכיון עצמו תיקנה את מספר התעודה מ-431 ל-451 ואת יום הרישום. שם האם כתוב כאן El Medioni. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The record gives both her birth and her marriage, and raises her from likely to documented. The husband’s full first name, Eliaou Elie, comes from the tree of chantalou6 and stays likely. Reading it on the archive’s own image corrected the act number from 431 to 451 and the day of registration. The mother’s surname is written El Medioni here. Image: ANOM, the French overseas archives.",
+   "fr": "L’acte donne sa naissance et son mariage, et la fait passer de probable à documenté. Le prénom complet du mari, Eliaou Elie, vient de l’arbre de chantalou6 et reste probable. La lecture sur l’image de l’archive a corrigé le numéro de l’acte, 451 et non 431, ainsi que le jour de l’enregistrement. Le nom de la mère y est écrit El Medioni. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "ebd",
@@ -6562,11 +6614,16 @@ const DOCS=[
    "fr": "Oran"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 00S221, תמונה 255",
+   "en": "ANOM, reel 00S221, image 255",
+   "fr": "ANOM, bobine 00S221, vue 255"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344730/214",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/bded78e097692db0cdaa2ce0df3cb118",
+  "img": [
+   "scans/oran-1858-806-hana-touboul-acte.jpg",
+   "scans/oran-1858-806-hana-touboul-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1858, acte 806",
   "title": {
    "he": "תעודת פטירה: Hana Touboul, אלמנתו של Nathan Sayac, אוראן 1858",
    "en": "Death record: Hana Touboul, widow of Nathan Sayac, Oran 1858",
@@ -6578,9 +6635,9 @@ const DOCS=[
    "fr": "Le 18 octobre 1858 ont comparu à la mairie d’Oran Joseph Sayac, quarante et un ans, journalier, demeurant rue de Zurich, et Moise Sayac, trente-huit ans, portefaix, demeurant impasse des Quatre Bras, cousin germain du premier, qui ont déclaré que Hana Touboul, née à Oran, quatre-vingt-trois ans, veuve de Nathan Sayac, est décédée hier, 17 octobre, à trois heures du soir, au domicile de son fils, rue de Zurich. Elle est fille de feu Moise Touboul et de feue Farhi Touboul."
   },
   "note": {
-   "he": "התעודה מוסיפה דור שלם: הוריה של Hana, Moise Touboul ו-Farhi Touboul, הם האנשים הרחוקים ביותר בעץ מצד זה. היא גם מראה ש-Nathan Sayac כבר נפטר באוקטובר 1858, ונותנת לה בן, Joseph Sayac, יליד 1817 בערך. ששמות שני בני הזוג זהים לאלה שבתעודת הפטירה של Esther Sayac מ-1891, ושהיא גרה באותו רחוב Zurich שבו נולד נכדה Eliaou ב-1851, מאשרים שזו אמה של Esther. הגיל שמונים ושלוש כנראה מופרז: הוא היה עושה אותה בת חמישים ושלוש בלידת Esther.",
-   "en": "The record adds a whole generation: Hana’s parents, Moise Touboul and Farhi Touboul, the furthest people in the tree on this side. It also shows that Nathan Sayac was already dead in October 1858, and gives her a son, Joseph Sayac, born about 1817. That the couple’s two names are the same as on Esther Sayac’s death record of 1891, and that she lived in the very rue de Zurich where her grandson Eliaou was born in 1851, make her Esther’s mother. The age of eighty-three is probably overstated: it would make her fifty-three when Esther was born.",
-   "fr": "L’acte ajoute toute une génération : les parents de Hana, Moise Touboul et Farhi Touboul, les personnes les plus lointaines de l’arbre de ce côté. Il montre aussi que Nathan Sayac était déjà mort en octobre 1858, et lui donne un fils, Joseph Sayac, né vers 1817. Que les deux noms du couple soient ceux de l’acte de décès d’Esther Sayac en 1891, et qu’elle ait habité cette même rue de Zurich où son petit-fils Eliaou est né en 1851, en font la mère d’Esther. L’âge de quatre-vingt-trois ans est sans doute exagéré : il la ferait mère à cinquante-trois ans."
+   "he": "התעודה מוסיפה דור שלם: הוריה של Hana, Moise Touboul ו-Farhi Touboul, הם האנשים הרחוקים ביותר בעץ מצד זה. היא גם מראה ש-Nathan Sayac כבר נפטר באוקטובר 1858, ונותנת לה בן, Joseph Sayac, יליד 1817 בערך. ששמות שני בני הזוג זהים לאלה שבתעודת הפטירה של Esther Sayac מ-1891, ושהיא גרה באותו רחוב Zurich שבו נולד נכדה Eliaou ב-1851, מאשרים שזו אמה של Esther. הגיל שמונים ושלוש כנראה מופרז: הוא היה עושה אותה בת חמישים ושלוש בלידת Esther. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The record adds a whole generation: Hana’s parents, Moise Touboul and Farhi Touboul, the furthest people in the tree on this side. It also shows that Nathan Sayac was already dead in October 1858, and gives her a son, Joseph Sayac, born about 1817. That the couple’s two names are the same as on Esther Sayac’s death record of 1891, and that she lived in the very rue de Zurich where her grandson Eliaou was born in 1851, make her Esther’s mother. The age of eighty-three is probably overstated: it would make her fifty-three when Esther was born. Image: ANOM, the French overseas archives.",
+   "fr": "L’acte ajoute toute une génération : les parents de Hana, Moise Touboul et Farhi Touboul, les personnes les plus lointaines de l’arbre de ce côté. Il montre aussi que Nathan Sayac était déjà mort en octobre 1858, et lui donne un fils, Joseph Sayac, né vers 1817. Que les deux noms du couple soient ceux de l’acte de décès d’Esther Sayac en 1891, et qu’elle ait habité cette même rue de Zurich où son petit-fils Eliaou est né en 1851, en font la mère d’Esther. L’âge de quatre-vingt-trois ans est sans doute exagéré : il la ferait mère à cinquante-trois ans. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "hte",
@@ -8769,13 +8826,14 @@ const DOCS=[
   },
   "pid": "oran",
   "repo": {
-   "he": "ANOM, פנקסי אוראן",
-   "en": "ANOM, the registers of Oran",
-   "fr": "ANOM, registres d’Oran"
+   "he": "ANOM, סליל 00S209, תמונה 445",
+   "en": "ANOM, reel 00S209, image 445",
+   "fr": "ANOM, bobine 00S209, vue 445"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/344679/206",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/6f6db51f84f5bce727ed69d5558e1c64",
   "img": [
-   "scans/oran-1887-774-esther-robas-deces.jpg"
+   "scans/oran-1887-774-esther-robas-acte.jpg",
+   "scans/oran-1887-774-esther-robas-page.jpg"
   ],
   "credit": "ANOM",
   "title": {
@@ -9118,6 +9176,178 @@ const DOCS=[
    "jo8",
    "jab",
    "stn"
+  ]
+ },
+ {
+  "id": "d243",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1885-05-28",
+  "act": "Oran 1885, acte 1051",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, סליל 00S097, תמונה 0149",
+   "en": "ANOM, reel 00S097, image 0149",
+   "fr": "ANOM, bobine 00S097, vue 0149"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/cae119047c008dc54f4f91c0304378dd",
+  "img": [
+   "scans/oran-1885-1051-isaac-benleb-cohen-acte.jpg",
+   "scans/oran-1885-1051-isaac-benleb-cohen-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1885, acte 1051",
+  "title": {
+   "he": "תעודת לידה: Isaac Benleb Cohen, אוראן 1885",
+   "en": "Birth record: Isaac Benleb Cohen, Oran 1885",
+   "fr": "Acte de naissance : Isaac Benleb Cohen, Oran 1885"
+  },
+  "transcript": {
+   "he": "ב-30 במאי 1885, בשתיים ושלושה רבעי אחר הצהריים, התייצב לפני Jean Durel, סגן ראש העיר אוראן, \"le sieur Joseph Benleb Cohen, âgé de vingt six ans, né à Oran, négociant, domicilié à Oran et demeurant rue de Wagram n° 7\". הוא הציג תינוק זכר שנולד ב-28 במאי באותו חודש, בארבע אחר הצהריים, מנישואיו עם Messaouda Sebaan, בת עשרים, ללא מקצוע, הגרה עמו. שם הילד: Isaac. עדים: Journo Joseph, בן עשרים ותשע, סוחר, ו-Ephraim Benhaïm, בן עשרים וארבע, מתווך, שניהם מאוראן. בשוליים: Benleb Cohen Isaac נשא את Esther Lévy באוראן ב-20 במרץ 1912, והרישום נעשה בידי מזכיר בית המשפט באוראן.",
+   "en": "On 30 May 1885, at a quarter to three in the afternoon, there appeared before Jean Durel, deputy mayor of Oran, \"le sieur Joseph Benleb Cohen, âgé de vingt six ans, né à Oran, négociant, domicilié à Oran et demeurant rue de Wagram n° 7\". He presented a boy born on 28 May of that month at four in the afternoon, of his marriage with Messaouda Sebaan, twenty, without profession, living with him. The child was named Isaac. Witnesses: Journo Joseph, twenty-nine, merchant, and Ephraim Benhaïm, twenty-four, broker, both of Oran. In the margin: Benleb Cohen Isaac married Esther Lévy at Oran on 20 March 1912, entered by the clerk of the court at Oran.",
+   "fr": "Le 30 mai 1885, à deux heures trois quarts du soir, a comparu devant Jean Durel, adjoint au maire d’Oran, « le sieur Joseph Benleb Cohen, âgé de vingt six ans, né à Oran, négociant, domicilié à Oran et demeurant rue de Wagram n° 7 ». Il a présenté un enfant du sexe masculin né le vingt huit mai courant à quatre heures du soir, de son union légitime avec dame Messaouda Sebaan, âgée de vingt ans, sans profession, demeurant avec lui. Prénom donné : Isaac. Témoins : Journo Joseph, vingt-neuf ans, négociant, et Ephraïm Benhaïm, vingt-quatre ans, courtier, tous deux domiciliés à Oran. En marge : Benleb Cohen Isaac a contracté mariage avec Esther Lévy à Oran le 20 mars 1912, mention faite par le greffier du tribunal d’Oran."
+  },
+  "note": {
+   "he": "בשנת 1885 גרה המשפחה ב-rue de Wagram 7. זה גם הרחוב שבו גרה משפחת Cohen בשנות השבעים, לפי תעודות אחרות שבידינו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "In 1885 the family lived at 7 rue de Wagram, the same street where the Cohen family lived in the 1870s according to other records we hold. Image: ANOM, the French overseas archives.",
+   "fr": "En 1885 la famille habitait 7 rue de Wagram, la rue même où habitait la famille Cohen dans les années 1870 d’après d’autres actes que nous détenons. Image : ANOM, Archives nationales d’outre-mer."
+  },
+  "people": [
+   "ibc",
+   "jbc",
+   "mse"
+  ]
+ },
+ {
+  "id": "d244",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1897-10-18",
+  "act": "Oran 1897, acte 2111",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, סליל 00S105, תמונה 0164",
+   "en": "ANOM, reel 00S105, image 0164",
+   "fr": "ANOM, bobine 00S105, vue 0164"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/5ac6863e7601ed30f3a3a4bd8ea00789",
+  "img": [
+   "scans/oran-1897-2111-samuel-benleb-cohen-acte.jpg",
+   "scans/oran-1897-2111-samuel-benleb-cohen-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1897, acte 2111",
+  "title": {
+   "he": "תעודת לידה: Samuel Benleb Cohen, אוראן 1897",
+   "en": "Birth record: Samuel Benleb Cohen, Oran 1897",
+   "fr": "Acte de naissance : Samuel Benleb Cohen, Oran 1897"
+  },
+  "transcript": {
+   "he": "ב-19 באוקטובר 1897, בארבע ורבע אחר הצהריים, התייצב לפני Joseph Johner, סגן ראש העיר אוראן, \"Joseph Benleb Cohen, âgé de trente huit ans, né à Oran, marchand de nouveautés, demeurant à Oran, rue d’Austerlitz, cinquante huit\". הוא הצהיר על תינוק זכר שנולד \"hier dix huit Octobre à neuf heures du matin\" מנישואיו עם Messaouda Sebaan, בת שלושים ושתיים. שם הילד: Samuel. עדים: Moïse Cohen, בן חמישים וארבע, מתווך, ו-Adday Mouchnino, בן חמישים ושתיים, סוחר. המצהיר אמר שאינו יודע לחתום. בשוליים: נישואין ב-30 ביוני 1926, נרשם באוראן ב-8 ביולי 1926.",
+   "en": "On 19 October 1897, at a quarter past four in the afternoon, there appeared before Joseph Johner, deputy mayor of Oran, \"Joseph Benleb Cohen, âgé de trente huit ans, né à Oran, marchand de nouveautés, demeurant à Oran, rue d’Austerlitz, cinquante huit\". He declared a boy born \"hier dix huit Octobre à neuf heures du matin\" of his marriage with Messaouda Sebaan, thirty-two. The child was named Samuel. Witnesses: Moïse Cohen, fifty-four, broker, and Adday Mouchnino, fifty-two, merchant. The declarant said he could not sign. In the margin: a marriage of 30 June 1926, entered at Oran on 8 July 1926.",
+   "fr": "Le 19 octobre 1897, à quatre heures un quart du soir, a comparu devant Joseph Johner, adjoint au maire d’Oran, « Joseph Benleb Cohen, âgé de trente huit ans, né à Oran, marchand de nouveautés, demeurant à Oran, rue d’Austerlitz, cinquante huit ». Il a déclaré un enfant du sexe masculin né « hier dix huit Octobre à neuf heures du matin », de son union légitime avec dame Messaouda Sebaan, âgée de trente deux ans. Prénom donné : Samuel. Témoins : Moïse Cohen, cinquante-quatre ans, courtier, et Adday Mouchnino, cinquante-deux ans, commerçant. Le déclarant a dit ne savoir signer. En marge : mariage du 30 juin 1926, mention portée à Oran le 8 juillet 1926."
+  },
+  "note": {
+   "he": "אותה תעודה מופיעה באינדקס של ANOM פעמיים, מפני שהדף צולם פעמיים (תמונות 0164 ו-0165); השנייה מראה פתק של פסק דין על שם משפחה אחר שבאותו עמוד. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The same act appears twice in the ANOM index because the page was photographed twice (images 0164 and 0165); the second shows a court slip about another family name on the same page. Image: ANOM, the French overseas archives.",
+   "fr": "Le même acte figure deux fois dans l’index de l’ANOM parce que la page a été photographiée deux fois (vues 0164 et 0165) ; la seconde montre un jugement collé qui concerne un autre nom de la même page. Image : ANOM, Archives nationales d’outre-mer."
+  },
+  "people": [
+   "sbc",
+   "jbc",
+   "mse"
+  ]
+ },
+ {
+  "id": "d245",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1900-08-18",
+  "act": "Oran 1900, acte 1732",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, סליל 00S102, תמונה 0068",
+   "en": "ANOM, reel 00S102, image 0068",
+   "fr": "ANOM, bobine 00S102, vue 0068"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/e524650542e59b93cb6c8932a3ce63c3",
+  "img": [
+   "scans/oran-1900-1732-anna-benleb-cohen-acte.jpg",
+   "scans/oran-1900-1732-anna-benleb-cohen-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1900, acte 1732",
+  "title": {
+   "he": "תעודת לידה: Anna Benleb Cohen, אוראן 1900",
+   "en": "Birth record: Anna Benleb Cohen, Oran 1900",
+   "fr": "Acte de naissance : Anna Benleb Cohen, Oran 1900"
+  },
+  "transcript": {
+   "he": "ב-20 באוגוסט 1900, בתשע ורבע בבוקר, התייצב לפני Louis Merceron, סגן ראש העיר אוראן, \"Joseph Benleb Cohen, âgé de quarante un ans, né à Oran, marchand de nouveautés, demeurant à Oran, rue d’Austerlitz, soixante quatre\". הוא הציג תינוקת שנולדה ב-18 באוגוסט באותו חודש, בשמונה בערב, מנישואיו עם Messaouda Sebaan. שם הילדה: Anna. עדים: Mahlouf Benhaïm, בן חמישים ושתיים, פקיד, ו-Mardoché Satté, בן עשרים ושבע, פקיד. בשוליים שני רישומים: נישואין באוראן ב-6 באפריל 1921, ופטירה בפריז, הרובע ה-18, ב-26 בנובמבר 1953.",
+   "en": "On 20 August 1900, at a quarter past nine in the morning, there appeared before Louis Merceron, deputy mayor of Oran, \"Joseph Benleb Cohen, âgé de quarante un ans, né à Oran, marchand de nouveautés, demeurant à Oran, rue d’Austerlitz, soixante quatre\". He presented a girl born on 18 August of that month at eight in the evening, of his marriage with Messaouda Sebaan. The child was named Anna. Witnesses: Mahlouf Benhaïm, fifty-two, employee, and Mardoché Satté, twenty-seven, employee. Two mentions stand in the margin: a marriage at Oran on 6 April 1921, and a death at Paris, 18th arrondissement, on 26 November 1953.",
+   "fr": "Le 20 août 1900, à neuf heures un quart du matin, a comparu devant Louis Merceron, adjoint au maire d’Oran, « Joseph Benleb Cohen, âgé de quarante un ans, né à Oran, marchand de nouveautés, demeurant à Oran, rue d’Austerlitz, soixante quatre ». Il a présenté un enfant du sexe féminin né le dix huit août courant à huit heures du soir, de son union légitime avec dame Messaouda Sebaan. Prénom donné : Anna. Témoins : Mahlouf Benhaïm, cinquante-deux ans, employé, et Mardoché Satté, vingt-sept ans, employé. Deux mentions en marge : mariage à Oran le 6 avril 1921, et décès à Paris 18e le 26 novembre 1953."
+  },
+  "note": {
+   "he": "שם בעלה בשוליים קשה לקריאה, ונראה Jacques Benaroer או דומה לו. לא רשמנו אותו כעובדה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Her husband’s name in the margin is hard to read, something like Jacques Benaroer. It is not recorded here as a fact. Image: ANOM, the French overseas archives.",
+   "fr": "Le nom de son mari en marge se lit mal, quelque chose comme Jacques Benaroer. Il n’est pas retenu ici comme un fait. Image : ANOM, Archives nationales d’outre-mer."
+  },
+  "people": [
+   "abc",
+   "jbc",
+   "mse"
+  ]
+ },
+ {
+  "id": "d246",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1902-12-10",
+  "act": "Oran 1902, acte 2746",
+  "place": {
+   "he": "Oran",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, סליל 00S100, תמונה 0225",
+   "en": "ANOM, reel 00S100, image 0225",
+   "fr": "ANOM, bobine 00S100, vue 0225"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/e1199dee0c561fe88d8c971462edd0c5",
+  "img": [
+   "scans/oran-1902-2746-marie-benleb-cohen-acte.jpg",
+   "scans/oran-1902-2746-marie-benleb-cohen-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1902, acte 2746",
+  "title": {
+   "he": "תעודת לידה: Marie Benleb Cohen, אוראן 1902",
+   "en": "Birth record: Marie Benleb Cohen, Oran 1902",
+   "fr": "Acte de naissance : Marie Benleb Cohen, Oran 1902"
+  },
+  "transcript": {
+   "he": "ב-12 בדצמבר 1902, בשמונה בבוקר, התייצב לפני Louis Merceron, סגן ראש העיר אוראן, \"Joseph Benleb Cohen, âgé de quarante trois ans, né à Oran, marchand de nouveautés, demeurant rue d’Austerlitz soixante quatre\". הוא הציג תינוקת שנולדה ב-10 בדצמבר בשלוש לפנות בוקר, מנישואיו עם Messaouda Sebaan, בת שלושים ושבע. שם הילדה: Marie. עדים: Abraham Zaïk, בן עשרים וחמישה, פקיד, ו-Tchoua Djian, בן עשרים ושלושה, פקיד. המצהיר אמר שאינו יודע לחתום.",
+   "en": "On 12 December 1902, at eight in the morning, there appeared before Louis Merceron, deputy mayor of Oran, \"Joseph Benleb Cohen, âgé de quarante trois ans, né à Oran, marchand de nouveautés, demeurant rue d’Austerlitz soixante quatre\". He presented a girl born on 10 December at three in the morning, of his marriage with Messaouda Sebaan, thirty-seven. The child was named Marie. Witnesses: Abraham Zaïk, twenty-five, employee, and Tchoua Djian, twenty-three, employee. The declarant said he could not sign.",
+   "fr": "Le 12 décembre 1902, à huit heures du matin, a comparu devant Louis Merceron, adjoint au maire d’Oran, « Joseph Benleb Cohen, âgé de quarante trois ans, né à Oran, marchand de nouveautés, demeurant rue d’Austerlitz soixante quatre ». Il a présenté un enfant du sexe féminin né le dix décembre à trois heures du matin, de son union légitime avec dame Sebaan Messaouda, âgée de trente sept ans. Prénom donné : Marie. Témoins : Abraham Zaïk, vingt-cinq ans, employé, et Tchoua Djian, vingt-trois ans, employé. Le déclarant a dit ne savoir signer."
+  },
+  "note": {
+   "he": "זו הלידה האחרונה שמצאנו למשפחה. ארבע שנים אחר כך, במרץ 1906, נפטר Joseph. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "This is the last birth we have found for the family. Four years later, in March 1906, Joseph died. Image: ANOM, the French overseas archives.",
+   "fr": "C’est la dernière naissance que nous ayons trouvée pour cette famille. Quatre ans plus tard, en mars 1906, Joseph est mort. Image : ANOM, Archives nationales d’outre-mer."
+  },
+  "people": [
+   "mbc",
+   "jbc",
+   "mse"
   ]
  }
 ];
@@ -10915,12 +11145,8 @@ const PEOPLE=[
      "26 בינואר 1891, אוראן, רובע Saint-Antoine"
     ],
     [
-     "אח",
-     "Joseph Sayag, לפי שני עצים"
-    ],
-    [
      "אחיה",
-     "Joseph Sayac, יליד 1817 בערך, ו-Jacob Sayac, יליד 1828 בערך, שניהם מוכחים בתעודות"
+     "Joseph Sayac, בן 41 באוקטובר 1858, ו-Jacob Sayac, בן 33 ביוני 1861, שניהם מוכחים בתעודות"
     ]
    ],
    "en": [
@@ -10937,12 +11163,8 @@ const PEOPLE=[
      "26 January 1891, Oran, Saint-Antoine quarter"
     ],
     [
-     "Brother",
-     "Joseph Sayag, in two trees"
-    ],
-    [
      "Her brothers",
-     "Joseph Sayac, born about 1817, and Jacob Sayac, born about 1828, both proved by records"
+     "Joseph Sayac, 41 in October 1858, and Jacob Sayac, 33 in June 1861, both proved by records"
     ]
    ],
    "fr": [
@@ -10959,12 +11181,8 @@ const PEOPLE=[
      "26 janvier 1891, Oran, quartier Saint-Antoine"
     ],
     [
-     "Frère",
-     "Joseph Sayag, d’après deux arbres"
-    ],
-    [
      "Ses frères",
-     "Joseph Sayac, né vers 1817, et Jacob Sayac, né vers 1828, tous deux prouvés par des actes"
+     "Joseph Sayac, 41 ans en octobre 1858, et Jacob Sayac, 33 ans en juin 1861, tous deux prouvés par des actes"
     ]
    ]
   },
@@ -11044,8 +11262,8 @@ const PEOPLE=[
    "d101",
    "d102",
    "d126",
-   "d178",
    "d168",
+   "d178",
    "d145",
    "d55",
    "d230",
@@ -22131,9 +22349,6 @@ const PEOPLE=[
    ],
    [
     "d178"
-   ],
-   [
-    "d168"
    ]
   ],
   "ext": [],
@@ -22180,8 +22395,7 @@ const PEOPLE=[
    "fr": "Frère d’Esther Sayac. En 1858, leur mère Hanna meurt chez lui à Oran, rue de Zurich, et l’acte lui donne quarante et un ans."
   },
   "docs": [
-   "d178",
-   "d168"
+   "d178"
   ]
  },
  {
@@ -22349,6 +22563,18 @@ const PEOPLE=[
    ],
    [
     "d157"
+   ],
+   [
+    "d243"
+   ],
+   [
+    "d244"
+   ],
+   [
+    "d245"
+   ],
+   [
+    "d246"
    ]
   ],
   "ext": [],
@@ -22356,7 +22582,9 @@ const PEOPLE=[
    "ico",
    "hto"
   ],
-  "spouse": [],
+  "spouse": [
+   "mse"
+  ],
   "f": {
    "he": [
     [
@@ -22374,6 +22602,10 @@ const PEOPLE=[
     [
      "פטירה",
      "17 במרץ 1906, אוראן"
+    ],
+    [
+     "ילדים",
+     "Isaac 1885, Samuel 1897, Anna 1900 ו-Marie 1902, לפי ארבע תעודות לידה"
     ]
    ],
    "en": [
@@ -22392,6 +22624,10 @@ const PEOPLE=[
     [
      "Died",
      "17 March 1906, Oran"
+    ],
+    [
+     "Children",
+     "Isaac 1885, Samuel 1897, Anna 1900 and Marie 1902, from four birth records"
     ]
    ],
    "fr": [
@@ -22410,6 +22646,10 @@ const PEOPLE=[
     [
      "Décès",
      "17 mars 1906, Oran"
+    ],
+    [
+     "Enfants",
+     "Isaac 1885, Samuel 1897, Anna 1900 et Marie 1902, d’après quatre actes de naissance"
     ]
    ]
   },
@@ -22421,6 +22661,10 @@ const PEOPLE=[
   "docs": [
    "d150",
    "d154",
+   "d243",
+   "d244",
+   "d245",
+   "d246",
    "d157"
   ]
  },
@@ -22808,7 +23052,9 @@ const PEOPLE=[
    "en": "Until now he stood only in David Gordon’s family tree. Hanna’s birth record proves him: a brother of Esther, born about 1828, a day labourer living in rue de Wagram, in the same quarter as his sister.",
    "fr": "Jusqu’ici il ne figurait que dans l’arbre de David Gordon. L’acte de naissance de Hanna le prouve : un frère d’Esther, né vers 1828, journalier habitant rue de Wagram, dans le même quartier que sa sœur."
   },
-  "docs": []
+  "docs": [
+   "d168"
+  ]
  },
  {
   "id": "aab",
@@ -23025,18 +23271,30 @@ const PEOPLE=[
     [
      "לידה",
      "15 ביוני 1891 בשמונה בבוקר, אוראן, רחוב Tlemcen 3"
+    ],
+    [
+     "עדים בלידתו",
+     "Joseph Sayag ו-Messaoud Dahan, שני סוחרים מאוראן"
     ]
    ],
    "en": [
     [
      "Born",
      "15 June 1891 at eight in the morning, Oran, 3 rue de Tlemcen"
+    ],
+    [
+     "Witnesses at his birth",
+     "Joseph Sayag and Messaoud Dahan, two merchants of Oran"
     ]
    ],
    "fr": [
     [
      "Naissance",
      "15 juin 1891 à huit heures du matin, Oran, 3 rue de Tlemcen"
+    ],
+    [
+     "Témoins à sa naissance",
+     "Joseph Sayag et Messaoud Dahan, deux négociants d’Oran"
     ]
    ]
   },
@@ -24938,6 +25196,312 @@ const PEOPLE=[
    "en": "The mother of Joseph El Medioni, her name known only from his marriage record. She died before 1852, most likely the first wife of Messaoud the rabbi.",
    "fr": "La mère de Joseph El Médioni, dont le nom n’est connu que par son acte de mariage. Morte avant 1852, très probablement la première femme de Messaoud le rabbin."
   }
+ },
+ {
+  "id": "mse",
+  "row": "g5",
+  "gen": "g5",
+  "name": "Messaouda Sebaan",
+  "life": "~1865–?",
+  "conf": "documented",
+  "src": [
+   [
+    "d243"
+   ],
+   [
+    "d244"
+   ],
+   [
+    "d245"
+   ],
+   [
+    "d246"
+   ]
+  ],
+  "ext": [],
+  "parents": [],
+  "spouse": [
+   "jbc"
+  ],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "בערך 1865, לפי גילה בתעודות ילדיה"
+    ],
+    [
+     "נישואין",
+     "13 בפברואר 1884, אוראן, עם Joseph Benleb Cohen"
+    ],
+    [
+     "ילדים",
+     "Isaac 1885, Samuel 1897, Anna 1900 ו-Marie 1902, וככל הנראה עוד"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "about 1865, from her ages in her children’s records"
+    ],
+    [
+     "Married",
+     "13 February 1884, Oran, to Joseph Benleb Cohen"
+    ],
+    [
+     "Children",
+     "Isaac 1885, Samuel 1897, Anna 1900 and Marie 1902, and probably more"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "vers 1865, d’après ses âges dans les actes de ses enfants"
+    ],
+    [
+     "Mariage",
+     "13 février 1884, Oran, avec Joseph Benleb Cohen"
+    ],
+    [
+     "Enfants",
+     "Isaac 1885, Samuel 1897, Anna 1900 et Marie 1902, et sans doute d’autres"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "אשתו של Joseph, אחיה הבכור של Zaharah. ארבע תעודות לידה של ילדיהם נותנות את גילה: עשרים ב-1885, שלושים ושתיים ב-1897 ושלושים ושבע ב-1902, כלומר נולדה בערך ב-1865. בין 1885 ל-1902 עברה המשפחה מ-rue de Wagram ל-rue d’Austerlitz.",
+   "en": "The wife of Joseph, Zaharah’s eldest brother. Four of her children’s birth records give her age: twenty in 1885, thirty-two in 1897 and thirty-seven in 1902, so she was born about 1865. Between 1885 and 1902 the family moved from rue de Wagram to rue d’Austerlitz.",
+   "fr": "L’épouse de Joseph, le frère aîné de Zaharah. Quatre actes de naissance de ses enfants donnent son âge : vingt ans en 1885, trente-deux en 1897 et trente-sept en 1902, soit une naissance vers 1865. Entre 1885 et 1902 la famille a quitté la rue de Wagram pour la rue d’Austerlitz."
+  },
+  "docs": [
+   "d243",
+   "d244",
+   "d245",
+   "d246"
+  ]
+ },
+ {
+  "id": "ibc",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Isaac Benleb Cohen",
+  "life": "1885–?",
+  "conf": "documented",
+  "src": [
+   [
+    "d243"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "jbc",
+   "mse"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "28 במאי 1885, אוראן, rue de Wagram 7"
+    ],
+    [
+     "נישואין",
+     "20 במרץ 1912, אוראן, עם Esther Lévy, לפי רישום בשולי תעודת הלידה"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "28 May 1885, Oran, 7 rue de Wagram"
+    ],
+    [
+     "Married",
+     "20 March 1912, Oran, to Esther Lévy, from a mention in the margin of his birth record"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "28 mai 1885, Oran, 7 rue de Wagram"
+    ],
+    [
+     "Mariage",
+     "20 mars 1912, Oran, avec Esther Lévy, d’après une mention en marge de son acte de naissance"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "נקרא על שם סבו Isaac Cohen, שנפטר שמונה שנים לפני שנולד.",
+   "en": "Named after his grandfather Isaac Cohen, who died eight years before he was born.",
+   "fr": "Prénommé d’après son grand-père Isaac Cohen, mort huit ans avant sa naissance."
+  },
+  "docs": [
+   "d243"
+  ]
+ },
+ {
+  "id": "sbc",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Samuel Benleb Cohen",
+  "life": "1897–?",
+  "conf": "documented",
+  "src": [
+   [
+    "d244"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "jbc",
+   "mse"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "18 באוקטובר 1897, אוראן, rue d’Austerlitz 58"
+    ],
+    [
+     "נישואין",
+     "30 ביוני 1926, לפי רישום בשולי תעודת הלידה"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "18 October 1897, Oran, 58 rue d’Austerlitz"
+    ],
+    [
+     "Married",
+     "30 June 1926, from a mention in the margin of his birth record"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "18 octobre 1897, Oran, 58 rue d’Austerlitz"
+    ],
+    [
+     "Mariage",
+     "30 juin 1926, d’après une mention en marge de son acte de naissance"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "שמו כשם דודו Samuel.",
+   "en": "He bore the name of his uncle Samuel.",
+   "fr": "Il portait le prénom de son oncle Samuel."
+  },
+  "docs": [
+   "d244"
+  ]
+ },
+ {
+  "id": "abc",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Anna Benleb Cohen",
+  "life": "1900–1953",
+  "conf": "documented",
+  "src": [
+   [
+    "d245"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "jbc",
+   "mse"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "18 באוגוסט 1900, אוראן, rue d’Austerlitz 64"
+    ],
+    [
+     "פטירה",
+     "26 בנובמבר 1953, פריז, הרובע ה-18, לפי רישום בשולי תעודת הלידה"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "18 August 1900, Oran, 64 rue d’Austerlitz"
+    ],
+    [
+     "Died",
+     "26 November 1953, Paris, 18th arrondissement, from a mention in the margin of her birth record"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "18 août 1900, Oran, 64 rue d’Austerlitz"
+    ],
+    [
+     "Décès",
+     "26 novembre 1953, Paris 18e, d’après une mention en marge de son acte de naissance"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "נישאה באוראן ב-6 באפריל 1921 ומתה בפריז, כמו בני דודיה שעזבו את אלג’יריה.",
+   "en": "She married at Oran on 6 April 1921 and died in Paris, like the cousins who left Algeria.",
+   "fr": "Mariée à Oran le 6 avril 1921, elle est morte à Paris, comme les cousins qui ont quitté l’Algérie."
+  },
+  "docs": [
+   "d245"
+  ]
+ },
+ {
+  "id": "mbc",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Marie Benleb Cohen",
+  "life": "1902–?",
+  "conf": "documented",
+  "src": [
+   [
+    "d246"
+   ]
+  ],
+  "ext": [],
+  "parents": [
+   "jbc",
+   "mse"
+  ],
+  "spouse": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "10 בדצמבר 1902, אוראן, rue d’Austerlitz 64"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "10 December 1902, Oran, 64 rue d’Austerlitz"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "10 décembre 1902, Oran, 64 rue d’Austerlitz"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "נולדה שלוש שנים לפני מות אביה. לא ידוע לנו עליה דבר נוסף.",
+   "en": "Born three years before her father died. We know nothing more of her.",
+   "fr": "Née trois ans avant la mort de son père. Nous n’en savons rien de plus."
+  },
+  "docs": [
+   "d246"
+  ]
  }
 ];
 const EVENTS=[
@@ -28851,6 +29415,78 @@ const EVENTS=[
   {
    "d": [
     "d94"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1885,
+  "28.05.1885",
+  "ibc",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Isaac Benleb Cohen.",
+   "en": "Birth of Isaac Benleb Cohen.",
+   "fr": "Naissance d’Isaac Benleb Cohen."
+  },
+  {
+   "d": [
+    "d243"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1897,
+  "18.10.1897",
+  "sbc",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Samuel Benleb Cohen.",
+   "en": "Birth of Samuel Benleb Cohen.",
+   "fr": "Naissance de Samuel Benleb Cohen."
+  },
+  {
+   "d": [
+    "d244"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1900,
+  "18.08.1900",
+  "abc",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Anna Benleb Cohen.",
+   "en": "Birth of Anna Benleb Cohen.",
+   "fr": "Naissance d’Anna Benleb Cohen."
+  },
+  {
+   "d": [
+    "d245"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1902,
+  "10.12.1902",
+  "mbc",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Marie Benleb Cohen.",
+   "en": "Birth of Marie Benleb Cohen.",
+   "fr": "Naissance de Marie Benleb Cohen."
+  },
+  {
+   "d": [
+    "d246"
    ],
    "w": []
   }
