@@ -10533,14 +10533,14 @@ const DOCS=[
    "en": "Birth record: Messaoud EL MEDIONI, Oran 1853, act 770"
   },
   "transcript": {
-   "he": "תעודה 770. אוראן, 5 באוקטובר 1853, בפני Gustave Alfred CARITÉ, סגן ראש העיר הראשון. הופיע Moïse Valensi, המתורגמן של העירייה, ועמו Joseph MEDIONI, בן עשרים ושמונה, חייט בגדים, תושב אוראן, מרחוב Rempart, שהודיע כי ב-3 באוקטובר בשמונה בערב נולד בביתו בן, לו ול-Rachel bent Kabessa (?), בת שבע-עשרה, אשתו הגרה עמו, ושהילד נקרא Messaoud. עדים: Jacob ben THOUATI, בן שלושים, חנווני, ו-Aaron TOUBOUL, בן שלושים וחמש, סוחר בדים, מרחוב Napoléon. המופיעים אמרו שאינם יודעים לכתוב, וחתמו רק המתורגמן וסגן ראש העיר.",
-   "fr": "Acte 770. Oran, le 5 octobre 1853, devant Gustave Alfred CARITÉ, premier adjoint au maire. A comparu Moïse Valensi, interprète attaché à la mairie, avec le nommé Joseph MEDIONI, âgé de vingt-huit ans, tailleur d’habits, domicilié à Oran, rue du Rempart, lequel a déclaré que le trois octobre à huit heures du soir il est né dans son habitation un enfant de sexe masculin, de lui déclarant et de dame Rachel bent Kabessa (?), âgée de dix-sept ans, son épouse demeurant avec lui, et qu’on lui donne le prénom de Messaoud. Témoins : Jacob ben THOUATI, trente ans, épicier, et Aaron TOUBOUL, trente-cinq ans, marchand d’étoffes, rue Napoléon. Les comparants ont dit ne savoir écrire ; ont signé l’interprète et l’adjoint.",
-   "en": "Act 770. Oran, 5 October 1853, before Gustave Alfred CARITÉ, first deputy mayor. Moïse Valensi, the town hall’s interpreter, appeared with Joseph MEDIONI, twenty-eight, a clothes tailor living at Oran in rue du Rempart, who declared that on 3 October at eight in the evening a boy was born at his home, of himself and of dame Rachel bent Kabessa (?), seventeen, his wife living with him, and that the child is named Messaoud. Witnesses: Jacob ben THOUATI, thirty, a grocer, and Aaron TOUBOUL, thirty-five, a cloth merchant of rue Napoléon. The parties said that they could not write; the interpreter and the deputy mayor signed."
+   "he": "תעודה 770. אוראן, 5 באוקטובר 1853, לפני Gustave Alfred CARITÉ, סגן ראשון לראש העיר. התייצב Moïse Valensi, מתורגמן של העירייה, עם Joseph MEDIONI, בן עשרים ושמונה, חייט בגדים, מתגורר באוראן ברחוב du Rempart, והצהיר שבשלושה באוקטובר בשמונה בערב נולד בביתו ילד זכר, לו ולאשתו Rachel bent Kabessa (?), בת שבע עשרה, הגרה עמו, ושקוראים לו Messaoud. עדים: Jacob ben THOUATI, בן שלושים, חנווני, ו-Aaron TOUBOUL, בן שלושים וחמש, סוחר אריגים, רחוב Napoléon. המופיעים אמרו שאינם יודעים לכתוב, וחתמו המתורגמן והסגן.",
+   "fr": "Acte 770. Oran, le 5 octobre 1853, devant Gustave Alfred CARITÉ, premier adjoint au maire. A comparu Moïse Valensi, interprète attaché à la mairie, avec le nommé Joseph MEDIONI, âgé de vingt-huit ans, tailleur d’habits, domicilié à Oran, rue du Rempart, lequel a déclaré que le trois octobre à huit heures du soir il est né dans son habitation un enfant de sexe masculin, de lui déclarant et de dame Rachel bent Kabessa (?), âgée de dix-sept ans, sans profession, son épouse demeurant avec lui, et qu’on lui donne le prénom de Messaoud. Témoins : Jacob ben THOUATI, âgé de trente ans, épicier, et Aaron TOUBOUL, âgé de trente-cinq ans, marchand d’étoffes, rue Napoléon. Les comparants ont dit ne savoir écrire ; ont signé l’interprète et l’adjoint.",
+   "en": "Act 770. Oran, 5 October 1853, before Gustave Alfred CARITÉ, first deputy mayor. Moïse Valensi, the town hall’s interpreter, appeared with Joseph MEDIONI, twenty-eight, a tailor, living at Oran in the rue du Rempart, who declared that on the third of October at eight in the evening a boy was born in his house, to himself and his wife Rachel bent Kabessa (?), seventeen, living with him, and that he is given the name Messaoud. Witnesses: Jacob ben THOUATI, thirty, a grocer, and Aaron TOUBOUL, thirty-five, a cloth merchant, rue Napoléon. The parties said that they could not write. Signed by the interpreter and the deputy."
   },
   "note": {
-   "he": "הכתב כותב את האם \"Rachel bent Kabessa\" או בדומה לכך; זה הכתיב של GABISSON בפי הפקיד. הגיל, שבע-עשרה, מתאים ל-Rachel GABISSON שנישאה ל-Joseph בספטמבר 1852 והייתה אז בת שש-עשרה. האב נקרא בתעודה \"Medioni\" ולא \"El Medioni\". כתוב כאן שהמופיעים אינם יודעים לכתוב, ואילו Joseph שהודיע על מות הרב ב-1851 חתם בשמו; הפער הזה עוד לא הוסבר. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "L’écriture donne la mère comme « Rachel bent Kabessa » ou approchant ; c’est la graphie de GABISSON sous la plume de l’officier. L’âge, dix-sept ans, va avec Rachel GABISSON, mariée à Joseph en septembre 1852 alors qu’elle avait seize ans. Le père est écrit « Medioni » et non « El Medioni ». Les comparants y disent ne savoir écrire, alors que le Joseph qui déclare la mort du rabbin en 1851 a signé : l’écart reste à expliquer. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The hand gives the mother as \"Rachel bent Kabessa\" or near it, the clerk’s spelling of GABISSON. Her age, seventeen, fits Rachel GABISSON, who married Joseph in September 1852 at sixteen. The father is written \"Medioni\", not \"El Medioni\". The parties say here that they cannot write, while the Joseph who declared the rabbi’s death in 1851 signed: the difference is still to be explained. Image: ANOM, the French overseas archives."
+   "he": "הקריאה אומתה בהגדלה ב-27 בדצמבר: \"vingt huit ans\" ו-\"à huit heures du soir\". שם העד השני נקרא TOUBOUL: האות הראשונה בו זהה לאות שפותחת את שם העד הראשון, THOUATI. את האם כתב הפקיד \"Rachel bent Kabessa\", כנראה GABISSON לפי השמיעה, והגיל מתאים ל-Rachel GABISSON שנישאה ל-Joseph בספטמבר 1852. כתוב כאן שהמופיעים אינם יודעים לכתוב, ואילו Joseph שהודיע על מות הרב ב-1851 חתם בשמו; הפער הזה עוד לא הוסבר. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Lecture vérifiée à la loupe le 27 décembre : « vingt huit ans » et « à huit heures du soir ». Le nom du second témoin se lit TOUBOUL : sa capitale est la même que celle du premier témoin, THOUATI. La mère est écrite « Rachel bent Kabessa », sans doute GABISSON à l’oreille, et l’âge va avec Rachel GABISSON, mariée à Joseph en septembre 1852. Les comparants disent ne savoir écrire, alors que le Joseph qui déclare la mort du rabbin en 1851 a signé : l’écart reste à expliquer. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The reading was checked enlarged on 27 December: \"vingt huit ans\" and \"à huit heures du soir\". The second witness reads TOUBOUL: its capital is the same as the one that opens the first witness’s name, THOUATI. The mother is written \"Rachel bent Kabessa\", most likely GABISSON by ear, and the age fits Rachel GABISSON, who married Joseph in September 1852. The parties say that they cannot write, while the Joseph who declared the rabbi’s death in 1851 signed: the difference is still to be explained. Image: ANOM, the French overseas archives."
   }
  },
  {
@@ -17065,6 +17065,10 @@ const PEOPLE=[
     [
      "פטירה",
      "1943, אוראן, לפי אילנות יוחסין בלבד"
+    ],
+    [
+     "שנת הפטירה",
+     "הנתונים שלנו נותנים 1943, ועץ של Adolphe TORDJMAN נותן 1907. אף אחת מהשתיים אינה מתועדת בתעודה, וצריך למצוא את תעודת הפטירה"
     ]
    ],
    "en": [
@@ -17083,6 +17087,10 @@ const PEOPLE=[
     [
      "Died",
      "1943, Oran"
+    ],
+    [
+     "The year of death",
+     "our data gives 1943 and Adolphe TORDJMAN’s tree 1907. Neither rests on an act; the death record is still to be found"
     ]
    ],
    "fr": [
@@ -17101,6 +17109,10 @@ const PEOPLE=[
     [
      "Décès",
      "1943, Oran, d’après des arbres seulement"
+    ],
+    [
+     "L’année du décès",
+     "nos données donnent 1943 et l’arbre d’Adolphe TORDJMAN 1907. Aucune des deux ne repose sur un acte ; l’acte de décès reste à trouver"
     ]
    ]
   },
@@ -17196,6 +17208,10 @@ const PEOPLE=[
     [
      "בתעודה של 1879",
      "עד בנישואי Samuel ב-1879, \"גנן, בן עשרים וארבע\": כנראה הוא, לפי הגיל והמקצוע ולפי קרבת המשפחה"
+    ],
+    [
+     "פטירה",
+     "1942, לפי עץ של Adolphe TORDJMAN בלבד"
     ]
    ],
    "en": [
@@ -17214,6 +17230,10 @@ const PEOPLE=[
     [
      "In the act of 1879",
      "A witness at Samuel’s marriage in 1879, \"gardener, twenty-four\": probably him, by the age, the trade and the kinship"
+    ],
+    [
+     "Death",
+     "1942, by Adolphe TORDJMAN’s tree alone"
     ]
    ],
    "fr": [
@@ -17232,6 +17252,10 @@ const PEOPLE=[
     [
      "Dans l’acte de 1879",
      "Témoin au mariage de Samuel en 1879, « jardinier, vingt-quatre ans » : sans doute lui, par l’âge, le métier et la parenté"
+    ],
+    [
+     "Décès",
+     "1942, d’après le seul arbre d’Adolphe TORDJMAN"
     ]
    ]
   },
@@ -17296,18 +17320,30 @@ const PEOPLE=[
     [
      "לידה",
      "30 בנובמבר 1877, Misserghin"
+    ],
+    [
+     "פטירה",
+     "1882, לפי עץ של Adolphe TORDJMAN בלבד, באותה שנה שבה נפטרה אחותה Sadia"
     ]
    ],
    "en": [
     [
      "Born",
      "30 November 1877, Misserghin"
+    ],
+    [
+     "Death",
+     "1882, by Adolphe TORDJMAN’s tree alone, the same year her sister Sadia died"
     ]
    ],
    "fr": [
     [
      "Naissance",
      "30 novembre 1877, Misserghin"
+    ],
+    [
+     "Décès",
+     "1882, d’après le seul arbre d’Adolphe TORDJMAN, l’année même où mourut sa sœur Sadia"
     ]
    ]
   },
@@ -17475,6 +17511,10 @@ const PEOPLE=[
     [
      "עיסוק",
      "מפרזל סוסים (לפי תיקו הצבאי, 1908–1915)"
+    ],
+    [
+     "פטירה",
+     "1916, לפי עץ של Adolphe TORDJMAN בלבד; בן עשרים ותשע, בשנות המלחמה, ולכן כדאי לחפש אותו ברשומות הנופלים"
     ]
    ],
    "en": [
@@ -17485,6 +17525,10 @@ const PEOPLE=[
     [
      "Occupation",
      "farrier (by his army file, 1908–1915)"
+    ],
+    [
+     "Death",
+     "1916, by Adolphe TORDJMAN’s tree alone; at twenty-nine, in the war years, so he is worth looking for among the war dead"
     ]
    ],
    "fr": [
@@ -17495,6 +17539,10 @@ const PEOPLE=[
     [
      "Profession",
      "maréchal-ferrant (d’après son dossier militaire, 1908–1915)"
+    ],
+    [
+     "Décès",
+     "1916, d’après le seul arbre d’Adolphe TORDJMAN ; à vingt-neuf ans, en pleine guerre, ce qui invite à le chercher parmi les morts pour la France"
     ]
    ]
   },
@@ -28597,6 +28645,10 @@ const PEOPLE=[
     [
      "אילן אחר",
      "האילן של Jean CARCASSONNE ב-Geneanet מגיע לאותן מסקנות בנפרד, ונותן 28 ביולי 1863 לפטירתו במקום 23 ביולי"
+    ],
+    [
+     "הגיל בתעודות",
+     "בן עשרים ושמונה בספטמבר 1852 ושוב בן עשרים ושמונה באוקטובר 1853, ולכן נולד בערך ב-1824 או 1825"
     ]
    ],
    "en": [
@@ -28635,6 +28687,10 @@ const PEOPLE=[
     [
      "Another tree",
      "Jean CARCASSONNE’s tree on Geneanet reaches the same conclusions independently, and gives 28 July 1863 for his death instead of 23 July"
+    ],
+    [
+     "His age in the acts",
+     "twenty-eight in September 1852 and twenty-eight again in October 1853, so born about 1824 or 1825"
     ]
    ],
    "fr": [
@@ -28673,6 +28729,10 @@ const PEOPLE=[
     [
      "Un autre arbre",
      "L’arbre de Jean CARCASSONNE sur Geneanet aboutit aux mêmes conclusions de son côté, et donne le 28 juillet 1863 pour son décès au lieu du 23 juillet"
+    ],
+    [
+     "Son âge dans les actes",
+     "vingt-huit ans en septembre 1852 et de nouveau vingt-huit en octobre 1853, d’où une naissance vers 1824 ou 1825"
     ]
    ]
   },
@@ -31724,7 +31784,7 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "3 באוקטובר 1853, אוראן, בשמונה בערב; נרשם ב-5 באוקטובר, תעודה 770"
+     "3 באוקטובר 1853, בשמונה בערב, בבית המשפחה באוראן ברחוב du Rempart; האב הצהיר על הלידה ב-5 באוקטובר, תעודה 770"
     ],
     [
      "הוריו",
@@ -31742,7 +31802,7 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "le 3 octobre 1853 à Oran, à huit heures du soir ; déclaré le 5 octobre, acte 770"
+     "le 3 octobre 1853, à huit heures du soir, au domicile familial, rue du Rempart à Oran ; le père l’a déclarée le 5 octobre, acte 770"
     ],
     [
      "Ses parents",
@@ -31760,7 +31820,7 @@ const PEOPLE=[
    "en": [
     [
      "Birth",
-     "3 October 1853 at Oran, at eight in the evening; registered on 5 October, act 770"
+     "3 October 1853, at eight in the evening, at the family’s house in the rue du Rempart at Oran; his father declared the birth on 5 October, act 770"
     ],
     [
      "His parents",
@@ -31810,8 +31870,16 @@ const PEOPLE=[
    "mkl",
    "zah"
   ],
-  "spouse": [],
-  "children": [],
+  "spouse": [
+   "dam"
+  ],
+  "children": [
+   "ec9",
+   "el9",
+   "lc9",
+   "ad9",
+   "an9"
+  ],
   "docs": [],
   "src": [],
   "ext": [],
@@ -31819,62 +31887,74 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1895, Misserghin, לפי שלושה עצים"
+     "1 בספטמבר 1895, Misserghin לפי שלושה עצים; עץ של Adolphe TORDJMAN נותן מרסיי; התעודה עוד לא נמצאה"
     ],
     [
      "נישואין",
-     "1923, עם David AMMAR"
+     "באוראן, עם David AMMAR"
     ],
     [
      "פטירה",
-     "1973, מרסיי"
+     "11 בדצמבר 1973, בורדו, בת שבעים ושמונה"
     ],
     [
      "מניין זה",
      "עצים של pierrebenoliel, lelia11 ו-vtaisne, שלושתם נותנים את Maklouf LASRY ואת Zahra MEDIONI כהוריה; השנה משלימה את הרווח שאחרי David (1890). התעודה עצמה עוד לא נמצאה"
+    ],
+    [
+     "ילדיה",
+     "חמישה: Esther Cécile, Elie, Lucien Chaloum, Adolphe Maklouf ו-Anna, כולם נולדו ב-Misserghin או במחוז אוראן ונפטרו באזור בורדו"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "1895, Misserghin, d’après trois arbres"
+     "le 1er septembre 1895, Misserghin d’après trois arbres ; l’arbre d’Adolphe TORDJMAN donne Marseille ; l’acte reste à trouver"
     ],
     [
      "Mariage",
-     "1923, avec David AMMAR"
+     "à Oran, avec David AMMAR"
     ],
     [
      "Décès",
-     "1973, Marseille"
+     "le 11 décembre 1973, Bordeaux, à soixante-dix-huit ans"
     ],
     [
      "D’où cela vient",
      "les arbres de pierrebenoliel, lelia11 et vtaisne, qui lui donnent tous Maklouf LASRY et Zahra MEDIONI pour parents ; l’année comble le vide après David (1890). L’acte reste à trouver"
+    ],
+    [
+     "Ses enfants",
+     "cinq : Esther Cécile, Elie, Lucien Chaloum, Adolphe Maklouf et Anna, tous nés à Misserghin ou dans le département d’Oran et morts dans la région de Bordeaux"
     ]
    ],
    "en": [
     [
      "Birth",
-     "1895, Misserghin, by three trees"
+     "1 September 1895, Misserghin by three trees; Adolphe TORDJMAN’s tree gives Marseille; the act is still to be found"
     ],
     [
      "Marriage",
-     "1923, to David AMMAR"
+     "at Oran, to David AMMAR"
     ],
     [
      "Death",
-     "1973, Marseille"
+     "11 December 1973, Bordeaux, aged seventy-eight"
     ],
     [
      "Where this comes from",
      "the trees of pierrebenoliel, lelia11 and vtaisne, which all give her Maklouf LASRY and Zahra MEDIONI as parents; the year fills the gap after David (1890). The act is still to be found"
+    ],
+    [
+     "Her children",
+     "five: Esther Cécile, Elie, Lucien Chaloum, Adolphe Maklouf and Anna, all born at Misserghin or in the Oran department and dead in the Bordeaux area"
     ]
    ]
   },
   "bio": {
-   "he": "בתם של Maklouf LASRY ושל Zahra MEDIONI, שנישאה ב-1923 ל-David AMMAR ונפטרה במרסיי.",
-   "fr": "Fille de Maklouf LASRY et de Zahra MEDIONI, mariée en 1923 à David AMMAR et morte à Marseille.",
-   "en": "A daughter of Maklouf LASRY and Zahra MEDIONI, married in 1923 to David AMMAR and died at Marseille."
+   "he": "בתם של Maklouf LASRY ושל Zahra MEDIONI, שנישאה באוראן ל-David AMMAR ונפטרה בבורדו.",
+   "fr": "Fille de Maklouf LASRY et de Zahra MEDIONI, mariée à Oran à David AMMAR et morte à Bordeaux.",
+   "en": "A daughter of Maklouf LASRY and Zahra MEDIONI, who married David AMMAR at Oran and died at Bordeaux."
   }
  },
  {
@@ -32230,7 +32310,9 @@ const PEOPLE=[
    "ch9",
    "eh9"
   ],
-  "spouse": [],
+  "spouse": [
+   "ali"
+  ],
   "children": [],
   "docs": [],
   "src": [],
@@ -32295,6 +32377,532 @@ const PEOPLE=[
    "he": "בנם של Chaloum EL MEDIONI ושל Djohar HAZIZA, שנישא ב-1933 ל-Alice AZIZA.",
    "fr": "Fils de Chaloum EL MEDIONI et de Djohar HAZIZA, marié en 1933 à Alice AZIZA.",
    "en": "A son of Chaloum EL MEDIONI and Djohar HAZIZA, married in 1933 to Alice AZIZA."
+  }
+ },
+ {
+  "id": "dam",
+  "row": "gg",
+  "gen": "gg",
+  "name": "David AMMAR",
+  "life": "1903–1972",
+  "conf": "reported",
+  "parents": [],
+  "spouse": [
+   "axl"
+  ],
+  "children": [
+   "ec9",
+   "el9",
+   "lc9",
+   "ad9",
+   "an9"
+  ],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1903"
+    ],
+    [
+     "נישואין",
+     "באוראן, עם Alix LASRY"
+    ],
+    [
+     "פטירה",
+     "1972"
+    ],
+    [
+     "מניין זה",
+     "עץ של Adolphe TORDJMAN; התעודות עוד לא נמצאו"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1903"
+    ],
+    [
+     "Mariage",
+     "à Oran, avec Alix LASRY"
+    ],
+    [
+     "Décès",
+     "1972"
+    ],
+    [
+     "D’où cela vient",
+     "l’arbre d’Adolphe TORDJMAN ; les actes restent à trouver"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1903"
+    ],
+    [
+     "Marriage",
+     "at Oran, to Alix LASRY"
+    ],
+    [
+     "Death",
+     "1972"
+    ],
+    [
+     "Where this comes from",
+     "Adolphe TORDJMAN’s tree; the acts are still to be found"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בעלה של Alix LASRY.",
+   "fr": "Époux d’Alix LASRY.",
+   "en": "The husband of Alix LASRY."
+  }
+ },
+ {
+  "id": "ec9",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Esther Cécile AMMAR",
+  "life": "1924–2006",
+  "conf": "likely",
+  "parents": [
+   "axl",
+   "dam"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1924, Misserghin"
+    ],
+    [
+     "פטירה",
+     "2006, Pessac, ליד בורדו"
+    ],
+    [
+     "מניין זה",
+     "עץ של Adolphe TORDJMAN נותן אותה כבתם של Alix ו-David, ובקובץ הפטירות הצרפתי יש רשומה אחת שמתאימה לה"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1924, Misserghin"
+    ],
+    [
+     "Décès",
+     "2006, Pessac, près de Bordeaux"
+    ],
+    [
+     "D’où cela vient",
+     "l’arbre d’Adolphe TORDJMAN la donne pour fille d’Alix et de David, et le fichier des décès en porte un enregistrement qui lui correspond"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1924, Misserghin"
+    ],
+    [
+     "Death",
+     "2006, Pessac, near Bordeaux"
+    ],
+    [
+     "Where this comes from",
+     "Adolphe TORDJMAN’s tree gives her as a daughter of Alix and David, and the French death file holds one record that fits her"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בתם של Alix LASRY ושל David AMMAR.",
+   "fr": "Fille d’Alix LASRY et de David AMMAR.",
+   "en": "A daughter of Alix LASRY and David AMMAR."
+  }
+ },
+ {
+  "id": "el9",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Elie AMMAR",
+  "life": "1926–2004",
+  "conf": "likely",
+  "parents": [
+   "axl",
+   "dam"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1926, Misserghin"
+    ],
+    [
+     "פטירה",
+     "2004, בורדו"
+    ],
+    [
+     "מניין זה",
+     "אותו עץ ואותו קובץ פטירות"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1926, Misserghin"
+    ],
+    [
+     "Décès",
+     "2004, Bordeaux"
+    ],
+    [
+     "D’où cela vient",
+     "le même arbre et le même fichier des décès"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1926, Misserghin"
+    ],
+    [
+     "Death",
+     "2004, Bordeaux"
+    ],
+    [
+     "Where this comes from",
+     "the same tree and the same death file"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בנם של Alix LASRY ושל David AMMAR.",
+   "fr": "Fils d’Alix LASRY et de David AMMAR.",
+   "en": "A son of Alix LASRY and David AMMAR."
+  }
+ },
+ {
+  "id": "lc9",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Lucien Chaloum AMMAR",
+  "life": "1928–2021",
+  "conf": "likely",
+  "parents": [
+   "axl",
+   "dam"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1928, Misserghin"
+    ],
+    [
+     "פטירה",
+     "2021, Pessac"
+    ],
+    [
+     "שמו השני",
+     "Chaloum, כשם אחיה של אמו שנפטר ב-1916"
+    ],
+    [
+     "מניין זה",
+     "אותו עץ ואותו קובץ פטירות"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1928, Misserghin"
+    ],
+    [
+     "Décès",
+     "2021, Pessac"
+    ],
+    [
+     "Son second prénom",
+     "Chaloum, comme le frère de sa mère mort en 1916"
+    ],
+    [
+     "D’où cela vient",
+     "le même arbre et le même fichier des décès"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1928, Misserghin"
+    ],
+    [
+     "Death",
+     "2021, Pessac"
+    ],
+    [
+     "His second name",
+     "Chaloum, after his mother’s brother who died in 1916"
+    ],
+    [
+     "Where this comes from",
+     "the same tree and the same death file"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בנם של Alix LASRY ושל David AMMAR.",
+   "fr": "Fils d’Alix LASRY et de David AMMAR.",
+   "en": "A son of Alix LASRY and David AMMAR."
+  }
+ },
+ {
+  "id": "ad9",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Adolphe Maklouf AMMAR",
+  "life": "1930–2016",
+  "conf": "likely",
+  "parents": [
+   "axl",
+   "dam"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1930, מחוז אוראן"
+    ],
+    [
+     "פטירה",
+     "2016, Artigues-près-Bordeaux"
+    ],
+    [
+     "שמו השני",
+     "Maklouf, כשם אבי אמו"
+    ],
+    [
+     "מניין זה",
+     "אותו עץ ואותו קובץ פטירות"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1930, département d’Oran"
+    ],
+    [
+     "Décès",
+     "2016, Artigues-près-Bordeaux"
+    ],
+    [
+     "Son second prénom",
+     "Maklouf, comme le père de sa mère"
+    ],
+    [
+     "D’où cela vient",
+     "le même arbre et le même fichier des décès"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1930, Oran department"
+    ],
+    [
+     "Death",
+     "2016, Artigues-près-Bordeaux"
+    ],
+    [
+     "His second name",
+     "Maklouf, after his mother’s father"
+    ],
+    [
+     "Where this comes from",
+     "the same tree and the same death file"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בנם של Alix LASRY ושל David AMMAR.",
+   "fr": "Fils d’Alix LASRY et de David AMMAR.",
+   "en": "A son of Alix LASRY and David AMMAR."
+  }
+ },
+ {
+  "id": "an9",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Anna AMMAR",
+  "life": "1935–2020",
+  "conf": "likely",
+  "parents": [
+   "axl",
+   "dam"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1935, Misserghin"
+    ],
+    [
+     "פטירה",
+     "2020, Talence, ליד בורדו"
+    ],
+    [
+     "מניין זה",
+     "אותו עץ ואותו קובץ פטירות"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1935, Misserghin"
+    ],
+    [
+     "Décès",
+     "2020, Talence, près de Bordeaux"
+    ],
+    [
+     "D’où cela vient",
+     "le même arbre et le même fichier des décès"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1935, Misserghin"
+    ],
+    [
+     "Death",
+     "2020, Talence, near Bordeaux"
+    ],
+    [
+     "Where this comes from",
+     "the same tree and the same death file"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בתם של Alix LASRY ושל David AMMAR.",
+   "fr": "Fille d’Alix LASRY et de David AMMAR.",
+   "en": "A daughter of Alix LASRY and David AMMAR."
+  }
+ },
+ {
+  "id": "ali",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Alice HAZIZA",
+  "life": "1912–1952",
+  "conf": "reported",
+  "parents": [],
+  "spouse": [
+   "rm9"
+  ],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1912"
+    ],
+    [
+     "נישואין",
+     "1933, עם Raymond EL MEDIONI"
+    ],
+    [
+     "פטירה",
+     "1952, בת ארבעים"
+    ],
+    [
+     "הוריה",
+     "Rubin HAZIZA (1880–1915) ו-Semha BEN SADOUN (1878–1963), לפי אותו עץ"
+    ],
+    [
+     "מניין זה",
+     "עץ של קרוב משפחה; התעודות עוד לא נמצאו"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1912"
+    ],
+    [
+     "Mariage",
+     "1933, avec Raymond EL MEDIONI"
+    ],
+    [
+     "Décès",
+     "1952, à quarante ans"
+    ],
+    [
+     "Ses parents",
+     "Rubin HAZIZA (1880-1915) et Semha BEN SADOUN (1878-1963), d’après le même arbre"
+    ],
+    [
+     "D’où cela vient",
+     "l’arbre d’un parent ; les actes restent à trouver"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1912"
+    ],
+    [
+     "Marriage",
+     "1933, to Raymond EL MEDIONI"
+    ],
+    [
+     "Death",
+     "1952, at forty"
+    ],
+    [
+     "Her parents",
+     "Rubin HAZIZA (1880-1915) and Semha BEN SADOUN (1878-1963), by the same tree"
+    ],
+    [
+     "Where this comes from",
+     "A relative’s tree; the acts are still to be found"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "אשתו של Raymond EL MEDIONI.",
+   "fr": "Épouse de Raymond EL MEDIONI.",
+   "en": "The wife of Raymond EL MEDIONI."
   }
  }
 ];
@@ -34885,6 +35493,27 @@ const EVENTS=[
  [
   1882,
   "1882",
+  "sal",
+  null,
+  "death",
+  {
+   "he": "פטירת Saada LASRY, לפי עץ משפחה.",
+   "en": "Death of Saada LASRY, from a family tree.",
+   "fr": "Décès de Saada LASRY, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1882,
+  "1882",
   "sdl",
   null,
   "death",
@@ -37117,27 +37746,6 @@ const EVENTS=[
  [
   1895,
   "1895",
-  "axl",
-  "misserghin",
-  "birth",
-  {
-   "he": "לידת Alix LASRY, לפי עץ משפחה.",
-   "en": "Birth of Alix LASRY, from a family tree.",
-   "fr": "Naissance d’Alix LASRY, d’après un arbre."
-  },
-  {
-   "d": [],
-   "w": [],
-   "a": 1,
-   "q": 1,
-   "b": [
-    "MEDIONI"
-   ]
-  }
- ],
- [
-  1895,
-  "1895",
   "cb9",
   "boutlelis",
   "birth",
@@ -37241,6 +37849,27 @@ const EVENTS=[
     "d269"
    ],
    "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1895,
+  "01.09.1895",
+  "axl",
+  "misserghin",
+  "birth",
+  {
+   "he": "לידת Alix LASRY, לפי עץ משפחה.",
+   "en": "Birth of Alix LASRY, from a family tree.",
+   "fr": "Naissance d’Alix LASRY, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
    "b": [
     "MEDIONI"
    ]
@@ -38411,6 +39040,27 @@ const EVENTS=[
    "a": 1,
    "b": [
     "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1903,
+  "1903",
+  "dam",
+  null,
+  "birth",
+  {
+   "he": "לידת David AMMAR, לפי עץ משפחה.",
+   "en": "Birth of David AMMAR, from a family tree.",
+   "fr": "Naissance de David AMMAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -39663,6 +40313,27 @@ const EVENTS=[
  ],
  [
   1912,
+  "1912",
+  "ali",
+  null,
+  "birth",
+  {
+   "he": "לידת Alice HAZIZA, לפי עץ משפחה.",
+   "en": "Birth of Alice HAZIZA, from a family tree.",
+   "fr": "Naissance d’Alice HAZIZA, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1912,
   "20.03.1912",
   "ibc",
   "oran",
@@ -40149,6 +40820,27 @@ const EVENTS=[
    ],
    "w": [],
    "k": "death",
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1916,
+  "1916",
+  "chl",
+  null,
+  "death",
+  {
+   "he": "פטירת Chaloum LASRY, לפי עץ משפחה.",
+   "en": "Death of Chaloum LASRY, from a family tree.",
+   "fr": "Décès de Chaloum LASRY, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
    "b": [
     "MEDIONI"
    ]
@@ -41180,27 +41872,6 @@ const EVENTS=[
  ],
  [
   1923,
-  "1923",
-  "axl",
-  null,
-  "marriage",
-  {
-   "he": "נישואי Alix LASRY ו-David AMMAR, לפי עץ משפחה.",
-   "en": "Marriage of Alix LASRY and David AMMAR, from a family tree.",
-   "fr": "Mariage d’Alix LASRY et de David AMMAR, d’après un arbre."
-  },
-  {
-   "d": [],
-   "w": [],
-   "a": 1,
-   "q": 1,
-   "b": [
-    "MEDIONI"
-   ]
-  }
- ],
- [
-  1923,
   "20.02.1923",
   "ra1",
   "oran",
@@ -41280,6 +41951,27 @@ const EVENTS=[
    "he": "פטירת Nessim BEDDOK, לפי עץ משפחה.",
    "en": "Death of Nessim BEDDOK, from a family tree.",
    "fr": "Décès de Nessim BEDDOK, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1924,
+  "1924",
+  "ec9",
+  "misserghin",
+  "birth",
+  {
+   "he": "לידת Esther Cécile AMMAR, לפי עץ משפחה.",
+   "en": "Birth of Esther Cécile AMMAR, from a family tree.",
+   "fr": "Naissance d’Esther Cécile AMMAR, d’après un arbre."
   },
   {
    "d": [],
@@ -41421,6 +42113,27 @@ const EVENTS=[
    ],
    "w": [],
    "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1926,
+  "1926",
+  "el9",
+  "misserghin",
+  "birth",
+  {
+   "he": "לידת Elie AMMAR, לפי עץ משפחה.",
+   "en": "Birth of Elie AMMAR, from a family tree.",
+   "fr": "Naissance d’Elie AMMAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
    "b": [
     "MEDIONI"
    ]
@@ -41632,6 +42345,27 @@ const EVENTS=[
   }
  ],
  [
+  1928,
+  "1928",
+  "lc9",
+  "misserghin",
+  "birth",
+  {
+   "he": "לידת Lucien Chaloum AMMAR, לפי עץ משפחה.",
+   "en": "Birth of Lucien Chaloum AMMAR, from a family tree.",
+   "fr": "Naissance de Lucien Chaloum AMMAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
   1929,
   "22.03.1929",
   "ldm",
@@ -41674,6 +42408,27 @@ const EVENTS=[
    ],
    "b": [
     "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1930,
+  "1930",
+  "ad9",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Adolphe Maklouf AMMAR, לפי עץ משפחה.",
+   "en": "Birth of Adolphe Maklouf AMMAR, from a family tree.",
+   "fr": "Naissance d’Adolphe Maklouf AMMAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
     "MEDIONI"
    ]
   }
@@ -41924,17 +42679,19 @@ const EVENTS=[
  [
   1933,
   "1933",
-  "rm9",
+  "ali",
   null,
   "marriage",
   {
-   "he": "נישואי Raymond EL MEDIONI ו-Alice AZIZA, לפי עץ משפחה.",
-   "en": "Marriage of Raymond EL MEDIONI and Alice AZIZA, from a family tree.",
-   "fr": "Mariage de Raymond EL MEDIONI et d’Alice AZIZA, d’après un arbre."
+   "he": "נישואי Alice HAZIZA ו-Raymond EL MEDIONI, לפי עץ משפחה.",
+   "en": "Marriage of Alice HAZIZA and Raymond EL MEDIONI, from a family tree.",
+   "fr": "Mariage d’Alice HAZIZA et de Raymond EL MEDIONI, d’après un arbre."
   },
   {
    "d": [],
-   "w": [],
+   "w": [
+    "rm9"
+   ],
    "a": 1,
    "q": 1,
    "b": [
@@ -42043,6 +42800,27 @@ const EVENTS=[
    "he": "פטירת Joseph MEDIONI, לפי עץ משפחה.",
    "en": "Death of Joseph MEDIONI, from a family tree.",
    "fr": "Décès de Joseph MEDIONI, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1935,
+  "1935",
+  "an9",
+  "misserghin",
+  "birth",
+  {
+   "he": "לידת Anna AMMAR, לפי עץ משפחה.",
+   "en": "Birth of Anna AMMAR, from a family tree.",
+   "fr": "Naissance d’Anna AMMAR, d’après un arbre."
   },
   {
    "d": [],
@@ -42353,6 +43131,27 @@ const EVENTS=[
   {
    "d": [],
    "w": []
+  }
+ ],
+ [
+  1942,
+  "1942",
+  "mkl",
+  null,
+  "death",
+  {
+   "he": "פטירת Maklouf LASRY: 1942, לפי עץ של Adolphe TORDJMAN בלבד.",
+   "en": "Death of Maklouf LASRY: 1942, by Adolphe TORDJMAN’s tree alone.",
+   "fr": "Décès de Maklouf LASRY : 1942, d’après le seul arbre d’Adolphe TORDJMAN."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -42682,6 +43481,27 @@ const EVENTS=[
    ],
    "w": [],
    "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1952,
+  "1952",
+  "ali",
+  null,
+  "death",
+  {
+   "he": "פטירת Alice HAZIZA, לפי עץ משפחה.",
+   "en": "Death of Alice HAZIZA, from a family tree.",
+   "fr": "Décès d’Alice HAZIZA, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
    "b": [
     "MEDIONI"
    ]
@@ -43040,6 +43860,27 @@ const EVENTS=[
  ],
  [
   1972,
+  "1972",
+  "dam",
+  null,
+  "death",
+  {
+   "he": "פטירת David AMMAR, לפי עץ משפחה.",
+   "en": "Death of David AMMAR, from a family tree.",
+   "fr": "Décès de David AMMAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1972,
   "05.03.1972",
   "ra1",
   "paris",
@@ -43082,9 +43923,9 @@ const EVENTS=[
  ],
  [
   1973,
-  "1973",
+  "11.12.1973",
   "axl",
-  "marseille",
+  null,
   "death",
   {
    "he": "פטירת Alix LASRY, לפי עץ משפחה.",
@@ -43422,6 +44263,48 @@ const EVENTS=[
   }
  ],
  [
+  2004,
+  "2004",
+  "el9",
+  null,
+  "death",
+  {
+   "he": "פטירת Elie AMMAR, לפי עץ משפחה.",
+   "en": "Death of Elie AMMAR, from a family tree.",
+   "fr": "Décès d’Elie AMMAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  2006,
+  "2006",
+  "ec9",
+  null,
+  "death",
+  {
+   "he": "פטירת Esther Cécile AMMAR, לפי עץ משפחה.",
+   "en": "Death of Esther Cécile AMMAR, from a family tree.",
+   "fr": "Décès d’Esther Cécile AMMAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
   2007,
   "04.09.2007",
   "es",
@@ -43445,6 +44328,27 @@ const EVENTS=[
  ],
  [
   2016,
+  "2016",
+  "ad9",
+  null,
+  "death",
+  {
+   "he": "פטירת Adolphe Maklouf AMMAR, לפי עץ משפחה.",
+   "en": "Death of Adolphe Maklouf AMMAR, from a family tree.",
+   "fr": "Décès d’Adolphe Maklouf AMMAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  2016,
   "09.02.2016",
   "luc",
   "paris",
@@ -43461,6 +44365,48 @@ const EVENTS=[
    "w": [],
    "b": [
     "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  2020,
+  "2020",
+  "an9",
+  null,
+  "death",
+  {
+   "he": "פטירת Anna AMMAR, לפי עץ משפחה.",
+   "en": "Death of Anna AMMAR, from a family tree.",
+   "fr": "Décès d’Anna AMMAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  2021,
+  "2021",
+  "lc9",
+  null,
+  "death",
+  {
+   "he": "פטירת Lucien Chaloum AMMAR, לפי עץ משפחה.",
+   "en": "Death of Lucien Chaloum AMMAR, from a family tree.",
+   "fr": "Décès de Lucien Chaloum AMMAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
