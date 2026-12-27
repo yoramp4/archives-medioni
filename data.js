@@ -10504,6 +10504,82 @@ const DOCS=[
    "ico",
    "hto"
   ]
+ },
+ {
+  "id": "d283",
+  "date": "1853-10-05",
+  "kind": "birth",
+  "conf": "documented",
+  "act": "Oran 1853, acte 770",
+  "place": "oran",
+  "people": [
+   "msj",
+   "jel",
+   "rgb"
+  ],
+  "repo": {
+   "he": "ANOM, פנקסי אוראן",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, the Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/da1241086f5ef4177f8d8a406a18b83e",
+  "img": [
+   "scans/anom-oran-1853-770-messaoud-medioni-acte.jpg",
+   "scans/anom-oran-1853-770-messaoud-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה: Messaoud EL MEDIONI, אוראן 1853, תעודה 770",
+   "fr": "Acte de naissance : Messaoud EL MEDIONI, Oran 1853, acte 770",
+   "en": "Birth record: Messaoud EL MEDIONI, Oran 1853, act 770"
+  },
+  "transcript": {
+   "he": "תעודה 770. אוראן, 5 באוקטובר 1853, בפני Gustave Alfred CARITÉ, סגן ראש העיר הראשון. הופיע Moïse Valensi, המתורגמן של העירייה, ועמו Joseph MEDIONI, בן עשרים ושמונה, חייט בגדים, תושב אוראן, מרחוב Rempart, שהודיע כי ב-3 באוקטובר בשמונה בערב נולד בביתו בן, לו ול-Rachel bent Kabessa (?), בת שבע-עשרה, אשתו הגרה עמו, ושהילד נקרא Messaoud. עדים: Jacob ben THOUATI, בן שלושים, חנווני, ו-Aaron TOUBOUL, בן שלושים וחמש, סוחר בדים, מרחוב Napoléon. המופיעים אמרו שאינם יודעים לכתוב, וחתמו רק המתורגמן וסגן ראש העיר.",
+   "fr": "Acte 770. Oran, le 5 octobre 1853, devant Gustave Alfred CARITÉ, premier adjoint au maire. A comparu Moïse Valensi, interprète attaché à la mairie, avec le nommé Joseph MEDIONI, âgé de vingt-huit ans, tailleur d’habits, domicilié à Oran, rue du Rempart, lequel a déclaré que le trois octobre à huit heures du soir il est né dans son habitation un enfant de sexe masculin, de lui déclarant et de dame Rachel bent Kabessa (?), âgée de dix-sept ans, son épouse demeurant avec lui, et qu’on lui donne le prénom de Messaoud. Témoins : Jacob ben THOUATI, trente ans, épicier, et Aaron TOUBOUL, trente-cinq ans, marchand d’étoffes, rue Napoléon. Les comparants ont dit ne savoir écrire ; ont signé l’interprète et l’adjoint.",
+   "en": "Act 770. Oran, 5 October 1853, before Gustave Alfred CARITÉ, first deputy mayor. Moïse Valensi, the town hall’s interpreter, appeared with Joseph MEDIONI, twenty-eight, a clothes tailor living at Oran in rue du Rempart, who declared that on 3 October at eight in the evening a boy was born at his home, of himself and of dame Rachel bent Kabessa (?), seventeen, his wife living with him, and that the child is named Messaoud. Witnesses: Jacob ben THOUATI, thirty, a grocer, and Aaron TOUBOUL, thirty-five, a cloth merchant of rue Napoléon. The parties said that they could not write; the interpreter and the deputy mayor signed."
+  },
+  "note": {
+   "he": "הכתב כותב את האם \"Rachel bent Kabessa\" או בדומה לכך; זה הכתיב של GABISSON בפי הפקיד. הגיל, שבע-עשרה, מתאים ל-Rachel GABISSON שנישאה ל-Joseph בספטמבר 1852 והייתה אז בת שש-עשרה. האב נקרא בתעודה \"Medioni\" ולא \"El Medioni\". כתוב כאן שהמופיעים אינם יודעים לכתוב, ואילו Joseph שהודיע על מות הרב ב-1851 חתם בשמו; הפער הזה עוד לא הוסבר. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’écriture donne la mère comme « Rachel bent Kabessa » ou approchant ; c’est la graphie de GABISSON sous la plume de l’officier. L’âge, dix-sept ans, va avec Rachel GABISSON, mariée à Joseph en septembre 1852 alors qu’elle avait seize ans. Le père est écrit « Medioni » et non « El Medioni ». Les comparants y disent ne savoir écrire, alors que le Joseph qui déclare la mort du rabbin en 1851 a signé : l’écart reste à expliquer. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The hand gives the mother as \"Rachel bent Kabessa\" or near it, the clerk’s spelling of GABISSON. Her age, seventeen, fits Rachel GABISSON, who married Joseph in September 1852 at sixteen. The father is written \"Medioni\", not \"El Medioni\". The parties say here that they cannot write, while the Joseph who declared the rabbi’s death in 1851 signed: the difference is still to be explained. Image: ANOM, the French overseas archives."
+  }
+ },
+ {
+  "id": "d284",
+  "date": "1850-04-19",
+  "kind": "birth",
+  "conf": "documented",
+  "act": "Oran 1850, acte 349",
+  "place": "oran",
+  "people": [
+   "sm2",
+   "mdr",
+   "zbh"
+  ],
+  "repo": {
+   "he": "ANOM, פנקסי אוראן",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, the Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b4690930c77840b37bb621c6f647e41e",
+  "img": [
+   "scans/anom-oran-1850-349-samuel-medioni-acte.jpg",
+   "scans/anom-oran-1850-349-samuel-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה: Samuel MEDIONI, אוראן 1850, תעודה 349",
+   "fr": "Acte de naissance : Samuel MEDIONI, Oran 1850, acte 349",
+   "en": "Birth record: Samuel MEDIONI, Oran 1850, act 349"
+  },
+  "transcript": {
+   "he": "תעודה 349. אוראן, 19 באפריל 1850, בפני Jean Félix Renaud-Lebon (?), אביר לגיון הכבוד, ראש עיריית אוראן. הופיע Messaoud MEDIONI, יליד אוראן, מורה בבית ספר (maître d’école), בן ארבעים ושלוש, הגר באוראן ברחוב Zurich (מספר הבית לא ברור), והודיע כי אתמול, 18 באפריל, באחת-עשרה בלילה, נולד בביתו בן, לו ול-Zarah YAHYAH, ילידת אוראן, בת שלושים ושתיים, אשתו החוקית הגרה עמו, ושהילד נקרא Samuel. עדים: Abraham HABITHBOL, מורה בבית ספר, בן שלושים ושלוש, מרחוב Ratisbonne, ו-Jacob DARMON, סוחר מצרכים, בן שלושים ושתיים, מאותו רחוב ומאותו בית. חתימות בעברית ובערבית מתחת לחתימת ראש העיר.",
+   "fr": "Acte 349. Oran, le 19 avril 1850, devant Jean Félix Renaud-Lebon (?), chevalier de la Légion d’honneur, maire de la ville d’Oran. A comparu le sieur Messaoud MEDIONI, natif d’Oran, maître d’école, âgé de quarante-trois ans, demeurant à Oran, rue de Zurich (numéro peu lisible), lequel a déclaré que le jour d’hier dix-huit avril, à onze heures du soir, il est né dans son habitation un enfant du sexe masculin, de lui déclarant et de dame Zarah YAHYAH, native d’Oran, âgée de trente-deux ans, son épouse légitime demeurant avec lui, et qu’on donne à l’enfant le prénom de Samuel. Témoins : Abraham HABITHBOL, maître d’école, trente-trois ans, rue de Ratisbonne, et Jacob DARMON, marchand de comestibles, trente-deux ans, même rue et même maison. Signatures en hébreu et en arabe sous celle du maire.",
+   "en": "Act 349. Oran, 19 April 1850, before Jean Félix Renaud-Lebon (?), knight of the Legion of Honour, mayor of Oran. Messaoud MEDIONI appeared, born at Oran, a schoolmaster (maître d’école), aged forty-three, living at Oran in rue de Zurich (the number is hard to read), and declared that the day before, 18 April, at eleven at night, a boy was born at his home, of himself and of dame Zarah YAHYAH, born at Oran, aged thirty-two, his lawful wife living with him, and that the child is named Samuel. Witnesses: Abraham HABITHBOL, schoolmaster, thirty-three, of rue de Ratisbonne, and Jacob DARMON, a food merchant, thirty-two, of the same street and the same house. Signed in Hebrew and Arabic under the mayor’s signature."
+  },
+  "note": {
+   "he": "התעודה נותנת לאב ארבעים ושלוש שנים באפריל 1850, כלומר לידה בערך ב-1807, ואילו תעודת הפטירה שלו ב-1851 נותנת ארבעים ושבע, כלומר בערך 1804. שתיהן אומרות שהוא יליד אוראן. כאן הוא \"maître d’école\", מורה, ושנה אחר כך \"רב\", ואחד העדים גם הוא מורה. שמו של העד, HABITHBOL, הוא כנראה ABITBOL. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte donne au père quarante-trois ans en avril 1850, soit une naissance vers 1807, là où son acte de décès de 1851 lui en donne quarante-sept, soit vers 1804. Les deux le disent natif d’Oran. Ici il est « maître d’école », un an avant d’être dit « rabbin », et l’un des témoins est lui aussi maître d’école. Le nom de ce témoin, HABITHBOL, est sans doute ABITBOL. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act gives the father forty-three in April 1850, so a birth about 1807, where his death act of 1851 gives forty-seven, about 1804. Both call him born at Oran. Here he is a \"maître d’école\", a schoolmaster, a year before the death act calls him a rabbi, and one of the witnesses is a schoolmaster too. That witness’s name, HABITHBOL, is probably ABITBOL. Image: ANOM, the French overseas archives."
+  }
  }
 ];
 const PLACES=[
@@ -11360,12 +11436,12 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "נישואין",
-     "22 במרץ 1893, אוראן"
-    ],
-    [
      "לידה",
      "28 במרץ 1867, אוראן"
+    ],
+    [
+     "נישואין",
+     "22 במרץ 1893, אוראן"
     ],
     [
      "פטירה",
@@ -11374,12 +11450,12 @@ const PEOPLE=[
    ],
    "en": [
     [
-     "Married",
-     "22 March 1893, Oran"
-    ],
-    [
      "Born",
      "28 March 1867, Oran"
+    ],
+    [
+     "Married",
+     "22 March 1893, Oran"
     ],
     [
      "Death",
@@ -11388,12 +11464,12 @@ const PEOPLE=[
    ],
    "fr": [
     [
-     "Mariage",
-     "22 mars 1893, Oran"
-    ],
-    [
      "Naissance",
      "28 mars 1867, Oran"
+    ],
+    [
+     "Mariage",
+     "22 mars 1893, Oran"
     ],
     [
      "Décès",
@@ -11517,19 +11593,23 @@ const PEOPLE=[
   "f": {
    "he": [
     [
+     "לידה",
+     "20 באוגוסט 1851, אוראן, rue de Zurich. אביו היה אז בנסיעה, ואחי אמו, Joseph, הוא שהצהיר על הלידה בעירייה"
+    ],
+    [
      "עיסוק",
      "גנן (1877), סוחר (1881–1885), פועל יומי (1887–1900)"
     ],
     [
      "קשר",
      "אחיו של Samuel; הוא שרשם את Messaoud בעירייה"
-    ],
-    [
-     "לידה",
-     "20 באוגוסט 1851, אוראן, rue de Zurich. אביו היה אז בנסיעה, ואחי אמו, Joseph, הוא שהצהיר על הלידה בעירייה"
     ]
    ],
    "en": [
+    [
+     "Born",
+     "20 August 1851 at Oran, rue de Zurich. His father was away travelling, so his mother’s brother Joseph declared the birth at the town hall"
+    ],
     [
      "Occupation",
      "gardener (1877), merchant (1881–1885), day labourer (1887–1900)"
@@ -11537,13 +11617,13 @@ const PEOPLE=[
     [
      "Relation",
      "brother of Samuel; he registered Messaoud at the town hall"
-    ],
-    [
-     "Born",
-     "20 August 1851 at Oran, rue de Zurich. His father was away travelling, so his mother’s brother Joseph declared the birth at the town hall"
     ]
    ],
    "fr": [
+    [
+     "Naissance",
+     "20 août 1851 à Oran, rue de Zurich. Son père était alors en voyage : c’est Joseph, le frère de sa mère, qui a déclaré la naissance à la mairie"
+    ],
     [
      "Profession",
      "jardinier (1877), commerçant (1881–1885), journalier (1887–1900)"
@@ -11551,10 +11631,6 @@ const PEOPLE=[
     [
      "Lien",
      "frère de Samuel ; c’est lui qui déclare Messaoud à la mairie"
-    ],
-    [
-     "Naissance",
-     "20 août 1851 à Oran, rue de Zurich. Son père était alors en voyage : c’est Joseph, le frère de sa mère, qui a déclaré la naissance à la mairie"
     ]
    ]
   },
@@ -13353,6 +13429,10 @@ const PEOPLE=[
   "f": {
    "he": [
     [
+     "לידה",
+     "26 באוקטובר 1890, Sidi-Bel-Abbès, rue Mogador, לפי תעודת הלידה ולפי דף Mémoire des hommes"
+    ],
+    [
      "דרגה",
      "סמל"
     ],
@@ -13397,10 +13477,6 @@ const PEOPLE=[
      "59 rue du 11 Novembre, Albert, על הדרך D938 לכיוון Péronne; הנקודה 49.9964, 2.6629"
     ],
     [
-     "לידה",
-     "26 באוקטובר 1890, Sidi-Bel-Abbès, rue Mogador, לפי תעודת הלידה ולפי דף Mémoire des hommes"
-    ],
-    [
      "הכרטיס הצבאי",
      "הכרטיס כותב \"3e zouaves de marche\", מספר 3225 ביחידה, מחזור 1910, מספר גיוס 1441 באוראן, והנפילה ב-Hardecourt שבסום. על המצבה חרוט \"9me Zouaves\", ולכן הגדוד על האבן ועל הכרטיס אינם זהים"
     ],
@@ -13410,6 +13486,10 @@ const PEOPLE=[
     ]
    ],
    "en": [
+    [
+     "Born",
+     "26 October 1890 at Sidi-Bel-Abbès, rue Mogador, by the birth record and by the Mémoire des hommes page"
+    ],
     [
      "Rank",
      "sergeant"
@@ -13455,10 +13535,6 @@ const PEOPLE=[
      "59 rue du 11 Novembre, Albert, on the D938 toward Péronne; the point 49.9964, 2.6629"
     ],
     [
-     "Born",
-     "26 October 1890 at Sidi-Bel-Abbès, rue Mogador, by the birth record and by the Mémoire des hommes page"
-    ],
-    [
      "His army card",
      "The card writes \"3e zouaves de marche\", number 3225 in the corps, class 1910, recruiting number 1441 at Oran, and the death at Hardecourt in the Somme. The gravestone is cut \"9me Zouaves\", so the regiment on the stone and on the card are not the same"
     ],
@@ -13468,6 +13544,10 @@ const PEOPLE=[
     ]
    ],
    "fr": [
+    [
+     "Naissance",
+     "26 octobre 1890 à Sidi-Bel-Abbès, rue Mogador, d’après l’acte de naissance et la page de Mémoire des hommes"
+    ],
     [
      "Grade",
      "sergent"
@@ -13511,10 +13591,6 @@ const PEOPLE=[
     [
      "Où c’est",
      "59 rue du 11 Novembre, Albert, sur la D938 vers Péronne ; le point 49.9964, 2.6629"
-    ],
-    [
-     "Naissance",
-     "26 octobre 1890 à Sidi-Bel-Abbès, rue Mogador, d’après l’acte de naissance et la page de Mémoire des hommes"
     ],
     [
      "Sa fiche militaire",
@@ -14999,6 +15075,10 @@ const PEOPLE=[
   "f": {
    "he": [
     [
+     "לידה",
+     "8 בינואר 1931, אוראן; שמו המלא Lucien Samuel"
+    ],
+    [
      "פטירה",
      "25 בנובמבר 1996, פריז 15, תעודה 2519 (סביר)"
     ],
@@ -15017,13 +15097,13 @@ const PEOPLE=[
     [
      "קבורה",
      "בית הקברות של Bagneux, בחלקת חברת Bikur Cholim de Montmartre"
-    ],
-    [
-     "לידה",
-     "8 בינואר 1931, אוראן; שמו המלא Lucien Samuel"
     ]
    ],
    "en": [
+    [
+     "Born",
+     "8 January 1931, Oran; his full name was Lucien Samuel"
+    ],
     [
      "Died",
      "25 November 1996, Paris 15th, act 2519 (likely)"
@@ -15043,13 +15123,13 @@ const PEOPLE=[
     [
      "Burial",
      "The Paris cemetery of Bagneux, in the Bikur Cholim de Montmartre plot"
-    ],
-    [
-     "Born",
-     "8 January 1931, Oran; his full name was Lucien Samuel"
     ]
    ],
    "fr": [
+    [
+     "Naissance",
+     "8 janvier 1931, Oran ; son nom complet était Lucien Samuel"
+    ],
     [
      "Décès",
      "25 novembre 1996, Paris 15e, acte 2519 (probable)"
@@ -15069,10 +15149,6 @@ const PEOPLE=[
     [
      "Sépulture",
      "Cimetière parisien de Bagneux, concession Bikur Cholim de Montmartre"
-    ],
-    [
-     "Naissance",
-     "8 janvier 1931, Oran ; son nom complet était Lucien Samuel"
     ]
    ]
   },
@@ -15738,32 +15814,32 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "נישואין",
-     "15 בינואר 1913, אוראן, עם José Antonio BENYAYA"
-    ],
-    [
      "לידה",
      "3 במאי 1887 באוראן. סבתה מצד אמה, Hanna DARMON, אלמנת ROBAS, היא שהציגה אותה בעירייה, כי האב נעדר"
+    ],
+    [
+     "נישואין",
+     "15 בינואר 1913, אוראן, עם José Antonio BENYAYA"
     ]
    ],
    "en": [
     [
-     "Married",
-     "15 January 1913, Oran, to José Antonio BENYAYA"
-    ],
-    [
      "Born",
      "3 May 1887 at Oran. Her maternal grandmother, Hanna DARMON, widow ROBAS, presented her at the town hall, the father being away"
+    ],
+    [
+     "Married",
+     "15 January 1913, Oran, to José Antonio BENYAYA"
     ]
    ],
    "fr": [
     [
-     "Mariage",
-     "15 janvier 1913, Oran, avec José Antonio BENYAYA"
-    ],
-    [
      "Naissance",
      "3 mai 1887 à Oran. C’est sa grand-mère maternelle, Hanna DARMON, veuve ROBAS, qui l’a présentée à la mairie, le père étant absent"
+    ],
+    [
+     "Mariage",
+     "15 janvier 1913, Oran, avec José Antonio BENYAYA"
     ]
    ]
   },
@@ -15928,32 +16004,32 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "פטירה",
-     "7 ביוני 1892 בצהריים, Sidi-Bel-Abbès, rue Lord Byron, בבית ההורים, בת חמש, תעודה 320"
-    ],
-    [
      "לידה",
      "2 בדצמבר 1886, Sidi-Bel-Abbès, rue Mogador"
+    ],
+    [
+     "פטירה",
+     "7 ביוני 1892 בצהריים, Sidi-Bel-Abbès, rue Lord Byron, בבית ההורים, בת חמש, תעודה 320"
     ]
    ],
    "en": [
     [
-     "Died",
-     "7 June 1892 at noon, Sidi-Bel-Abbès, rue Lord Byron, at her parents’ home, five years old, act 320"
-    ],
-    [
      "Born",
      "2 December 1886, Sidi-Bel-Abbès, rue Mogador"
+    ],
+    [
+     "Died",
+     "7 June 1892 at noon, Sidi-Bel-Abbès, rue Lord Byron, at her parents’ home, five years old, act 320"
     ]
    ],
    "fr": [
     [
-     "Décès",
-     "7 juin 1892 à midi, Sidi-Bel-Abbès, rue Lord Byron, au domicile de ses parents, à cinq ans, acte 320"
-    ],
-    [
      "Naissance",
      "2 décembre 1886, Sidi-Bel-Abbès, rue Mogador"
+    ],
+    [
+     "Décès",
+     "7 juin 1892 à midi, Sidi-Bel-Abbès, rue Lord Byron, au domicile de ses parents, à cinq ans, acte 320"
     ]
    ]
   },
@@ -17266,18 +17342,30 @@ const PEOPLE=[
     [
      "לידה",
      "11 במרץ 1880, Misserghin"
+    ],
+    [
+     "פטירה",
+     "1882, לפי עץ של pierrebenoliel בלבד"
     ]
    ],
    "en": [
     [
      "Born",
      "11 March 1880, Misserghin"
+    ],
+    [
+     "Death",
+     "1882, by pierrebenoliel’s tree alone"
     ]
    ],
    "fr": [
     [
      "Naissance",
      "11 mars 1880, Misserghin"
+    ],
+    [
+     "Décès",
+     "1882, d’après le seul arbre de pierrebenoliel"
     ]
    ]
   },
@@ -17316,6 +17404,10 @@ const PEOPLE=[
     [
      "פטירה",
      "19 במאי 1952, אוראן"
+    ],
+    [
+     "נישואין",
+     "עם Esther ATTIA, לפי עץ של pierrebenoliel"
     ]
    ],
    "en": [
@@ -17326,6 +17418,10 @@ const PEOPLE=[
     [
      "Died",
      "19 May 1952, Oran"
+    ],
+    [
+     "Marriage",
+     "to Esther ATTIA, by pierrebenoliel’s tree"
     ]
    ],
    "fr": [
@@ -17336,6 +17432,10 @@ const PEOPLE=[
     [
      "Décès",
      "19 mai 1952, Oran"
+    ],
+    [
+     "Mariage",
+     "avec Esther ATTIA, d’après l’arbre de pierrebenoliel"
     ]
    ]
   },
@@ -17431,18 +17531,30 @@ const PEOPLE=[
     [
      "לידה",
      "אוגוסט 1890, Misserghin"
+    ],
+    [
+     "פטירה",
+     "1891, לפי עץ של pierrebenoliel בלבד"
     ]
    ],
    "en": [
     [
      "Born",
      "August 1890, Misserghin"
+    ],
+    [
+     "Death",
+     "1891, by pierrebenoliel’s tree alone"
     ]
    ],
    "fr": [
     [
      "Naissance",
      "août 1890, Misserghin"
+    ],
+    [
+     "Décès",
+     "1891, d’après le seul arbre de pierrebenoliel"
     ]
    ]
   },
@@ -17977,19 +18089,23 @@ const PEOPLE=[
   "f": {
    "he": [
     [
+     "לידה",
+     "28 בדצמבר 1895, Sidi-Bel-Abbès, rue Lord Byron"
+    ],
+    [
      "נישואין",
      "3 במאי 1924, Sidi-Bel-Abbès, עם Maria Héléna GARCIA"
     ],
     [
      "עיסוק",
      "עובד חנות, מנהל חשבונות (לפי תיקו הצבאי, 1917–1944)"
-    ],
-    [
-     "לידה",
-     "28 בדצמבר 1895, Sidi-Bel-Abbès, rue Lord Byron"
     ]
    ],
    "en": [
+    [
+     "Born",
+     "28 December 1895 at Sidi-Bel-Abbès, rue Lord Byron"
+    ],
     [
      "Married",
      "3 May 1924, Sidi-Bel-Abbès, to Maria Héléna GARCIA"
@@ -17997,13 +18113,13 @@ const PEOPLE=[
     [
      "Occupation",
      "shop employee, accountant (by his army file, 1917–1944)"
-    ],
-    [
-     "Born",
-     "28 December 1895 at Sidi-Bel-Abbès, rue Lord Byron"
     ]
    ],
    "fr": [
+    [
+     "Naissance",
+     "28 décembre 1895 à Sidi-Bel-Abbès, rue Lord Byron"
+    ],
     [
      "Mariage",
      "3 mai 1924, Sidi-Bel-Abbès, avec Maria Héléna GARCIA"
@@ -18011,10 +18127,6 @@ const PEOPLE=[
     [
      "Profession",
      "employé de commerce, comptable (d’après son dossier militaire, 1917–1944)"
-    ],
-    [
-     "Naissance",
-     "28 décembre 1895 à Sidi-Bel-Abbès, rue Lord Byron"
     ]
    ]
   },
@@ -18220,12 +18332,12 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "שם",
-     "נולד BEN MOUHA; בהמשך MAUBAN"
-    ],
-    [
      "לידה",
      "28 בנובמבר 1938, אוראן"
+    ],
+    [
+     "שם",
+     "נולד BEN MOUHA; בהמשך MAUBAN"
     ],
     [
      "פטירה",
@@ -18238,12 +18350,12 @@ const PEOPLE=[
    ],
    "en": [
     [
-     "Name",
-     "born BEN MOUHA; later MAUBAN"
-    ],
-    [
      "Born",
      "28 November 1938, Oran"
+    ],
+    [
+     "Name",
+     "born BEN MOUHA; later MAUBAN"
     ],
     [
      "Died",
@@ -18256,12 +18368,12 @@ const PEOPLE=[
    ],
    "fr": [
     [
-     "Nom",
-     "né BEN MOUHA ; plus tard MAUBAN"
-    ],
-    [
      "Naissance",
      "28 novembre 1938, Oran"
+    ],
+    [
+     "Nom",
+     "né BEN MOUHA ; plus tard MAUBAN"
     ],
     [
      "Décès",
@@ -22479,6 +22591,7 @@ const PEOPLE=[
    "d113",
    "d119",
    "d94",
+   "d284",
    "d259"
   ],
   "src": [
@@ -22501,6 +22614,9 @@ const PEOPLE=[
     "d94"
    ],
    [
+    "d284"
+   ],
+   [
     "d259"
    ]
   ],
@@ -22513,7 +22629,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "רב (1851)"
+     "מורה בבית ספר (1850), רב (1851)"
     ],
     [
      "פטירה",
@@ -22525,7 +22641,7 @@ const PEOPLE=[
     ],
     [
      "רקע",
-     "נולד באוראן בערך ב-1804, דור אחד אחרי שהקהילה נבנתה מחדש, ואשתו הייתה מ-Mascara, אחת הערים שמהן הוזמנו יהודים"
+     "נולד באוראן בערך ב-1804, דור אחד אחרי שהקהילה נבנתה מחדש, וגם אשתו ילידת אוראן, לפי תעודת הלידה של בנם ב-1850"
     ],
     [
      "איזה רב",
@@ -22534,6 +22650,10 @@ const PEOPLE=[
     [
      "שם אשתו",
      "תעודת הפטירה שלו כותבת \"Zahra Darmon\". עשרים ושלוש שנים אחר כך, בתעודת הנישואין של בנו, נכתב שזו טעות ושֵם אשתו Zahra YAHYAH"
+    ],
+    [
+     "גיל",
+     "בן ארבעים ושלוש באפריל 1850 (לידה בערך 1807) ובן ארבעים ושבע בתעודת הפטירה ב-1851 (בערך 1804)"
     ]
    ],
    "en": [
@@ -22543,7 +22663,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "rabbi (1851)"
+     "schoolmaster (1850), rabbi (1851)"
     ],
     [
      "Died",
@@ -22555,7 +22675,7 @@ const PEOPLE=[
     ],
     [
      "Background",
-     "born at Oran about 1804, one generation after the community was rebuilt, and his wife was from Mascara, one of the towns whose Jews were invited"
+     "born at Oran about 1804, one generation after the community was rebuilt, and his wife was born at Oran too, by their son’s birth act of 1850"
     ],
     [
      "What kind of rabbi",
@@ -22564,6 +22684,10 @@ const PEOPLE=[
     [
      "His wife’s name",
      "His death record writes “Zahra Darmon”. Twenty-three years later, in his son’s marriage record, it is set down that this is a mistake and that his wife’s name was Zahra YAHYAH"
+    ],
+    [
+     "Age",
+     "forty-three in April 1850 (born about 1807) and forty-seven in his death act of 1851 (about 1804)"
     ]
    ],
    "fr": [
@@ -22573,7 +22697,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "rabbin (1851)"
+     "maître d’école (1850), rabbin (1851)"
     ],
     [
      "Décès",
@@ -22585,7 +22709,7 @@ const PEOPLE=[
     ],
     [
      "Contexte",
-     "né à Oran vers 1804, une génération après le repeuplement de la communauté ; sa femme venait de Mascara, l’une des villes invitées"
+     "né à Oran vers 1804, une génération après le repeuplement de la communauté ; sa femme aussi est native d’Oran, d’après l’acte de naissance de leur fils en 1850"
     ],
     [
      "Quel rabbin",
@@ -22594,6 +22718,10 @@ const PEOPLE=[
     [
      "Le nom de son épouse",
      "Son acte de décès écrit « Zahra Darmon ». Vingt-trois ans plus tard, l’acte de mariage de son fils consigne que c’est une erreur et que son épouse s’appelait Zahra YAHYAH"
+    ],
+    [
+     "Âge",
+     "quarante-trois ans en avril 1850 (naissance vers 1807) et quarante-sept à son acte de décès en 1851 (vers 1804)"
     ]
    ]
   },
@@ -22605,6 +22733,10 @@ const PEOPLE=[
   "res": [
    {
     "s": [
+     [
+      "1850",
+      "d284"
+     ],
      [
       "1851",
       "d100"
@@ -22625,7 +22757,7 @@ const PEOPLE=[
   "row": "g5",
   "gen": "g5",
   "name": "Zahra YAHYAH",
-  "life": "?–?",
+  "life": "~1818–?",
   "conf": "documented",
   "parents": [],
   "spouse": [
@@ -22636,7 +22768,8 @@ const PEOPLE=[
   ],
   "docs": [
    "d99",
-   "d100"
+   "d100",
+   "d284"
   ],
   "src": [
    [
@@ -22644,11 +22777,18 @@ const PEOPLE=[
    ],
    [
     "d100"
+   ],
+   [
+    "d284"
    ]
   ],
   "ext": [],
   "f": {
    "he": [
+    [
+     "לידה",
+     "בערך 1818, אוראן, לפי הגיל 32 בתעודת הלידה של בנה Samuel ב-1850"
+    ],
     [
      "שמה",
      "Zahra YAHYAH. תעודת הפטירה של בעלה ב-1851 כותבת \"Zahra Darmon\", ותעודת הנישואין של בנה ב-1874 אומרת במפורש שזו טעות"
@@ -22668,6 +22808,10 @@ const PEOPLE=[
    ],
    "en": [
     [
+     "Birth",
+     "about 1818, Oran, from the age of 32 in her son Samuel’s birth act of 1850"
+    ],
+    [
      "Her name",
      "Zahra YAHYAH. Her husband’s 1851 death record writes “Zahra Darmon”, and her son’s 1874 marriage record says plainly that this is a mistake"
     ],
@@ -22685,6 +22829,10 @@ const PEOPLE=[
     ]
    ],
    "fr": [
+    [
+     "Naissance",
+     "vers 1818, Oran, d’après les 32 ans de l’acte de naissance de son fils Samuel en 1850"
+    ],
     [
      "Son nom",
      "Zahra YAHYAH. L’acte de décès de son mari, en 1851, écrit « Zahra Darmon », et l’acte de mariage de son fils, en 1874, dit en toutes lettres que c’est une erreur"
@@ -22711,6 +22859,10 @@ const PEOPLE=[
   "res": [
    {
     "s": [
+     [
+      "1850",
+      "d284"
+     ],
      [
       "1851",
       "d100"
@@ -22782,7 +22934,8 @@ const PEOPLE=[
    "d194",
    "d195",
    "d196",
-   "d197"
+   "d197",
+   "d284"
   ],
   "src": [
    [
@@ -22831,6 +22984,9 @@ const PEOPLE=[
     "d197"
    ],
    [
+    "d284"
+   ],
+   [
     "d106"
    ],
    [
@@ -22842,7 +22998,7 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "18 באפריל 1850, אוראן, מעשה 349"
+     "18 באפריל 1850, אוראן, באחת-עשרה בלילה; אביו הודיע למחרת, תעודה 349"
     ],
     [
      "עיסוק",
@@ -22856,7 +23012,7 @@ const PEOPLE=[
    "en": [
     [
      "Born",
-     "18 April 1850, Oran, act 349"
+     "18 April 1850 at Oran, at eleven at night; his father declared it the next day, act 349"
     ],
     [
      "Occupation",
@@ -22870,7 +23026,7 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "18 avril 1850, Oran, acte 349"
+     "le 18 avril 1850 à Oran, à onze heures du soir ; son père l’a déclaré le lendemain, acte 349"
     ],
     [
      "Profession",
@@ -22888,6 +23044,22 @@ const PEOPLE=[
    "fr": "Neveu de Chaloum, fils de Messaoud le rabbin et de Zahra. Son père meurt quand il a un an. Élevé à Mascara, il épouse à Oran Nedjma BEN SAÏD, son oncle Chaloum étant témoin. À ne pas confondre avec son cousin Samuel, fils de Chaloum, né en 1855."
   },
   "res": [
+   {
+    "s": [
+     [
+      "1850",
+      "d284"
+     ]
+    ],
+    "a": {
+     "he": "rue de Zurich, אוראן",
+     "en": "rue de Zurich, Oran",
+     "fr": "rue de Zurich, Oran"
+    },
+    "now": "rue de Frenda",
+    "at": "oran/rue de Zurich",
+    "k": "h"
+   },
    {
     "s": [
      [
@@ -25041,12 +25213,12 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "קרבה",
-     "בתם של Hanna MEDIONI ושל Salomon BEDDOH"
-    ],
-    [
      "לידה",
      "17 בפברואר 1893 באחת-עשרה בלילה, אוראן, תעודה 431 מ-18 בפברואר"
+    ],
+    [
+     "קרבה",
+     "בתם של Hanna MEDIONI ושל Salomon BEDDOH"
     ],
     [
      "נישואין",
@@ -25055,12 +25227,12 @@ const PEOPLE=[
    ],
    "en": [
     [
-     "Relation",
-     "Daughter of Hanna MEDIONI and Salomon BEDDOH"
-    ],
-    [
      "Born",
      "17 February 1893 at eleven at night, Oran, act 431 of 18 February"
+    ],
+    [
+     "Relation",
+     "Daughter of Hanna MEDIONI and Salomon BEDDOH"
     ],
     [
      "Married",
@@ -25069,12 +25241,12 @@ const PEOPLE=[
    ],
    "fr": [
     [
-     "Lien",
-     "Fille de Hanna MEDIONI et de Salomon BEDDOH"
-    ],
-    [
      "Naissance",
      "17 février 1893 à onze heures du soir, Oran, acte 431 du 18 février"
+    ],
+    [
+     "Lien",
+     "Fille de Hanna MEDIONI et de Salomon BEDDOH"
     ],
     [
      "Mariage",
@@ -25442,32 +25614,32 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "קרבה",
-     "בתם של Chaloum MEDIONI ושל Messaouda TEBOUL"
-    ],
-    [
      "לידה",
      "17 במאי 1906 בשלוש אחר הצהריים, Bou-Tlélis, תעודה 86"
+    ],
+    [
+     "קרבה",
+     "בתם של Chaloum MEDIONI ושל Messaouda TEBOUL"
     ]
    ],
    "en": [
     [
-     "Relation",
-     "Daughter of Chaloum MEDIONI and Messaouda TEBOUL"
-    ],
-    [
      "Born",
      "17 May 1906 at three in the afternoon, Bou-Tlélis, act 86"
+    ],
+    [
+     "Relation",
+     "Daughter of Chaloum MEDIONI and Messaouda TEBOUL"
     ]
    ],
    "fr": [
     [
-     "Lien",
-     "Fille de Chaloum MEDIONI et de Messaouda TEBOUL"
-    ],
-    [
      "Naissance",
      "17 mai 1906 à trois heures du soir, Bou-Tlélis, acte 86"
+    ],
+    [
+     "Lien",
+     "Fille de Chaloum MEDIONI et de Messaouda TEBOUL"
     ]
    ]
   },
@@ -25586,6 +25758,14 @@ const PEOPLE=[
     [
      "נישואין",
      "3 בספטמבר 1907, ושני הוריו נכחו"
+    ],
+    [
+     "פטירה",
+     "1931, לפי עץ של mdelain בלבד"
+    ],
+    [
+     "נישואין שני",
+     "1914, עם Kamra ISRAËL, לפי שלושה עצים; עץ אחר נותן אישה ראשונה בשם Mouna או Sultana LASRY ב-1907"
     ]
    ],
    "en": [
@@ -25596,6 +25776,14 @@ const PEOPLE=[
     [
      "Married",
      "3 September 1907, with both his parents there"
+    ],
+    [
+     "Death",
+     "1931, by mdelain’s tree alone"
+    ],
+    [
+     "Second marriage",
+     "1914, to Kamra ISRAËL, by three trees; another tree gives a first wife, Mouna or Sultana LASRY, in 1907"
     ]
    ],
    "fr": [
@@ -25606,13 +25794,21 @@ const PEOPLE=[
     [
      "Mariage",
      "3 septembre 1907, ses deux parents présents"
+    ],
+    [
+     "Décès",
+     "1931, d’après le seul arbre de mdelain"
+    ],
+    [
+     "Second mariage",
+     "1914, avec Kamra ISRAËL, d’après trois arbres ; un autre arbre donne une première épouse, Mouna ou Sultana LASRY, en 1907"
     ]
    ]
   },
   "bio": {
-   "he": "בנם של Zahra MEDIONI ו-Makhlouf LASRY, ונכדו של Chaloum. נולד ב-1882 ב-Misserghin, ונישא בספטמבר 1907 כששני הוריו נכחו. מעבר לכך אין בידינו דבר עליו.",
-   "en": "The son of Zahra MEDIONI and Makhlouf LASRY, and a grandson of Chaloum. Born in 1882 at Misserghin, he married in September 1907 with both his parents there. Beyond that we hold nothing on him.",
-   "fr": "Fils de Zahra MÉDIONI et de Makhlouf LASRY, petit-fils de Chaloum. Né en 1882 à Misserghin, il se maria en septembre 1907, ses deux parents présents. Au-delà, nous ne savons rien de lui."
+   "he": "בנם של Zahra MEDIONI ו-Makhlouf LASRY, ונכדו של Chaloum. נולד ב-1882 ב-Misserghin, ונישא בספטמבר 1907 כששני הוריו נכחו. כל השאר בא מעצים של אחרים.",
+   "en": "The son of Zahra MEDIONI and Makhlouf LASRY, and a grandson of Chaloum. Born in 1882 at Misserghin, he married in September 1907 with both his parents there. The rest comes from other people’s trees.",
+   "fr": "Fils de Zahra MÉDIONI et de Makhlouf LASRY, petit-fils de Chaloum. Né en 1882 à Misserghin, il se maria en septembre 1907, ses deux parents présents. Le reste vient d’arbres d’autres familles."
   },
   "docs": []
  },
@@ -26739,32 +26935,32 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "הערה",
-     "בתם של Chaloum MEDIONI ושל Messaouda TEBOUL, שנולדה ב-Bou-Tlélis. לפי מרשם הפטירות הצרפתי נפטרה ב-1990 ב-Saintry-sur-Seine."
-    ],
-    [
      "לידה",
      "31 באוגוסט 1908 בעשר בבוקר, Bou-Tlélis, תעודה 152"
+    ],
+    [
+     "הערה",
+     "בתם של Chaloum MEDIONI ושל Messaouda TEBOUL, שנולדה ב-Bou-Tlélis. לפי מרשם הפטירות הצרפתי נפטרה ב-1990 ב-Saintry-sur-Seine."
     ]
    ],
    "en": [
     [
-     "Note",
-     "A daughter of Chaloum MEDIONI and Messaouda TEBOUL, born at Bou-Tlélis. By the French death file she died in 1990 at Saintry-sur-Seine."
-    ],
-    [
      "Born",
      "31 August 1908 at ten in the morning, Bou-Tlélis, act 152"
+    ],
+    [
+     "Note",
+     "A daughter of Chaloum MEDIONI and Messaouda TEBOUL, born at Bou-Tlélis. By the French death file she died in 1990 at Saintry-sur-Seine."
     ]
    ],
    "fr": [
     [
-     "Note",
-     "Fille de Chaloum MÉDIONI et de Messaouda TEBOUL, née à Bou-Tlélis. D’après le fichier des décès elle est morte en 1990 à Saintry-sur-Seine."
-    ],
-    [
      "Naissance",
      "31 août 1908 à dix heures du matin, Bou-Tlélis, acte 152"
+    ],
+    [
+     "Note",
+     "Fille de Chaloum MÉDIONI et de Messaouda TEBOUL, née à Bou-Tlélis. D’après le fichier des décès elle est morte en 1990 à Saintry-sur-Seine."
     ]
    ]
   },
@@ -26798,32 +26994,32 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "הערה",
-     "בנם של Salomon BEDDOK ושל Hanna MEDIONI. ששנת פטירתו באוראן היא 1962 בא משני אילנות יוחסין ונשאר סביר."
-    ],
-    [
      "לידה",
      "3 במרץ 1903 בשש בערב, Bou-Tlélis, תעודה 43"
+    ],
+    [
+     "הערה",
+     "בנם של Salomon BEDDOK ושל Hanna MEDIONI. ששנת פטירתו באוראן היא 1962 בא משני אילנות יוחסין ונשאר סביר."
     ]
    ],
    "en": [
     [
-     "Note",
-     "A son of Salomon BEDDOK and Hanna MEDIONI. That he died at Oran in 1962 comes from two family trees and stays likely."
-    ],
-    [
      "Born",
      "3 March 1903 at six in the evening, Bou-Tlélis, act 43"
+    ],
+    [
+     "Note",
+     "A son of Salomon BEDDOK and Hanna MEDIONI. That he died at Oran in 1962 comes from two family trees and stays likely."
     ]
    ],
    "fr": [
     [
-     "Note",
-     "Fils de Salomon BEDDOK et de Hanna MÉDIONI. Qu’il soit mort à Oran en 1962 vient de deux arbres et reste probable."
-    ],
-    [
      "Naissance",
      "3 mars 1903 à six heures du soir, Bou-Tlélis, acte 43"
+    ],
+    [
+     "Note",
+     "Fils de Salomon BEDDOK et de Hanna MÉDIONI. Qu’il soit mort à Oran en 1962 vient de deux arbres et reste probable."
     ]
    ]
   },
@@ -26857,32 +27053,32 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "הערה",
-     "בתם של Salomon BEDDOK ושל Hanna MEDIONI. לפי מרשם הפטירות הצרפתי נפטרה ב-1995 ב-Épinay-sur-Seine."
-    ],
-    [
      "לידה",
      "11 באפריל 1906 באחת-עשרה בבוקר, Bou-Tlélis, תעודה 59"
+    ],
+    [
+     "הערה",
+     "בתם של Salomon BEDDOK ושל Hanna MEDIONI. לפי מרשם הפטירות הצרפתי נפטרה ב-1995 ב-Épinay-sur-Seine."
     ]
    ],
    "en": [
     [
-     "Note",
-     "A daughter of Salomon BEDDOK and Hanna MEDIONI. By the French death file she died in 1995 at Épinay-sur-Seine."
-    ],
-    [
      "Born",
      "11 April 1906 at eleven in the morning, Bou-Tlélis, act 59"
+    ],
+    [
+     "Note",
+     "A daughter of Salomon BEDDOK and Hanna MEDIONI. By the French death file she died in 1995 at Épinay-sur-Seine."
     ]
    ],
    "fr": [
     [
-     "Note",
-     "Fille de Salomon BEDDOK et de Hanna MÉDIONI. D’après le fichier des décès elle est morte en 1995 à Épinay-sur-Seine."
-    ],
-    [
      "Naissance",
      "11 avril 1906 à onze heures du matin, Bou-Tlélis, acte 59"
+    ],
+    [
+     "Note",
+     "Fille de Salomon BEDDOK et de Hanna MÉDIONI. D’après le fichier des décès elle est morte en 1995 à Épinay-sur-Seine."
     ]
    ]
   },
@@ -26916,32 +27112,32 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "הערה",
-     "הבת הראשונה של Ichoua COHEN ושל Farget MEDIONI. ארבעה אילנות יוחסין אומרים שנפטרה ב-1906 באוראן, והבת שנולדה ב-1908 קיבלה את שמה."
-    ],
-    [
      "לידה",
      "8 במאי 1905 באחת לפנות בוקר, Misserghin, תעודה 49"
+    ],
+    [
+     "הערה",
+     "הבת הראשונה של Ichoua COHEN ושל Farget MEDIONI. ארבעה אילנות יוחסין אומרים שנפטרה ב-1906 באוראן, והבת שנולדה ב-1908 קיבלה את שמה."
     ]
    ],
    "en": [
     [
-     "Note",
-     "The first daughter of Ichoua COHEN and Farget MEDIONI. Four family trees say she died in 1906 at Oran, and the daughter born in 1908 was given her name."
-    ],
-    [
      "Born",
      "8 May 1905 at one in the morning, Misserghin, act 49"
+    ],
+    [
+     "Note",
+     "The first daughter of Ichoua COHEN and Farget MEDIONI. Four family trees say she died in 1906 at Oran, and the daughter born in 1908 was given her name."
     ]
    ],
    "fr": [
     [
-     "Note",
-     "La première fille d’Ichoua COHEN et de Farget MÉDIONI. Quatre arbres disent qu’elle est morte en 1906 à Oran, et la fille née en 1908 a reçu son prénom."
-    ],
-    [
      "Naissance",
      "8 mai 1905 à une heure du matin, Misserghin, acte 49"
+    ],
+    [
+     "Note",
+     "La première fille d’Ichoua COHEN et de Farget MÉDIONI. Quatre arbres disent qu’elle est morte en 1906 à Oran, et la fille née en 1908 a reçu son prénom."
     ]
    ]
   },
@@ -26975,12 +27171,12 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "הערה",
-     "בנם של Ichoua COHEN ושל Farget MEDIONI, שנפטר בן שנה וחצי. תעודתו מראה גם שאביו היה בחיים באוקטובר 1917, ולכן הפטירה ב-1915 שאילן יוחסין נותן לו אינה נכונה."
-    ],
-    [
      "לידה",
      "12 באפריל 1916, Misserghin"
+    ],
+    [
+     "הערה",
+     "בנם של Ichoua COHEN ושל Farget MEDIONI, שנפטר בן שנה וחצי. תעודתו מראה גם שאביו היה בחיים באוקטובר 1917, ולכן הפטירה ב-1915 שאילן יוחסין נותן לו אינה נכונה."
     ],
     [
      "פטירה",
@@ -26989,12 +27185,12 @@ const PEOPLE=[
    ],
    "en": [
     [
-     "Note",
-     "A son of Ichoua COHEN and Farget MEDIONI, who died at a year and a half. His record also shows that his father was alive in October 1917, so the death in 1915 that one family tree gives him is wrong."
-    ],
-    [
      "Born",
      "12 April 1916, Misserghin"
+    ],
+    [
+     "Note",
+     "A son of Ichoua COHEN and Farget MEDIONI, who died at a year and a half. His record also shows that his father was alive in October 1917, so the death in 1915 that one family tree gives him is wrong."
     ],
     [
      "Died",
@@ -27003,12 +27199,12 @@ const PEOPLE=[
    ],
    "fr": [
     [
-     "Note",
-     "Fils d’Ichoua COHEN et de Farget MÉDIONI, mort à un an et demi. Son acte montre aussi que son père était vivant en octobre 1917 : le décès en 1915 que lui donne un arbre est donc faux."
-    ],
-    [
      "Naissance",
      "12 avril 1916, Misserghin"
+    ],
+    [
+     "Note",
+     "Fils d’Ichoua COHEN et de Farget MÉDIONI, mort à un an et demi. Son acte montre aussi que son père était vivant en octobre 1917 : le décès en 1915 que lui donne un arbre est donc faux."
     ],
     [
      "Décès",
@@ -27049,12 +27245,12 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "הערה",
-     "אחותה של Clothilde, שקיבלה את שמה של התאומה שנפטרה ב-1912 ונפטרה אף היא בת עשרים חודשים. שם המשפחה כתוב בתעודתה ABIKSERA."
-    ],
-    [
      "לידה",
      "24 בינואר 1913 בעשר בבוקר, Sidi-Bel-Abbès, rue d’Austerlitz, תעודה 109"
+    ],
+    [
+     "הערה",
+     "אחותה של Clothilde, שקיבלה את שמה של התאומה שנפטרה ב-1912 ונפטרה אף היא בת עשרים חודשים. שם המשפחה כתוב בתעודתה ABIKSERA."
     ],
     [
      "פטירה",
@@ -27063,12 +27259,12 @@ const PEOPLE=[
    ],
    "en": [
     [
-     "Note",
-     "A sister of Clothilde, given the name of the twin who died in 1912, and who died herself at twenty months. The surname is written ABIKSERA in her record."
-    ],
-    [
      "Born",
      "24 January 1913 at ten in the morning, Sidi-Bel-Abbès, rue d’Austerlitz, act 109"
+    ],
+    [
+     "Note",
+     "A sister of Clothilde, given the name of the twin who died in 1912, and who died herself at twenty months. The surname is written ABIKSERA in her record."
     ],
     [
      "Died",
@@ -27077,12 +27273,12 @@ const PEOPLE=[
    ],
    "fr": [
     [
-     "Note",
-     "Une sœur de Clothilde, qui a reçu le prénom de la jumelle morte en 1912 et qui est morte elle-même à vingt mois. Le nom est écrit ABIKSERA dans son acte."
-    ],
-    [
      "Naissance",
      "24 janvier 1913 à dix heures du matin, Sidi-Bel-Abbès, rue d’Austerlitz, acte 109"
+    ],
+    [
+     "Note",
+     "Une sœur de Clothilde, qui a reçu le prénom de la jumelle morte en 1912 et qui est morte elle-même à vingt mois. Le nom est écrit ABIKSERA dans son acte."
     ],
     [
      "Décès",
@@ -27121,12 +27317,12 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "הערה",
-     "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
-    ],
-    [
      "לידה",
      "28 בינואר 1889 בחמש אחר הצהריים, Sidi-Bel-Abbès, faubourg Bugeaud, תעודה 71"
+    ],
+    [
+     "הערה",
+     "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
     ],
     [
      "פטירה",
@@ -27135,12 +27331,12 @@ const PEOPLE=[
    ],
    "en": [
     [
-     "Note",
-     "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
-    ],
-    [
      "Born",
      "28 January 1889 at five in the afternoon, Sidi-Bel-Abbès, faubourg Bugeaud, act 71"
+    ],
+    [
+     "Note",
+     "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
     ],
     [
      "Died",
@@ -27149,12 +27345,12 @@ const PEOPLE=[
    ],
    "fr": [
     [
-     "Note",
-     "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
-    ],
-    [
      "Naissance",
      "28 janvier 1889 à cinq heures du soir, Sidi-Bel-Abbès, faubourg Bugeaud, acte 71"
+    ],
+    [
+     "Note",
+     "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
     ],
     [
      "Décès",
@@ -27192,12 +27388,12 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "הערה",
-     "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
-    ],
-    [
      "לידה",
      "27 בינואר 1891 בשמונה בבוקר, Sidi-Bel-Abbès, faubourg Bugeaud, תעודה 88"
+    ],
+    [
+     "הערה",
+     "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
     ],
     [
      "פטירה",
@@ -27206,12 +27402,12 @@ const PEOPLE=[
    ],
    "en": [
     [
-     "Note",
-     "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
-    ],
-    [
      "Born",
      "27 January 1891 at eight in the morning, Sidi-Bel-Abbès, faubourg Bugeaud, act 88"
+    ],
+    [
+     "Note",
+     "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
     ],
     [
      "Died",
@@ -27220,12 +27416,12 @@ const PEOPLE=[
    ],
    "fr": [
     [
-     "Note",
-     "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
-    ],
-    [
      "Naissance",
      "27 janvier 1891 à huit heures du matin, Sidi-Bel-Abbès, faubourg Bugeaud, acte 88"
+    ],
+    [
+     "Note",
+     "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
     ],
     [
      "Décès",
@@ -27263,12 +27459,12 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "הערה",
-     "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
-    ],
-    [
      "לידה",
      "20 בדצמבר 1893 בשבע בערב, Sidi-Bel-Abbès, faubourg Bugeaud, תעודה 983"
+    ],
+    [
+     "הערה",
+     "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
     ],
     [
      "פטירה",
@@ -27277,12 +27473,12 @@ const PEOPLE=[
    ],
    "en": [
     [
-     "Note",
-     "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
-    ],
-    [
      "Born",
      "20 December 1893 at seven in the evening, Sidi-Bel-Abbès, faubourg Bugeaud, act 983"
+    ],
+    [
+     "Note",
+     "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
     ],
     [
      "Died",
@@ -27291,12 +27487,12 @@ const PEOPLE=[
    ],
    "fr": [
     [
-     "Note",
-     "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
-    ],
-    [
      "Naissance",
      "20 décembre 1893 à sept heures du soir, Sidi-Bel-Abbès, faubourg Bugeaud, acte 983"
+    ],
+    [
+     "Note",
+     "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
     ],
     [
      "Décès",
@@ -27334,32 +27530,32 @@ const PEOPLE=[
   "f": {
    "he": [
     [
-     "הערה",
-     "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
-    ],
-    [
      "לידה",
      "7 ביוני 1896 בשש בערב, Tenira, תעודה 48"
+    ],
+    [
+     "הערה",
+     "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
     ]
    ],
    "en": [
     [
-     "Note",
-     "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
-    ],
-    [
      "Born",
      "7 June 1896 at six in the evening, Tenira, act 48"
+    ],
+    [
+     "Note",
+     "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
     ]
    ],
    "fr": [
     [
-     "Note",
-     "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
-    ],
-    [
      "Naissance",
      "7 juin 1896 à six heures du soir, Tenira, acte 48"
+    ],
+    [
+     "Note",
+     "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
     ]
    ]
   },
@@ -28332,14 +28528,16 @@ const PEOPLE=[
   "children": [
    "aem",
    "jue",
-   "ch9"
+   "ch9",
+   "msj"
   ],
   "docs": [
    "d94",
    "d100",
    "d257",
    "d258",
-   "d259"
+   "d259",
+   "d283"
   ],
   "src": [
    [
@@ -28356,6 +28554,9 @@ const PEOPLE=[
    ],
    [
     "d259"
+   ],
+   [
+    "d283"
    ]
   ],
   "ext": [],
@@ -28391,7 +28592,7 @@ const PEOPLE=[
     ],
     [
      "ילדיו",
-     "Abraham, יליד 1857, ולפי כל הסימנים גם Judas, יליד 1861"
+     "Messaoud, יליד 1853, Abraham, יליד 1857, ולפי כל הסימנים גם Judas, יליד 1861"
     ],
     [
      "אילן אחר",
@@ -28429,7 +28630,7 @@ const PEOPLE=[
     ],
     [
      "His children",
-     "Abraham, born 1857, and to all appearances Judas, born 1861"
+     "Messaoud, born 1853, Abraham, born 1857, and to all appearances Judas, born 1861"
     ],
     [
      "Another tree",
@@ -28467,7 +28668,7 @@ const PEOPLE=[
     ],
     [
      "Ses enfants",
-     "Abraham, né en 1857, et selon toute apparence Judas, né en 1861"
+     "Messaoud, né en 1853, Abraham, né en 1857, et selon toute apparence Judas, né en 1861"
     ],
     [
      "Un autre arbre",
@@ -28512,6 +28713,20 @@ const PEOPLE=[
    {
     "s": [
      [
+      "1853",
+      "d283"
+     ]
+    ],
+    "a": {
+     "he": "rue du Rempart, אוראן",
+     "en": "rue du Rempart, Oran",
+     "fr": "rue du Rempart, Oran"
+    },
+    "at": "oran/rue du Rempart"
+   },
+   {
+    "s": [
+     [
       "1861",
       "d258"
      ]
@@ -28538,12 +28753,14 @@ const PEOPLE=[
   ],
   "children": [
    "aem",
-   "ch9"
+   "ch9",
+   "msj"
   ],
   "docs": [
    "d94",
    "d257",
-   "d259"
+   "d259",
+   "d283"
   ],
   "src": [
    [
@@ -28554,6 +28771,9 @@ const PEOPLE=[
    ],
    [
     "d259"
+   ],
+   [
+    "d283"
    ]
   ],
   "ext": [],
@@ -28633,6 +28853,20 @@ const PEOPLE=[
     },
     "now": "rue Daho Kadda",
     "at": "oran/rue d’Austerlitz"
+   },
+   {
+    "s": [
+     [
+      "1853",
+      "d283"
+     ]
+    ],
+    "a": {
+     "he": "rue du Rempart, אוראן",
+     "en": "rue du Rempart, Oran",
+     "fr": "rue du Rempart, Oran"
+    },
+    "at": "oran/rue du Rempart"
    },
    {
     "s": [
@@ -30478,7 +30712,8 @@ const PEOPLE=[
   "children": [
    "jo0",
    "ra1",
-   "rn1"
+   "rn1",
+   "rm9"
   ],
   "docs": [
    "d265",
@@ -30638,7 +30873,8 @@ const PEOPLE=[
   "children": [
    "jo0",
    "ra1",
-   "rn1"
+   "rn1",
+   "rm9"
   ],
   "docs": [
    "d265",
@@ -31461,6 +31697,605 @@ const PEOPLE=[
    "en": "He lived seven years. No act yet: ANOM’s index does not reach the Oran births of 1905."
   },
   "src": []
+ },
+ {
+  "id": "msj",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Messaoud EL MEDIONI",
+  "life": "1853–?",
+  "conf": "documented",
+  "parents": [
+   "jel",
+   "rgb"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [
+   "d283"
+  ],
+  "src": [
+   [
+    "d283"
+   ]
+  ],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "3 באוקטובר 1853, אוראן, בשמונה בערב; נרשם ב-5 באוקטובר, תעודה 770"
+    ],
+    [
+     "הוריו",
+     "Joseph EL MEDIONI, בן עשרים ושמונה, חייט בגדים, ו-Rachel GABISSON, בת שבע-עשרה"
+    ],
+    [
+     "שמו",
+     "על שם סבו, הרב Messaoud EL MEDIONI, שנפטר באוראן ביוני 1851"
+    ],
+    [
+     "מה עוד ידוע",
+     "הבן הבכור הידוע של בני הזוג, שנישאו שנה לפני כן; מה עלה בגורלו עדיין לא נמצא"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "le 3 octobre 1853 à Oran, à huit heures du soir ; déclaré le 5 octobre, acte 770"
+    ],
+    [
+     "Ses parents",
+     "Joseph EL MEDIONI, vingt-huit ans, tailleur d’habits, et Rachel GABISSON, dix-sept ans"
+    ],
+    [
+     "Son prénom",
+     "celui de son grand-père, le rabbin Messaoud EL MEDIONI, mort à Oran en juin 1851"
+    ],
+    [
+     "Ce qu’on sait encore",
+     "l’aîné connu du couple, marié un an plus tôt ; ce qu’il est devenu reste à trouver"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "3 October 1853 at Oran, at eight in the evening; registered on 5 October, act 770"
+    ],
+    [
+     "His parents",
+     "Joseph EL MEDIONI, twenty-eight, a clothes tailor, and Rachel GABISSON, seventeen"
+    ],
+    [
+     "His name",
+     "his grandfather’s, the rabbi Messaoud EL MEDIONI, who died at Oran in June 1851"
+    ],
+    [
+     "What else is known",
+     "the couple’s eldest known child, married a year before; what became of him is still to be found"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "הבן הבכור הידוע של Joseph EL MEDIONI ו-Rachel GABISSON, שנולד באוראן ב-1853 ונקרא על שם סבו הרב.",
+   "fr": "L’aîné connu de Joseph EL MEDIONI et de Rachel GABISSON, né à Oran en 1853 et prénommé comme son grand-père le rabbin.",
+   "en": "The eldest known child of Joseph EL MEDIONI and Rachel GABISSON, born at Oran in 1853 and named after his grandfather the rabbi."
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1853",
+      "d283"
+     ]
+    ],
+    "a": {
+     "he": "rue du Rempart, אוראן",
+     "en": "rue du Rempart, Oran",
+     "fr": "rue du Rempart, Oran"
+    },
+    "at": "oran/rue du Rempart",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "axl",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Alix LASRY",
+  "life": "1895–1973",
+  "conf": "likely",
+  "parents": [
+   "mkl",
+   "zah"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1895, Misserghin, לפי שלושה עצים"
+    ],
+    [
+     "נישואין",
+     "1923, עם David AMMAR"
+    ],
+    [
+     "פטירה",
+     "1973, מרסיי"
+    ],
+    [
+     "מניין זה",
+     "עצים של pierrebenoliel, lelia11 ו-vtaisne, שלושתם נותנים את Maklouf LASRY ואת Zahra MEDIONI כהוריה; השנה משלימה את הרווח שאחרי David (1890). התעודה עצמה עוד לא נמצאה"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1895, Misserghin, d’après trois arbres"
+    ],
+    [
+     "Mariage",
+     "1923, avec David AMMAR"
+    ],
+    [
+     "Décès",
+     "1973, Marseille"
+    ],
+    [
+     "D’où cela vient",
+     "les arbres de pierrebenoliel, lelia11 et vtaisne, qui lui donnent tous Maklouf LASRY et Zahra MEDIONI pour parents ; l’année comble le vide après David (1890). L’acte reste à trouver"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1895, Misserghin, by three trees"
+    ],
+    [
+     "Marriage",
+     "1923, to David AMMAR"
+    ],
+    [
+     "Death",
+     "1973, Marseille"
+    ],
+    [
+     "Where this comes from",
+     "the trees of pierrebenoliel, lelia11 and vtaisne, which all give her Maklouf LASRY and Zahra MEDIONI as parents; the year fills the gap after David (1890). The act is still to be found"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בתם של Maklouf LASRY ושל Zahra MEDIONI, שנישאה ב-1923 ל-David AMMAR ונפטרה במרסיי.",
+   "fr": "Fille de Maklouf LASRY et de Zahra MEDIONI, mariée en 1923 à David AMMAR et morte à Marseille.",
+   "en": "A daughter of Maklouf LASRY and Zahra MEDIONI, married in 1923 to David AMMAR and died at Marseille."
+  }
+ },
+ {
+  "id": "cb9",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Chaloum BEDDOK",
+  "life": "1895–1938",
+  "conf": "reported",
+  "parents": [
+   "han",
+   "sbd"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1895, Bou-Tlélis"
+    ],
+    [
+     "נישואין",
+     "1920, עם Esther MEDIONI"
+    ],
+    [
+     "פטירה",
+     "1938, Misserghin"
+    ],
+    [
+     "מניין זה",
+     "עצים של dgordon ושל giraudetfort; התעודות עוד לא נקראו"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1895, Bou-Tlélis"
+    ],
+    [
+     "Mariage",
+     "1920, avec Esther MEDIONI"
+    ],
+    [
+     "Décès",
+     "1938, Misserghin"
+    ],
+    [
+     "D’où cela vient",
+     "les arbres de dgordon et de giraudetfort ; les actes n’ont pas encore été lus"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1895, Bou-Tlélis"
+    ],
+    [
+     "Marriage",
+     "1920, to Esther MEDIONI"
+    ],
+    [
+     "Death",
+     "1938, Misserghin"
+    ],
+    [
+     "Where this comes from",
+     "the trees of dgordon and giraudetfort; the acts have not been read yet"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בנם של Salomon BEDDOH ושל Hanna MEDIONI, שנשא ב-1920 אישה ושמה Esther MEDIONI.",
+   "fr": "Fils de Salomon BEDDOH et de Hanna MEDIONI, marié en 1920 à une Esther MEDIONI.",
+   "en": "A son of Salomon BEDDOH and Hanna MEDIONI, married in 1920 to an Esther MEDIONI."
+  }
+ },
+ {
+  "id": "nb9",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Nessim BEDDOK",
+  "life": "1898–1924",
+  "conf": "reported",
+  "parents": [
+   "han",
+   "sbd"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1898, Bou-Tlélis"
+    ],
+    [
+     "פטירה",
+     "1924, אוראן, בן עשרים ושש"
+    ],
+    [
+     "מניין זה",
+     "עצים של dgordon ושל dbeddok; התעודות עוד לא נקראו"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1898, Bou-Tlélis"
+    ],
+    [
+     "Décès",
+     "1924, Oran, à vingt-six ans"
+    ],
+    [
+     "D’où cela vient",
+     "les arbres de dgordon et de dbeddok ; les actes n’ont pas encore été lus"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1898, Bou-Tlélis"
+    ],
+    [
+     "Death",
+     "1924, Oran, at twenty-six"
+    ],
+    [
+     "Where this comes from",
+     "the trees of dgordon and dbeddok; the acts have not been read yet"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בנם של Salomon BEDDOH ושל Hanna MEDIONI, שנפטר באוראן בן עשרים ושש.",
+   "fr": "Fils de Salomon BEDDOH et de Hanna MEDIONI, mort à Oran à vingt-six ans.",
+   "en": "A son of Salomon BEDDOH and Hanna MEDIONI, who died at Oran at twenty-six."
+  }
+ },
+ {
+  "id": "fb9",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Farhi BEDDOK",
+  "life": "1901–?",
+  "conf": "reported",
+  "parents": [
+   "han",
+   "sbd"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1901, Bou-Tlélis"
+    ],
+    [
+     "נישואין",
+     "1928, עם Abraham BEDDOK"
+    ],
+    [
+     "מניין זה",
+     "עצים של dbeddok ושל dgordon; התעודות עוד לא נקראו"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1901, Bou-Tlélis"
+    ],
+    [
+     "Mariage",
+     "1928, avec Abraham BEDDOK"
+    ],
+    [
+     "D’où cela vient",
+     "les arbres de dbeddok et de dgordon ; les actes n’ont pas encore été lus"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1901, Bou-Tlélis"
+    ],
+    [
+     "Marriage",
+     "1928, to Abraham BEDDOK"
+    ],
+    [
+     "Where this comes from",
+     "the trees of dbeddok and dgordon; the acts have not been read yet"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בתם של Salomon BEDDOH ושל Hanna MEDIONI, שנישאה ב-1928 ל-Abraham BEDDOK.",
+   "fr": "Fille de Salomon BEDDOH et de Hanna MEDIONI, mariée en 1928 à Abraham BEDDOK.",
+   "en": "A daughter of Salomon BEDDOH and Hanna MEDIONI, married in 1928 to Abraham BEDDOK."
+  }
+ },
+ {
+  "id": "ebc",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Esther BENLEB COHEN",
+  "life": "1895–?",
+  "conf": "reported",
+  "parents": [
+   "jbc",
+   "mse"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1895, Misserghin"
+    ],
+    [
+     "נישואין",
+     "1919, עם Raymond LEVY GUNTHER"
+    ],
+    [
+     "מניין זה",
+     "מפתח הפנקסים ועץ ב-Geneanet, שנותנים את Joseph BENLEB COHEN ואת Messaouda SEBAAN כהוריה; היא נולדה ב-Misserghin ואחיה באוראן, אז כדאי לקרוא את התעודה"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1895, Misserghin"
+    ],
+    [
+     "Mariage",
+     "1919, avec Raymond LEVY GUNTHER"
+    ],
+    [
+     "D’où cela vient",
+     "l’index des registres et un arbre Geneanet, qui lui donnent Joseph BENLEB COHEN et Messaouda SEBAAN pour parents ; elle naît à Misserghin quand ses frères naissent à Oran, donc l’acte est à lire"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1895, Misserghin"
+    ],
+    [
+     "Marriage",
+     "1919, to Raymond LEVY GUNTHER"
+    ],
+    [
+     "Where this comes from",
+     "the register index and a Geneanet tree, which give her Joseph BENLEB COHEN and Messaouda SEBAAN as parents; she is born at Misserghin where her brothers are born at Oran, so the act should be read"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בתם של Joseph BENLEB COHEN ושל Messaouda SEBAAN, לפי המפתח ועץ אחד.",
+   "fr": "Fille de Joseph BENLEB COHEN et de Messaouda SEBAAN, d’après l’index et un arbre.",
+   "en": "A daughter of Joseph BENLEB COHEN and Messaouda SEBAAN, by the index and one tree."
+  }
+ },
+ {
+  "id": "fbc",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Frahi BENLEB COHEN",
+  "life": "1905–?",
+  "conf": "reported",
+  "parents": [
+   "jbc",
+   "mse"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1905, אוראן"
+    ],
+    [
+     "נישואין",
+     "1925, עם Salomon REBOAH"
+    ],
+    [
+     "מניין זה",
+     "עץ של dgordon; התעודה עוד לא נקראה"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1905, Oran"
+    ],
+    [
+     "Mariage",
+     "1925, avec Salomon REBOAH"
+    ],
+    [
+     "D’où cela vient",
+     "l’arbre de dgordon ; l’acte n’a pas encore été lu"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1905, Oran"
+    ],
+    [
+     "Marriage",
+     "1925, to Salomon REBOAH"
+    ],
+    [
+     "Where this comes from",
+     "dgordon’s tree; the act has not been read yet"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בתם של Joseph BENLEB COHEN ושל Messaouda SEBAAN, שנישאה ב-1925 ל-Salomon REBOAH.",
+   "fr": "Fille de Joseph BENLEB COHEN et de Messaouda SEBAAN, mariée en 1925 à Salomon REBOAH.",
+   "en": "A daughter of Joseph BENLEB COHEN and Messaouda SEBAAN, married in 1925 to Salomon REBOAH."
+  }
+ },
+ {
+  "id": "rm9",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Raymond EL MEDIONI",
+  "life": "1905–1980",
+  "conf": "reported",
+  "parents": [
+   "ch9",
+   "eh9"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1905 או 1906, אוראן, לפי שני עצים"
+    ],
+    [
+     "נישואין",
+     "1933, עם Alice AZIZA, הנכתבת גם HAZIZA"
+    ],
+    [
+     "פטירה",
+     "1980"
+    ],
+    [
+     "מניין זה",
+     "עצים של giraudetfort ושל pierrebenoliel, שנותנים את Chaloum EL MEDIONI ואת Djohar HAZIZA כהוריו; התעודות עוד לא נקראו"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1905 ou 1906, Oran, d’après deux arbres"
+    ],
+    [
+     "Mariage",
+     "1933, avec Alice AZIZA, écrite aussi HAZIZA"
+    ],
+    [
+     "Décès",
+     "1980"
+    ],
+    [
+     "D’où cela vient",
+     "les arbres de giraudetfort et de pierrebenoliel, qui lui donnent Chaloum EL MEDIONI et Djohar HAZIZA pour parents ; les actes n’ont pas encore été lus"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1905 or 1906, Oran, by two trees"
+    ],
+    [
+     "Marriage",
+     "1933, to Alice AZIZA, also written HAZIZA"
+    ],
+    [
+     "Death",
+     "1980"
+    ],
+    [
+     "Where this comes from",
+     "the trees of giraudetfort and pierrebenoliel, which give him Chaloum EL MEDIONI and Djohar HAZIZA as parents; the acts have not been read yet"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בנם של Chaloum EL MEDIONI ושל Djohar HAZIZA, שנישא ב-1933 ל-Alice AZIZA.",
+   "fr": "Fils de Chaloum EL MEDIONI et de Djohar HAZIZA, marié en 1933 à Alice AZIZA.",
+   "en": "A son of Chaloum EL MEDIONI and Djohar HAZIZA, married in 1933 to Alice AZIZA."
+  }
  }
 ];
 const EVENTS=[
@@ -31504,6 +32339,26 @@ const EVENTS=[
    "s": 1,
    "b": [
     "COHEN"
+   ]
+  }
+ ],
+ [
+  1818,
+  "~1818",
+  "zbh",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Zahra YAHYAH: בערך 1818, אוראן, לפי הגיל 32 בתעודת הלידה של בנה Samuel ב-1850.",
+   "en": "Birth of Zahra YAHYAH: about 1818, Oran, from the age of 32 in her son Samuel’s birth act of 1850.",
+   "fr": "Naissance de Zahra YAHYAH : vers 1818, Oran, d’après les 32 ans de l’acte de naissance de son fils Samuel en 1850."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -31687,6 +32542,54 @@ const EVENTS=[
  ],
  [
   1850,
+  "1850",
+  "mdr",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Messaoud MEDIONI, מורה בבית ספר.",
+   "en": "Occupation: Messaoud MEDIONI, schoolmaster.",
+   "fr": "Profession : Messaoud MEDIONI, maître d’école."
+  },
+  {
+   "d": [
+    "d284"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1850,
+  "1850",
+  "mdr",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue de Zurich, אוראן: Messaoud MEDIONI, Zahra YAHYAH, Samuel MEDIONI.",
+   "en": "Living at rue de Zurich, Oran: Messaoud MEDIONI, Zahra YAHYAH, Samuel MEDIONI.",
+   "fr": "Domicile, rue de Zurich, Oran : Messaoud MEDIONI, Zahra YAHYAH, Samuel MEDIONI."
+  },
+  {
+   "d": [
+    "d284"
+   ],
+   "w": [
+    "zbh",
+    "sm2"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1850,
   "18.04.1850",
   "sm2",
   "oran",
@@ -31698,7 +32601,7 @@ const EVENTS=[
   },
   {
    "d": [
-    "d99"
+    "d284"
    ],
    "w": [],
    "a": 1,
@@ -31785,31 +32688,6 @@ const EVENTS=[
    "d": [],
    "w": [],
    "a": 1,
-   "b": [
-    "MEDIONI"
-   ]
-  }
- ],
- [
-  1851,
-  "1851",
-  "mdr",
-  "oran",
-  "move",
-  {
-   "he": "מגורים ב-rue de Zurich, אוראן: Messaoud MEDIONI, Zahra YAHYAH.",
-   "en": "Living at rue de Zurich, Oran: Messaoud MEDIONI, Zahra YAHYAH.",
-   "fr": "Domicile, rue de Zurich, Oran : Messaoud MEDIONI, Zahra YAHYAH."
-  },
-  {
-   "d": [
-    "d100"
-   ],
-   "w": [
-    "zbh"
-   ],
-   "a": 1,
-   "r": 1,
    "b": [
     "MEDIONI"
    ]
@@ -31992,6 +32870,54 @@ const EVENTS=[
    "w": [
     "rgb"
    ],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1853,
+  "1853",
+  "jel",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue du Rempart, אוראן: Joseph EL MEDIONI, Rachel GABISSON, Messaoud EL MEDIONI.",
+   "en": "Living at rue du Rempart, Oran: Joseph EL MEDIONI, Rachel GABISSON, Messaoud EL MEDIONI.",
+   "fr": "Domicile, rue du Rempart, Oran : Joseph EL MEDIONI, Rachel GABISSON, Messaoud EL MEDIONI."
+  },
+  {
+   "d": [
+    "d283"
+   ],
+   "w": [
+    "rgb",
+    "msj"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1853,
+  "03.10.1853",
+  "msj",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Messaoud EL MEDIONI.",
+   "en": "Birth of Messaoud EL MEDIONI.",
+   "fr": "Naissance de Messaoud EL MEDIONI."
+  },
+  {
+   "d": [
+    "d283"
+   ],
+   "w": [],
+   "a": 1,
    "b": [
     "MEDIONI"
    ]
@@ -33959,6 +34885,27 @@ const EVENTS=[
  [
   1882,
   "1882",
+  "sdl",
+  null,
+  "death",
+  {
+   "he": "פטירת Sadia LASRY: 1882, לפי עץ של pierrebenoliel בלבד.",
+   "en": "Death of Sadia LASRY: 1882, by pierrebenoliel’s tree alone.",
+   "fr": "Décès de Sadia LASRY : 1882, d’après le seul arbre de pierrebenoliel."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1882,
+  "1882",
   "jla",
   null,
   "birth",
@@ -35324,6 +36271,27 @@ const EVENTS=[
  [
   1891,
   "1891",
+  "dvl",
+  null,
+  "death",
+  {
+   "he": "פטירת David LASRY: 1891, לפי עץ של pierrebenoliel בלבד.",
+   "en": "Death of David LASRY: 1891, by pierrebenoliel’s tree alone.",
+   "fr": "Décès de David LASRY : 1891, d’après le seul arbre de pierrebenoliel."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1891,
+  "1891",
   "sbd",
   "oran",
   "move",
@@ -36149,6 +37117,69 @@ const EVENTS=[
  [
   1895,
   "1895",
+  "axl",
+  "misserghin",
+  "birth",
+  {
+   "he": "לידת Alix LASRY, לפי עץ משפחה.",
+   "en": "Birth of Alix LASRY, from a family tree.",
+   "fr": "Naissance d’Alix LASRY, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1895,
+  "1895",
+  "cb9",
+  "boutlelis",
+  "birth",
+  {
+   "he": "לידת Chaloum BEDDOK, לפי עץ משפחה.",
+   "en": "Birth of Chaloum BEDDOK, from a family tree.",
+   "fr": "Naissance de Chaloum BEDDOK, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1895,
+  "1895",
+  "ebc",
+  "misserghin",
+  "birth",
+  {
+   "he": "לידת Esther BENLEB COHEN, לפי עץ משפחה.",
+   "en": "Birth of Esther BENLEB COHEN, from a family tree.",
+   "fr": "Naissance d’Esther BENLEB COHEN, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1895,
+  "1895",
   "c1b",
   "oran",
   "other",
@@ -36592,6 +37623,27 @@ const EVENTS=[
    ],
    "w": [],
    "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1898,
+  "1898",
+  "nb9",
+  "boutlelis",
+  "birth",
+  {
+   "he": "לידת Nessim BEDDOK, לפי עץ משפחה.",
+   "en": "Birth of Nessim BEDDOK, from a family tree.",
+   "fr": "Naissance de Nessim BEDDOK, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
    "b": [
     "MEDIONI"
    ]
@@ -37193,6 +38245,27 @@ const EVENTS=[
  ],
  [
   1901,
+  "1901",
+  "fb9",
+  "boutlelis",
+  "birth",
+  {
+   "he": "לידת Farhi BEDDOK, לפי עץ משפחה.",
+   "en": "Birth of Farhi BEDDOK, from a family tree.",
+   "fr": "Naissance de Farhi BEDDOK, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1901,
   "30.01.1901",
   "sc4",
   "oran",
@@ -37613,9 +38686,51 @@ const EVENTS=[
   "oran",
   "birth",
   {
-   "he": "לידת Isaac René EL MEDIONI: 1905, אוראן; לפי שני עצים ב-Geneanet, בלי תעודה בידינו.",
-   "en": "Birth of Isaac René EL MEDIONI: 1905, Oran; from two trees on Geneanet, with no act in our hands.",
-   "fr": "Naissance d’Isaac René EL MEDIONI : 1905, Oran ; d’après deux arbres sur Geneanet, sans acte entre nos mains."
+   "he": "לידת Isaac René EL MEDIONI, לפי עץ משפחה.",
+   "en": "Birth of Isaac René EL MEDIONI, from a family tree.",
+   "fr": "Naissance d’Isaac René EL MEDIONI, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1905,
+  "1905",
+  "fbc",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Frahi BENLEB COHEN, לפי עץ משפחה.",
+   "en": "Birth of Frahi BENLEB COHEN, from a family tree.",
+   "fr": "Naissance de Frahi BENLEB COHEN, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1905,
+  "~1905",
+  "rm9",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Raymond EL MEDIONI, לפי עץ משפחה.",
+   "en": "Birth of Raymond EL MEDIONI, from a family tree.",
+   "fr": "Naissance de Raymond EL MEDIONI, d’après un arbre."
   },
   {
    "d": [],
@@ -38532,9 +39647,9 @@ const EVENTS=[
   null,
   "death",
   {
-   "he": "פטירת Isaac René EL MEDIONI: 1912, באותם עצים.",
-   "en": "Death of Isaac René EL MEDIONI: 1912, in the same trees.",
-   "fr": "Décès d’Isaac René EL MEDIONI : 1912, dans les mêmes arbres."
+   "he": "פטירת Isaac René EL MEDIONI, לפי עץ משפחה.",
+   "en": "Death of Isaac René EL MEDIONI, from a family tree.",
+   "fr": "Décès d’Isaac René EL MEDIONI, d’après un arbre."
   },
   {
    "d": [],
@@ -38786,6 +39901,27 @@ const EVENTS=[
    "w": [],
    "b": [
     "COHEN"
+   ]
+  }
+ ],
+ [
+  1914,
+  "1914",
+  "jla",
+  null,
+  "marriage",
+  {
+   "he": "נישואי Jacob LASRY ו-Kamra ISRAËL, לפי עץ משפחה.",
+   "en": "Marriage of Jacob LASRY and Kamra ISRAËL, from a family tree.",
+   "fr": "Mariage de Jacob LASRY et de Kamra ISRAËL, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -39484,6 +40620,27 @@ const EVENTS=[
  [
   1919,
   "1919",
+  "ebc",
+  null,
+  "marriage",
+  {
+   "he": "נישואי Esther BENLEB COHEN ו-Raymond LEVY GUNTHER, לפי עץ משפחה.",
+   "en": "Marriage of Esther BENLEB COHEN and Raymond LEVY GUNTHER, from a family tree.",
+   "fr": "Mariage d’Esther BENLEB COHEN et de Raymond LEVY GUNTHER, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1919,
+  "1919",
   "mbh",
   "oran",
   "move",
@@ -39633,6 +40790,27 @@ const EVENTS=[
    "b": [
     "MEDIONI",
     "COHEN"
+   ]
+  }
+ ],
+ [
+  1920,
+  "1920",
+  "cb9",
+  null,
+  "marriage",
+  {
+   "he": "נישואי Chaloum BEDDOK ו-Esther MEDIONI, לפי עץ משפחה.",
+   "en": "Marriage of Chaloum BEDDOK and Esther MEDIONI, from a family tree.",
+   "fr": "Mariage de Chaloum BEDDOK et d’Esther MEDIONI, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -40002,6 +41180,27 @@ const EVENTS=[
  ],
  [
   1923,
+  "1923",
+  "axl",
+  null,
+  "marriage",
+  {
+   "he": "נישואי Alix LASRY ו-David AMMAR, לפי עץ משפחה.",
+   "en": "Marriage of Alix LASRY and David AMMAR, from a family tree.",
+   "fr": "Mariage d’Alix LASRY et de David AMMAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1923,
   "20.02.1923",
   "ra1",
   "oran",
@@ -40073,6 +41272,27 @@ const EVENTS=[
  ],
  [
   1924,
+  "1924",
+  "nb9",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Nessim BEDDOK, לפי עץ משפחה.",
+   "en": "Death of Nessim BEDDOK, from a family tree.",
+   "fr": "Décès de Nessim BEDDOK, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1924,
   "26.03.1924",
   "es",
   "misserghin",
@@ -40116,6 +41336,27 @@ const EVENTS=[
    ],
    "b": [
     "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1925,
+  "1925",
+  "fbc",
+  null,
+  "marriage",
+  {
+   "he": "נישואי Frahi BENLEB COHEN ו-Salomon REBOAH, לפי עץ משפחה.",
+   "en": "Marriage of Frahi BENLEB COHEN and Salomon REBOAH, from a family tree.",
+   "fr": "Mariage de Frahi BENLEB COHEN et de Salomon REBOAH, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "COHEN"
    ]
   }
  ],
@@ -40370,6 +41611,27 @@ const EVENTS=[
   }
  ],
  [
+  1928,
+  "1928",
+  "fb9",
+  null,
+  "marriage",
+  {
+   "he": "נישואי Farhi BEDDOK ו-Abraham BEDDOK, לפי עץ משפחה.",
+   "en": "Marriage of Farhi BEDDOK and Abraham BEDDOK, from a family tree.",
+   "fr": "Mariage de Farhi BEDDOK et d’Abraham BEDDOK, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
   1929,
   "22.03.1929",
   "ldm",
@@ -40508,6 +41770,27 @@ const EVENTS=[
  [
   1931,
   "1931",
+  "jla",
+  null,
+  "death",
+  {
+   "he": "פטירת Jacob LASRY: 1931, לפי עץ של mdelain בלבד.",
+   "en": "Death of Jacob LASRY: 1931, by mdelain’s tree alone.",
+   "fr": "Décès de Jacob LASRY : 1931, d’après le seul arbre de mdelain."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1931,
+  "1931",
   "mbh",
   "oran",
   "move",
@@ -40627,6 +41910,27 @@ const EVENTS=[
    "he": "נישואי Reinette EL MEDIONI ו-Haïm Émile MADAR, לפי עץ משפחה.",
    "en": "Marriage of Reinette EL MEDIONI and Haïm Émile MADAR, from a family tree.",
    "fr": "Mariage de Reinette EL MEDIONI et de Haïm Émile MADAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1933,
+  "1933",
+  "rm9",
+  null,
+  "marriage",
+  {
+   "he": "נישואי Raymond EL MEDIONI ו-Alice AZIZA, לפי עץ משפחה.",
+   "en": "Marriage of Raymond EL MEDIONI and Alice AZIZA, from a family tree.",
+   "fr": "Mariage de Raymond EL MEDIONI et d’Alice AZIZA, d’après un arbre."
   },
   {
    "d": [],
@@ -40904,6 +42208,27 @@ const EVENTS=[
    ],
    "b": [
     "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1938,
+  "1938",
+  "cb9",
+  "misserghin",
+  "death",
+  {
+   "he": "פטירת Chaloum BEDDOK, לפי עץ משפחה.",
+   "en": "Death of Chaloum BEDDOK, from a family tree.",
+   "fr": "Décès de Chaloum BEDDOK, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
     "MEDIONI"
    ]
   }
@@ -41756,6 +43081,27 @@ const EVENTS=[
   }
  ],
  [
+  1973,
+  "1973",
+  "axl",
+  "marseille",
+  "death",
+  {
+   "he": "פטירת Alix LASRY, לפי עץ משפחה.",
+   "en": "Death of Alix LASRY, from a family tree.",
+   "fr": "Décès d’Alix LASRY, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
   1977,
   "10.02.1977",
   "cl",
@@ -41790,6 +43136,27 @@ const EVENTS=[
    "w": [],
    "b": [
     "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1980,
+  "1980",
+  "rm9",
+  null,
+  "death",
+  {
+   "he": "פטירת Raymond EL MEDIONI, לפי עץ משפחה.",
+   "en": "Death of Raymond EL MEDIONI, from a family tree.",
+   "fr": "Décès de Raymond EL MEDIONI, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],

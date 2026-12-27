@@ -1,6 +1,6 @@
 # Sources
 
-263 records. This file is written by the script that builds the site.
+265 records. This file is written by the script that builds the site.
 
 | | Record | Date | People | Kept at | Certainty | Scan |
 |---|---|---|---|---|---|---|
@@ -267,3 +267,5 @@
 | d280 | Silver medal of honour of the fire service: Messaoud MEDIONI, 1945 | 1945-07-14 | Messaoud MEDIONI | Family collection | Documented | [1](scans/messaoud-1945-medaille-pompiers-recadre.jpg) |
 | d281 | Attestation of the fire brigade of Oran: twenty years as a volunteer, 1956 | 1956-12-03 | Messaoud MEDIONI | Family collection | Documented | [1](scans/messaoud-1956-pompiers-attestation-recadre.jpg) |
 | d282 | Adolphe Tordjman’s tree: the family of Isaac COHEN of Oran |  | Maklouf COHEN, Zaharah COHEN, Isaac COHEN, Hanna TOUBOUL | [Geneanet](<https://gw.geneanet.org/adolphetordjman?lang=en&n=cohen&p=zahara>) | reported |  |
+| d283 | Birth record: Messaoud EL MEDIONI, Oran 1853, act 770 | 1853-10-05 | Messaoud EL MEDIONI, Joseph EL MEDIONI, Rachel GABISSON | [ANOM, the Oran registers](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/da1241086f5ef4177f8d8a406a18b83e>) | Documented | [1](scans/anom-oran-1853-770-messaoud-medioni-acte.jpg) [2](scans/anom-oran-1853-770-messaoud-medioni-page.jpg) |
+| d284 | Birth record: Samuel MEDIONI, Oran 1850, act 349 | 1850-04-19 | Samuel MEDIONI, Messaoud MEDIONI, Zahra YAHYAH | [ANOM, the Oran registers](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b4690930c77840b37bb621c6f647e41e>) | Documented | [1](scans/anom-oran-1850-349-samuel-medioni-acte.jpg) [2](scans/anom-oran-1850-349-samuel-medioni-page.jpg) |
