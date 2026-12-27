@@ -151,6 +151,8 @@ dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:5px 14px;font-size:1
 dt{color:var(--ink2)} dd{margin:0}
 .x{position:absolute;inset-inline-end:12px;top:12px;width:32px;height:32px;border-radius:50%;
  background:#efe9dd;display:grid;place-items:center;font-size:17px;color:var(--ink2)}
+.yr{padding:3px 2px;margin:-3px 0;color:var(--accent);text-decoration:underline dotted;text-underline-offset:3px;font:inherit}
+.res{margin:0 0 7px}.res small,.resn{display:block;color:var(--ink2);font-size:12.5px;line-height:1.45}
 .linkrow{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:10px;
  margin-bottom:7px;text-decoration:none;color:inherit;font-size:14px}
 
@@ -310,9 +312,9 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
  <div class="mbody" id="mbody"></div>
 </div>
 
-<script src="data.js?v=735039b9f9"></script>
+<script src="data.js?v=cd11fc3a6e"></script>
 <script src="stories.js?v=690efc71fb"></script>
-<script src="read.js?v=4ed65a12b8"></script>
+<script src="read.js?v=efde4a4eba"></script>
 <script src="map.js?v=1a5cb1863b"></script>
 <script>
 const $=id=>document.getElementById(id);
@@ -343,6 +345,8 @@ const U={
  relA:{he:'אדם אחד',en:'One person',fr:'Une personne'},relB:{he:'ואדם נוסף',en:'And another',fr:'Et une autre'},choose:{he:'בחירה',en:'Choose',fr:'Choisir'},
  find:{he:'שם, מקום או מילה מתוך התעודות',en:'A name, a place or a word from the records',fr:'Un nom, un lieu ou un mot des actes'},
  none:{he:'לא נמצא. כדאי לנסות את הכתיב הצרפתי, למשל MEDIONI.',en:'Nothing found. Try the French spelling, for example MEDIONI.',fr:'Aucun résultat. Essayez l’orthographe française, par exemple MEDIONI.'},
+ res:{he:'מגורים',en:'Lived',fr:'Domicile'},resNow:{he:'היום',en:'today',fr:'aujourd’hui'},resH:{he:'כתובת המשפחה',en:'the family’s address',fr:'adresse de la famille'},resB:{he:'לפי מקום הלידה של ילד',en:'from where a child was born',fr:'d’après le lieu de naissance d’un enfant'},
+ resT:{he:'נגיעה בשנה פותחת את התעודה.',en:'Tap a year to open the record.',fr:'Touchez une année pour ouvrir l’acte.'},resS:{he:'השמות של היום: רשימת הרחובות של אגודת Bel Horizon, אוראן',en:'Present names: the street index of the association Bel Horizon, Oran',fr:'Noms actuels : index des rues de l’association Bel Horizon, Oran'},
  tap:{he:'נגיעה בכתב היד מציגה את הטקסט',en:'Tap the handwriting to read it',fr:'Touchez l’écriture pour la lire'},
  all:{he:'להציג את כל הטקסט',en:'Show all the text',fr:'Afficher tout le texte'},hide:{he:'להחזיר את כתב היד',en:'Show the handwriting',fr:'Revoir l’écriture'},
  says:{he:'מה כתוב כאן',en:'What it says',fr:'Ce que dit l’acte'},verb:{he:'שורה אחר שורה, בצרפתית',en:'Line by line, in French',fr:'Ligne à ligne'},
@@ -411,8 +415,8 @@ const KEY=['ge','sy'],GROW=5;
 const G=(kids,direct,up)=>({kids,direct,up});
 /* a couple's two units meet in the middle: the left partner is last in its row, the right partner first */
 const TREE=G([],null,[
-  G(['nm1','rc5','jc6','cec','el2','chc','afb','mac','jsl','lec','elc','esc','rac','ysl','joc','ehz','iac','anc','ibc','sbc','abc','jbr','mbc','pbh','lbh','emm','jla','jo8','fxb','jqm','ldm','sym','ge'],'ge',[
-   G(['s71','s76','s77','s79','s84','ja2','ftb','s88','s91','s93','jsp','mrs','isr','sac','rem','mam','eli','ch2','jos','ram','esm','chb','for','mst','ch3','ee0','jo7','far','ee1','mpb','ab1','e85','ee2','ebh','ja1','e92','ee3','tac','ee4','sal','sdl','isl','chl','dvl','jdm','smh','ann','stn','jab','mbh','ebd','bd1','fa2','mb9','mr9','rm8','mcz','es','ism','chm','pm'],'pm',[
+  G(['jo0','ra9','gl1','dj2','jo9','mm6','al8','mg0','re3','nm1','rc5','jc6','cec','el2','chc','afb','mac','jsl','lec','elc','esc','rac','ysl','joc','ehz','iac','anc','ibc','sbc','abc','jbr','mbc','pbh','lbh','emm','jla','jo8','fxb','jqm','ldm','sym','ge'],'ge',[
+   G(['jue','ch9','eh9','aem','ebo','s71','s76','s77','s79','s84','ja2','ftb','s88','s91','s93','jsp','mrs','isr','sac','rem','mam','eli','ch2','jos','ram','esm','chb','for','mst','ch3','ee0','jo7','far','ee1','mpb','ab1','e85','ee2','ebh','ja1','e92','ee3','tac','ee4','sal','sdl','isl','chl','dvl','jdm','smh','ann','stn','jab','mbh','ebd','bd1','fa2','mb9','mr9','rm8','mcz','es','ism','chm','pm'],'pm',[
     G(['sml','sm2','nd2','jel','rgb','nat','zar','mkl','zah','sbd','han','gab','mes','moi','rto','elm','erb','q1'],'q1',[G(['jsy','jcs','mdr','zbh','zb2','c1a','c1b'],null,[G(['smd','zhs'],null,[G(['msy','mss'],null)]),G(['nsy','hte'],null,[G(['mt8','fh8'],null)])])]),
     G(['q2','ich','jbc','mse','mc3','sc4','mc2'],'q2',[G(['ico'],'ico',[G(['lib'],'lib'),G(['sra'],'sra')]),G(['hto'],'hto')]),
     G(['bra','sea','fea'],'bra',[G(['mkh','msi'],null),G(['moa','aya'],null,[G(['yfa','fbs'],null)])]),
@@ -608,7 +612,7 @@ function paintTabs(){
    :'<p class="empty">'+esc(t('noSources'))+'</p>';
  }
  if(TAB==='notes'){
-  h='<dl>'+(p.f&&p.f[L]?p.f[L]:[]).map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+B(v)+'</dd>').join('')+'</dl>';
+  h='<dl>'+(p.f&&p.f[L]?p.f[L]:[]).map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+B(v)+'</dd>').join('')+resRows(p)+'</dl>';
   const ro=DOCS.filter(d=>d.conf==='ruledOut'&&d.notFor===p.id);
   if(ro.length)h+='<details style="margin-top:18px;color:var(--ink2);font-size:13.5px"><summary style="cursor:pointer;padding:8px 0">'+esc(t('research'))+'</summary>'+ro.map(d=>'<p style="margin:6px 0">'+esc(d.note[L])+'</p><button class="linkrow" data-d="'+d.id+'">'+esc(d.title[L])+'</button>').join('')+'</details>';
  }
@@ -638,16 +642,20 @@ function find(){
  const words=q.split(/\s+/),has=s=>{const f=flat(s);return words.every(w=>f.includes(w))};
  const hl=s=>{const f=flat(s);if(f.length!==s.length)return esc(s);const on=Array(s.length).fill(0);for(const w of words){let i=-1;while((i=f.indexOf(w,i+1))>=0)on.fill(1,i,i+w.length)}let o='',c=0;for(let i=0;i<s.length;i++){if(on[i]!==c){o+=on[i]?'<mark>':'</mark>';c=on[i]}o+=esc(s[i])}return o+(c?'</mark>':'')};
  const pp=PEOPLE.filter(p=>has(p.name+' '+ofw(p.id))).slice(0,12);
+ const ad=PEOPLE.filter(p=>!pp.includes(p)).map(p=>[p,(p.res||[]).find(e=>has(e.a[L]+' '+e.a.fr+' '+(e.now||'')))]).filter(x=>x[1]).slice(0,60);
  const pls=PLACES.filter(p=>EVENTS.some(e=>e[3]===p.id)&&has([p.name,p.now||'',p.alt||''].join(' ')));
- let o=(pls.length?'<div class="bar">'+pls.map(p=>'<button class="btn" data-place="'+p.id+'"><bdi>'+esc(p.name)+'</bdi> <small style="color:var(--ink2)">'+esc(u('map'))+'</small></button>').join('')+'</div>':'')+(pp.length?'<div class="bar">'+pp.map(p=>'<button class="btn" data-p="'+p.id+'">'+N(p.name)+ofh(p.id)+' <small style="color:var(--ink2)"><bdi dir="ltr">'+esc(DT(p.life))+'</bdi></small></button>').join('')+'</div>':''),n=0;
+ let o=(pls.length?'<div class="bar">'+pls.map(p=>'<button class="btn" data-place="'+p.id+'"><bdi>'+esc(p.name)+'</bdi> <small style="color:var(--ink2)">'+esc(u('map'))+'</small></button>').join('')+'</div>':'')+(pp.length?'<div class="bar">'+pp.map(p=>'<button class="btn" data-p="'+p.id+'">'+N(p.name)+ofh(p.id)+' <small style="color:var(--ink2)"><bdi dir="ltr">'+esc(DT(p.life))+'</bdi></small></button>').join('')+'</div>':'')+(ad.length?'<div class="sect">'+esc(u('res'))+'</div><div class="bar">'+ad.map(([p,e])=>'<button class="btn" data-p="'+p.id+'">'+N(p.name)+ofh(p.id)+' <small style="color:var(--ink2)">'+esc(e.s[0][0])+', '+B(e.a[L])+(e.now&&!has(e.a[L]+' '+e.a.fr)?', '+esc(u('resNow'))+' <bdi dir="ltr">'+esc(e.now)+'</bdi>':'')+'</small></button>').join('')+'</div>':''),n=0;
  for(const d of FAMDOCS){
   const ls=[];(d.img||[]).forEach((im,i)=>(READ[im]||[]).forEach((l,k)=>{if(has(l[4]))ls.push([i,k,l[4]])}));
   const top=has(d.title[L]+' '+d.title.fr+' '+d.transcript[L]+' '+d.transcript.fr);
   if(!ls.length&&!top)continue;n++;
   o+='<button class="hit" data-d="'+d.id+'"'+(ls[0]?' data-i="'+ls[0][0]+'" data-n="'+ls[0][1]+'"':'')+'><b>'+B(d.title[L])+'</b> <small style="color:var(--ink2)"><bdi dir="ltr">'+esc(DT(d.date))+'</bdi></small>'+ls.slice(0,2).map(l=>'<q>'+hl(l[2])+'</q>').join('')+'</button>';
  }
- h.innerHTML=o||'<p class="empty">'+esc(u('none'))+'</p>';if(!n&&!pp.length&&!pls.length)h.innerHTML='<p class="empty">'+esc(u('none'))+'</p>';wire(h);h.querySelectorAll('[data-place]').forEach(b=>b.onclick=()=>openPlace(b.dataset.place));
+ h.innerHTML=o||'<p class="empty">'+esc(u('none'))+'</p>';if(!n&&!pp.length&&!pls.length&&!ad.length)h.innerHTML='<p class="empty">'+esc(u('none'))+'</p>';wire(h);h.querySelectorAll('[data-place]').forEach(b=>b.onclick=()=>openPlace(b.dataset.place));
 }
+const resRows=p=>{const r=p.res||[];if(!r.length)return '';
+ return '<dt>'+esc(u('res'))+'</dt><dd>'+r.map(e=>'<div class="res">'+e.s.map(([y,d])=>DC[d]?'<button class="yr" data-d="'+d+'">'+esc(y)+'</button>':esc(y)).join(', ')+(L==='fr'?' : ':': ')+B(e.a[L])+((e.now||e.k)?'<small>'+[e.now?esc(u('resNow'))+' <bdi dir="ltr">'+esc(e.now)+'</bdi>':'',e.k?esc(u(e.k==='h'?'resH':'resB')):''].filter(Boolean).join(' · ')+'</small>':'')+'</div>').join('')+
+  '<span class="resn">'+esc(u('resT'))+(r.some(e=>e.now)?' <a href="https://www.guideoran.com/index-des-rues-quartiers-oran/index%20oran.pdf" target="_blank" rel="noopener">'+esc(u('resS'))+'</a>':'')+'</span></dd>'};
 let DOC=null;
 const mark3=s=>esc(s).replace(/(\S+) ?\(\?\)/g,'<span class="unsure">$1 (?)</span>');
 function openDoc(id,im,ln){

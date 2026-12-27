@@ -535,9 +535,9 @@ const DOCS=[
    "fr": "Lecture partielle. SANANES Messaouda, 38 ans, sans profession, née à Sidi-Bel-Abbès, décédée à l’hôpital militaire le 19 août 1904. Fille de feu Moïse et de feue BENOIEL Mériem."
   },
   "note": {
-   "he": "אין שם בעל, ולכן אי אפשר לקבוע שזו אשתו של Isaac BEN MOUHA. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "No husband is named, so she cannot be confirmed as the wife of Isaac BEN MOUHA. Image: ANOM, the French overseas archives.",
-   "fr": "Aucun mari n’est nommé : on ne peut confirmer qu’il s’agit de l’épouse d’Isaac BEN MOUHA. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "אין שם בעל, ולכן אי אפשר לקבוע שזו אשתו של Isaac BEN MOUHA. התיק הצבאי של Raoul, סביב 1920, רושם את שני הוריו כגרים ב-Boukanéfis, ולכן זו כנראה אישה אחרת. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Aucun mari n’est nommé : on ne peut confirmer qu’il s’agit de l’épouse d’Isaac BEN MOUHA. Le registre matricule de Raoul, vers 1920, porte ses deux parents comme domiciliés à Boukanéfis, de sorte qu’il s’agit sans doute d’une autre femme. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "No husband is named, so this cannot be confirmed as the wife of Isaac BEN MOUHA. Raoul’s army register, about 1920, records both his parents as living at Boukanéfis, so this is probably another woman. Image: ANOM, the French overseas archives."
   }
  },
  {
@@ -3492,7 +3492,7 @@ const DOCS=[
    "en": "Marriage record: Joseph EL MEDIONI and Rachel GABISSON, Oran 1852, act 155",
    "fr": "Acte de mariage : Joseph EL MEDIONI et Rachel GABISSON, Oran 1852, acte 155"
   },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S235%2FDAFANCAOM02_ALGEC00S235_0215.jpg/full/2171,/0/default.jpg",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/77bf726d08f166956c483cdb917feb3d",
   "transcript": {
    "he": "ב-30 בספטמבר 1852 נישאו באוראן Joseph EL MEDIONI, חייט אמן, הגר ברחוב Mustapha, בן עשרים ושמונה בערך, יליד Tlemcen בשנת 1824, בנם החוקי של Massaoud EL MEDIONI ושל Zagua bent Nessim BEDOCK, שניהם כבר לא בחיים, ו-Rachel bent Abraham GABISSON, בלי מקצוע.",
    "en": "On 30 September 1852 at Oran were married Joseph EL MEDIONI, master tailor, living in rue Mustapha, aged about twenty-eight, born at Tlemcen in the year 1824, lawful son of Massaoud EL MEDIONI and of Zagua bent Nessim BEDOCK, both deceased, and Rachel bent Abraham GABISSON, of no occupation.",
@@ -4367,7 +4367,7 @@ const DOCS=[
    "fr": "Sous MEDIONI figurent 17 sépultures : seize au cimetière israélite d’Oran et à celui de Saint-Eugène, et une à Tlemcen, « MEDIONI, Elgali, autres noms BEN SUSSAN et DAHAN, décédé le 3 novembre 1881, né en 1828, âgé de 53 ans ». Sous BENDAHAN, deux, toutes deux à Oran : Albert, 1886–1907, et Moïse, 1881–1956. Sous ABEKACERA, SANANES, TEBOUL, AZERAD et BEN MOUHA, rien."
   },
   "note": {
-   "he": "אף אחד מן הקברים האלה אינו בוודאות שלנו, אבל הממצא חשוב: בית העלמין היהודי של אוראן, שבו נקברו Chaloum, Esther SAYAC, Zahra ו-Messaoud, רשום ונגיש, ומספרו ALG-05663. חיפוש MEDIONI עם העיר אוראן נותן אחת-עשרה רשומות, והראשונה שבהן נושאת את הצורה EL MEDIONI. הישנה שבהן, MEDIONI Maklouf, היא משנת 1812, שתים-עשרה שנה לפני לידתו של Chaloum, ואין בה פרט נוסף. יש שם גם שני קברים על שם SAYAG, Nathan (1896-1946) ו-Roger SAOUD (1961). הרשומות נותנות שם ושנים בלבד, בלי הורים ובלי מספר חלקה.",
+   "he": "אף אחת מן הקבורות האלה אינה בוודאות שלנו, אבל המציאה חשובה: בית העלמין הישראלי של אוראן, שבו נקברו Chaloum, Esther SAYAC, Zahra ו-Messaoud, רשום ונגיש, ומספרו ALG-05663. חיפוש MEDIONI עם העיר אוראן נותן אחת-עשרה רשומות, והראשונה שבהן נושאת את הצורה EL MEDIONI. הישנה שבהן, MEDIONI Maklouf, היא משנת 1812, שתים-עשרה שנה לפני לידתו של Chaloum, ואין בה פרט נוסף. יש שם גם שני קברים על שם SAYAG, Nathan (1896-1946) ו-Roger SAOUD (1961). הרשומות נותנות שם ושנים בלבד, בלי הורים ובלי מספר חלקה.",
    "fr": "Aucune de ces sépultures n’est certainement la nôtre, mais la trouvaille compte : le cimetière israélite d’Oran, où furent enterrés Chaloum, Esther SAYAC, Zahra et Messaoud, est indexé et accessible, sous le n° ALG-05663. La recherche MEDIONI avec la ville d’Oran donne onze fiches, dont la première porte la forme EL MEDIONI. La plus ancienne, MEDIONI Maklouf, est de 1812, douze ans avant la naissance de Chaloum, et ne porte aucun autre détail. Deux sépultures SAYAG s’y trouvent aussi, Nathan (1896-1946) et Roger SAOUD (1961). Les fiches ne donnent que le nom et les années, sans parents ni numéro de concession.",
    "en": "None of these burials is certainly ours, but the find matters: the Jewish cemetery of Oran, where Chaloum, Esther SAYAC, Zahra and Messaoud were buried, is indexed and open, under no. ALG-05663. A search for MEDIONI with the town of Oran gives eleven records, the first of them in the form EL MEDIONI. The oldest, MEDIONI Maklouf, is from 1812, twelve years before Chaloum was born, and carries no other detail. Two SAYAG burials are there too, Nathan (1896-1946) and Roger SAOUD (1961). The records give only the name and the years, with no parents and no plot number."
   },
@@ -5298,7 +5298,7 @@ const DOCS=[
   "id": "d147",
   "kind": "tombe",
   "conf": "documented",
-  "date": "2026",
+  "date": "",
   "place": {
    "he": "Ablain-Saint-Nazaire",
    "en": "Ablain-Saint-Nazaire",
@@ -5958,11 +5958,18 @@ const DOCS=[
    "fr": "Misserghin"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "הארכיון הלאומי של צרפת שמעבר לים (ANOM), בובינה 01S274, תמונות 0666 ו-0667",
+   "fr": "Archives nationales d’outre-mer (ANOM), bobine 01S274, vues 0666 et 0667",
+   "en": "Archives nationales d’outre-mer (ANOM), reel 01S274, views 0666 and 0667"
   },
   "url": "https://en.geneanet.org/archival-registers/view/342953/4",
+  "img": [
+   "scans/anom-misserghin-1878-12-joseph-medioni-transcription-acte.jpg",
+   "scans/anom-misserghin-1878-12-joseph-medioni-transcription-acte-2.jpg",
+   "scans/anom-misserghin-1878-12-joseph-medioni-transcription-page.jpg",
+   "scans/anom-misserghin-1878-12-joseph-medioni-transcription-page-2.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Misserghin 1878, acte 12.",
   "title": {
    "he": "העתק תעודת הפטירה: Joseph MEDIONI, Misserghin 1878",
    "en": "Copy of the death record: Joseph MEDIONI, Misserghin 1878",
@@ -5974,16 +5981,21 @@ const DOCS=[
    "fr": "Son acte de décès d’Oran du 25 décembre 1877 a été transcrit au registre de Misserghin comme acte 12 de 1878 : décédé le 24 décembre à midi, rue Wagram, « chez sa tante »."
   },
   "note": {
-   "he": "העתק שני, בכתב ברור. \"אצל דודתו\" הוא פרט חדש: התינוק בן היומיים לא היה בבית הוריו ב-Misserghin אלא באוראן.",
-   "en": "A second copy, in a clear hand. \"At his aunt’s\" is new: the two-day-old baby was not at his parents’ house at Misserghin but at Oran.",
-   "fr": "Une seconde copie, d’une écriture claire. « Chez sa tante » est nouveau : le bébé de deux jours n’était pas chez ses parents à Misserghin mais à Oran."
+   "he": "העתק שני, בכתב ברור. \"אצל דודתו\" הוא פרט חדש: התינוק בן היומיים לא היה אצל הוריו ב-Misserghin אלא ב-Oran. התמונות נלקחו מן התמונה של ANOM עצמה: חיתוך של התעודה ועמוד מלא לכל אחד משני העמודים. ההעתק אושר ב-Oran ב-18 בינואר 1878 ונרשם ב-Misserghin ב-7 במאי 1878. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Une seconde copie, d’une écriture claire. « Chez sa tante » est nouveau : le bébé de deux jours n’était pas chez ses parents à Misserghin mais à Oran. Les images viennent de l’image de l’ANOM elle-même : un cadrage de l’acte et la page entière, pour chacune des deux pages. La copie est certifiée à Oran le 18 janvier 1878 et enregistrée à Misserghin le 7 mai 1878. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "A second copy, in a clear hand. “At his aunt’s” is new: the two-day-old baby was not with his parents at Misserghin but at Oran. The pictures come from ANOM’s own image: a crop of the act and the whole page, for each of the two pages. The copy was certified at Oran on 18 January 1878 and registered at Misserghin on 7 May 1878. Image: ANOM, the French overseas archives."
   },
   "people": [
    "jo7",
    "elm",
    "rto"
   ],
-  "pid": "misserghin"
+  "pid": "misserghin",
+  "how": {
+   "he": "התעודה אינה במפתח השמות של ANOM. מגיעים אליה בפנקס Misserghin 1878, בובינה 01S274, תמונות 0666 ו-0667.",
+   "fr": "L’acte ne figure pas à l’index des noms de l’ANOM. On y arrive par le registre de Misserghin 1878, bobine 01S274, vues 0666 et 0667.",
+   "en": "The act is not in ANOM’s name index. It is reached through the Misserghin register of 1878, reel 01S274, views 0666 and 0667."
+  }
  },
  {
   "id": "d163",
@@ -5997,11 +6009,18 @@ const DOCS=[
    "fr": "Misserghin"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "הארכיון הלאומי של צרפת שמעבר לים (ANOM), בובינה 01S274, תמונות 0659 ו-0660",
+   "fr": "Archives nationales d’outre-mer (ANOM), bobine 01S274, vues 0659 et 0660",
+   "en": "Archives nationales d’outre-mer (ANOM), reel 01S274, views 0659 and 0660"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/342965/11",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/858ccbce912a500322e7a4c0952e0062",
+  "img": [
+   "scans/anom-misserghin-1877-41-isaac-eliaou-transcription-acte.jpg",
+   "scans/anom-misserghin-1877-41-isaac-eliaou-transcription-acte-2.jpg",
+   "scans/anom-misserghin-1877-41-isaac-eliaou-transcription-page.jpg",
+   "scans/anom-misserghin-1877-41-isaac-eliaou-transcription-page-2.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Misserghin 1877, acte 41.",
   "title": {
    "he": "העתק תעודת הפטירה: Isaac Eliaou MEDIONI, Misserghin 1877",
    "en": "Copy of the death record: Isaac Eliaou MEDIONI, Misserghin 1877",
@@ -6013,9 +6032,9 @@ const DOCS=[
    "fr": "L’acte de décès d’Oran du 8 septembre 1877 a été transcrit au registre de Misserghin le 13 novembre 1877, acte 41. Le grand-père Chaloum MEDIONI est l’un des deux déclarants."
   },
   "note": {
-   "he": "העתק שני של התעודה שכבר באתר.",
-   "en": "A second copy of the record already on the site.",
-   "fr": "Une seconde copie de l’acte déjà au site."
+   "he": "העתק שני של התעודה שכבר באתר. התמונות נלקחו מן התמונה של ANOM עצמה: חיתוך של התעודה ועמוד מלא לכל אחד משני העמודים שעליהם היא נמשכת. התעודה חוזרת על אקט Oran 1074 מילה במילה ומוסיפה את אישור בית המשפט מ-12 באוקטובר 1877 ואת רישומה ב-Misserghin. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Une seconde copie de l’acte déjà au site. Les images viennent de l’image de l’ANOM elle-même : un cadrage de l’acte et la page entière, pour chacune des deux pages sur lesquelles il court. L’acte reprend mot pour mot l’acte 1074 d’Oran et ajoute la légalisation du tribunal, le 12 octobre 1877, et l’enregistrement à Misserghin. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "A second copy of the act already on the site. The pictures come from ANOM’s own image: a crop of the act and the whole page, for each of the two pages it runs over. The act repeats Oran act 1074 word for word and adds the court’s legalisation of 12 October 1877 and the registration at Misserghin. Image: ANOM, the French overseas archives."
   },
   "people": [
    "ee0",
@@ -9596,7 +9615,556 @@ const DOCS=[
    "en": "The link opens the JewishGen search page. Search the surname SANANES and the town Tetouan in the burial registry (JOWBR). The site asks for a free account.",
    "fr": "Le lien ouvre la page de recherche de JewishGen. Chercher le nom SANANES et la ville Tetouan dans le registre des sépultures (JOWBR). Le site demande un compte gratuit."
   },
-  "date": "2026"
+  "date": ""
+ },
+ {
+  "id": "d255",
+  "kind": "act",
+  "conf": "documented",
+  "date": "1877-12-25",
+  "act": "Oran 1877, acte 1686",
+  "place": "oran",
+  "repo": {
+   "he": "הארכיון הלאומי של צרפת שמעבר לים (ANOM), בובינה 00S156, תמונה 0089",
+   "fr": "Archives nationales d’outre-mer (ANOM), bobine 00S156, vue 0089",
+   "en": "Archives nationales d’outre-mer (ANOM), reel 00S156, view 0089"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/64bf798829505a2654af32238de1a6ca",
+  "img": [
+   "scans/oran-1877-1686-joseph-medioni-deces-acte.jpg",
+   "scans/oran-1877-1686-joseph-medioni-deces-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1877, acte 1686.",
+  "title": {
+   "he": "תעודת פטירה: Joseph MEDIONI, Oran 1877, תעודה 1686",
+   "fr": "Acte de décès : Joseph MEDIONI, Oran 1877, acte 1686",
+   "en": "Death act: Joseph MEDIONI, Oran 1877, act 1686"
+  },
+  "transcript": {
+   "he": "תעודה 1686. ב-25 בדצמבר 1877 בעשר ורבע בבוקר, לפני Charles Louis Nazaire Champenois, סגן ראש העיר Oran, התייצבו Eliaou HALIFA, בן שישים ושתיים, רפד מזרנים, ו-Makhlouf DAHAN, בן חמישים וחמש, סוחר בגדים משומשים, שניהם מ-Oran, והצהירו כי אתמול, 24 בדצמבר, בצהריים, נפטר Joseph MEDIONI, בן שלושה ימים, יליד Misserghin שבמחוז Oran, בנם של Eliaou MEDIONI, גנן, ושל Rachel TOUBOUL, ב-Oran, ברחוב Wagram, בבית דודתו. המצהירים אמרו שאינם יודעים לחתום, וראש העיר חתם לבדו.",
+   "fr": "Acte 1686. Le 25 décembre 1877 à dix heures et quart du matin, par-devant Charles Louis Nazaire Champenois, adjoint au maire de la ville d’Oran, ont comparu Eliaou HALIFA, âgé de soixante-deux ans, matelassier, et Makhlouf DAHAN, âgé de cinquante-cinq ans, fripier, tous deux domiciliés à Oran, lesquels nous ont déclaré qu’hier vingt-quatre décembre, à midi, le nommé Joseph MÉDIONI, âgé de trois jours, né à Misserghin, département d’Oran, fils d’Eliaou MÉDIONI, jardinier, et de Rachel TOUBOUL, est décédé à Oran, rue Wagram, chez sa tante. Les comparants ont dit ne savoir signer, le maire a signé seul.",
+   "en": "Act 1686. On 25 December 1877 at a quarter past ten in the morning, before Charles Louis Nazaire Champenois, deputy mayor of the town of Oran, appeared Eliaou HALIFA, aged sixty-two, mattress maker, and Makhlouf DAHAN, aged fifty-five, dealer in second-hand clothes, both living at Oran, who declared that yesterday, 24 December, at midday, Joseph MÉDIONI, aged three days, born at Misserghin in the department of Oran, son of Eliaou MÉDIONI, gardener, and of Rachel TOUBOUL, died at Oran, rue Wagram, at his aunt’s house. The parties said they could not sign; the mayor signed alone."
+  },
+  "note": {
+   "he": "זו התעודה שממנה נעשתה ההעתקה בפנקס של Misserghin ב-1878, והיא אומרת אותו דבר: הפטירה ב-24 בדצמבר בצהריים, ב-Oran, ברחוב Wagram, בבית הדודה. מה שחדש הוא שמות שני העדים, Eliaou HALIFA ו-Makhlouf DAHAN. השם DAHAN חוזר גם בצד של הסבתא (BENDAHAN), ורחוב Wagram חוזר בתעודות אחרות של המשפחה, ושניהם כיוונים לבדיקה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "C’est l’acte dont la transcription a été portée au registre de Misserghin en 1878, et il dit la même chose : la mort le 24 décembre à midi, à Oran, rue Wagram, chez la tante. Ce qu’il ajoute, ce sont les noms des deux témoins, Eliaou HALIFA et Makhlouf DAHAN. Le nom Dahan revient du côté de la grand-mère (BENDAHAN), et la rue Wagram revient dans d’autres actes de la famille : deux pistes à vérifier. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "This is the act from which the transcription was entered in the Misserghin register in 1878, and it says the same: the death on 24 December at midday, at Oran, rue Wagram, at the aunt’s house. What it adds are the names of the two witnesses, Eliaou HALIFA and Makhlouf DAHAN. The name Dahan comes back on the grandmother’s side (BENDAHAN), and rue Wagram comes back in other acts of the family: two leads to check. Image: ANOM, the French overseas archives."
+  },
+  "people": [
+   "jo7",
+   "elm",
+   "rto"
+  ]
+ },
+ {
+  "id": "d256",
+  "kind": "act",
+  "conf": "documented",
+  "date": "1877-09-08",
+  "act": "Oran 1877, acte 1074",
+  "place": "oran",
+  "repo": {
+   "he": "הארכיון הלאומי של צרפת שמעבר לים (ANOM), בובינה 00S155, תמונה 0611",
+   "fr": "Archives nationales d’outre-mer (ANOM), bobine 00S155, vue 0611",
+   "en": "Archives nationales d’outre-mer (ANOM), reel 00S155, view 0611"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/52419674f9a16e3beb8a6a41aa676718",
+  "img": [
+   "scans/oran-1877-1074-isaac-eliaou-medioni-deces-acte.jpg",
+   "scans/oran-1877-1074-isaac-eliaou-medioni-deces-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1877, acte 1074.",
+  "title": {
+   "he": "תעודת פטירה: Isaac Eliaou MEDIONI, Oran 1877, תעודה 1074",
+   "fr": "Acte de décès : Isaac Eliaou MEDIONI, Oran 1877, acte 1074",
+   "en": "Death act: Isaac Eliaou MEDIONI, Oran 1877, act 1074"
+  },
+  "transcript": {
+   "he": "תעודה 1074. ב-8 בספטמבר 1877 בארבע וחצי אחר הצהריים, לפני Charles Louis Nazaire Champenois, סגן ראש העיר Oran, התייצבו Yamin BENITAH, בן שלושים וחמש, רוכל, ו-Chaloum MEDIONI, בן שישים ואחת, פועל יום, סבו של הנפטר, שניהם מ-Oran, והצהירו כי היום, 8 בספטמבר, בחמש בבוקר, נפטר Isaac Eliaou MEDIONI, בן עשרים חודשים, יליד Misserghin שבמחוז Oran, בנם של Eliaou MEDIONI, פועל יום, ושל Rachel TOUBOUL, ב-Oran, ברחוב Austerlitz 34. המצהירים אמרו שאינם יודעים לחתום, וראש העיר חתם לבדו.",
+   "fr": "Acte 1074. Le 8 septembre 1877 à quatre heures et demie du soir, par-devant Charles Louis Nazaire Champenois, adjoint au maire de la ville d’Oran, ont comparu Yamin BENITAH, âgé de trente-cinq ans, colporteur, et Chaloum MÉDIONI, âgé de soixante et un ans, journalier, grand-père du défunt, tous deux domiciliés à Oran, lesquels nous ont déclaré que ce jourd’hui huit septembre, à cinq heures du matin, le nommé Isaac Eliaou MÉDIONI, âgé de vingt mois, né à Misserghin, département d’Oran, fils d’Eliaou MÉDIONI, journalier, et de Rachel TOUBOUL, est décédé à Oran, rue d’Austerlitz n° 34. Les comparants ont dit ne savoir signer, le maire a signé seul.",
+   "en": "Act 1074. On 8 September 1877 at half past four in the afternoon, before Charles Louis Nazaire Champenois, deputy mayor of the town of Oran, appeared Yamin BENITAH, aged thirty-five, pedlar, and Chaloum MÉDIONI, aged sixty-one, day labourer, grandfather of the deceased, both living at Oran, who declared that today, 8 September, at five in the morning, Isaac Eliaou MÉDIONI, aged twenty months, born at Misserghin in the department of Oran, son of Eliaou MÉDIONI, day labourer, and of Rachel TOUBOUL, died at Oran, rue d’Austerlitz no. 34. The parties said they could not sign; the mayor signed alone."
+  },
+  "note": {
+   "he": "זו התעודה שממנה נעשתה ההעתקה בפנקס של Misserghin (תעודה 41), והיא אומרת אותו דבר. מה שהיא מוסיפה: שעת הפטירה, חמש בבוקר; המצהיר השני, Yamin BENITAH, רוכל בן 35; והגיל של הסב, Chaloum MEDIONI, בן שישים ואחת, כלומר יליד 1816 בערך. התעודה גם אומרת במפורש ש-Chaloum הוא סבו של הילד, כלומר אביו של Eliaou. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "C’est l’acte dont la transcription a été portée au registre de Misserghin (acte 41), et il dit la même chose. Il ajoute l’heure du décès, cinq heures du matin ; le second déclarant, Yamin BENITAH, colporteur de 35 ans ; et l’âge du grand-père, Chaloum MÉDIONI, soixante et un ans, soit une naissance vers 1816. L’acte dit aussi expressément que Chaloum est le grand-père de l’enfant, donc le père d’Eliaou. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "This is the act from which the transcription was entered in the Misserghin register (act 41), and it says the same. It adds the hour of the death, five in the morning; the second declarant, Yamin BENITAH, a pedlar of 35; and the grandfather’s age, Chaloum MÉDIONI, sixty-one, so born about 1816. The act also says plainly that Chaloum was the child’s grandfather, and so Eliaou’s father. Image: ANOM, the French overseas archives."
+  },
+  "people": [
+   "ee0",
+   "elm",
+   "rto",
+   "c1a"
+  ]
+ },
+ {
+  "id": "d257",
+  "kind": "act",
+  "conf": "documented",
+  "date": "1888-08-29",
+  "act": "Oran 1888, acte 273",
+  "place": "oran",
+  "repo": {
+   "he": "הארכיון הלאומי של צרפת שמעבר לים (ANOM), בובינה 000947, תמונה 0279",
+   "fr": "Archives nationales d’outre-mer (ANOM), bobine 000947, vue 0279",
+   "en": "Archives nationales d’outre-mer (ANOM), reel 000947, view 0279"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/6a4fa87d46377a0ea2cdae3516381a7f",
+  "img": [
+   "scans/anom-1888-273-abraham-el-medioni-mariage-acte.jpg",
+   "scans/anom-1888-273-abraham-el-medioni-mariage-acte-2.jpg",
+   "scans/anom-1888-273-abraham-el-medioni-mariage-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1888, acte 273.",
+  "title": {
+   "he": "תעודת נישואין: Abraham EL MEDIONI ו-Esther BEN OLLIEL, Oran 1888, תעודה 273",
+   "fr": "Acte de mariage : Abraham EL MEDIONI et Esther BEN OLLIEL, Oran 1888, acte 273",
+   "en": "Marriage act: Abraham EL MEDIONI and Esther BEN OLLIEL, Oran 1888, act 273"
+  },
+  "transcript": {
+   "he": "תעודה 273. ב-29 באוגוסט 1888, בשעה שש פחות רבע בערב, בעיריית Oran. החתן: Abraham EL MEDIONI, פקיד מסחר, בן שלושים ואחת, מתגורר ב-Oran ויליד Oran מ-28 בינואר 1857, בנם הבגיר של Joseph EL MEDIONI, שנפטר ב-Oran ב-23 ביולי 1863, ושל Rachel GABISSON, בלא מקצוע, מתגוררת ב-Oran, נוכחת ומסכימה לנישואי בנה. הכלה: Esther BEN OLLIEL, בלא מקצוע, בת שבע-עשרה ואחד-עשר חודשים, מתגוררת ב-Oran וילידת Oran מ-3 בספטמבר 1870, קטינה, בתם של Makhlouf BEN OLLIEL, שנפטר ב-Oran ב-15 בינואר 1887, ושל Guenouna BEN HAÏM, בלא מקצוע, מתגוררת ב-Oran, נוכחת ומסכימה לנישואי בתה. ההכרזות נתלו בימי ראשון 19 ו-26 באוגוסט, בלא התנגדות. העדים: Makhlouf Lascar, סוחר, בן חמישים וחמש; David LÉVY Valensy, סוחר, בן שישים; Moïse BENOLIEL, סוחר, בן שישים ואחת; ו-Samuel ENKAOUA, סוחר, בן חמישים ושש, כולם מ-Oran. בני הזוג והעדים חתמו; אמהות בני הזוג אמרו שאינן יודעות לחתום.",
+   "fr": "Acte 273. Du vingt-neuf août mil huit cent quatre-vingt-huit, à quatre heures trois quarts du soir, en la Mairie d’Oran. Du sieur Abraham EL MÉDIONI, employé de commerce, âgé de trente et un ans, domicilié et né à Oran le vingt-huit janvier mil huit cent cinquante-sept, fils majeur des époux Joseph EL MÉDIONI, décédé à Oran le vingt-trois juillet mil huit cent soixante-trois, et de dame Rachel GABISSON, sans profession, domiciliée à Oran, présente et consentant au mariage de son fils. Et demoiselle Esther BEN OLLIEL, sans profession, âgée de dix-sept ans et onze mois, domiciliée et née à Oran le trois septembre mil huit cent soixante-dix, fille mineure des époux Makhlouf BEN OLLIEL, décédé à Oran le quinze janvier mil huit cent quatre-vingt-sept, et de dame Guenouna Ben Haïm, sans profession, domiciliée à Oran, présente et consentant au mariage de sa fille. Publications faites les dimanches dix-neuf et vingt-six août courant, sans opposition. Témoins : Makhlouf Lascar, négociant, âgé de cinquante-cinq ans ; David LÉVY Valensy, négociant, âgé de soixante ans ; Moïse BENOLIEL, négociant, âgé de soixante et un ans ; et Samuel ENKAOUA, négociant, âgé de cinquante-six ans, tous domiciliés à Oran. Les époux et les témoins ont signé ; les mères des époux ont dit ne savoir signer.",
+   "en": "Act 273. On 29 August 1888, at a quarter to five in the evening, at the town hall of Oran. The groom: Abraham EL MÉDIONI, a commercial employee, aged thirty-one, living at Oran and born at Oran on 28 January 1857, of age, son of Joseph EL MÉDIONI, who died at Oran on 23 July 1863, and of dame Rachel GABISSON, no profession, living at Oran, present and consenting to her son’s marriage. The bride: Esther BEN OLLIEL, no profession, aged seventeen years and eleven months, living at Oran and born at Oran on 3 September 1870, a minor, daughter of Makhlouf BEN OLLIEL, who died at Oran on 15 January 1887, and of dame Guenouna Ben Haïm, no profession, living at Oran, present and consenting to her daughter’s marriage. The banns were posted on Sunday 19 and Sunday 26 August, without opposition. Witnesses: Makhlouf Lascar, merchant, fifty-five; David LÉVY Valensy, merchant, sixty; Moïse BENOLIEL, merchant, sixty-one; and Samuel ENKAOUA, merchant, fifty-six, all living at Oran. The spouses and the witnesses signed; the mothers of the spouses said they could not sign."
+  },
+  "note": {
+   "he": "התעודה פותחת ענף שלם שלא היה אצלנו. היא נותנת ל-Joseph EL MEDIONI, בנו של הרב Messaoud ואחיינו של Chaloum, תאריך פטירה: 23 ביולי 1863 ב-Oran. היא מוסיפה בן, Abraham, יליד Oran 1857, ומראה ש-Rachel GABISSON הייתה בחיים ב-1888 ונכחה בנישואי בנה. התעודה נקראה מן הצילום. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte ouvre une branche que nous n’avions pas. Il donne à Joseph EL MÉDIONI, fils du rabbin Messaoud et neveu de Chaloum, une date de décès : le 23 juillet 1863 à Oran. Il ajoute un fils, Abraham, né à Oran en 1857, et montre que Rachel GABISSON vivait encore en 1888 et assistait au mariage de son fils. Lecture faite sur l’image. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act opens a branch we did not have. It gives Joseph EL MÉDIONI, the rabbi Messaoud’s son and Chaloum’s nephew, a date of death: 23 July 1863 at Oran. It adds a son, Abraham, born at Oran in 1857, and it shows that Rachel GABISSON was alive in 1888 and attended her son’s marriage. Read from the picture. Image: ANOM, the French overseas archives."
+  },
+  "people": [
+   "jel",
+   "rgb",
+   "aem",
+   "ebo"
+  ]
+ },
+ {
+  "id": "d258",
+  "kind": "act",
+  "conf": "documented",
+  "date": "1861-01-21",
+  "act": "Oran 1861, acte 82",
+  "place": "oran",
+  "repo": {
+   "he": "הארכיון הלאומי של צרפת שמעבר לים (ANOM), בובינה 00S116, תמונה 0600",
+   "fr": "Archives nationales d’outre-mer (ANOM), bobine 00S116, vue 0600",
+   "en": "Archives nationales d’outre-mer (ANOM), reel 00S116, view 0600"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b49d6d8c7b784307f88c03124d302334",
+  "img": [
+   "scans/anom-1861-82-judas-el-medioni-acte.jpg",
+   "scans/anom-1861-82-judas-el-medioni-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1861, acte 82.",
+  "title": {
+   "he": "תעודת לידה: Judas EL MEDIONI, Oran 1861, תעודה 82",
+   "fr": "Acte de naissance : Judas EL MEDIONI, Oran 1861, acte 82",
+   "en": "Birth act: Judas EL MEDIONI, Oran 1861, act 82"
+  },
+  "transcript": {
+   "he": "תעודה 82. ב-21 בינואר 1861, בארבע אחר הצהריים, לפני Alfred Carité, סגנו הראשון של ראש עיריית Oran, בסיוע Joseph Salas, מתורגמן מושבע של העירייה, התייצב Joseph EL MEDIONI, בן שלושים וארבע, בעל נכסים, מתגורר ב-Oran, rue Mustapha Ismaël, והצהיר כי ב-20 בינואר, בשבע בבוקר, נולד בביתו בן, שהוא מציג לפנינו, לו ולאשתו Farhi BENICHOU, בת שלושים ושתיים, בלא מקצוע, המתגוררת עמו; הוא נותן לילד את השם Judas. ההצגה וההצהרה נעשו בנוכחות Yentob Kardenty, בן שלושים ושבע, סוחר, מרחוב Austerlitz, ו-Gehoua Chabbat, בן שלושים, אף הוא סוחר, מרחוב Napoléon. לאחר קריאת התעודה בצרפתית ובערבית בידי המתורגמן, חתמו המצהיר, העדים והמתורגמן עמנו.",
+   "fr": "Acte 82. L’an mil huit cent soixante et un, le vingt et un janvier à quatre heures de relevée, devant nous Alfred Carité, premier adjoint au maire de la ville d’Oran, délégué pour remplir les fonctions d’officier de l’état civil, assisté de Joseph Salas, interprète assermenté attaché à cette mairie, est comparu le nommé Joseph EL MÉDIONI, âgé de trente-quatre ans, propriétaire, domicilié et demeurant à Oran, rue Mustapha Ismaël, lequel nous a déclaré que le vingt janvier courant, à sept heures du matin, il est né en son habitation un enfant du sexe masculin, qu’il nous présente, de lui déclarant et de dame Farhi BENICHOU, âgée de trente-deux ans, sans profession, son épouse, demeurant avec lui ; il donne à cet enfant le prénom de Judas. Cette présentation et déclaration faites en présence des sieurs Yentob Kardenty, âgé de trente-sept ans, négociant, demeurant rue d’Austerlitz, et Gehoua Chabbat, âgé de trente ans, aussi négociant, demeurant rue Napoléon. Et après lecture du présent acte, faite par nous en français et en arabe par l’interprète, les comparants et l’interprète ont signé avec nous.",
+   "en": "Act 82. In the year 1861, on 21 January at four in the afternoon, before Alfred Carité, first deputy to the mayor of the town of Oran, acting as registrar, assisted by Joseph Salas, sworn interpreter attached to this town hall, appeared Joseph EL MÉDIONI, aged thirty-four, a property owner, living at Oran, rue Mustapha Ismaël, who declared that on 20 January, at seven in the morning, a boy was born in his house, whom he presents to us, of himself and of dame Farhi BENICHOU, aged thirty-two, no profession, his wife, living with him; he gives the child the given name Judas. The presentation and declaration were made in the presence of Yentob Kardenty, aged thirty-seven, merchant, living in rue d’Austerlitz, and Gehoua Chabbat, aged thirty, also a merchant, living in rue Napoléon. After the act was read out by us in French and in Arabic by the interpreter, the parties and the interpreter signed with us."
+  },
+  "note": {
+   "he": "שם האב, מקצועו והרחוב מתאימים ל-Joseph EL MEDIONI שלנו: ב-1852 הוא רשום בעל נכסים ומתגורר ב-rue Mustapha, וגילו כאן נמוך בשלוש שנים מן הצפוי, הפרש רגיל בתעודות האלה. מה שאינו מתאים הוא שם האם: Farhi BENICHOU, ולא Rachel GABISSON, שנישאה לו ב-1852 והייתה בחיים ב-1888. אפשר שהיו לו שתי נשים, ואפשר שהיה ב-Oran עוד Joseph EL MEDIONI. לכן Judas נרשם אצלנו כבנו המשוער, ולא כבנו המתועד. שם ראש העיר וגם שם העד Yentob Kardenty נקראים בקושי. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Le prénom du père, son métier et sa rue correspondent à notre Joseph EL MÉDIONI : en 1852 il est propriétaire et demeure rue Mustapha, et l’âge donné ici est de trois ans inférieur à l’attendu, un écart courant dans ces actes. Ce qui ne correspond pas, c’est le nom de la mère : Farhi BENICHOU, et non Rachel GABISSON, qu’il épouse en 1852 et qui vit encore en 1888. Il a pu avoir deux épouses, ou il a pu exister un second Joseph EL MÉDIONI à Oran. Judas est donc porté chez nous comme son fils probable et non comme son fils documenté. Le prénom de l’adjoint au maire et le nom du témoin Yentob Kardenty se lisent mal. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The father’s given name, his trade and his street match our Joseph EL MÉDIONI: in 1852 he is a property owner living in rue Mustapha, and the age here is three years below what we would expect, an ordinary gap in these records. What does not match is the mother’s name: Farhi BENICHOU, not Rachel GABISSON, whom he married in 1852 and who was still alive in 1888. He may have had two wives, or there may have been a second Joseph EL MÉDIONI at Oran. So Judas stands here as his likely son, not as his documented son. The deputy mayor’s given name and the witness Yentob Kardenty’s name are hard to read. Image: ANOM, the French overseas archives."
+  },
+  "people": [
+   "jel",
+   "jue"
+  ]
+ },
+ {
+  "id": "d259",
+  "kind": "tree",
+  "conf": "reported",
+  "date": "",
+  "act": "",
+  "place": {
+   "he": "Oran",
+   "fr": "Oran",
+   "en": "Oran"
+  },
+  "repo": {
+   "he": "Geneanet, האילן של Jean Carcassonne (ccf)",
+   "fr": "Geneanet, arbre de Jean Carcassonne (ccf)",
+   "en": "Geneanet, the family tree of Jean Carcassonne (ccf)"
+  },
+  "url": "https://gw.geneanet.org/ccf?lang=en&n=el+medioni&p=joseph+messaoud",
+  "title": {
+   "he": "אילן של Jean Carcassonne: ענף Joseph EL MEDIONI, Oran",
+   "fr": "Arbre de Jean Carcassonne : la branche de Joseph EL MÉDIONI, Oran",
+   "en": "Jean Carcassonne’s tree: the branch of Joseph EL MÉDIONI, Oran"
+  },
+  "transcript": {
+   "he": "הדף של Joseph Messaoud EL MEDIONI: נולד ב-1824 ב-Tlemcen, נפטר ב-28 ביולי 1863 ב-Oran בגיל 39, חייט אמן. הוריו: Messaoud EL MEDIONI, שנפטר לפני 1852, ו-Zagda bent Nessim BEDOCK, 1790 בערך עד 1852. נישא ב-30 בספטמבר 1852 ב-Oran ל-Rachel bent Abraham GABISSON, 1836 עד 1893 או אחריה, והעד היה Abraham BENICHOU, 1804 עד 1862. ילדיהם: Messaoud 1853 עד 1893, Messaouda 1855 עד 1856, Abraham 1857, Maklouf 1859 עד 1887, Chaloum 1862. אחיו ואחותו: Malionna MEDIONI, 1805 בערך עד 1875, ו-Nessim EL MEDIONI, 1818 בערך עד 1883. בדף של בנו Abraham רשומים שמונה ילדיו ושל Esther BEN OLLIEL: Rachel 1889, Guenouna Leonie 1891, Diamante Jeanne 1892, Joseph 1894, Maklouf Maxime 1896, Alice 1898, Messaoud Georges 1900 ו-Rahmona Eliane 1903.",
+   "fr": "La page de Joseph Messaoud EL MÉDIONI : né en 1824 à Tlemcen, décédé le 28 juillet 1863 à Oran, à trente-neuf ans, maître tailleur. Ses parents : Messaoud EL MÉDIONI, décédé avant 1852, et Zagda bent Nessim BEDOCK, vers 1790-1852. Marié le 30 septembre 1852 à Oran à Rachel bent Abraham GABISSON, 1836-1893 ou après, témoin Abraham BENICHOU, 1804-1862. Leurs enfants : Messaoud 1853-1893, Messaouda 1855-1856, Abraham 1857, Maklouf 1859-1887, Chaloum 1862. Ses frère et sœur : Malionna MÉDIONI, vers 1805-1875, et Nessim EL MÉDIONI, vers 1818-1883. La page de son fils Abraham donne les huit enfants qu’il a eus d’Esther BEN OLLIEL : Rachel 1889, Guenouna Léonie 1891, Diamante Jeanne 1892, Joseph 1894, Maklouf Maxime 1896, Alice 1898, Messaoud Georges 1900 et Rahmona Éliane 1903.",
+   "en": "Joseph Messaoud EL MÉDIONI’s page: born 1824 at Tlemcen, died 28 July 1863 at Oran, aged thirty-nine, a master tailor. His parents: Messaoud EL MÉDIONI, who died before 1852, and Zagda bent Nessim BEDOCK, about 1790 to 1852. Married 30 September 1852 at Oran to Rachel bent Abraham GABISSON, 1836 to 1893 or later, witness Abraham BENICHOU, 1804 to 1862. Their children: Messaoud 1853-1893, Messaouda 1855-1856, Abraham 1857, Maklouf 1859-1887, Chaloum 1862. His brother and sister: Malionna MÉDIONI, about 1805 to 1875, and Nessim EL MÉDIONI, about 1818 to 1883. His son Abraham’s page gives the eight children he had with Esther BEN OLLIEL: Rachel 1889, Guenouna Léonie 1891, Diamante Jeanne 1892, Joseph 1894, Maklouf Maxime 1896, Alice 1898, Messaoud Georges 1900 and Rahmona Éliane 1903."
+  },
+  "note": {
+   "he": "אילן של אדם אחר, ולכן לידה ולא ראיה. הוא בנוי בנפרד מאיתנו ומסכים עם שתי התעודות שקראנו: אותם הורים, אותו תאריך נישואין, אותה שנת פטירה ל-Joseph, ואותם שמות ילדים. הוא נותן 28 ביולי 1863 לפטירתו, ואילו תעודת הנישואין של בנו מ-1888 נותנת 23 ביולי; תעודת הפטירה עצמה עוד לא נקראה. האילן אינו מכיר את Judas, יליד ינואר 1861, ואינו מכיר את Samuel, בנו השני של הרב, שנישא ב-1874. בגרסה הציבורית נשאר קישור בלבד, כי זה עמוד של אילן של מישהו אחר.",
+   "fr": "C’est l’arbre d’une autre personne : une piste, non une preuve. Il est bâti indépendamment du nôtre et s’accorde avec les deux actes que nous avons lus : mêmes parents, même date de mariage, même année de décès pour Joseph, mêmes prénoms d’enfants. Il donne le 28 juillet 1863 pour son décès, là où l’acte de mariage de son fils, en 1888, donne le 23 juillet ; l’acte de décès lui-même n’a pas encore été lu. L’arbre ne connaît pas Judas, né en janvier 1861, ni Samuel, l’autre fils du rabbin, marié en 1874. Dans la version publique, il reste un lien, puisque c’est la page de l’arbre d’un tiers.",
+   "en": "This is another person’s tree: a lead, not a proof. It was built independently of ours and agrees with the two acts we read: the same parents, the same marriage date, the same year of death for Joseph, the same children’s names. It gives 28 July 1863 for his death, where his son’s marriage act of 1888 gives 23 July; the death act itself has not been read. The tree does not know Judas, born in January 1861, nor Samuel, the rabbi’s other son, who married in 1874. In the public version it stays a link, being the page of someone else’s tree."
+  },
+  "people": [
+   "jel",
+   "rgb",
+   "aem",
+   "ebo",
+   "mdr"
+  ]
+ },
+ {
+  "id": "d260",
+  "kind": "acte",
+  "date": "1889-08-22",
+  "act": "1608",
+  "conf": "documented",
+  "people": [
+   "ra9",
+   "aem",
+   "ebo"
+  ],
+  "place": "oran",
+  "repo": {
+   "he": "ANOM, פנקסי Oran",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/e9572d109f1862e6de7aab51416fdf78",
+  "img": [
+   "scans/anom-1889-1608-rachel-el-medioni-acte.jpg",
+   "scans/anom-1889-1608-rachel-el-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה של Rachel EL MEDIONI, Oran 1889, תעודה 1608",
+   "fr": "Acte de naissance de Rachel EL MÉDIONI, Oran 1889, acte 1608",
+   "en": "Birth act of Rachel EL MÉDIONI, Oran 1889, act 1608"
+  },
+  "transcript": {
+   "he": "ב-22 באוגוסט 1889, בשעה שמונה ושלושת רבעי בבוקר, לפני Alexis Cognier, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים ושתיים, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National, בית Deros, והציג תינוקת שנולדה ב-20 באוגוסט בשעה שבע בבוקר מנישואיו עם Esther BEN OLLIEL, בת שמונה-עשרה. שמה Esther Rachel. עדים: Makhlouf Bechali, בן שלושים וארבעה, סוחר, ו-Eliaou Djean, בן עשרים ושישה, סוחר, שניהם מ-Oran. בשוליים: ביוני 1907 נישאה Rachel EL MEDIONI ל-Jacob Ben Banoun, והנישואין נרשמו באותו יום בעיריית Oran.",
+   "fr": "Le 22 août 1889, à huit heures trois quarts du matin, devant Alexis Cognier, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-deux ans, né à Oran, employé de commerce, demeurant boulevard National, maison Deros, qui a présenté un enfant du sexe féminin né le vingt août à sept heures du matin, de son union légitime avec dame Esther BEN OLLIEL, âgée de dix-huit ans, prénommé Esther Rachel. Témoins : Makhlouf Bechali, trente-quatre ans, négociant, et Eliaou Djean, vingt-six ans, commerçant, tous deux domiciliés à Oran. En marge : par acte de juin 1907, inscrit le même jour à la mairie d’Oran, Rachel EL MÉDIONI a contracté mariage avec Jacob Ben Banoun.",
+   "en": "On 22 August 1889, at a quarter to nine in the morning, before Alexis Cognier, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-two, born at Oran, a commercial employee, living on the boulevard National, Deros house, who presented a girl born on 20 August at seven in the morning of his lawful union with Esther BEN OLLIEL, eighteen, named Esther Rachel. Witnesses: Makhlouf Bechali, thirty-four, a merchant, and Eliaou Djean, twenty-six, a tradesman, both of Oran. In the margin: by an act of June 1907, entered the same day at the Oran town hall, Rachel EL MÉDIONI married Jacob Ben Banoun."
+  },
+  "note": {
+   "he": "התעודה הראשונה של אחד משמונת ילדיהם. היא גם מאשרת את הנישואין ל-Jacob BEN BANOUN, שעד כה עמדו רק על האילן של Jean Carcassonne. היום בשוליים נקרא \"עשרים ביוני\", והאילן אומר 20 ביוני 1907. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Le premier acte d’un des huit enfants. Il confirme aussi le mariage avec Jacob Ben Banoun, qui ne reposait que sur l’arbre de Jean Carcassonne. Le jour inscrit en marge se lit « vingt juin » ; l’arbre donne le 20 juin 1907. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The first act of one of the eight children. It also confirms the marriage to Jacob Ben Banoun, which rested only on Jean Carcassonne’s tree. The day in the margin reads \"the twentieth of June\"; the tree gives 20 June 1907. Image: ANOM, the French overseas archives."
+  },
+  "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1889, acte 1608 (bobine 00S093, vue 0413)."
+ },
+ {
+  "id": "d261",
+  "kind": "acte",
+  "date": "1898-04-28",
+  "act": "1030",
+  "conf": "documented",
+  "people": [
+   "al8",
+   "aem",
+   "ebo"
+  ],
+  "place": "oran",
+  "repo": {
+   "he": "ANOM, פנקסי Oran",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/99326e088c9cff15c93ecfb9679705a4",
+  "img": [
+   "scans/anom-1898-1030-alice-el-medioni-acte.jpg",
+   "scans/anom-1898-1030-alice-el-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה של Alice EL MEDIONI, Oran 1898, תעודה 1030",
+   "fr": "Acte de naissance d’Alice EL MÉDIONI, Oran 1898, acte 1030",
+   "en": "Birth act of Alice EL MÉDIONI, Oran 1898, act 1030"
+  },
+  "transcript": {
+   "he": "ב-28 באפריל 1898, בשעה אחת אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן ארבעים ואחת, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National, והציג תינוקת שנולדה ב-26 באפריל בשעה שבע בבוקר מנישואיו עם Esther BEN OLLIEL, בת עשרים ושבע. שמה Alice. עדים: Makhlouf Benachoury, בן עשרים ושמונה, פקיד מסחר, ו-Isaac Benabou, בן שלושים ושניים, סוכן מסחרי, שניהם מ-Oran. בשוליים: \"נישאה ב-10 בפברואר 1934 ב-Sceaux (Seine) ל-Louis André Guitton. Oran, 9 במרץ 1934, המזכיר\".",
+   "fr": "Le 28 avril 1898, à une heure du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de quarante et un ans, né à Oran, employé de commerce, demeurant à Oran, boulevard National, qui a présenté un enfant du sexe féminin né le vingt-six avril à sept heures du matin, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt-sept ans, prénommé Alice. Témoins : Makhlouf Benachoury, vingt-huit ans, employé de commerce, et Isaac Benabou, trente-deux ans, représentant de commerce, tous deux domiciliés à Oran. En marge : « Marié le 10 février 1934 à Sceaux (Seine) avec Louis André Guitton. Oran, le 9 mars 1934, le Greffier ».",
+   "en": "On 28 April 1898, at one in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Abraham EL MÉDIONI, forty-one, born at Oran, a commercial employee, living at Oran on the boulevard National, who presented a girl born on 26 April at seven in the morning of his lawful union with Esther BEN OLLIEL, twenty-seven, named Alice. Witnesses: Makhlouf Benachoury, twenty-eight, a commercial employee, and Isaac Benabou, thirty-two, a commercial agent, both of Oran. In the margin: \"Married on 10 February 1934 at Sceaux (Seine) to Louis André Guitton. Oran, 9 March 1934, the clerk.\""
+  },
+  "note": {
+   "he": "הערת השוליים היא העדות המתועדת הראשונה לכך שהענף הזה עבר לצרפת: Alice נישאה ליד Paris ב-1934. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "La mention marginale est la première preuve documentée du passage de cette branche en France : Alice se marie près de Paris en 1934. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The margin note is the first documented sign that this branch moved to France: Alice married near Paris in 1934. Image: ANOM, the French overseas archives."
+  },
+  "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1898, acte 1030 (bobine 00S103, vue 0615)."
+ },
+ {
+  "id": "d262",
+  "kind": "acte",
+  "date": "1900-04-18",
+  "act": "970",
+  "conf": "documented",
+  "people": [
+   "mg0",
+   "aem",
+   "ebo"
+  ],
+  "place": "oran",
+  "repo": {
+   "he": "ANOM, פנקסי Oran",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/1d3cbf6f0dd9103835eec5548ef6e9f6",
+  "img": [
+   "scans/anom-1900-970-messaoud-georges-el-medioni-acte.jpg",
+   "scans/anom-1900-970-messaoud-georges-el-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה של Messaoud Georges EL MEDIONI, Oran 1900, תעודה 970",
+   "fr": "Acte de naissance de Messaoud Georges EL MÉDIONI, Oran 1900, acte 970",
+   "en": "Birth act of Messaoud Georges EL MÉDIONI, Oran 1900, act 970"
+  },
+  "transcript": {
+   "he": "ב-18 באפריל 1900, בשעה עשר בבוקר, לפני Emile Sartin, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן ארבעים ושלוש, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard Charlemagne 2, והציג תינוק שנולד ב-17 באפריל בשעה אחת אחר הצהריים מנישואיו עם Esther BEN OLLIEL, בת עשרים ותשע. שמותיו Messaoud, Georges. עדים: Amram Attouche, בן שלושים וארבעה, סוחר, ו-Jacob DARMON, בן ארבעים ואחת, סוכן מסחרי, שניהם מ-Oran.",
+   "fr": "Le 18 avril 1900, à dix heures du matin, devant Émile Sartin, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de quarante-trois ans, né à Oran, employé de commerce, demeurant à Oran, boulevard Charlemagne, deux, qui a présenté un enfant du sexe masculin né le dix-sept avril courant à une heure du soir, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt-neuf ans, prénommé Messaoud, Georges. Témoins : Amram Attouche, trente-quatre ans, commerçant, et Jacob DARMON, quarante et un ans, représentant de commerce, tous deux domiciliés à Oran.",
+   "en": "On 18 April 1900, at ten in the morning, before Émile Sartin, deputy mayor of Oran, appeared Abraham EL MÉDIONI, forty-three, born at Oran, a commercial employee, living at Oran, 2 boulevard Charlemagne, who presented a boy born on 17 April at one in the afternoon of his lawful union with Esther BEN OLLIEL, twenty-nine, named Messaoud, Georges. Witnesses: Amram Attouche, thirty-four, a merchant, and Jacob DARMON, forty-one, a commercial agent, both of Oran."
+  },
+  "note": {
+   "he": "האקט כותב את הלידה ב-17 באפריל וההצהרה ב-18 בו; האילן של Jean Carcassonne אומר 16 באפריל. כאן השם Messaoud Georges עומד בתעודה רשמית, כפי שהיה בשמו של סבו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte donne la naissance au 17 avril et la déclaration au 18 ; l’arbre de Jean Carcassonne dit le 16 avril. Ici le prénom Messaoud Georges figure dans un acte officiel. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act gives the birth on 17 April and the declaration on the 18th; Jean Carcassonne’s tree says 16 April. Here the name Messaoud Georges stands in an official record. Image: ANOM, the French overseas archives."
+  },
+  "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1900, acte 970 (bobine 00S101, vue 0567)."
+ },
+ {
+  "id": "d263",
+  "kind": "acte",
+  "date": "1891-02-23",
+  "act": "272",
+  "conf": "documented",
+  "people": [
+   "gl1",
+   "aem",
+   "ebo"
+  ],
+  "place": "oran",
+  "repo": {
+   "he": "ANOM, פנקסי Oran",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/6fcf2657a22d6ab48e0bfb551bff7c97",
+  "img": [
+   "scans/anom-1891-272-guenouna-leonie-el-medioni-acte.jpg",
+   "scans/anom-1891-272-guenouna-leonie-el-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה של Guenouna Léonie EL MEDIONI, Oran 1891, תעודה 272",
+   "fr": "Acte de naissance de Guenouna Léonie EL MÉDIONI, Oran 1891, acte 272",
+   "en": "Birth act of Guenouna Léonie EL MÉDIONI, Oran 1891, act 272"
+  },
+  "transcript": {
+   "he": "ב-23 בפברואר 1891, בשעה שבע ורבע בערב, לפני Louis Roman, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים וארבעה, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National 30, והציג תינוקת שנולדה ב-21 בפברואר בשעה שש בערב מנישואיו עם Esther BEN OLLIEL, בת עשרים. שמותיה Guenouna Léonie. עדים: Salomon BEN OLLIEL, בן שלושים ואחד, סוחר, דודו של הנולד, ו-Élie Grigua, בן עשרים ותשעה, צלם. בשוליים: \"ב-22 ביוני 1910 נישאה Guenouna Léonie El Medioni ל-Maklouf Ben Hamou; נרשם בעיריית Oran, מזכיר בית המשפט ב-28 ביוני 1910\".",
+   "fr": "Le 23 février 1891, à sept heures un quart du soir, devant Louis Roman, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-quatre ans, né à Oran, employé de commerce, demeurant boulevard National numéro trente, qui a présenté un enfant du sexe féminin né le vingt et un février à six heures du soir, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt ans, prénommé Guenouna Léonie. Témoins : Salomon BEN OLLIEL, trente et un ans, commerçant, oncle du nouveau-né, et Élie Grigua, vingt-neuf ans, photographe. En marge : « Par acte en date du vingt-deux juin mil neuf cent dix, inscrit le même jour à la mairie d’Oran, Guenouna Léonie El Médioni a contracté mariage avec Maklouf Ben Hamou ; mention faite par nous, greffier du tribunal d’Oran, le 28 juin 1910 ».",
+   "en": "On 23 February 1891, at a quarter past seven in the evening, before Louis Roman, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-four, born at Oran, a commercial employee, living at 30 boulevard National, who presented a girl born on 21 February at six in the evening of his lawful union with Esther BEN OLLIEL, twenty, named Guenouna Léonie. Witnesses: Salomon BEN OLLIEL, thirty-one, a merchant, the child’s uncle, and Élie Grigua, twenty-nine, a photographer. In the margin: \"By an act of 22 June 1910, entered the same day at the Oran town hall, Guenouna Léonie El Médioni married Maklouf Ben Hamou; noted by us, clerk of the Oran court, on 28 June 1910.\""
+  },
+  "note": {
+   "he": "התעודה מאשרת את התאריך ואת הנישואין שהאילן של Jean Carcassonne מסר. היא גם מגלה את Salomon BEN OLLIEL, אחיה של Esther, שהיה עד ונקרא בתעודה \"דודו של הנולד\". צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte confirme la date et le mariage donnés par l’arbre de Jean Carcassonne. Il révèle aussi Salomon BEN OLLIEL, frère d’Esther, témoin et dit « oncle du nouveau-né ». Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act confirms the date and the marriage given by Jean Carcassonne’s tree. It also brings out Salomon BEN OLLIEL, Esther’s brother, a witness called \"the child’s uncle\". Image: ANOM, the French overseas archives."
+  },
+  "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1891, acte 272 (bobine 00S110, vue 0499)."
+ },
+ {
+  "id": "d264",
+  "kind": "acte",
+  "date": "1903-08-29",
+  "act": "1992",
+  "conf": "documented",
+  "people": [
+   "re3",
+   "aem",
+   "ebo"
+  ],
+  "place": "oran",
+  "repo": {
+   "he": "ANOM, פנקסי Oran",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/0c9a80611319681c060171a09e3abae6",
+  "img": [
+   "scans/anom-1903-1992-rahmona-eliane-el-medioni-acte.jpg",
+   "scans/anom-1903-1992-rahmona-eliane-el-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה של Rahmona Éliane EL MEDIONI, Oran 1903, תעודה 1992",
+   "fr": "Acte de naissance de Rahmona Éliane EL MÉDIONI, Oran 1903, acte 1992",
+   "en": "Birth act of Rahmona Éliane EL MÉDIONI, Oran 1903, act 1992"
+  },
+  "transcript": {
+   "he": "ב-29 באוגוסט 1903, בשעה שלוש וחצי אחר הצהריים, לפני Louis MERCERON, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן ארבעים ושישה, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National 43, והציג תינוקת שנולדה ב-27 באוגוסט בשעה שתיים אחר הצהריים מנישואיו עם Esther BEN OLLIEL, בת שלושים ושתיים, ללא מקצוע. שמותיה Rahmona Éliane. עדים: Joseph Grigua, בן ארבעים ושישה, סוחר, ו-Simon Hanoun, בן עשרים ושבעה. חתמו: S. Lavaud, J. Grigua ו-A. EL MEDIONI.",
+   "fr": "Le 29 août 1903, à trois heures et demie du soir, devant Louis MERCERON, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de quarante-six ans, né à Oran, employé de commerce, demeurant boulevard National quarante-trois, qui a présenté un enfant du sexe féminin né le vingt-sept août à deux heures du soir, de son union légitime avec dame Esther BEN OLLIEL, âgée de trente-deux ans, sans profession, prénommé Rahmona Éliane. Témoins : Joseph Grigua, quarante-six ans, commerçant, et Simon Hanoun, vingt-sept ans. Signé : S. Lavaud, J. Grigua et A. EL MÉDIONI.",
+   "en": "On 29 August 1903, at half past three in the afternoon, before Louis MERCERON, deputy mayor of Oran, appeared Abraham EL MÉDIONI, forty-six, born at Oran, a commercial employee, living at 43 boulevard National, who presented a girl born on 27 August at two in the afternoon of his lawful union with Esther BEN OLLIEL, thirty-two, named Rahmona Éliane. Witnesses: Joseph Grigua, forty-six, a merchant, and Simon Hanoun, twenty-seven. Signed: S. Lavaud, J. Grigua and A. EL MÉDIONI."
+  },
+  "note": {
+   "he": "הצעירה בשמונת הילדים. האילן של Jean Carcassonne מסר 27 באוגוסט 1903, והתעודה מאשרת את היום. המשפחה גרה אז ב-Boulevard National 43, לעומת 30 ב-1891. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "La dernière des huit enfants. L’arbre de Jean Carcassonne donnait le 27 août 1903 et l’acte confirme le jour. La famille habite alors au 43 boulevard National, contre le 30 en 1891. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The youngest of the eight children. Jean Carcassonne’s tree gave 27 August 1903 and the act confirms the day. The family then lived at 43 boulevard National, against number 30 in 1891. Image: ANOM, the French overseas archives."
+  },
+  "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1903, acte 1992 (bobine 00S091, vue 0395)."
+ },
+ {
+  "id": "d265",
+  "kind": "acte",
+  "date": "1897-05-14",
+  "act": "1117",
+  "conf": "documented",
+  "people": [
+   "jo0",
+   "ch9",
+   "eh9"
+  ],
+  "place": "oran",
+  "repo": {
+   "he": "ANOM, פנקסי Oran",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/917542463b43805eb2b822de0a8e03d8",
+  "img": [
+   "scans/anom-1897-1117-joseph-el-medioni-acte.jpg",
+   "scans/anom-1897-1117-joseph-el-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה של Joseph EL MEDIONI, בנו של Chaloum, Oran 1897, תעודה 1117",
+   "fr": "Acte de naissance de Joseph EL MÉDIONI, fils de Chaloum, Oran 1897, acte 1117",
+   "en": "Birth act of Joseph EL MÉDIONI, son of Chaloum, Oran 1897, act 1117"
+  },
+  "transcript": {
+   "he": "ב-14 במאי 1897, בשעה שלוש אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Chaloum EL MEDIONI, בן שלושים וחמישה, יליד Oran, סוחר, מתגורר ב-rue Leoben 17, והציג תינוק שנולד ב-13 במאי בשעה עשר בבוקר מנישואיו עם Esther HAZIZA, בת עשרים ושלוש. שמו Joseph. עדים: David Abbou, בן ארבעים וחמישה, רוכל, ו-Yaïs Guembou, בן עשרים וארבעה, פקיד מסחר. חתם: Chalom Elmédioni.",
+   "fr": "Le 14 mai 1897, à trois heures du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Chaloum EL MÉDIONI, âgé de trente-cinq ans, né à Oran, négociant, demeurant à Oran, rue Leoben numéro dix-sept, qui a présenté un enfant du sexe masculin né le treize mai à dix heures du matin, de son union légitime avec dame Esther HAZIZA, âgée de vingt-trois ans, prénommé Joseph. Témoins : David Abbou, quarante-cinq ans, colporteur, et Yaïs Guembou, vingt-quatre ans, employé de commerce. Signé : Chalom Elmédioni.",
+   "en": "On 14 May 1897, at three in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Chaloum EL MÉDIONI, thirty-five, born at Oran, a merchant, living at 17 rue Leoben, who presented a boy born on 13 May at ten in the morning of his lawful union with Esther HAZIZA, twenty-three, named Joseph. Witnesses: David Abbou, forty-five, a pedlar, and Yaïs Guembou, twenty-four, a commercial employee. Signed: Chalom Elmédioni."
+  },
+  "note": {
+   "he": "התעודה נמצאה בחיפוש אחר ילדיו של Abraham, והאיש שבה אינו Abraham אלא אחיו Chaloum. האילן של Jean Carcassonne מאשר: Chaloum נולד ב-Oran ב-16 בספטמבר 1862, בנם של Joseph ושל Rachel GABISSON, ונשא ב-1893 את Djohar HAZIZA. התינוק Joseph, הקרוי על שם סבו, נפטר עוד באותה שנה לפי אותו אילן. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte a été trouvé en cherchant les enfants d’Abraham ; l’homme n’est pas Abraham mais son frère Chaloum. L’arbre de Jean Carcassonne le confirme : Chaloum est né à Oran le 16 septembre 1862, fils de Joseph et de Rachel GABISSON, et il épouse Djohar HAZIZA en 1893. L’enfant Joseph, qui porte le prénom de son grand-père, meurt la même année d’après le même arbre. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act turned up while looking for Abraham’s children; the man is not Abraham but his brother Chaloum. Jean Carcassonne’s tree confirms it: Chaloum was born at Oran on 16 September 1862, the son of Joseph and Rachel GABISSON, and married Djohar HAZIZA in 1893. The child Joseph, who carries his grandfather’s name, died that same year by the same tree. Image: ANOM, the French overseas archives."
+  },
+  "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1897, acte 1117 (bobine 00S104, vue 0603)."
+ },
+ {
+  "id": "d266",
+  "kind": "acte",
+  "date": "1892-06-14",
+  "act": "1309",
+  "conf": "documented",
+  "people": [
+   "dj2",
+   "aem",
+   "ebo"
+  ],
+  "place": "oran",
+  "repo": {
+   "he": "ANOM, פנקסי Oran",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/063020f0c2be5d4b2a53059847f52d97",
+  "img": [
+   "scans/anom-1892-1309-diamante-jeanne-el-medioni-acte.jpg",
+   "scans/anom-1892-1309-diamante-jeanne-el-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה של Diamante Jeanne EL MEDIONI, Oran 1892, תעודה 1309",
+   "fr": "Acte de naissance de Diamante Jeanne EL MÉDIONI, Oran 1892, acte 1309",
+   "en": "Birth act of Diamante Jeanne EL MÉDIONI, Oran 1892, act 1309"
+  },
+  "transcript": {
+   "he": "ב-14 ביוני 1892, בשעה שלוש ורבע אחר הצהריים, לפני Pierre Bouteire, חבר לגיון הכבוד וסגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים וחמישה, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National 34, והציג תינוקת שנולדה ב-12 ביוני בשעה אחת אחר הצהריים מנישואיו עם Esther BEN OLLIEL, בת עשרים ואחת. שמותיה Diamante Jeanne. עדים: Israël DARMON, בן שלושים ואחד, פקיד, ו-Abraham Benchetrit, בן עשרים ושישה, סוחר. בשוליים: נישאה ב-Oran ב-20 בספטמבר 1922 ל-Maxime Victor Gaurhion; פסק דין של בית המשפט האזרחי ב-Oran מ-1 במאי 1946 הורה לתקן את כתיב שם המשפחה של הבעל ל-Gaurion.",
+   "fr": "Le 14 juin 1892, à trois heures un quart du soir, devant Pierre Bouteire, officier de la Légion d’honneur, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-cinq ans, né à Oran, employé de commerce, demeurant boulevard National numéro trente-quatre, qui a présenté un enfant du sexe féminin né le douze juin à une heure du soir, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt et un ans, prénommé Diamante Jeanne. Témoins : Israël DARMON, trente et un ans, employé, et Abraham Benchetrit, vingt-six ans, commerçant. En marge : mariée à Oran le 20 septembre 1922 avec Maxime Victor Gaurhion ; par jugement du tribunal civil de première instance d’Oran du 1er mai 1946, le nom patronymique du mari doit être orthographié Gaurion.",
+   "en": "On 14 June 1892, at a quarter past three in the afternoon, before Pierre Bouteire, officer of the Legion of Honour and deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-five, born at Oran, a commercial employee, living at 34 boulevard National, who presented a girl born on 12 June at one in the afternoon of his lawful union with Esther BEN OLLIEL, twenty-one, named Diamante Jeanne. Witnesses: Israël DARMON, thirty-one, a clerk, and Abraham Benchetrit, twenty-six, a merchant. In the margin: married at Oran on 20 September 1922 to Maxime Victor Gaurhion; by a judgment of the Oran civil court of 1 May 1946 the husband’s surname is to be spelled Gaurion."
+  },
+  "note": {
+   "he": "התעודה נמצאה תחת הכתיב MEDIONI במפתח, ומאשרת את היום ואת הנישואין שעמדו עד כה על האילן של Jean Carcassonne. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte s’est trouvé sous l’orthographe MÉDIONI dans l’index ; il confirme le jour et le mariage qui ne reposaient que sur l’arbre de Jean Carcassonne. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act turned up under the spelling MÉDIONI in the index; it confirms the day and the marriage that rested only on Jean Carcassonne’s tree. Image: ANOM, the French overseas archives."
+  },
+  "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1892, acte 1309 (bobine 00S109, vue 0702)."
+ },
+ {
+  "id": "d267",
+  "kind": "acte",
+  "date": "1894-09-20",
+  "act": "1833",
+  "conf": "documented",
+  "people": [
+   "jo9",
+   "aem",
+   "ebo"
+  ],
+  "place": "oran",
+  "repo": {
+   "he": "ANOM, פנקסי Oran",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/5f887036d4297783592608df7b2c9a63",
+  "img": [
+   "scans/anom-1894-1833-joseph-el-medioni-acte.jpg",
+   "scans/anom-1894-1833-joseph-el-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה של Joseph EL MEDIONI, Oran 1894, תעודה 1833",
+   "fr": "Acte de naissance de Joseph EL MÉDIONI, Oran 1894, acte 1833",
+   "en": "Birth act of Joseph EL MÉDIONI, Oran 1894, act 1833"
+  },
+  "transcript": {
+   "he": "ב-20 בספטמבר 1894, לפנות ערב, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים ושבעה, יליד Oran, פקיד, מתגורר ב-Boulevard National, בית Valero, והציג תינוק שנולד ב-18 בספטמבר בשעה אחת לפנות בוקר מנישואיו עם Esther BEN OLLIEL, בת עשרים וארבע. שמו Joseph. עדים: Judas BENICHOU, בן עשרים ותשעה, שוטר, ו-Abraham KALFON, בן שלושים ושישה, פקיד. בשוליים: נישא ב-Oran ב-5 בינואר 1926 ל-Lucie Scheroun; נרשם ב-16 בינואר 1926.",
+   "fr": "Le 20 septembre 1894, au soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-sept ans, né à Oran, employé, demeurant à Oran, boulevard National, maison Valero, qui a présenté un enfant du sexe masculin né le dix-huit septembre à une heure du matin, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt-quatre ans, prénommé Joseph. Témoins : Judas BENICHOU, vingt-neuf ans, agent de police, et Abraham KALFON, trente-six ans, employé. En marge : marié à Oran le 5 janvier 1926 avec Lucie Scheroun, mention du 16 janvier 1926.",
+   "en": "On 20 September 1894, in the evening, before Joseph JOHNER, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-seven, born at Oran, a clerk, living at Oran, boulevard National, Valero house, who presented a boy born on 18 September at one in the morning of his lawful union with Esther BEN OLLIEL, twenty-four, named Joseph. Witnesses: Judas BENICHOU, twenty-nine, a policeman, and Abraham KALFON, thirty-six, a clerk. In the margin: married at Oran on 5 January 1926 to Lucie Scheroun, noted on 16 January 1926."
+  },
+  "note": {
+   "he": "התאריך 18 בספטמבר 1894 ושם הכלה Lucie SCHEROUN זהים למה שמסר האילן של Jean Carcassonne. העד Judas BENICHOU הוא שוטר, ושם המשפחה BENICHOU חוזר במשפחה כבר ב-1861. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "La date du 18 septembre 1894 et le nom de l’épouse, Lucie Scheroun, sont ceux de l’arbre de Jean Carcassonne. Le témoin Judas BENICHOU est agent de police ; le nom BENICHOU revient dans la famille dès 1861. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The date of 18 September 1894 and the bride’s name, Lucie Scheroun, are those of Jean Carcassonne’s tree. The witness Judas BENICHOU is a policeman; the BENICHOU name runs in the family from 1861 on. Image: ANOM, the French overseas archives."
+  },
+  "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1894, acte 1833 (bobine 00S108, vue 0143)."
+ },
+ {
+  "id": "d268",
+  "kind": "acte",
+  "date": "1896-01-19",
+  "act": "151",
+  "conf": "documented",
+  "people": [
+   "mm6",
+   "aem",
+   "ebo"
+  ],
+  "place": "oran",
+  "repo": {
+   "he": "ANOM, פנקסי Oran",
+   "fr": "ANOM, registres d’Oran",
+   "en": "ANOM, Oran registers"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/e81cd36073bce6fd3756d17256c5d82d",
+  "img": [
+   "scans/anom-1896-151-maklouf-maxime-el-medioni-acte.jpg",
+   "scans/anom-1896-151-maklouf-maxime-el-medioni-page.jpg"
+  ],
+  "title": {
+   "he": "תעודת לידה של Maklouf Maxime EL MEDIONI, Oran 1896, תעודה 151",
+   "fr": "Acte de naissance de Maklouf Maxime EL MÉDIONI, Oran 1896, acte 151",
+   "en": "Birth act of Maklouf Maxime EL MÉDIONI, Oran 1896, act 151"
+  },
+  "transcript": {
+   "he": "ב-19 בינואר 1896, בשעה שמונה וחצי בבוקר, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים ותשעה, יליד Oran, פקיד מסחר, מתגורר ב-rue des Carrières, בית Valero, והציג תינוק שנולד ב-17 בינואר בשעה אחת לפנות בוקר מנישואיו עם Esther BEN OLLIEL, בת עשרים וחמש. שמותיו Maklouf Maxime. עדים: Chaloum Obadia, בן עשרים ותשעה, פקיד, ו-Nathan DAHAN, בן עשרים וארבעה, פקיד. בשוליים: נישא ב-Oran ב-22 בפברואר 1926 ל-Suzanne Jeanne Adèle Resches; נרשם ב-16 במרץ 1926.",
+   "fr": "Le 19 janvier 1896, à huit heures et demie du matin, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-neuf ans, né à Oran, employé de commerce, demeurant à Oran, rue des Carrières, maison Valero, qui a présenté un enfant du sexe masculin né le dix-sept janvier à une heure du matin, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt-cinq ans, prénommé Maklouf Maxime. Témoins : Chaloum Obadia, vingt-neuf ans, employé, et Nathan DAHAN, vingt-quatre ans, employé. En marge : marié à Oran le 22 février 1926 avec Suzanne Jeanne Adèle Resches, mention du 16 mars 1926.",
+   "en": "On 19 January 1896, at half past eight in the morning, before Joseph JOHNER, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-nine, born at Oran, a commercial employee, living at Oran, rue des Carrières, Valero house, who presented a boy born on 17 January at one in the morning of his lawful union with Esther BEN OLLIEL, twenty-five, named Maklouf Maxime. Witnesses: Chaloum Obadia, twenty-nine, a clerk, and Nathan DAHAN, twenty-four, a clerk. In the margin: married at Oran on 22 February 1926 to Suzanne Jeanne Adèle Resches, noted on 16 March 1926."
+  },
+  "note": {
+   "he": "הילד נקרא על שם דודו Maklouf, אחיו של Abraham שנפטר ב-1887. התאריך והנישואין מאשרים את האילן של Jean Carcassonne. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’enfant porte le nom de son oncle Maklouf, frère d’Abraham mort en 1887. La date et le mariage confirment l’arbre de Jean Carcassonne. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The child carries the name of his uncle Maklouf, Abraham’s brother who died in 1887. The date and the marriage confirm Jean Carcassonne’s tree. Image: ANOM, the French overseas archives."
+  },
+  "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1896, acte 151 (bobine 00S105, vue 0362)."
  }
 ];
 const PLACES=[
@@ -10154,6 +10722,19 @@ const PLACES=[
   "lng": 2.9153,
   "region": "fr",
   "alt": "לנגמרק"
+ },
+ {
+  "id": "sceaux",
+  "name": "Sceaux",
+  "country": {
+   "he": "צרפת",
+   "en": "France",
+   "fr": "France"
+  },
+  "lat": 48.7789,
+  "lng": 2.2906,
+  "region": "fr",
+  "alt": "סו"
  }
 ];
 const PEOPLE=[
@@ -10343,6 +10924,82 @@ const PEOPLE=[
    "d220",
    "d230",
    "d234"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1855",
+      "d16"
+     ]
+    ],
+    "a": {
+     "he": "faubourg de Karguentah, אוראן",
+     "en": "faubourg de Karguentah, Oran",
+     "fr": "faubourg de Karguentah, Oran"
+    },
+    "at": "oran/faubourg de Karguentah",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1884",
+      "d50"
+     ]
+    ],
+    "a": {
+     "he": "77 rue de la Révolution, אוראן",
+     "en": "77 rue de la Révolution, Oran",
+     "fr": "77 rue de la Révolution, Oran"
+    },
+    "at": "oran/rue de la Révolution 77"
+   },
+   {
+    "s": [
+     [
+      "1887",
+      "d234"
+     ]
+    ],
+    "a": {
+     "he": "rue de la Révolution, בית האלמנה BOUHAIM, אוראן",
+     "en": "rue de la Révolution, the widow BOUHAIM’s house, Oran",
+     "fr": "rue de la Révolution, maison veuve BOUHAIM, Oran"
+    },
+    "at": "oran/rue de la Révolution",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1893",
+      "d8"
+     ],
+     [
+      "1912",
+      "d220"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   },
+   {
+    "s": [
+     [
+      "1921",
+      "d230"
+     ]
+    ],
+    "a": {
+     "he": "Vieux Village, Misserghin",
+     "en": "Vieux Village, Misserghin",
+     "fr": "Vieux Village, Misserghin"
+    }
+   }
   ]
  },
  {
@@ -10459,6 +11116,25 @@ const PEOPLE=[
    "d143",
    "d151",
    "d230"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1900",
+      "d1"
+     ],
+     [
+      "1903",
+      "d12"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -10490,10 +11166,6 @@ const PEOPLE=[
      "פועל יומי, סוחר"
     ],
     [
-     "מגורים",
-     "Misserghin"
-    ],
-    [
      "קשר",
      "אחיו של Samuel; הוא שרשם את Messaoud בעירייה"
     ],
@@ -10508,10 +11180,6 @@ const PEOPLE=[
      "day labourer, merchant"
     ],
     [
-     "Lived",
-     "Misserghin"
-    ],
-    [
      "Relation",
      "brother of Samuel; he registered Messaoud at the town hall"
     ],
@@ -10524,10 +11192,6 @@ const PEOPLE=[
     [
      "Profession",
      "journalier, commerçant"
-    ],
-    [
-     "Domicile",
-     "Misserghin"
     ],
     [
      "Lien",
@@ -10628,6 +11292,12 @@ const PEOPLE=[
    ],
    [
     "d233"
+   ],
+   [
+    "d256"
+   ],
+   [
+    "d255"
    ]
   ],
   "parents": [
@@ -10671,7 +11341,97 @@ const PEOPLE=[
    "d219",
    "d231",
    "d232",
-   "d233"
+   "d233",
+   "d256",
+   "d255"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1851",
+      "d101"
+     ]
+    ],
+    "a": {
+     "he": "rue de Zurich, אוראן",
+     "en": "rue de Zurich, Oran",
+     "fr": "rue de Zurich, Oran"
+    },
+    "now": "rue de Frenda",
+    "at": "oran/rue de Zurich",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1877",
+      "d148"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   },
+   {
+    "s": [
+     [
+      "1885",
+      "d114"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   },
+   {
+    "s": [
+     [
+      "1885",
+      "d165"
+     ]
+    ],
+    "a": {
+     "he": "79 rue de la Révolution, אוראן",
+     "en": "79 rue de la Révolution, Oran",
+     "fr": "79 rue de la Révolution, Oran"
+    },
+    "at": "oran/rue de la Révolution 79"
+   },
+   {
+    "s": [
+     [
+      "1887",
+      "d21"
+     ],
+     [
+      "1889",
+      "d30"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   },
+   {
+    "s": [
+     [
+      "1900",
+      "d1"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -10716,10 +11476,6 @@ const PEOPLE=[
     [
      "עיסוק",
      "אופה, עוזר במכולת"
-    ],
-    [
-     "מגורים",
-     "11 rue d’Austerlitz, אוראן, מ-1931"
     ],
     [
      "תיק צבאי",
@@ -10768,10 +11524,6 @@ const PEOPLE=[
      "baker, grocer’s assistant"
     ],
     [
-     "Lived",
-     "11 rue d’Austerlitz, Oran, from 1931"
-    ],
-    [
      "Army file",
      "number 2717, Oran recruitment office, class 1920"
     ],
@@ -10816,10 +11568,6 @@ const PEOPLE=[
     [
      "Profession",
      "boulanger, garçon épicier"
-    ],
-    [
-     "Domicile",
-     "11 rue d’Austerlitz, Oran, à partir de 1931"
     ],
     [
      "Dossier militaire",
@@ -10921,7 +11669,51 @@ const PEOPLE=[
     "fr": "division IV, pierre en hébreu"
    },
    "doc": "d121"
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1900",
+      "d1"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    },
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1922",
+      "d57"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   },
+   {
+    "s": [
+     [
+      "1931",
+      "d57"
+     ]
+    ],
+    "a": {
+     "he": "11 rue d’Austerlitz, אוראן",
+     "en": "11 rue d’Austerlitz, Oran",
+     "fr": "11 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 11"
+   }
+  ]
  },
  {
   "id": "az",
@@ -11093,7 +11885,40 @@ const PEOPLE=[
     "fr": "division IV, auprès de son mari"
    },
    "doc": "d121"
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1906",
+      "d177"
+     ]
+    ],
+    "a": {
+     "he": "9 rue de l’Aqueduc, אוראן",
+     "en": "9 rue de l’Aqueduc, Oran",
+     "fr": "9 rue de l’Aqueduc, Oran"
+    },
+    "at": "oran/9 rue de l’Aqueduc",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1931",
+      "d57"
+     ]
+    ],
+    "a": {
+     "he": "11 rue d’Austerlitz, אוראן",
+     "en": "11 rue d’Austerlitz, Oran",
+     "fr": "11 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 11",
+    "k": "h"
+   }
+  ]
  },
  {
   "id": "c1a",
@@ -11142,16 +11967,16 @@ const PEOPLE=[
      "הודיע על פטירת אמו ב-1867, בן 50, גנן, ולא ידע לקרוא ולחתום"
     ],
     [
-     "מגורים",
-     "אוראן: רחוב Zurich ב-1851, רחוב Austerlitz ב-1854, רחוב נפוליאון 10 ב-1867, ואחר כך Misserghin"
-    ],
-    [
      "כתיבת השם",
      "EL MEDIONI ו-MEDIONI הם אותו שם. בתעודה מ-1867 הוא נקרא Chaloum EL MÉDIONI"
     ],
     [
      "גילו במסמכים",
      "28 ביוני 1851, 29 בדצמבר 1854, 50 במרץ 1867, 49 באוקטובר 1867, 55 בספטמבר 1874, 78 בתעודת הפטירה ב-1892. שבע קריאות הפרושות על עשור, כפי שקורה אצל מי שנולד לפני שהיה רישום אזרחי"
+    ],
+    [
+     "בתעודת 1877",
+     "בן שישים ואחת, פועל יום ב-Oran, רשום כסבו של הנפטר"
     ]
    ],
    "en": [
@@ -11180,16 +12005,16 @@ const PEOPLE=[
      "declared his mother’s death in 1867, aged 50, a gardener, and could not read or sign"
     ],
     [
-     "Lived",
-     "Oran: rue de Zurich in 1851, rue d’Austerlitz in 1854, 10 rue Napoléon in 1867, and afterwards Misserghin"
-    ],
-    [
      "The name",
      "EL MEDIONI and MEDIONI are one name. A record of 1867 calls him Chaloum EL MÉDIONI"
     ],
     [
      "His age in the records",
      "Twenty-eight in June 1851, twenty-nine in December 1854, fifty in March 1867, forty-nine in October 1867, fifty-five in September 1874, seventy-eight on his death record in 1892. Seven readings spread over a decade, as happens with someone born before civil registration"
+    ],
+    [
+     "In the act of 1877",
+     "Sixty-one, a day labourer at Oran, named as the grandfather of the deceased"
     ]
    ],
    "fr": [
@@ -11218,16 +12043,16 @@ const PEOPLE=[
      "a déclaré le décès de sa mère en 1867, 50 ans, jardinier, ne sachant ni lire ni signer"
     ],
     [
-     "Domicile",
-     "Oran : rue de Zurich en 1851, rue d’Austerlitz en 1854, 10 rue Napoléon en 1867, puis Misserghin"
-    ],
-    [
      "Le nom",
      "EL MEDIONI et MEDIONI sont un seul nom. Un acte de 1867 l’appelle Chaloum EL MÉDIONI"
     ],
     [
      "Son âge dans les actes",
      "Vingt-huit en juin 1851, vingt-neuf en décembre 1854, cinquante en mars 1867, quarante-neuf en octobre 1867, cinquante-cinq en septembre 1874, soixante-dix-huit sur son acte de décès en 1892. Sept lectures étalées sur une dizaine d’années, comme il arrive pour quelqu’un né avant l’état civil"
+    ],
+    [
+     "Dans l’acte de 1877",
+     "Soixante et un ans, journalier à Oran, désigné comme le grand-père du défunt"
     ]
    ]
   },
@@ -11308,6 +12133,9 @@ const PEOPLE=[
    ],
    [
     "d230"
+   ],
+   [
+    "d256"
    ]
   ],
   "ext": [
@@ -11340,11 +12168,100 @@ const PEOPLE=[
    "d163",
    "d213",
    "d214",
-   "d230"
+   "d230",
+   "d256"
   ],
   "parents": [
    "smd",
    "zhs"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1851",
+      "d101"
+     ]
+    ],
+    "a": {
+     "he": "rue de Zurich, אוראן",
+     "en": "rue de Zurich, Oran",
+     "fr": "rue de Zurich, Oran"
+    },
+    "now": "rue de Frenda",
+    "at": "oran/rue de Zurich"
+   },
+   {
+    "s": [
+     [
+      "1854",
+      "d102"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, אוראן",
+     "en": "rue d’Austerlitz, Oran",
+     "fr": "rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz"
+   },
+   {
+    "s": [
+     [
+      "1855",
+      "d16"
+     ]
+    ],
+    "a": {
+     "he": "faubourg de Karguentah, אוראן",
+     "en": "faubourg de Karguentah, Oran",
+     "fr": "faubourg de Karguentah, Oran"
+    },
+    "at": "oran/faubourg de Karguentah"
+   },
+   {
+    "s": [
+     [
+      "1861",
+      "d168"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, אוראן",
+     "en": "rue d’Austerlitz, Oran",
+     "fr": "rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz"
+   },
+   {
+    "s": [
+     [
+      "1867",
+      "d91"
+     ]
+    ],
+    "a": {
+     "he": "10 rue Napoléon, אוראן",
+     "en": "10 rue Napoléon, Oran",
+     "fr": "10 rue Napoléon, Oran"
+    },
+    "at": "oran/rue Napoléon 10"
+   },
+   {
+    "s": [
+     [
+      "1877",
+      "d145"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -11509,6 +12426,97 @@ const PEOPLE=[
   "parents": [
    "nsy",
    "hte"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1851",
+      "d101"
+     ]
+    ],
+    "a": {
+     "he": "rue de Zurich, אוראן",
+     "en": "rue de Zurich, Oran",
+     "fr": "rue de Zurich, Oran"
+    },
+    "now": "rue de Frenda",
+    "at": "oran/rue de Zurich"
+   },
+   {
+    "s": [
+     [
+      "1854",
+      "d102"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, אוראן",
+     "en": "rue d’Austerlitz, Oran",
+     "fr": "rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1855",
+      "d16"
+     ]
+    ],
+    "a": {
+     "he": "faubourg de Karguentah, אוראן",
+     "en": "faubourg de Karguentah, Oran",
+     "fr": "faubourg de Karguentah, Oran"
+    },
+    "at": "oran/faubourg de Karguentah",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1861",
+      "d168"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, אוראן",
+     "en": "rue d’Austerlitz, Oran",
+     "fr": "rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1867",
+      "d91"
+     ]
+    ],
+    "a": {
+     "he": "10 rue Napoléon, אוראן",
+     "en": "10 rue Napoléon, Oran",
+     "fr": "10 rue Napoléon, Oran"
+    },
+    "at": "oran/rue Napoléon 10"
+   },
+   {
+    "s": [
+     [
+      "1877",
+      "d145"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -11539,12 +12547,12 @@ const PEOPLE=[
      "סנדלר"
     ],
     [
-     "מגורים",
-     "Boukanéfis, ליד Sidi-Bel-Abbès"
-    ],
-    [
      "נישואין",
      "5 במרץ 1885 בטטואן שבמרוקו. התאריך המדויק חוזר בשלוש מתעודות הלידה של ילדיו ב-Sidi-Bel-Abbès"
+    ],
+    [
+     "בחיים ב-1920 בערך",
+     "בתיק הצבאי של Raoul שני ההורים רשומים כגרים ב-Boukanéfis"
     ]
    ],
    "en": [
@@ -11557,12 +12565,12 @@ const PEOPLE=[
      "shoemaker"
     ],
     [
-     "Lived",
-     "Boukanéfis, near Sidi-Bel-Abbès"
-    ],
-    [
      "Married",
      "5 March 1885 at Tétouan in Morocco. The exact date is repeated in three of his children’s birth records at Sidi-Bel-Abbès"
+    ],
+    [
+     "Alive about 1920",
+     "Raoul’s army register records both parents as living at Boukanéfis"
     ]
    ],
    "fr": [
@@ -11575,19 +12583,19 @@ const PEOPLE=[
      "cordonnier"
     ],
     [
-     "Domicile",
-     "Boukanéfis, près de Sidi-Bel-Abbès"
-    ],
-    [
      "Mariage",
      "5 mars 1885 à Tétouan au Maroc. La date exacte revient dans trois des actes de naissance de ses enfants à Sidi-Bel-Abbès"
+    ],
+    [
+     "En vie vers 1920",
+     "Le registre matricule de Raoul porte les deux parents comme domiciliés à Boukanéfis"
     ]
    ]
   },
   "bio": {
-   "he": "סנדלר. לפי אילנות יוחסין ברשת נולד ב-Tétouan שבמרוקו, בסביבות 1851. ב-1885 נישא שם ל-Messaouda SANANES: את זה מציינת תעודת הלידה של בנם Raoul. בתם Rachel נולדה ב-Sidi-Bel-Abbès ב-1886, כך שהם עברו לאלג׳יריה זמן קצר אחרי הנישואין. ב-1900 גר בכפר Boukanéfis.",
-   "en": "A shoemaker. According to online family trees he was born at Tétouan in Morocco around 1851. In 1885 he married Messaouda SANANES there: the birth record of their son Raoul says so. Their daughter Rachel was born at Sidi-Bel-Abbès in 1886, so they moved to Algeria soon after the wedding. In 1900 he lived in the village of Boukanéfis.",
-   "fr": "Cordonnier. Selon des arbres en ligne, il naît à Tétouan, au Maroc, vers 1851. En 1885, il y épouse Messaouda SANANES : l’acte de naissance de leur fils Raoul le mentionne. Leur fille Rachel naît à Sidi-Bel-Abbès en 1886 ; ils sont donc passés en Algérie peu après le mariage. En 1900, il habite le village de Boukanéfis."
+   "he": "סנדלר. לפי אילנות יוחסין ברשת נולד ב-Tétouan שבמרוקו, בסביבות 1851. ב-1885 נישא שם ל-Messaouda SANANES: את זה מציינת תעודת הלידה של בנם Raoul. בתם Rachel נולדה ב-Sidi-Bel-Abbès ב-1886, כך שהם עברו לאלג׳יריה זמן קצר אחרי הנישואין. ב-1900 גר בכפר Boukanéfis. בתיק הצבאי של בנו Raoul, סביב 1920, הוא ואשתו רשומים כגרים ב-Boukanéfis, וזו העדות האחרונה שיש לנו שהיה בחיים. יום מותו אינו ידוע: הפנקסים של אלג׳יריה שאחרי 1905 אינם ברשת.",
+   "en": "A shoemaker. According to online family trees he was born at Tétouan in Morocco around 1851. In 1885 he married Messaouda SANANES there: the birth record of their son Raoul says so. Their daughter Rachel was born at Sidi-Bel-Abbès in 1886, so they moved to Algeria soon after the wedding. In 1900 he lived in the village of Boukanéfis. His son Raoul’s army register, about 1920, records him and his wife as living at Boukanéfis, which is the last proof we have that he was alive. When he died is unknown: the Algerian registers after 1905 are not online.",
+   "fr": "Cordonnier. Selon des arbres en ligne, il naît à Tétouan, au Maroc, vers 1851. En 1885, il y épouse Messaouda SANANES : l’acte de naissance de leur fils Raoul le mentionne. Leur fille Rachel naît à Sidi-Bel-Abbès en 1886 ; ils sont donc passés en Algérie peu après le mariage. En 1900, il habite le village de Boukanéfis. Le registre matricule de son fils Raoul, vers 1920, le porte avec son épouse comme domiciliés à Boukanéfis : c’est la dernière preuve que nous ayons qu’il vivait. La date de sa mort reste inconnue, les registres d’Algérie postérieurs à 1905 n’étant pas en ligne."
   },
   "src": [
    [
@@ -11634,6 +12642,86 @@ const PEOPLE=[
    "d104",
    "d169",
    "d170"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1886",
+      "d33"
+     ],
+     [
+      "1890",
+      "d24"
+     ]
+    ],
+    "a": {
+     "he": "rue Mogador, Sidi-Bel-Abbès",
+     "en": "rue Mogador, Sidi-Bel-Abbès",
+     "fr": "rue Mogador, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Mogador",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1892",
+      "d169"
+     ]
+    ],
+    "a": {
+     "he": "rue Lord Byron, Sidi-Bel-Abbès",
+     "en": "rue Lord Byron, Sidi-Bel-Abbès",
+     "fr": "rue Lord Byron, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Lord Byron"
+   },
+   {
+    "s": [
+     [
+      "1894",
+      "d34"
+     ],
+     [
+      "1895",
+      "d25"
+     ]
+    ],
+    "a": {
+     "he": "rue Lord Byron, Sidi-Bel-Abbès",
+     "en": "rue Lord Byron, Sidi-Bel-Abbès",
+     "fr": "rue Lord Byron, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Lord Byron",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1900",
+      "d10"
+     ]
+    ],
+    "a": {
+     "he": "Boukanéfis, ליד Sidi-Bel-Abbès",
+     "en": "Boukanéfis, near Sidi-Bel-Abbès",
+     "fr": "Boukanéfis, près de Sidi-Bel-Abbès"
+    }
+   },
+   {
+    "s": [
+     [
+      "1920",
+      "d58"
+     ]
+    ],
+    "a": {
+     "he": "Boukanéfis, ליד Sidi-Bel-Abbès",
+     "en": "Boukanéfis, near Sidi-Bel-Abbès",
+     "fr": "Boukanéfis, près de Sidi-Bel-Abbès"
+    }
+   }
   ]
  },
  {
@@ -11668,8 +12756,8 @@ const PEOPLE=[
      "Rachel 1886, Jacob 1890, Salomon 1894, Nissim 1895, Raoul 1900"
     ],
     [
-     "פטירה",
-     "ייתכן 19 באוגוסט 1904, לא אומת"
+     "בחיים ב-1920 בערך",
+     "בתיק הצבאי של Raoul שני ההורים רשומים כגרים ב-Boukanéfis"
     ]
    ],
    "en": [
@@ -11686,8 +12774,8 @@ const PEOPLE=[
      "Rachel 1886, Jacob 1890, Salomon 1894, Nissim 1895, Raoul 1900"
     ],
     [
-     "Died",
-     "possibly 19 August 1904, unverified"
+     "Alive about 1920",
+     "Raoul’s army register records both parents as living at Boukanéfis"
     ]
    ],
    "fr": [
@@ -11704,15 +12792,15 @@ const PEOPLE=[
      "Rachel 1886, Jacob 1890, Salomon 1894, Nissim 1895, Raoul 1900"
     ],
     [
-     "Décès",
-     "peut-être 19 août 1904, non vérifié"
+     "En vie vers 1920",
+     "Le registre matricule de Raoul porte les deux parents comme domiciliés à Boukanéfis"
     ]
    ]
   },
   "bio": {
-   "he": "נישאה ב-Tétouan ב-1885 וילדה חמישה ילדים לפחות בין 1886 ל-1900.\nב-19 באוגוסט 1904 נפטרה בבית החולים הצבאי ב-Sidi-Bel-Abbès אישה בשם זה, בת 38, בתם של Moïse SANANES ו-Mériem BENOIEL (קריאה משוערת). הגיל מתאים, אך אין בתעודה שם בעל ולכן הזיהוי לא ודאי.",
-   "en": "She married at Tétouan in 1885 and had at least five children between 1886 and 1900.\nOn 19 August 1904 a woman of this name, aged 38, daughter of Moïse SANANES and Mériem BENOIEL (tentative reading), died at the military hospital in Sidi-Bel-Abbès. The age fits, but no husband is named, so the identification is uncertain.",
-   "fr": "Mariée à Tétouan en 1885, elle a au moins cinq enfants entre 1886 et 1900.\nLe 19 août 1904, une femme de ce nom, âgée de 38 ans, fille de Moïse SANANES et de Mériem BENOIEL (lecture incertaine), meurt à l’hôpital militaire de Sidi-Bel-Abbès. L’âge concorde, mais aucun mari n’est nommé : l’identification reste incertaine."
+   "he": "נישאה ב-Tétouan ב-1885 וילדה חמישה ילדים לפחות בין 1886 ל-1900. בתיק הצבאי של בנה Raoul, שנערך סביב 1920, היא ובעלה רשומים כגרים ב-Boukanéfis, ולכן כנראה הייתה בחיים אז. האישה בשם זה שנפטרה ב-1904 בבית החולים הצבאי ב-Sidi-Bel-Abbès היא כנראה אישה אחרת.",
+   "fr": "Mariée à Tétouan en 1885, elle a au moins cinq enfants entre 1886 et 1900. Le registre matricule de son fils Raoul, dressé vers 1920, porte les deux parents comme domiciliés à Boukanéfis : elle était donc très probablement en vie à cette date. La femme du même nom morte en 1904 à l’hôpital militaire de Sidi-Bel-Abbès est sans doute une autre.",
+   "en": "Married at Tétouan in 1885, she had at least five children between 1886 and 1900. Her son Raoul’s army register, drawn up about 1920, records both parents as living at Boukanéfis, so she was very probably alive then. The woman of the same name who died in 1904 at the military hospital of Sidi-Bel-Abbès is probably another."
   },
   "src": [
    [
@@ -11763,6 +12851,87 @@ const PEOPLE=[
    "d169",
    "d170",
    "d212"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1886",
+      "d33"
+     ],
+     [
+      "1890",
+      "d24"
+     ]
+    ],
+    "a": {
+     "he": "rue Mogador, Sidi-Bel-Abbès",
+     "en": "rue Mogador, Sidi-Bel-Abbès",
+     "fr": "rue Mogador, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Mogador",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1892",
+      "d169"
+     ]
+    ],
+    "a": {
+     "he": "rue Lord Byron, Sidi-Bel-Abbès",
+     "en": "rue Lord Byron, Sidi-Bel-Abbès",
+     "fr": "rue Lord Byron, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Lord Byron"
+   },
+   {
+    "s": [
+     [
+      "1894",
+      "d34"
+     ],
+     [
+      "1895",
+      "d25"
+     ]
+    ],
+    "a": {
+     "he": "rue Lord Byron, Sidi-Bel-Abbès",
+     "en": "rue Lord Byron, Sidi-Bel-Abbès",
+     "fr": "rue Lord Byron, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Lord Byron",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1900",
+      "d10"
+     ]
+    ],
+    "a": {
+     "he": "Boukanéfis, ליד Sidi-Bel-Abbès",
+     "en": "Boukanéfis, near Sidi-Bel-Abbès",
+     "fr": "Boukanéfis, près de Sidi-Bel-Abbès"
+    },
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1920",
+      "d58"
+     ]
+    ],
+    "a": {
+     "he": "Boukanéfis, ליד Sidi-Bel-Abbès",
+     "en": "Boukanéfis, near Sidi-Bel-Abbès",
+     "fr": "Boukanéfis, près de Sidi-Bel-Abbès"
+    }
+   }
   ]
  },
  {
@@ -12059,10 +13228,6 @@ const PEOPLE=[
      "Sidi-Bel-Abbès, פברואר 1957"
     ],
     [
-     "מגורים",
-     "23 rue Wagram, אוראן (1936)"
-    ],
-    [
      "ילדים",
      "ארבעה: Paulette 1934, Simone, Sylviane 1936 ו-Jean-Pierre Isaac 1938, לפי עדות המשפחה. תיקו הצבאי מנה ארבעה בינואר 1941"
     ],
@@ -12097,10 +13262,6 @@ const PEOPLE=[
      "Sidi-Bel-Abbès, February 1957"
     ],
     [
-     "Lived",
-     "23 rue Wagram, Oran (1936)"
-    ],
-    [
      "Children",
      "four: Paulette 1934, Simone, Sylviane 1936 and Jean Pierre Isaac 1938, according to the family. His army file counted four in January 1941"
     ],
@@ -12133,10 +13294,6 @@ const PEOPLE=[
     [
      "Inhumation",
      "Sidi-Bel-Abbès, février 1957"
-    ],
-    [
-     "Domicile",
-     "23 rue Wagram, Oran (1936)"
     ],
     [
      "Enfants",
@@ -12211,6 +13368,23 @@ const PEOPLE=[
    "d175",
    "d176",
    "d181"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1936",
+      "d58"
+     ]
+    ],
+    "a": {
+     "he": "23 rue Wagram, אוראן",
+     "en": "23 rue Wagram, Oran",
+     "fr": "23 rue Wagram, Oran"
+    },
+    "now": "rue des Frères Hamida",
+    "at": "oran/rue Wagram 23"
+   }
   ]
  },
  {
@@ -12349,6 +13523,24 @@ const PEOPLE=[
    [
     "d10"
    ]
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1936",
+      "d58"
+     ]
+    ],
+    "a": {
+     "he": "23 rue Wagram, אוראן",
+     "en": "23 rue Wagram, Oran",
+     "fr": "23 rue Wagram, Oran"
+    },
+    "now": "rue des Frères Hamida",
+    "at": "oran/rue Wagram 23",
+    "k": "h"
+   }
   ]
  },
  {
@@ -12485,7 +13677,25 @@ const PEOPLE=[
    "d131",
    "d235"
   ],
-  "photo": "photos/georges-nehamia-portrait.jpg"
+  "photo": "photos/georges-nehamia-portrait.jpg",
+  "res": [
+   {
+    "s": [
+     [
+      "1931",
+      "d57"
+     ]
+    ],
+    "a": {
+     "he": "11 rue d’Austerlitz, אוראן",
+     "en": "11 rue d’Austerlitz, Oran",
+     "fr": "11 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 11",
+    "k": "h"
+   }
+  ]
  },
  {
   "id": "sy",
@@ -12645,7 +13855,25 @@ const PEOPLE=[
    "d123",
    "d132"
   ],
-  "photo": "photos/sylviane-portrait.jpg"
+  "photo": "photos/sylviane-portrait.jpg",
+  "res": [
+   {
+    "s": [
+     [
+      "1936",
+      "d58"
+     ]
+    ],
+    "a": {
+     "he": "23 rue Wagram, אוראן",
+     "en": "23 rue Wagram, Oran",
+     "fr": "23 rue Wagram, Oran"
+    },
+    "now": "rue des Frères Hamida",
+    "at": "oran/rue Wagram 23",
+    "k": "h"
+   }
+  ]
  },
  {
   "id": "es",
@@ -12678,10 +13906,6 @@ const PEOPLE=[
     [
      "עיסוק",
      "מוכרת"
-    ],
-    [
-     "מגורים",
-     "44 rue Basfroi, פריז (1936); 24 rue des Martyrs, פריז (1943)"
     ],
     [
      "גירוש",
@@ -12734,10 +13958,6 @@ const PEOPLE=[
      "saleswoman"
     ],
     [
-     "Lived",
-     "44 rue Basfroi, Paris (1936); 24 rue des Martyrs, Paris (1943)"
-    ],
-    [
      "Deported",
      "convoy 61, 28 October 1943"
     ],
@@ -12786,10 +14006,6 @@ const PEOPLE=[
     [
      "Profession",
      "vendeuse"
-    ],
-    [
-     "Domicile",
-     "44 rue Basfroi, Paris (1936) ; 24 rue des Martyrs, Paris (1943)"
     ],
     [
      "Déportation",
@@ -12900,6 +14116,81 @@ const PEOPLE=[
    "d123",
    "d124",
    "d74"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1903",
+      "d12"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    },
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1926",
+      "d74"
+     ]
+    ],
+    "a": {
+     "he": "5 rue Lapasset, Mostaganem",
+     "en": "5 rue Lapasset, Mostaganem",
+     "fr": "5 rue Lapasset, Mostaganem"
+    },
+    "at": "mostaganem/rue Lapasset 5",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1931",
+      "d74"
+     ]
+    ],
+    "a": {
+     "he": "6 rue de Paris, אוראן",
+     "en": "6 rue de Paris, Oran",
+     "fr": "6 rue de Paris, Oran"
+    },
+    "now": "rue du 17 Octobre",
+    "at": "oran/rue de Paris 6",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1936",
+      "d56"
+     ]
+    ],
+    "a": {
+     "he": "44 rue Basfroi, פריז",
+     "en": "44 rue Basfroi, Paris",
+     "fr": "44 rue Basfroi, Paris"
+    },
+    "at": "paris/rue Basfroi 44"
+   },
+   {
+    "s": [
+     [
+      "1943",
+      "d110"
+     ]
+    ],
+    "a": {
+     "he": "24 rue des Martyrs, פריז",
+     "en": "24 rue des Martyrs, Paris",
+     "fr": "24 rue des Martyrs, Paris"
+    },
+    "at": "paris/rue des Martyrs 24"
+   }
   ]
  },
  {
@@ -12929,10 +14220,6 @@ const PEOPLE=[
     [
      "נישואין",
      "26 במרץ 1924, Misserghin, עם Esther MEDIONI"
-    ],
-    [
-     "מגורים",
-     "Mostaganem 1926, אוראן 1931, פריז מספטמבר 1935"
     ],
     [
      "לא במאגרי השואה",
@@ -12965,10 +14252,6 @@ const PEOPLE=[
      "26 March 1924, Misserghin, to Esther MEDIONI"
     ],
     [
-     "Lived",
-     "Mostaganem 1926, Oran 1931, Paris from September 1935"
-    ],
-    [
      "Not in the Shoah databases",
      "Yad Vashem, the Paris Shoah museum, and his son’s Page of Testimony"
     ],
@@ -12997,10 +14280,6 @@ const PEOPLE=[
     [
      "Mariage",
      "26 mars 1924, Misserghin, avec Esther MEDIONI"
-    ],
-    [
-     "Domiciles",
-     "Mostaganem 1926, Oran 1931, Paris à partir de septembre 1935"
     ],
     [
      "Absent des bases de la Shoah",
@@ -13083,6 +14362,80 @@ const PEOPLE=[
   "parents": [
    "bra",
    "sea"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1919",
+      "d74"
+     ]
+    ],
+    "a": {
+     "he": "26 rue de Wagram, אוראן",
+     "en": "26 rue de Wagram, Oran",
+     "fr": "26 rue de Wagram, Oran"
+    },
+    "now": "rue des Frères Hamida",
+    "at": "oran/rue de Wagram 26"
+   },
+   {
+    "s": [
+     [
+      "1926",
+      "d74"
+     ]
+    ],
+    "a": {
+     "he": "5 rue Lapasset, Mostaganem",
+     "en": "5 rue Lapasset, Mostaganem",
+     "fr": "5 rue Lapasset, Mostaganem"
+    },
+    "at": "mostaganem/rue Lapasset 5"
+   },
+   {
+    "s": [
+     [
+      "1931",
+      "d74"
+     ]
+    ],
+    "a": {
+     "he": "6 rue de Paris, אוראן",
+     "en": "6 rue de Paris, Oran",
+     "fr": "6 rue de Paris, Oran"
+    },
+    "now": "rue du 17 Octobre",
+    "at": "oran/rue de Paris 6"
+   },
+   {
+    "s": [
+     [
+      "1935",
+      "d74"
+     ]
+    ],
+    "a": {
+     "he": "rue Basfroi, פריז",
+     "en": "rue Basfroi, Paris",
+     "fr": "rue Basfroi, Paris"
+    },
+    "at": "paris/rue Basfroi"
+   },
+   {
+    "s": [
+     [
+      "1936",
+      "d56"
+     ]
+    ],
+    "a": {
+     "he": "44 rue Basfroi, פריז",
+     "en": "44 rue Basfroi, Paris",
+     "fr": "44 rue Basfroi, Paris"
+    },
+    "at": "paris/rue Basfroi 44"
+   }
   ]
  },
  {
@@ -13186,6 +14539,38 @@ const PEOPLE=[
     "INSEE / matchID",
     "https://deces.matchid.io/id/fe1Uvkr7tX2e"
    ]
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1931",
+      "d74"
+     ]
+    ],
+    "a": {
+     "he": "6 rue de Paris, אוראן",
+     "en": "6 rue de Paris, Oran",
+     "fr": "6 rue de Paris, Oran"
+    },
+    "now": "rue du 17 Octobre",
+    "at": "oran/rue de Paris 6",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1936",
+      "d56"
+     ]
+    ],
+    "a": {
+     "he": "44 rue Basfroi, פריז",
+     "en": "44 rue Basfroi, Paris",
+     "fr": "44 rue Basfroi, Paris"
+    },
+    "at": "paris/rue Basfroi 44"
+   }
   ]
  },
  {
@@ -13320,6 +14705,22 @@ const PEOPLE=[
     "INSEE / matchID",
     "https://deces.matchid.io/id/a3z3Vd84Xh1Q"
    ]
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1936",
+      "d56"
+     ]
+    ],
+    "a": {
+     "he": "44 rue Basfroi, פריז",
+     "en": "44 rue Basfroi, Paris",
+     "fr": "44 rue Basfroi, Paris"
+    },
+    "at": "paris/rue Basfroi 44"
+   }
   ]
  },
  {
@@ -13551,7 +14952,22 @@ const PEOPLE=[
     "fr": "tombe 5530"
    },
    "doc": "d109"
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1918",
+      "d109"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
+  ]
  },
  {
   "id": "erb",
@@ -13678,6 +15094,37 @@ const PEOPLE=[
    "d220",
    "d230",
    "d234"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1884",
+      "d50"
+     ]
+    ],
+    "a": {
+     "he": "77 rue de la Révolution, אוראן",
+     "en": "77 rue de la Révolution, Oran",
+     "fr": "77 rue de la Révolution, Oran"
+    },
+    "at": "oran/rue de la Révolution 77",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1887",
+      "d234"
+     ]
+    ],
+    "a": {
+     "he": "rue de la Révolution, בית האלמנה BOUHAIM, אוראן",
+     "en": "rue de la Révolution, the widow BOUHAIM’s house, Oran",
+     "fr": "rue de la Révolution, maison veuve BOUHAIM, Oran"
+    },
+    "at": "oran/rue de la Révolution"
+   }
   ]
  },
  {
@@ -13834,6 +15281,23 @@ const PEOPLE=[
    [
     "d143"
    ]
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1884",
+      "d50"
+     ]
+    ],
+    "a": {
+     "he": "77 rue de la Révolution, אוראן",
+     "en": "77 rue de la Révolution, Oran",
+     "fr": "77 rue de la Révolution, Oran"
+    },
+    "at": "oran/rue de la Révolution 77",
+    "k": "h"
+   }
   ]
  },
  {
@@ -13915,6 +15379,22 @@ const PEOPLE=[
    [
     "d242"
    ]
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1918",
+      "d238"
+     ]
+    ],
+    "a": {
+     "he": "בבניין העירייה, Valmy",
+     "en": "at the town hall, Valmy",
+     "fr": "à la mairie, Valmy"
+    },
+    "k": "h"
+   }
   ]
  },
  {
@@ -14004,6 +15484,21 @@ const PEOPLE=[
    [
     "d242"
    ]
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1918",
+      "d238"
+     ]
+    ],
+    "a": {
+     "he": "בבניין העירייה, Valmy",
+     "en": "at the town hall, Valmy",
+     "fr": "à la mairie, Valmy"
+    }
+   }
   ]
  },
  {
@@ -14071,6 +15566,23 @@ const PEOPLE=[
   "docs": [
    "d33",
    "d169"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1892",
+      "d169"
+     ]
+    ],
+    "a": {
+     "he": "rue Lord Byron, Sidi-Bel-Abbès",
+     "en": "rue Lord Byron, Sidi-Bel-Abbès",
+     "fr": "rue Lord Byron, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Lord Byron",
+    "k": "h"
+   }
   ]
  },
  {
@@ -14181,6 +15693,83 @@ const PEOPLE=[
   "parents": [
    "aab",
    "eam"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1907",
+      "d47"
+     ]
+    ],
+    "a": {
+     "he": "rue Flatters, Sidi-Bel-Abbès",
+     "en": "rue Flatters, Sidi-Bel-Abbès",
+     "fr": "rue Flatters, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Flatters",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1908",
+      "d181"
+     ]
+    ],
+    "a": {
+     "he": "8 rue Flatters, Sidi-Bel-Abbès",
+     "en": "8 rue Flatters, Sidi-Bel-Abbès",
+     "fr": "8 rue Flatters, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Flatters 8",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1911",
+      "d171"
+     ]
+    ],
+    "a": {
+     "he": "rue Flatters, Sidi-Bel-Abbès",
+     "en": "rue Flatters, Sidi-Bel-Abbès",
+     "fr": "rue Flatters, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Flatters",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1913",
+      "d210"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, Sidi-Bel-Abbès",
+     "en": "rue d’Austerlitz, Sidi-Bel-Abbès",
+     "fr": "rue d’Austerlitz, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue d’Austerlitz",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1914",
+      "d211"
+     ]
+    ],
+    "a": {
+     "he": "7 rue d’Austerlitz, Sidi-Bel-Abbès",
+     "en": "7 rue d’Austerlitz, Sidi-Bel-Abbès",
+     "fr": "7 rue d’Austerlitz, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue d’Austerlitz 7",
+    "k": "b"
+   }
   ]
  },
  {
@@ -14255,6 +15844,83 @@ const PEOPLE=[
    "d210",
    "d211",
    "d229"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1907",
+      "d47"
+     ]
+    ],
+    "a": {
+     "he": "rue Flatters, Sidi-Bel-Abbès",
+     "en": "rue Flatters, Sidi-Bel-Abbès",
+     "fr": "rue Flatters, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Flatters",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1908",
+      "d181"
+     ]
+    ],
+    "a": {
+     "he": "8 rue Flatters, Sidi-Bel-Abbès",
+     "en": "8 rue Flatters, Sidi-Bel-Abbès",
+     "fr": "8 rue Flatters, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Flatters 8",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1911",
+      "d171"
+     ]
+    ],
+    "a": {
+     "he": "rue Flatters, Sidi-Bel-Abbès",
+     "en": "rue Flatters, Sidi-Bel-Abbès",
+     "fr": "rue Flatters, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Flatters",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1913",
+      "d210"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, Sidi-Bel-Abbès",
+     "en": "rue d’Austerlitz, Sidi-Bel-Abbès",
+     "fr": "rue d’Austerlitz, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue d’Austerlitz",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1914",
+      "d211"
+     ]
+    ],
+    "a": {
+     "he": "7 rue d’Austerlitz, Sidi-Bel-Abbès",
+     "en": "7 rue d’Austerlitz, Sidi-Bel-Abbès",
+     "fr": "7 rue d’Austerlitz, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue d’Austerlitz 7",
+    "k": "b"
+   }
   ]
  },
  {
@@ -14340,6 +16006,26 @@ const PEOPLE=[
    [
     "d228"
    ]
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1906",
+      "d177"
+     ],
+     [
+      "1909",
+      "d224"
+     ]
+    ],
+    "a": {
+     "he": "9 rue de l’Aqueduc, אוראן",
+     "en": "9 rue de l’Aqueduc, Oran",
+     "fr": "9 rue de l’Aqueduc, Oran"
+    },
+    "at": "oran/9 rue de l’Aqueduc"
+   }
   ]
  },
  {
@@ -14432,6 +16118,26 @@ const PEOPLE=[
    "d177",
    "d224",
    "d226"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1906",
+      "d177"
+     ],
+     [
+      "1909",
+      "d224"
+     ]
+    ],
+    "a": {
+     "he": "9 rue de l’Aqueduc, אוראן",
+     "en": "9 rue de l’Aqueduc, Oran",
+     "fr": "9 rue de l’Aqueduc, Oran"
+    },
+    "at": "oran/9 rue de l’Aqueduc"
+   }
   ]
  },
  {
@@ -14581,6 +16287,21 @@ const PEOPLE=[
   ],
   "spouse": [
    "for"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1921",
+      "d230"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -14694,6 +16415,24 @@ const PEOPLE=[
    [
     "d101"
    ]
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1851",
+      "d101"
+     ]
+    ],
+    "a": {
+     "he": "rue de Zurich, אוראן",
+     "en": "rue de Zurich, Oran",
+     "fr": "rue de Zurich, Oran"
+    },
+    "now": "rue de Frenda",
+    "at": "oran/rue de Zurich",
+    "k": "h"
+   }
   ]
  },
  {
@@ -14757,6 +16496,24 @@ const PEOPLE=[
    [
     "d102"
    ]
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1854",
+      "d102"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, אוראן",
+     "en": "rue d’Austerlitz, Oran",
+     "fr": "rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz",
+    "k": "h"
+   }
   ]
  },
  {
@@ -14867,6 +16624,21 @@ const PEOPLE=[
   ],
   "spouse": [
    "mkl"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1877",
+      "d145"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -14951,6 +16723,21 @@ const PEOPLE=[
     "d60",
     ""
    ]
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1877",
+      "d145"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -15312,6 +17099,68 @@ const PEOPLE=[
   ],
   "spouse": [
    "sbd"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1861",
+      "d168"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, אוראן",
+     "en": "rue d’Austerlitz, Oran",
+     "fr": "rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1890",
+      "d55"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   },
+   {
+    "s": [
+     [
+      "1891",
+      "d172"
+     ]
+    ],
+    "a": {
+     "he": "3 rue de Tlemcen, אוראן",
+     "en": "3 rue de Tlemcen, Oran",
+     "fr": "3 rue de Tlemcen, Oran"
+    },
+    "at": "oran/rue de Tlemcen 3",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1893",
+      "d173"
+     ]
+    ],
+    "a": {
+     "he": "10 rue Mac Mahon, אוראן",
+     "en": "10 rue Mac Mahon, Oran",
+     "fr": "10 rue Mac Mahon, Oran"
+    },
+    "now": "rue Ould Cadi Setti",
+    "at": "oran/rue Mac Mahon 10",
+    "k": "h"
+   }
   ]
  },
  {
@@ -15402,6 +17251,37 @@ const PEOPLE=[
    [
     "d173"
    ]
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1891",
+      "d172"
+     ]
+    ],
+    "a": {
+     "he": "3 rue de Tlemcen, אוראן",
+     "en": "3 rue de Tlemcen, Oran",
+     "fr": "3 rue de Tlemcen, Oran"
+    },
+    "at": "oran/rue de Tlemcen 3"
+   },
+   {
+    "s": [
+     [
+      "1893",
+      "d173"
+     ]
+    ],
+    "a": {
+     "he": "10 rue Mac Mahon, אוראן",
+     "en": "10 rue Mac Mahon, Oran",
+     "fr": "10 rue Mac Mahon, Oran"
+    },
+    "now": "rue Ould Cadi Setti",
+    "at": "oran/rue Mac Mahon 10"
+   }
   ]
  },
  {
@@ -15519,6 +17399,40 @@ const PEOPLE=[
   "children": [
    "isr",
    "jsp"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1867",
+      "d91"
+     ]
+    ],
+    "a": {
+     "he": "10 rue Napoléon, אוראן",
+     "en": "10 rue Napoléon, Oran",
+     "fr": "10 rue Napoléon, Oran"
+    },
+    "at": "oran/rue Napoléon 10",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1898",
+      "d19"
+     ],
+     [
+      "1900",
+      "d7"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -15610,10 +17524,6 @@ const PEOPLE=[
      "עובד חנות, מנהל חשבונות"
     ],
     [
-     "מגורים",
-     "Marseille (1919), Oujda (1930)"
-    ],
-    [
      "לידה",
      "28 בדצמבר 1895, Sidi-Bel-Abbès, rue Lord Byron"
     ]
@@ -15628,10 +17538,6 @@ const PEOPLE=[
      "shop employee, accountant"
     ],
     [
-     "Lived",
-     "Marseille (1919), Oujda (1930)"
-    ],
-    [
      "Born",
      "28 December 1895 at Sidi-Bel-Abbès, rue Lord Byron"
     ]
@@ -15644,10 +17550,6 @@ const PEOPLE=[
     [
      "Profession",
      "employé de commerce, comptable"
-    ],
-    [
-     "Domicile",
-     "Marseille (1919), Oujda (1930)"
     ],
     [
      "Naissance",
@@ -15681,6 +17583,35 @@ const PEOPLE=[
   ],
   "spouse": [
    "mhg"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1919",
+      "d59"
+     ]
+    ],
+    "a": {
+     "he": "15 rue Beauvoin, Marseille",
+     "en": "15 rue Beauvoin, Marseille",
+     "fr": "15 rue Beauvoin, Marseille"
+    },
+    "at": "marseille/rue Beauvoin 15"
+   },
+   {
+    "s": [
+     [
+      "1930",
+      "d59"
+     ]
+    ],
+    "a": {
+     "he": "Oujda",
+     "en": "Oujda",
+     "fr": "Oujda"
+    }
+   }
   ]
  },
  {
@@ -15987,10 +17918,6 @@ const PEOPLE=[
      "סבל, ולאחר מכן סוכן"
     ],
     [
-     "מגורים",
-     "אוראן, rue d’Austerlitz"
-    ],
-    [
      "פטירה",
      "13 בנובמבר 1877, אוראן, בביתו"
     ],
@@ -16009,10 +17936,6 @@ const PEOPLE=[
      "porter, later commission agent"
     ],
     [
-     "Lived",
-     "Oran, rue d’Austerlitz"
-    ],
-    [
      "Died",
      "13 November 1877, Oran, at home"
     ],
@@ -16029,10 +17952,6 @@ const PEOPLE=[
     [
      "Profession",
      "portefaix, puis commissionnaire"
-    ],
-    [
-     "Domicile",
-     "Oran, rue d’Austerlitz"
     ],
     [
      "Décès",
@@ -16068,6 +17987,86 @@ const PEOPLE=[
   "parents": [
    "lib",
    "sra"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1859",
+      "d150"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, אוראן",
+     "en": "rue d’Austerlitz, Oran",
+     "fr": "rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1867",
+      "d151"
+     ]
+    ],
+    "a": {
+     "he": "rue Napoléon, אוראן",
+     "en": "rue Napoléon, Oran",
+     "fr": "rue Napoléon, Oran"
+    },
+    "at": "oran/rue Napoléon",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1872",
+      "d152"
+     ]
+    ],
+    "a": {
+     "he": "7 rue d’Austerlitz, אוראן",
+     "en": "7 rue d’Austerlitz, Oran",
+     "fr": "7 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 7",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1874",
+      "d153"
+     ]
+    ],
+    "a": {
+     "he": "7 rue de Wagram, אוראן",
+     "en": "7 rue de Wagram, Oran",
+     "fr": "7 rue de Wagram, Oran"
+    },
+    "now": "rue des Frères Hamida",
+    "at": "oran/rue de Wagram 7",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1877",
+      "d149"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, אוראן",
+     "en": "rue d’Austerlitz, Oran",
+     "fr": "rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz"
+   }
   ]
  },
  {
@@ -16139,10 +18138,6 @@ const PEOPLE=[
     [
      "אלמנות",
      "מנובמבר 1877"
-    ],
-    [
-     "מגורים",
-     "אוראן, ולאחר מכן Misserghin"
     ]
    ],
    "en": [
@@ -16157,10 +18152,6 @@ const PEOPLE=[
     [
      "Widowed",
      "from November 1877"
-    ],
-    [
-     "Lived",
-     "Oran, later Misserghin"
     ]
    ],
    "fr": [
@@ -16175,10 +18166,6 @@ const PEOPLE=[
     [
      "Veuvage",
      "depuis novembre 1877"
-    ],
-    [
-     "Domicile",
-     "Oran, puis Misserghin"
     ]
    ]
   },
@@ -16201,6 +18188,100 @@ const PEOPLE=[
    "d157",
    "d158",
    "d223"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1859",
+      "d150"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, אוראן",
+     "en": "rue d’Austerlitz, Oran",
+     "fr": "rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1867",
+      "d151"
+     ]
+    ],
+    "a": {
+     "he": "rue Napoléon, אוראן",
+     "en": "rue Napoléon, Oran",
+     "fr": "rue Napoléon, Oran"
+    },
+    "at": "oran/rue Napoléon",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1872",
+      "d152"
+     ]
+    ],
+    "a": {
+     "he": "7 rue d’Austerlitz, אוראן",
+     "en": "7 rue d’Austerlitz, Oran",
+     "fr": "7 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 7",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1874",
+      "d153"
+     ]
+    ],
+    "a": {
+     "he": "7 rue de Wagram, אוראן",
+     "en": "7 rue de Wagram, Oran",
+     "fr": "7 rue de Wagram, Oran"
+    },
+    "now": "rue des Frères Hamida",
+    "at": "oran/rue de Wagram 7",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1877",
+      "d149"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, אוראן",
+     "en": "rue d’Austerlitz, Oran",
+     "fr": "rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1900",
+      "d36"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -16279,6 +18360,12 @@ const PEOPLE=[
    ],
    [
     "d232"
+   ],
+   [
+    "d256"
+   ],
+   [
+    "d255"
    ]
   ],
   "ext": [],
@@ -16348,7 +18435,68 @@ const PEOPLE=[
    "d219",
    "d231",
    "d232",
-   "d233"
+   "d233",
+   "d256",
+   "d255"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1877",
+      "d148"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   },
+   {
+    "s": [
+     [
+      "1885",
+      "d114"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   },
+   {
+    "s": [
+     [
+      "1885",
+      "d165"
+     ]
+    ],
+    "a": {
+     "he": "79 rue de la Révolution, אוראן",
+     "en": "79 rue de la Révolution, Oran",
+     "fr": "79 rue de la Révolution, Oran"
+    },
+    "at": "oran/rue de la Révolution 79"
+   },
+   {
+    "s": [
+     [
+      "1887",
+      "d21"
+     ],
+     [
+      "1889",
+      "d30"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -17050,6 +19198,21 @@ const PEOPLE=[
   "docs": [
    "d18",
    "d19"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1898",
+      "d19"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -17204,6 +19367,22 @@ const PEOPLE=[
   ],
   "spouse": [
    "mrs"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1898",
+      "d19"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    },
+    "k": "h"
+   }
   ]
  },
  {
@@ -17219,6 +19398,9 @@ const PEOPLE=[
    ],
    [
     "d163"
+   ],
+   [
+    "d256"
    ]
   ],
   "ext": [],
@@ -17235,6 +19417,10 @@ const PEOPLE=[
     [
      "פטירה",
      "8 בספטמבר 1877 באוראן, rue d’Austerlitz 34, בגיל עשרים חודשים. סבו Chaloum הוא שהצהיר על הפטירה"
+    ],
+    [
+     "העד השני",
+     "Yamin BENITAH, רוכל בן 35 מ-Oran"
     ]
    ],
    "en": [
@@ -17245,6 +19431,10 @@ const PEOPLE=[
     [
      "Died",
      "8 September 1877 at Oran, rue d’Austerlitz 34, aged twenty months. His grandfather Chaloum declared the death"
+    ],
+    [
+     "Second declarant",
+     "Yamin BENITAH, a pedlar of 35, of Oran"
     ]
    ],
    "fr": [
@@ -17255,6 +19445,10 @@ const PEOPLE=[
     [
      "Décès",
      "8 septembre 1877 à Oran, rue d’Austerlitz 34, à vingt mois. C’est son grand-père Chaloum qui a déclaré le décès"
+    ],
+    [
+     "Second déclarant",
+     "Yamin BENITAH, colporteur de 35 ans, d’Oran"
     ]
    ]
   },
@@ -17265,7 +19459,8 @@ const PEOPLE=[
   },
   "docs": [
    "d27",
-   "d163"
+   "d163",
+   "d256"
   ]
  },
  {
@@ -17680,6 +19875,21 @@ const PEOPLE=[
   "children": [
    "cec",
    "el2"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1906",
+      "d241"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -17772,6 +19982,21 @@ const PEOPLE=[
    "d198",
    "d199",
    "d241"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1906",
+      "d241"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
   ]
  },
  {
@@ -18017,7 +20242,26 @@ const PEOPLE=[
    "d230",
    "d241"
   ],
-  "ext": []
+  "ext": [],
+  "res": [
+   {
+    "s": [
+     [
+      "1900",
+      "d36"
+     ],
+     [
+      "1921",
+      "d230"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    }
+   }
+  ]
  },
  {
   "id": "anc",
@@ -19074,6 +21318,23 @@ const PEOPLE=[
   "parents": [
    "mt8",
    "fh8"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1858",
+      "d178"
+     ]
+    ],
+    "a": {
+     "he": "rue de Zurich, בבית בנה Joseph, אוראן",
+     "en": "rue de Zurich, at her son Joseph’s, Oran",
+     "fr": "rue de Zurich, chez son fils Joseph, Oran"
+    },
+    "now": "rue de Frenda",
+    "at": "oran/rue de Zurich"
+   }
   ]
  },
  {
@@ -19257,6 +21518,23 @@ const PEOPLE=[
   },
   "children": [
    "mdr"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1867",
+      "d90"
+     ]
+    ],
+    "a": {
+     "he": "rue Friedland, אוראן",
+     "en": "rue Friedland, Oran",
+     "fr": "rue Friedland, Oran"
+    },
+    "now": "rue Benguasmia Chadly Mohamed",
+    "at": "oran/rue Friedland"
+   }
   ]
  },
  {
@@ -19503,7 +21781,25 @@ const PEOPLE=[
    "he": "אחותה הבכורה של Sylviane. הקשר עומד על עדות המשפחה מ-26 בדצמבר 2026. בקובץ הפטירות הצרפתי היא רשומה כילידת מחוז אוראן ב-1934, והיא חיה בפריז עד סוף ימיה. תעודת הפטירה המלאה שלה עוד תיתן את שמות ההורים.\nבאילן של vcaliselevy ב-Geneanet מופיעות שתי בנות של Raoul ששמן מוסתר: אחת נשואה ל-Jean SONIGO והשנייה לאדם בשם ISRAEL. Simone היא אשתו של SONIGO, ולכן השנייה היא Paulette. זו מסקנה שלי ולא תעודה.",
    "en": "Sylviane’s eldest sister. The link rests on the family’s testimony of 26 December 2026. The French death file records her as born in the department of Oran in 1934, and she lived in Paris to the end of her life. Her full death record would still give the parents’ names.\nThe vcaliselevy tree on Geneanet shows two daughters of Raoul whose names are hidden, one married to Jean SONIGO and the other to a man named ISRAEL. Simone is SONIGO’s wife, so the other is Paulette. That is my inference and not a record.",
    "fr": "Sœur aînée de Sylviane. Le lien repose sur le témoignage de la famille du 26 décembre 2026. Le fichier des décès la donne née dans le département d’Oran en 1934 ; elle a vécu à Paris jusqu’à sa mort. Son acte de décès complet donnerait encore le nom des parents.\nL’arbre vcaliselevy sur Geneanet montre deux filles de Raoul au prénom masqué, l’une mariée à Jean SONIGO et l’autre à un nommé ISRAEL. Simone étant l’épouse de SONIGO, l’autre est Paulette. C’est une déduction de ma part, non un acte."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1936",
+      "d58"
+     ]
+    ],
+    "a": {
+     "he": "23 rue Wagram, אוראן",
+     "en": "23 rue Wagram, Oran",
+     "fr": "23 rue Wagram, Oran"
+    },
+    "now": "rue des Frères Hamida",
+    "at": "oran/rue Wagram 23",
+    "k": "h"
+   }
+  ]
  },
  {
   "id": "jo7",
@@ -19521,7 +21817,8 @@ const PEOPLE=[
   "docs": [
    "d93",
    "d148",
-   "d162"
+   "d162",
+   "d255"
   ],
   "src": [
    [
@@ -19532,6 +21829,9 @@ const PEOPLE=[
    ],
    [
     "d162"
+   ],
+   [
+    "d255"
    ]
   ],
   "ext": [],
@@ -19544,6 +21844,10 @@ const PEOPLE=[
     [
      "פטירה",
      "24 בדצמבר 1877, אוראן, רחוב Wagram, יומיים אחרי שנולד"
+    ],
+    [
+     "העדים בפטירתו",
+     "Eliaou HALIFA, רפד מזרנים בן 62, ו-Makhlouf DAHAN, סוחר בגדים משומשים בן 55"
     ]
    ],
    "en": [
@@ -19554,6 +21858,10 @@ const PEOPLE=[
     [
      "Died",
      "24 December 1877, Oran, rue Wagram, two days after he was born"
+    ],
+    [
+     "Witnesses at the death",
+     "Eliaou HALIFA, mattress maker, 62, and Makhlouf DAHAN, dealer in second-hand clothes, 55"
     ]
    ],
    "fr": [
@@ -19564,6 +21872,10 @@ const PEOPLE=[
     [
      "Décès",
      "24 décembre 1877, Oran, rue Wagram, deux jours après sa naissance"
+    ],
+    [
+     "Témoins au décès",
+     "Eliaou HALIFA, matelassier, 62 ans, et Makhlouf DAHAN, fripier, 55 ans"
     ]
    ]
   },
@@ -19571,7 +21883,23 @@ const PEOPLE=[
    "he": "בנם של Eliaou MEDIONI ו-Rachel TOUBOUL, שנולד ב-Misserghin וחי שלושה ימים. אחיו Isaac Eliaou נפטר אף הוא בינקותו, שנה קודם לכן.",
    "en": "A son of Eliaou MEDIONI and Rachel TOUBOUL, born at Misserghin, who lived three days. His brother Isaac Eliaou also died in infancy, a year earlier.",
    "fr": "Fils d’Eliaou MEDIONI et de Rachel TOUBOUL, né à Misserghin, mort à trois jours. Son frère Isaac Eliaou était mort en bas âge l’année précédente."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1877",
+      "d148"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    },
+    "k": "h"
+   }
+  ]
  },
  {
   "id": "mfb",
@@ -19697,7 +22025,8 @@ const PEOPLE=[
    "d104",
    "d113",
    "d119",
-   "d94"
+   "d94",
+   "d259"
   ],
   "src": [
    [
@@ -19717,6 +22046,9 @@ const PEOPLE=[
    ],
    [
     "d94"
+   ],
+   [
+    "d259"
    ]
   ],
   "ext": [],
@@ -19816,7 +22148,24 @@ const PEOPLE=[
    "he": "אחיו של Chaloum, ורב באוראן. הוא נפטר ב-1 ביוני 1851 בן 47, ברחוב Zurich, שבו גר באותה שנה גם Chaloum. אשתו Zahra הייתה אז בחיים, ובנו Samuel היה בן שנה. בתעודת הנישואין של אותו בן, ב-1874, Chaloum חתום כדודו מצד האב, וזה מה שמחבר בין שני האחים.",
    "en": "Chaloum’s brother, and a rabbi at Oran. He died on 1 June 1851 aged 47, in rue de Zurich, where Chaloum also lived that year. His wife Zahra was then living, and his son Samuel was a year old. At that son’s marriage in 1874 Chaloum appears as the groom’s paternal uncle, and that is what joins the two brothers.",
    "fr": "Frère de Chaloum et rabbin à Oran. Il meurt le 1er juin 1851 à 47 ans, rue de Zurich, où Chaloum demeurait la même année. Sa femme Zahra vivait encore et son fils Samuel avait un an. Au mariage de ce fils, en 1874, Chaloum figure comme oncle paternel : c’est ce qui relie les deux frères."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1851",
+      "d100"
+     ]
+    ],
+    "a": {
+     "he": "rue de Zurich, אוראן",
+     "en": "rue de Zurich, Oran",
+     "fr": "rue de Zurich, Oran"
+    },
+    "now": "rue de Frenda",
+    "at": "oran/rue de Zurich"
+   }
+  ]
  },
  {
   "id": "zbh",
@@ -19860,10 +22209,6 @@ const PEOPLE=[
      "עם Messaoud MEDIONI, רב באוראן"
     ],
     [
-     "מגורים",
-     "אוראן, רחוב Zurich (1851), ואחר כך Mascara (1874)"
-    ],
-    [
      "בחייה",
      "הייתה בחיים ב-1874, נכחה בחתונת בנה ונתנה את הסכמתה"
     ]
@@ -19880,10 +22225,6 @@ const PEOPLE=[
     [
      "Married",
      "Messaoud MEDIONI, a rabbi at Oran"
-    ],
-    [
-     "Lived",
-     "Oran, rue de Zurich (1851), later Mascara (1874)"
     ],
     [
      "Still living",
@@ -19904,10 +22245,6 @@ const PEOPLE=[
      "Messaoud MÉDIONI, rabbin à Oran"
     ],
     [
-     "Domicile",
-     "Oran, rue de Zurich (1851), puis Mascara (1874)"
-    ],
-    [
      "Encore en vie",
      "Elle vivait encore en 1874, présente au mariage de son fils et donnant son consentement"
     ]
@@ -19917,7 +22254,37 @@ const PEOPLE=[
    "he": "אשתו של Messaoud הרב. שמה הגיע אלינו בשתי צורות: תעודת הפטירה של בעלה ב-1851 כותבת \"Zahra Darmon\", ותעודת הנישואין של בנה ב-1874 אומרת שזו טעות ושֵם הנכון הוא Zahra YAHYAH. כדי לחתן את הבן למרות הפגם הביאה המשפחה תעודה מהפרקליט. היא התאלמנה כשהבן היה בן שנה, עברה ל-Mascara, ונכחה בחתונתו באוראן.",
    "en": "The wife of Messaoud the rabbi. Her name reaches us in two forms: her husband’s death record of 1851 writes “Zahra Darmon”, and her son’s marriage record of 1874 says this is a mistake and that the right name is Zahra YAHYAH. To marry the son in spite of the flaw, the family produced a certificate from the public prosecutor. She was widowed when the boy was one, moved to Mascara, and was there at his wedding at Oran.",
    "fr": "L’épouse de Messaoud le rabbin. Son nom nous parvient sous deux formes : l’acte de décès de son mari, en 1851, écrit « Zahra Darmon », et l’acte de mariage de son fils, en 1874, dit que c’est une erreur et que le nom exact est Zahra YAHYAH. Pour marier le fils malgré cette irrégularité, la famille a produit un certificat du procureur. Veuve alors que l’enfant avait un an, elle s’installa à Mascara et assista à son mariage à Oran."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1851",
+      "d100"
+     ]
+    ],
+    "a": {
+     "he": "rue de Zurich, אוראן",
+     "en": "rue de Zurich, Oran",
+     "fr": "rue de Zurich, Oran"
+    },
+    "now": "rue de Frenda",
+    "at": "oran/rue de Zurich"
+   },
+   {
+    "s": [
+     [
+      "1874",
+      "d99"
+     ]
+    ],
+    "a": {
+     "he": "Mascara",
+     "en": "Mascara",
+     "fr": "Mascara"
+    }
+   }
+  ]
  },
  {
   "id": "sm2",
@@ -20031,10 +22398,6 @@ const PEOPLE=[
     [
      "נישואין",
      "2 בספטמבר 1874 בשלוש וחצי אחר הצהריים, אוראן, עם Nedjma BEN SAÏD. אמו נכחה ונתנה את הסכמתה, ודודו Chaloum היה עד"
-    ],
-    [
-     "מגורים",
-     "Mascara"
     ]
    ],
    "en": [
@@ -20049,10 +22412,6 @@ const PEOPLE=[
     [
      "Married",
      "2 September 1874 at half past three in the afternoon, Oran, to Nedjma BEN SAÏD. His mother was there and gave her consent, and his uncle Chaloum was a witness"
-    ],
-    [
-     "Lived",
-     "Mascara"
     ]
    ],
    "fr": [
@@ -20067,10 +22426,6 @@ const PEOPLE=[
     [
      "Mariage",
      "2 septembre 1874 à trois heures et demie du soir, Oran, avec Nedjma BEN SAÏD. Sa mère était présente et donnait son consentement, et son oncle Chaloum fut témoin"
-    ],
-    [
-     "Domicile",
-     "Mascara"
     ]
    ]
   },
@@ -20078,7 +22433,115 @@ const PEOPLE=[
    "he": "אחיינו של Chaloum, בנם של Messaoud הרב ושל Zahra. אביו נפטר כשהיה בן שנה. הוא גדל ב-Mascara ונשא באוראן את Nedjma BEN SAÏD, ודודו Chaloum היה עד בחתונה. יש להיזהר בינו לבין בן דודו Samuel, בנו של Chaloum, שנולד ב-1855.",
    "en": "Chaloum’s nephew, son of Messaoud the rabbi and of Zahra. His father died when he was a year old. He grew up at Mascara and married Nedjma BEN SAÏD at Oran, with his uncle Chaloum as a witness. He is not to be confused with his cousin Samuel, Chaloum’s son, born in 1855.",
    "fr": "Neveu de Chaloum, fils de Messaoud le rabbin et de Zahra. Son père meurt quand il a un an. Élevé à Mascara, il épouse à Oran Nedjma BEN SAÏD, son oncle Chaloum étant témoin. À ne pas confondre avec son cousin Samuel, fils de Chaloum, né en 1855."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1871",
+      "d185"
+     ]
+    ],
+    "a": {
+     "he": "place de l’Argoub, Mascara",
+     "en": "place de l’Argoub, Mascara",
+     "fr": "place de l’Argoub, Mascara"
+    },
+    "at": "mascara/place de l’Argoub",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1874",
+      "d99"
+     ]
+    ],
+    "a": {
+     "he": "Mascara",
+     "en": "Mascara",
+     "fr": "Mascara"
+    }
+   },
+   {
+    "s": [
+     [
+      "1876",
+      "d186"
+     ]
+    ],
+    "a": {
+     "he": "quartier de l’Argoub, Mascara",
+     "en": "quartier de l’Argoub, Mascara",
+     "fr": "quartier de l’Argoub, Mascara"
+    },
+    "at": "mascara/quartier de l’Argoub",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1884",
+      "d191"
+     ]
+    ],
+    "a": {
+     "he": "quartier de l’Argoub, בית Salah, Mascara",
+     "en": "quartier de l’Argoub, the Salah house, Mascara",
+     "fr": "quartier de l’Argoub, maison Salah, Mascara"
+    },
+    "at": "mascara/quartier de l’Argoub"
+   },
+   {
+    "s": [
+     [
+      "1886",
+      "d193"
+     ]
+    ],
+    "a": {
+     "he": "rue Masséna, בית האגא, Mascara",
+     "en": "rue Masséna, the Agha’s house, Mascara",
+     "fr": "rue Masséna, maison de l’Agha, Mascara"
+    },
+    "at": "mascara/rue Masséna",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1888",
+      "d194"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, בית האגא, Mascara",
+     "en": "rue d’Austerlitz, the Agha’s house, Mascara",
+     "fr": "rue d’Austerlitz, maison de l’Agha, Mascara"
+    },
+    "at": "mascara/rue d’Austerlitz",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1891",
+      "d174"
+     ],
+     [
+      "1893",
+      "d196"
+     ]
+    ],
+    "a": {
+     "he": "rue de Frenda, בית Salah, Mascara",
+     "en": "rue de Frenda, the Salah house, Mascara",
+     "fr": "rue de Frenda, maison Salah, Mascara"
+    },
+    "at": "mascara/rue de Frenda",
+    "k": "b"
+   }
+  ]
  },
  {
   "id": "nd2",
@@ -20230,7 +22693,87 @@ const PEOPLE=[
    "he": "אשתו של Samuel, אחיינו של Chaloum. התייתמה משני הוריה ב-1858, בהפרש של שמונה חודשים, ואחיה Moïse היה עד בחתונתה.",
    "en": "The wife of Samuel, Chaloum’s nephew. She lost both her parents in 1858, eight months apart, and her brother Moïse was a witness at her wedding.",
    "fr": "L’épouse de Samuel, neveu de Chaloum. Elle perd ses deux parents en 1858, à huit mois d’intervalle ; son frère Moïse est témoin à son mariage."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1876",
+      "d186"
+     ]
+    ],
+    "a": {
+     "he": "quartier de l’Argoub, Mascara",
+     "en": "quartier de l’Argoub, Mascara",
+     "fr": "quartier de l’Argoub, Mascara"
+    },
+    "at": "mascara/quartier de l’Argoub",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1884",
+      "d191"
+     ]
+    ],
+    "a": {
+     "he": "quartier de l’Argoub, בית Salah, Mascara",
+     "en": "quartier de l’Argoub, the Salah house, Mascara",
+     "fr": "quartier de l’Argoub, maison Salah, Mascara"
+    },
+    "at": "mascara/quartier de l’Argoub"
+   },
+   {
+    "s": [
+     [
+      "1886",
+      "d193"
+     ]
+    ],
+    "a": {
+     "he": "rue Masséna, בית האגא, Mascara",
+     "en": "rue Masséna, the Agha’s house, Mascara",
+     "fr": "rue Masséna, maison de l’Agha, Mascara"
+    },
+    "at": "mascara/rue Masséna",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1888",
+      "d194"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, בית האגא, Mascara",
+     "en": "rue d’Austerlitz, the Agha’s house, Mascara",
+     "fr": "rue d’Austerlitz, maison de l’Agha, Mascara"
+    },
+    "at": "mascara/rue d’Austerlitz",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1891",
+      "d174"
+     ],
+     [
+      "1893",
+      "d196"
+     ]
+    ],
+    "a": {
+     "he": "rue de Frenda, בית Salah, Mascara",
+     "en": "rue de Frenda, the Salah house, Mascara",
+     "fr": "rue de Frenda, maison Salah, Mascara"
+    },
+    "at": "mascara/rue de Frenda",
+    "k": "b"
+   }
+  ]
  },
  {
   "id": "ja2",
@@ -20492,7 +23035,24 @@ const PEOPLE=[
    "he": "אשתו הראשונה של Samuel MEDIONI, לפי אילן יוחסין. תעודת הנישואין של 1874 מתארת את Samuel כרווק, ולכן נראה שהיא נפטרה לפניה.",
    "en": "The first wife of Samuel MEDIONI, per a family tree. The marriage record of 1874 describes Samuel as unmarried, so she seems to have died before it.",
    "fr": "La première femme de Samuel MEDIONI, selon un arbre. L’acte de mariage de 1874 décrit Samuel comme célibataire : elle semble donc morte avant."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1871",
+      "d185"
+     ]
+    ],
+    "a": {
+     "he": "place de l’Argoub, Mascara",
+     "en": "place de l’Argoub, Mascara",
+     "fr": "place de l’Argoub, Mascara"
+    },
+    "at": "mascara/place de l’Argoub",
+    "k": "b"
+   }
+  ]
  },
  {
   "id": "s71",
@@ -20812,7 +23372,24 @@ const PEOPLE=[
    "he": "חיה שבעה ימים.",
    "en": "She lived seven days.",
    "fr": "Elle a vécu sept jours."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1884",
+      "d191"
+     ]
+    ],
+    "a": {
+     "he": "quartier de l’Argoub, בית Salah, Mascara",
+     "en": "quartier de l’Argoub, the Salah house, Mascara",
+     "fr": "quartier de l’Argoub, maison Salah, Mascara"
+    },
+    "at": "mascara/quartier de l’Argoub",
+    "k": "h"
+   }
+  ]
  },
  {
   "id": "s88",
@@ -21097,7 +23674,24 @@ const PEOPLE=[
    "he": "בתם של Eliaou MEDIONI ו-Rachel TEBOUL, נולדה ב-Misserghin ב-12 בנובמבר 1885. אביה, שהיה אז סוחר בן 36, רשם אותה כעבור יומיים. מה עלה בגורלה אינו ידוע.",
    "en": "A daughter of Eliaou MEDIONI and Rachel TEBOUL, born at Misserghin on 12 November 1885. Her father, then a merchant of 36, registered her two days later. What became of her is not known.",
    "fr": "Fille d’Eliaou MEDIONI et de Rachel TEBOUL, née à Misserghin le 12 novembre 1885. Son père, alors commerçant de 36 ans, la déclare deux jours plus tard. On ignore ce qu’elle est devenue."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1885",
+      "d165"
+     ]
+    ],
+    "a": {
+     "he": "79 rue de la Révolution, אוראן",
+     "en": "79 rue de la Révolution, Oran",
+     "fr": "79 rue de la Révolution, Oran"
+    },
+    "at": "oran/rue de la Révolution 79",
+    "k": "h"
+   }
+  ]
  },
  {
   "id": "e92",
@@ -21265,7 +23859,26 @@ const PEOPLE=[
    "he": "נולד ב-Tlemcen ב-26 ביולי 1865 וחי שם. חייט בגדים, כמו שהיה בנו Moïse אחריו. נשא את Semha AYACHE ב-1890, ושנה אחר כך נולד להם Moïse.",
    "en": "Born at Tlemcen on 26 July 1865 and living there. A tailor of clothes, as his son Moïse would be after him. He married Semha AYACHE in 1890, and a year later their son Moïse was born.",
    "fr": "Né à Tlemcen le 26 juillet 1865 et y demeurant. Tailleur d’habits, comme le sera son fils Moïse. Il épouse Semha AYACHE en 1890 ; leur fils Moïse naît l’année suivante."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1890",
+      "d75"
+     ],
+     [
+      "1895",
+      "d129"
+     ]
+    ],
+    "a": {
+     "he": "Tlemcen",
+     "en": "Tlemcen",
+     "fr": "Tlemcen"
+    }
+   }
+  ]
  },
  {
   "id": "sea",
@@ -21372,7 +23985,22 @@ const PEOPLE=[
    "he": "נולדה ב-Tlemcen ב-20 בינואר 1873. אביה כבר לא היה בחיים ביום נישואיה, והיא עצמה הייתה אז בת שבע עשרה וקטינה. ב-1924, כשבנה Moïse נישא, היא כבר נזכרת כמנוחה.",
    "en": "Born at Tlemcen on 20 January 1873. Her father was no longer alive on her wedding day, and she herself was seventeen and a minor. By 1924, when her son Moïse married, she is spoken of as late.",
    "fr": "Née à Tlemcen le 20 janvier 1873. Son père n’était plus en vie le jour de son mariage, et elle-même, à dix-sept ans, était mineure. En 1924, au mariage de son fils Moïse, elle est dite défunte."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1890",
+      "d75"
+     ]
+    ],
+    "a": {
+     "he": "Tlemcen",
+     "en": "Tlemcen",
+     "fr": "Tlemcen"
+    }
+   }
+  ]
  },
  {
   "id": "mkh",
@@ -21407,10 +24035,6 @@ const PEOPLE=[
      "בנאי"
     ],
     [
-     "מגורים",
-     "Tlemcen, 1890"
-    ],
-    [
      "בן",
      "Braham BEN HAMOU"
     ]
@@ -21419,10 +24043,6 @@ const PEOPLE=[
     [
      "Trade",
      "mason"
-    ],
-    [
-     "Lived",
-     "Tlemcen, 1890"
     ],
     [
      "Son",
@@ -21435,10 +24055,6 @@ const PEOPLE=[
      "maçon"
     ],
     [
-     "Domicile",
-     "Tlemcen, 1890"
-    ],
-    [
      "Fils",
      "Braham BEN HAMOU"
     ]
@@ -21448,7 +24064,22 @@ const PEOPLE=[
    "he": "בנאי ב-Tlemcen. בשנת 1890 היה נוכח בנישואי בנו Braham והסכים להם, ולכן היה אז בחיים. שמו ומקצועו רשומים בתעודת הנישואין.",
    "en": "A mason at Tlemcen. In 1890 he was present at his son Braham’s marriage and consented to it, so he was alive then. His name and his trade are written into the marriage record.",
    "fr": "Maçon à Tlemcen. En 1890 il était présent au mariage de son fils Braham et y a consenti : il était donc vivant. Son nom et son métier figurent dans l’acte."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1890",
+      "d75"
+     ]
+    ],
+    "a": {
+     "he": "Tlemcen",
+     "en": "Tlemcen",
+     "fr": "Tlemcen"
+    }
+   }
+  ]
  },
  {
   "id": "msi",
@@ -21485,10 +24116,6 @@ const PEOPLE=[
     [
      "נישואין",
      "עם Maklouf BEN HAMOU, בנאי"
-    ],
-    [
-     "מגורים",
-     "Tlemcen, 1890"
     ]
    ],
    "en": [
@@ -21513,10 +24140,6 @@ const PEOPLE=[
     [
      "Mariage",
      "avec Maklouf BEN HAMOU, maçon"
-    ],
-    [
-     "Domicile",
-     "Tlemcen, 1890"
     ]
    ]
   },
@@ -21524,7 +24147,22 @@ const PEOPLE=[
    "he": "שמה נקרא ממעשה הנישואין של בנה Braham ב-1890: \"Djouhar bent Braham Sicsic\", כלומר Djouhar בתו של Braham SICSIC. היא ובעלה היו נוכחים בנישואין ונתנו את הסכמתם, ושניהם גרו ב-Tlemcen.",
    "en": "Her name is read from her son Braham’s marriage act of 1890: \"Djouhar bent Braham Sicsic\", that is Djouhar, daughter of Braham SICSIC. She and her husband were present at the marriage and gave their consent, both living at Tlemcen.",
    "fr": "Son nom se lit dans l’acte de mariage de son fils Braham, en 1890 : « Djouhar bent Braham Sicsic », c’est-à-dire Djouhar, fille de Braham SICSIC. Elle et son mari étaient présents au mariage et consentants, tous deux domiciliés à Tlemcen."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1890",
+      "d75"
+     ]
+    ],
+    "a": {
+     "he": "Tlemcen",
+     "en": "Tlemcen",
+     "fr": "Tlemcen"
+    }
+   }
+  ]
  },
  {
   "id": "moa",
@@ -21660,10 +24298,6 @@ const PEOPLE=[
     [
      "ילדים",
      "Semha AYACHE"
-    ],
-    [
-     "מגורים",
-     "Tlemcen, 1890"
     ]
    ],
    "en": [
@@ -21688,10 +24322,6 @@ const PEOPLE=[
     [
      "Enfants",
      "Semha AYACHE"
-    ],
-    [
-     "Domicile",
-     "Tlemcen, 1890"
     ]
    ]
   },
@@ -21699,7 +24329,22 @@ const PEOPLE=[
    "he": "שמה עולה ממעשה הפטירה של בעלה ב-1884, שם היא נקראת Hassouna TOUATI. ב-1890, כשבתה Semha נישאה ב-Tlemcen, היא הייתה נוכחת ונתנה את הסכמתה, ובעלה כבר לא היה בחיים. איך נכתב שמה בעברית אי אפשר לדעת, כי הפקיד הצרפתי כתב לפי השמיעה.",
    "en": "Her name comes from her husband’s death record of 1884, which calls her Hassouna TOUATI. In 1890, when her daughter Semha married at Tlemcen, she was there and gave her consent, her husband being dead. How her name was written in Hebrew cannot be known, since the French clerk wrote it by ear.",
    "fr": "Son nom vient de l’acte de décès de son mari, en 1884, qui l’appelle Hassouna TOUATI. En 1890, au mariage de sa fille Semha à Tlemcen, elle était présente et donna son consentement, son mari étant décédé. On ignore l’orthographe hébraïque de son nom, le greffier français l’ayant écrit à l’oreille."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1890",
+      "d75"
+     ]
+    ],
+    "a": {
+     "he": "Tlemcen",
+     "en": "Tlemcen",
+     "fr": "Tlemcen"
+    }
+   }
+  ]
  },
  {
   "id": "yfa",
@@ -21991,6 +24636,24 @@ const PEOPLE=[
   },
   "docs": [
    "d173"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1893",
+      "d173"
+     ]
+    ],
+    "a": {
+     "he": "10 rue Mac Mahon, אוראן",
+     "en": "10 rue Mac Mahon, Oran",
+     "fr": "10 rue Mac Mahon, Oran"
+    },
+    "now": "rue Ould Cadi Setti",
+    "at": "oran/rue Mac Mahon 10",
+    "k": "h"
+   }
   ]
  },
  {
@@ -22424,6 +25087,23 @@ const PEOPLE=[
   },
   "docs": [
    "d178"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1858",
+      "d178"
+     ]
+    ],
+    "a": {
+     "he": "rue de Zurich, אוראן",
+     "en": "rue de Zurich, Oran",
+     "fr": "rue de Zurich, Oran"
+    },
+    "now": "rue de Frenda",
+    "at": "oran/rue de Zurich"
+   }
   ]
  },
  {
@@ -22694,6 +25374,57 @@ const PEOPLE=[
    "d244",
    "d245",
    "d246"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1885",
+      "d243"
+     ]
+    ],
+    "a": {
+     "he": "7 rue de Wagram, אוראן",
+     "en": "7 rue de Wagram, Oran",
+     "fr": "7 rue de Wagram, Oran"
+    },
+    "now": "rue des Frères Hamida",
+    "at": "oran/rue de Wagram 7"
+   },
+   {
+    "s": [
+     [
+      "1897",
+      "d244"
+     ]
+    ],
+    "a": {
+     "he": "58 rue d’Austerlitz, אוראן",
+     "en": "58 rue d’Austerlitz, Oran",
+     "fr": "58 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 58"
+   },
+   {
+    "s": [
+     [
+      "1900",
+      "d245"
+     ],
+     [
+      "1902",
+      "d246"
+     ]
+    ],
+    "a": {
+     "he": "64 rue d’Austerlitz, אוראן",
+     "en": "64 rue d’Austerlitz, Oran",
+     "fr": "64 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 64"
+   }
   ]
  },
  {
@@ -23082,6 +25813,23 @@ const PEOPLE=[
   },
   "docs": [
    "d168"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1861",
+      "d168"
+     ]
+    ],
+    "a": {
+     "he": "rue de Wagram, אוראן",
+     "en": "rue de Wagram, Oran",
+     "fr": "rue de Wagram, Oran"
+    },
+    "now": "rue des Frères Hamida",
+    "at": "oran/rue de Wagram"
+   }
   ]
  },
  {
@@ -23127,10 +25875,6 @@ const PEOPLE=[
      "סוחר, ובתעודות אחרות רוכל"
     ],
     [
-     "מגורים",
-     "Sidi-Bel-Abbès מ-1886, ואחר כך Tenira"
-    ],
-    [
      "כתיבת השם",
      "ABECASSERA, ABEKACERA, ABIKSERA ו-ABIHASSIRA הם כתיבי הפקידים לאותו שם"
     ]
@@ -23145,10 +25889,6 @@ const PEOPLE=[
      "A merchant, and in other records a pedlar"
     ],
     [
-     "Lived",
-     "Sidi-Bel-Abbès from 1886, and afterwards Tenira"
-    ],
-    [
      "The name",
      "ABECASSERA, ABEKACERA, ABIKSERA and ABIHASSIRA are the clerks’ spellings of one name"
     ]
@@ -23161,10 +25901,6 @@ const PEOPLE=[
     [
      "Métier",
      "Négociant, et dans d’autres actes colporteur"
-    ],
-    [
-     "Domicile",
-     "Sidi-Bel-Abbès à partir de 1886, puis Tenira"
     ],
     [
      "Le nom",
@@ -23184,6 +25920,59 @@ const PEOPLE=[
    "d207",
    "d208",
    "d209"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1886",
+      "d183"
+     ]
+    ],
+    "a": {
+     "he": "rue Gambetta, Sidi-Bel-Abbès",
+     "en": "rue Gambetta, Sidi-Bel-Abbès",
+     "fr": "rue Gambetta, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Gambetta",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1889",
+      "d206"
+     ],
+     [
+      "1891",
+      "d207"
+     ],
+     [
+      "1893",
+      "d208"
+     ]
+    ],
+    "a": {
+     "he": "faubourg Bugeaud, Sidi-Bel-Abbès",
+     "en": "faubourg Bugeaud, Sidi-Bel-Abbès",
+     "fr": "faubourg Bugeaud, Sidi-Bel-Abbès"
+    },
+    "at": "sba/faubourg Bugeaud",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1903",
+      "d184"
+     ]
+    ],
+    "a": {
+     "he": "Tenira",
+     "en": "Tenira",
+     "fr": "Tenira"
+    }
+   }
   ]
  },
  {
@@ -23274,6 +26063,59 @@ const PEOPLE=[
    "d207",
    "d208",
    "d209"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1886",
+      "d183"
+     ]
+    ],
+    "a": {
+     "he": "rue Gambetta, Sidi-Bel-Abbès",
+     "en": "rue Gambetta, Sidi-Bel-Abbès",
+     "fr": "rue Gambetta, Sidi-Bel-Abbès"
+    },
+    "at": "sba/rue Gambetta",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1889",
+      "d206"
+     ],
+     [
+      "1891",
+      "d207"
+     ],
+     [
+      "1893",
+      "d208"
+     ]
+    ],
+    "a": {
+     "he": "faubourg Bugeaud, Sidi-Bel-Abbès",
+     "en": "faubourg Bugeaud, Sidi-Bel-Abbès",
+     "fr": "faubourg Bugeaud, Sidi-Bel-Abbès"
+    },
+    "at": "sba/faubourg Bugeaud",
+    "k": "b"
+   },
+   {
+    "s": [
+     [
+      "1903",
+      "d184"
+     ]
+    ],
+    "a": {
+     "he": "Sidi-Bel-Abbès",
+     "en": "Sidi-Bel-Abbès",
+     "fr": "Sidi-Bel-Abbès"
+    }
+   }
   ]
  },
  {
@@ -23333,6 +26175,23 @@ const PEOPLE=[
   },
   "docs": [
    "d172"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1891",
+      "d172"
+     ]
+    ],
+    "a": {
+     "he": "3 rue de Tlemcen, אוראן",
+     "en": "3 rue de Tlemcen, Oran",
+     "fr": "3 rue de Tlemcen, Oran"
+    },
+    "at": "oran/rue de Tlemcen 3",
+    "k": "h"
+   }
   ]
  },
  {
@@ -24285,10 +27144,6 @@ const PEOPLE=[
     [
      "התאזרחות",
      "צו 68,174 מ-24 באוקטובר 1903, עם אשתו"
-    ],
-    [
-     "כתובת",
-     "9 rue de l’Aqueduc, אוראן, אותו בית שבו נולדה Alice Aziza"
     ]
    ],
    "en": [
@@ -24303,10 +27158,6 @@ const PEOPLE=[
     [
      "Naturalisation",
      "Decree 68,174 of 24 October 1903, with his wife and three children"
-    ],
-    [
-     "Address",
-     "9 rue de l’Aqueduc, Oran, the same house where Alice Aziza was born"
     ]
    ],
    "fr": [
@@ -24321,10 +27172,6 @@ const PEOPLE=[
     [
      "Naturalisation",
      "Décret 68 174 du 24 octobre 1903, avec sa femme"
-    ],
-    [
-     "Adresse",
-     "9 rue de l’Aqueduc, Oran, la maison où Alice Aziza est née"
     ]
    ]
   },
@@ -24352,6 +27199,26 @@ const PEOPLE=[
    "d226",
    "d227",
    "d228"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1906",
+      "d177"
+     ],
+     [
+      "1908",
+      "d226"
+     ]
+    ],
+    "a": {
+     "he": "9 rue de l’Aqueduc, אוראן",
+     "en": "9 rue de l’Aqueduc, Oran",
+     "fr": "9 rue de l’Aqueduc, Oran"
+    },
+    "at": "oran/9 rue de l’Aqueduc"
+   }
   ]
  },
  {
@@ -24631,6 +27498,24 @@ const PEOPLE=[
   "docs": [
    "d236",
    "d235"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1931",
+      "d57"
+     ]
+    ],
+    "a": {
+     "he": "11 rue d’Austerlitz, אוראן",
+     "en": "11 rue d’Austerlitz, Oran",
+     "fr": "11 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 11",
+    "k": "h"
+   }
   ]
  },
  {
@@ -24693,6 +27578,24 @@ const PEOPLE=[
   "docs": [
    "d237",
    "d235"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1931",
+      "d57"
+     ]
+    ],
+    "a": {
+     "he": "11 rue d’Austerlitz, אוראן",
+     "en": "11 rue d’Austerlitz, Oran",
+     "fr": "11 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 11",
+    "k": "h"
+   }
   ]
  },
  {
@@ -24929,6 +27832,22 @@ const PEOPLE=[
   },
   "docs": [
    "d241"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1906",
+      "d241"
+     ]
+    ],
+    "a": {
+     "he": "Misserghin",
+     "en": "Misserghin",
+     "fr": "Misserghin"
+    },
+    "k": "h"
+   }
   ]
  },
  {
@@ -24936,7 +27855,7 @@ const PEOPLE=[
   "row": "g5",
   "gen": "g5",
   "name": "Joseph EL MEDIONI",
-  "life": "~1824–?",
+  "life": "~1824–1863",
   "conf": "likely",
   "parents": [
    "mdr",
@@ -24945,10 +27864,17 @@ const PEOPLE=[
   "spouse": [
    "rgb"
   ],
-  "children": [],
+  "children": [
+   "aem",
+   "jue",
+   "ch9"
+  ],
   "docs": [
    "d94",
-   "d100"
+   "d100",
+   "d257",
+   "d258",
+   "d259"
   ],
   "src": [
    [
@@ -24956,6 +27882,15 @@ const PEOPLE=[
    ],
    [
     "d100"
+   ],
+   [
+    "d257"
+   ],
+   [
+    "d258"
+   ],
+   [
+    "d259"
    ]
   ],
   "ext": [],
@@ -24974,10 +27909,6 @@ const PEOPLE=[
      "30 בספטמבר 1852, אוראן, מעשה 155, עם Rachel bent Abraham GABISSON"
     ],
     [
-     "מגורים",
-     "אוראן, rue Mustapha ב-1852; rue de Vienne 8 ב-1851"
-    ],
-    [
      "הוריו",
      "Messaoud EL MEDIONI ו-Zagua bent Nessim BEDOCK, שניהם כבר מתים בספטמבר 1852"
     ],
@@ -24988,6 +27919,18 @@ const PEOPLE=[
     [
      "למה הוא בנו של הרב, וכמה זה בטוח",
      "אביו נקרא Messaoud EL MEDIONI ומת לפני ספטמבר 1852; הרב Messaoud מת ב-1 ביוני 1851, ו-Joseph בן העשרים ושש שהודיע על מותו הוא בן גילו. מנגד, אמו כבר מתה ב-1852 ואילו Zahra YAHYAH, אשת הרב, עוד חיה ב-1874. ההסבר המתקבל על הדעת הוא שהוא בנו מנישואין ראשונים, והוא מסקנה שלנו ולא דבר שכתוב במעשה"
+    ],
+    [
+     "פטירה",
+     "23 ביולי 1863, Oran, לפי תעודת הנישואין של בנו Abraham משנת 1888"
+    ],
+    [
+     "ילדיו",
+     "Abraham, יליד 1857, ולפי כל הסימנים גם Judas, יליד 1861"
+    ],
+    [
+     "אילן אחר",
+     "האילן של Jean Carcassonne ב-Geneanet מגיע לאותן מסקנות בנפרד, ונותן 28 ביולי 1863 לפטירתו במקום 23 ביולי"
     ]
    ],
    "en": [
@@ -25004,10 +27947,6 @@ const PEOPLE=[
      "30 September 1852 at Oran, record 155, to Rachel bent Abraham GABISSON"
     ],
     [
-     "Where he lived",
-     "Oran, rue Mustapha in 1852; 8 rue de Vienne in 1851"
-    ],
-    [
      "His parents",
      "Messaoud EL MEDIONI and Zagua bent Nessim BEDOCK, both already dead by September 1852"
     ],
@@ -25018,6 +27957,18 @@ const PEOPLE=[
     [
      "Why he is the rabbi’s son, and how sure that is",
      "His father is called Messaoud EL MEDIONI and was dead before September 1852; Messaoud the rabbi died on 1 June 1851, and the Joseph of twenty-six who declared that death is of his age. Against it, his mother was already dead in 1852 while Zahra YAHYAH, the rabbi’s wife, was still living in 1874. The reading that fits is that he is a son of a first marriage, and that is our conclusion and not something the record says"
+    ],
+    [
+     "Death",
+     "23 July 1863 at Oran, from his son Abraham’s marriage act of 1888"
+    ],
+    [
+     "His children",
+     "Abraham, born 1857, and to all appearances Judas, born 1861"
+    ],
+    [
+     "Another tree",
+     "Jean Carcassonne’s tree on Geneanet reaches the same conclusions independently, and gives 28 July 1863 for his death instead of 23 July"
     ]
    ],
    "fr": [
@@ -25034,10 +27985,6 @@ const PEOPLE=[
      "30 septembre 1852, Oran, acte 155, avec Rachel bent Abraham GABISSON"
     ],
     [
-     "Domicile",
-     "Oran, rue Mustapha en 1852 ; 8 rue de Vienne en 1851"
-    ],
-    [
      "Ses parents",
      "Messaoud EL MÉDIONI et Zagua bent Nessim BEDOCK, tous deux déjà décédés en septembre 1852"
     ],
@@ -25048,6 +27995,18 @@ const PEOPLE=[
     [
      "Pourquoi il est le fils du rabbin, et avec quelle certitude",
      "Son père se nomme Messaoud EL MÉDIONI et était mort avant septembre 1852 ; Messaoud le rabbin meurt le 1er juin 1851, et le Joseph de vingt-six ans qui déclare ce décès a son âge. En sens contraire, sa mère était déjà morte en 1852 alors que Zahra YAHYAH, femme du rabbin, vivait encore en 1874. La lecture qui tient est qu’il est fils d’un premier lit, et c’est notre conclusion, non ce que dit l’acte"
+    ],
+    [
+     "Décès",
+     "23 juillet 1863 à Oran, d’après l’acte de mariage de son fils Abraham en 1888"
+    ],
+    [
+     "Ses enfants",
+     "Abraham, né en 1857, et selon toute apparence Judas, né en 1861"
+    ],
+    [
+     "Un autre arbre",
+     "L’arbre de Jean Carcassonne sur Geneanet aboutit aux mêmes conclusions de son côté, et donne le 28 juillet 1863 pour son décès au lieu du 23 juillet"
     ]
    ]
   },
@@ -25055,7 +28014,51 @@ const PEOPLE=[
    "he": "חייט באוראן, יליד Tlemcen בערך ב-1824. קרוב לוודאי בנו של הרב Messaoud מנישואין ראשונים, ואם כן אחיו למחצה של Samuel ואחיינו של Chaloum: הוא שהודיע על מות הרב ב-1851, בן עשרים ושש, וחתם על המעשה.",
    "en": "A tailor at Oran, born at Tlemcen about 1824. Most likely a son of Messaoud the rabbi by a first marriage, and if so Samuel’s half-brother and Chaloum’s nephew: it was he who declared the rabbi’s death in 1851, at twenty-six, and signed the record.",
    "fr": "Tailleur à Oran, né à Tlemcen vers 1824. Très probablement fils de Messaoud le rabbin d’un premier lit, et donc demi-frère de Samuel et neveu de Chaloum : c’est lui qui déclare le décès du rabbin en 1851, à vingt-six ans, et qui signe l’acte."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1851",
+      "d100"
+     ]
+    ],
+    "a": {
+     "he": "8 rue de Vienne, אוראן",
+     "en": "8 rue de Vienne, Oran",
+     "fr": "8 rue de Vienne, Oran"
+    },
+    "at": "oran/rue de Vienne 8"
+   },
+   {
+    "s": [
+     [
+      "1852",
+      "d94"
+     ]
+    ],
+    "a": {
+     "he": "rue Mustapha, אוראן",
+     "en": "rue Mustapha, Oran",
+     "fr": "rue Mustapha, Oran"
+    },
+    "at": "oran/rue Mustapha"
+   },
+   {
+    "s": [
+     [
+      "1861",
+      "d258"
+     ]
+    ],
+    "a": {
+     "he": "rue Mustapha Ismaël, אוראן",
+     "en": "rue Mustapha Ismaël, Oran",
+     "fr": "rue Mustapha Ismaël, Oran"
+    },
+    "at": "oran/rue Mustapha Ismaël"
+   }
+  ]
  },
  {
   "id": "rgb",
@@ -25068,13 +28071,24 @@ const PEOPLE=[
   "spouse": [
    "jel"
   ],
-  "children": [],
+  "children": [
+   "aem",
+   "ch9"
+  ],
   "docs": [
-   "d94"
+   "d94",
+   "d257",
+   "d259"
   ],
   "src": [
    [
     "d94"
+   ],
+   [
+    "d257"
+   ],
+   [
+    "d259"
    ]
   ],
   "ext": [],
@@ -25093,8 +28107,8 @@ const PEOPLE=[
      "Abraham GABISSON, שמת באוראן, ו-Léona bent Joseph BOCAYA, שנכחה בנישואין ונתנה את הסכמתה"
     ],
     [
-     "מגורים",
-     "אוראן, rue d’Austerlitz, בבית אמה"
+     "ב-1888",
+     "בחיים ב-Oran, נוכחת בנישואי בנה Abraham ונותנת את הסכמתה; אמרה שאינה יודעת לחתום"
     ]
    ],
    "en": [
@@ -25111,8 +28125,8 @@ const PEOPLE=[
      "Abraham GABISSON, who died at Oran, and Léona bent Joseph BOCAYA, who was present at the wedding and gave her consent"
     ],
     [
-     "Where she lived",
-     "Oran, rue d’Austerlitz, at her mother’s house"
+     "In 1888",
+     "alive at Oran, present at her son Abraham’s marriage and consenting; she said she could not sign"
     ]
    ],
    "fr": [
@@ -25129,8 +28143,8 @@ const PEOPLE=[
      "Abraham GABISSON, décédé à Oran, et Léona bent Joseph BOCAYA, présente au mariage et y consentant"
     ],
     [
-     "Domicile",
-     "Oran, rue d’Austerlitz, chez sa mère"
+     "En 1888",
+     "vivante à Oran, présente au mariage de son fils Abraham et consentante ; elle a dit ne savoir signer"
     ]
    ]
   },
@@ -25138,7 +28152,39 @@ const PEOPLE=[
    "he": "ילידת אוראן בערך ב-1836, בתו של Abraham GABISSON. נישאה ל-Joseph EL MEDIONI בגיל שש-עשרה, ואמה נכחה ונתנה את הסכמתה.",
    "en": "Born at Oran about 1836, the daughter of Abraham GABISSON. She married Joseph EL MEDIONI at sixteen, her mother present and consenting.",
    "fr": "Née à Oran vers 1836, fille d’Abraham GABISSON. Elle épouse Joseph EL MÉDIONI à seize ans, sa mère présente et consentante."
-  }
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1852",
+      "d94"
+     ]
+    ],
+    "a": {
+     "he": "rue d’Austerlitz, בבית אמה, אוראן",
+     "en": "rue d’Austerlitz, at her mother’s, Oran",
+     "fr": "rue d’Austerlitz, chez sa mère, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz"
+   },
+   {
+    "s": [
+     [
+      "1861",
+      "d258"
+     ]
+    ],
+    "a": {
+     "he": "rue Mustapha Ismaël, אוראן",
+     "en": "rue Mustapha Ismaël, Oran",
+     "fr": "rue Mustapha Ismaël, Oran"
+    },
+    "at": "oran/rue Mustapha Ismaël",
+    "k": "h"
+   }
+  ]
  },
  {
   "id": "zb2",
@@ -25293,6 +28339,59 @@ const PEOPLE=[
    "d244",
    "d245",
    "d246"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1885",
+      "d243"
+     ]
+    ],
+    "a": {
+     "he": "7 rue de Wagram, אוראן",
+     "en": "7 rue de Wagram, Oran",
+     "fr": "7 rue de Wagram, Oran"
+    },
+    "now": "rue des Frères Hamida",
+    "at": "oran/rue de Wagram 7"
+   },
+   {
+    "s": [
+     [
+      "1897",
+      "d244"
+     ]
+    ],
+    "a": {
+     "he": "58 rue d’Austerlitz, אוראן",
+     "en": "58 rue d’Austerlitz, Oran",
+     "fr": "58 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 58",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1900",
+      "d245"
+     ],
+     [
+      "1902",
+      "d246"
+     ]
+    ],
+    "a": {
+     "he": "64 rue d’Austerlitz, אוראן",
+     "en": "64 rue d’Austerlitz, Oran",
+     "fr": "64 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 64",
+    "k": "h"
+   }
   ]
  },
  {
@@ -25352,6 +28451,24 @@ const PEOPLE=[
   },
   "docs": [
    "d243"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1885",
+      "d243"
+     ]
+    ],
+    "a": {
+     "he": "7 rue de Wagram, אוראן",
+     "en": "7 rue de Wagram, Oran",
+     "fr": "7 rue de Wagram, Oran"
+    },
+    "now": "rue des Frères Hamida",
+    "at": "oran/rue de Wagram 7",
+    "k": "h"
+   }
   ]
  },
  {
@@ -25411,6 +28528,24 @@ const PEOPLE=[
   },
   "docs": [
    "d244"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1897",
+      "d244"
+     ]
+    ],
+    "a": {
+     "he": "58 rue d’Austerlitz, אוראן",
+     "en": "58 rue d’Austerlitz, Oran",
+     "fr": "58 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 58",
+    "k": "h"
+   }
   ]
  },
  {
@@ -25484,6 +28619,24 @@ const PEOPLE=[
   },
   "docs": [
    "d245"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1900",
+      "d245"
+     ]
+    ],
+    "a": {
+     "he": "64 rue d’Austerlitz, אוראן",
+     "en": "64 rue d’Austerlitz, Oran",
+     "fr": "64 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 64",
+    "k": "h"
+   }
   ]
  },
  {
@@ -25531,6 +28684,24 @@ const PEOPLE=[
   },
   "docs": [
    "d246"
+  ],
+  "res": [
+   {
+    "s": [
+     [
+      "1902",
+      "d246"
+     ]
+    ],
+    "a": {
+     "he": "64 rue d’Austerlitz, אוראן",
+     "en": "64 rue d’Austerlitz, Oran",
+     "fr": "64 rue d’Austerlitz, Oran"
+    },
+    "now": "rue Daho Kadda",
+    "at": "oran/rue d’Austerlitz 64",
+    "k": "h"
+   }
   ]
  },
  {
@@ -25576,6 +28747,1500 @@ const PEOPLE=[
    "fr": "Le mari d’Anna, d’après une mention en marge de son acte de naissance. Le nom de famille y est écrit d’une main rapide et se lit mal ; BENAROER est notre lecture, et BENARROCH reste possible. Nous n’avons rien trouvé de plus sur lui."
   },
   "docs": []
+ },
+ {
+  "id": "aem",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Abraham EL MEDIONI",
+  "life": "1857–?",
+  "conf": "documented",
+  "parents": [
+   "jel",
+   "rgb"
+  ],
+  "spouse": [
+   "ebo"
+  ],
+  "children": [
+   "ra9",
+   "gl1",
+   "dj2",
+   "jo9",
+   "mm6",
+   "al8",
+   "mg0",
+   "re3"
+  ],
+  "docs": [
+   "d257",
+   "d259",
+   "d260",
+   "d263",
+   "d266",
+   "d267",
+   "d268",
+   "d261",
+   "d262",
+   "d264"
+  ],
+  "src": [
+   [
+    "d257"
+   ],
+   [
+    "d259"
+   ],
+   [
+    "d260"
+   ],
+   [
+    "d263"
+   ],
+   [
+    "d266"
+   ],
+   [
+    "d267"
+   ],
+   [
+    "d268"
+   ],
+   [
+    "d261"
+   ],
+   [
+    "d262"
+   ],
+   [
+    "d264"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "יליד Oran ב-1857, בנם של Joseph EL MEDIONI ושל Rachel GABISSON. אביו נפטר כשהיה בן שש. פקיד מסחר ב-Oran, ובגיל שלושים ואחת נשא את Esther BEN OLLIEL.",
+   "fr": "Né à Oran en 1857, fils de Joseph EL MÉDIONI et de Rachel GABISSON. Son père meurt alors qu’il a six ans. Employé de commerce à Oran, il épouse Esther BEN OLLIEL à trente et un ans.",
+   "en": "Born at Oran in 1857, son of Joseph EL MÉDIONI and Rachel GABISSON. His father died when he was six. A commercial employee at Oran, he married Esther BEN OLLIEL at thirty-one."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "28 בינואר 1857, Oran"
+    ],
+    [
+     "נישואין",
+     "29 באוגוסט 1888, Oran, עם Esther BEN OLLIEL, בת שבע-עשרה"
+    ],
+    [
+     "מקצוע",
+     "פקיד מסחר"
+    ],
+    [
+     "משפחתו",
+     "בנם של Joseph EL MEDIONI ושל Rachel GABISSON, ולכן נכדו של הרב Messaoud ובן דודו של Eliaou ושל Samuel MEDIONI"
+    ],
+    [
+     "ילדיו",
+     "Rachel 1889, Guenouna Leonie 1891, Diamante Jeanne 1892, Joseph 1894, Maklouf Maxime 1896, Alice 1898, Messaoud Georges 1900 ו-Rahmona Eliane 1903. תעודות הלידה של כל השמונה נקראו"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "28 janvier 1857, Oran"
+    ],
+    [
+     "Mariage",
+     "29 août 1888, Oran, avec Esther BEN OLLIEL, dix-sept ans"
+    ],
+    [
+     "Métier",
+     "employé de commerce"
+    ],
+    [
+     "Sa famille",
+     "fils de Joseph EL MÉDIONI et de Rachel GABISSON, donc petit-fils du rabbin Messaoud et cousin germain d’Eliaou et de Samuel MÉDIONI"
+    ],
+    [
+     "Ses enfants",
+     "Rachel 1889, Guenouna Léonie 1891, Diamante Jeanne 1892, Joseph 1894, Maklouf Maxime 1896, Alice 1898, Messaoud Georges 1900 et Rahmona Éliane 1903. Les huit actes de naissance ont été lus"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "28 January 1857, Oran"
+    ],
+    [
+     "Marriage",
+     "29 August 1888, Oran, to Esther BEN OLLIEL, aged seventeen"
+    ],
+    [
+     "Trade",
+     "a commercial employee"
+    ],
+    [
+     "His family",
+     "son of Joseph EL MÉDIONI and Rachel GABISSON, so a grandson of the rabbi Messaoud and a first cousin of Eliaou and Samuel MÉDIONI"
+    ],
+    [
+     "His children",
+     "Rachel 1889, Guenouna Léonie 1891, Diamante Jeanne 1892, Joseph 1894, Maklouf Maxime 1896, Alice 1898, Messaoud Georges 1900 and Rahmona Éliane 1903. All eight birth acts have been read"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1889",
+      "d260"
+     ]
+    ],
+    "a": {
+     "he": "boulevard National, בית Deros, אוראן",
+     "en": "boulevard National, the Deros house, Oran",
+     "fr": "boulevard National, maison Deros, Oran"
+    },
+    "at": "oran/boulevard National"
+   },
+   {
+    "s": [
+     [
+      "1891",
+      "d263"
+     ]
+    ],
+    "a": {
+     "he": "30 boulevard National, אוראן",
+     "en": "30 boulevard National, Oran",
+     "fr": "30 boulevard National, Oran"
+    },
+    "at": "oran/boulevard National 30"
+   },
+   {
+    "s": [
+     [
+      "1892",
+      "d266"
+     ]
+    ],
+    "a": {
+     "he": "34 boulevard National, אוראן",
+     "en": "34 boulevard National, Oran",
+     "fr": "34 boulevard National, Oran"
+    },
+    "at": "oran/boulevard National 34"
+   },
+   {
+    "s": [
+     [
+      "1894",
+      "d267"
+     ]
+    ],
+    "a": {
+     "he": "boulevard National, בית Valero, אוראן",
+     "en": "boulevard National, the Valero house, Oran",
+     "fr": "boulevard National, maison Valero, Oran"
+    },
+    "at": "oran/boulevard National"
+   },
+   {
+    "s": [
+     [
+      "1896",
+      "d268"
+     ]
+    ],
+    "a": {
+     "he": "rue des Carrières, בית Valero, אוראן",
+     "en": "rue des Carrières, the Valero house, Oran",
+     "fr": "rue des Carrières, maison Valero, Oran"
+    },
+    "at": "oran/rue des Carrières"
+   },
+   {
+    "s": [
+     [
+      "1898",
+      "d261"
+     ]
+    ],
+    "a": {
+     "he": "boulevard National, אוראן",
+     "en": "boulevard National, Oran",
+     "fr": "boulevard National, Oran"
+    },
+    "at": "oran/boulevard National"
+   },
+   {
+    "s": [
+     [
+      "1900",
+      "d262"
+     ]
+    ],
+    "a": {
+     "he": "2 boulevard Charlemagne, אוראן",
+     "en": "2 boulevard Charlemagne, Oran",
+     "fr": "2 boulevard Charlemagne, Oran"
+    },
+    "now": "boulevard Commandant Djaoudi Abderrahmane",
+    "at": "oran/boulevard Charlemagne 2"
+   },
+   {
+    "s": [
+     [
+      "1903",
+      "d264"
+     ]
+    ],
+    "a": {
+     "he": "43 boulevard National, אוראן",
+     "en": "43 boulevard National, Oran",
+     "fr": "43 boulevard National, Oran"
+    },
+    "at": "oran/boulevard National 43"
+   }
+  ]
+ },
+ {
+  "id": "ebo",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Esther BEN OLLIEL",
+  "life": "1870–?",
+  "conf": "documented",
+  "parents": [],
+  "spouse": [
+   "aem"
+  ],
+  "children": [
+   "ra9",
+   "gl1",
+   "dj2",
+   "jo9",
+   "mm6",
+   "al8",
+   "mg0",
+   "re3"
+  ],
+  "docs": [
+   "d257",
+   "d259",
+   "d260",
+   "d263",
+   "d266",
+   "d267",
+   "d268",
+   "d261",
+   "d262",
+   "d264"
+  ],
+  "src": [
+   [
+    "d257"
+   ],
+   [
+    "d259"
+   ],
+   [
+    "d260"
+   ],
+   [
+    "d263"
+   ],
+   [
+    "d266"
+   ],
+   [
+    "d267"
+   ],
+   [
+    "d268"
+   ],
+   [
+    "d261"
+   ],
+   [
+    "d262"
+   ],
+   [
+    "d264"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "ילידת Oran ב-1870, בתם של Makhlouf BEN OLLIEL ושל Guenouna BEN HAÏM. אביה נפטר שנה וחצי לפני נישואיה, ואמה נכחה ונתנה את הסכמתה.",
+   "fr": "Née à Oran en 1870, fille de Makhlouf BEN OLLIEL et de Guenouna Ben Haïm. Son père meurt un an et demi avant son mariage, et sa mère est présente et consentante.",
+   "en": "Born at Oran in 1870, daughter of Makhlouf BEN OLLIEL and Guenouna Ben Haïm. Her father died a year and a half before her marriage, and her mother was present and consenting."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "3 בספטמבר 1870, Oran"
+    ],
+    [
+     "נישואין",
+     "29 באוגוסט 1888, Oran"
+    ],
+    [
+     "הוריה",
+     "Makhlouf BEN OLLIEL, שנפטר ב-Oran ב-15 בינואר 1887, ו-Guenouna BEN HAÏM, שנכחה בנישואין ונתנה את הסכמתה"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "3 septembre 1870, Oran"
+    ],
+    [
+     "Mariage",
+     "29 août 1888, Oran"
+    ],
+    [
+     "Ses parents",
+     "Makhlouf BEN OLLIEL, décédé à Oran le 15 janvier 1887, et Guenouna Ben Haïm, présente au mariage et consentante"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "3 September 1870, Oran"
+    ],
+    [
+     "Marriage",
+     "29 August 1888, Oran"
+    ],
+    [
+     "Her parents",
+     "Makhlouf BEN OLLIEL, who died at Oran on 15 January 1887, and Guenouna Ben Haïm, present at the marriage and consenting"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1889",
+      "d260"
+     ]
+    ],
+    "a": {
+     "he": "boulevard National, בית Deros, אוראן",
+     "en": "boulevard National, the Deros house, Oran",
+     "fr": "boulevard National, maison Deros, Oran"
+    },
+    "at": "oran/boulevard National",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1891",
+      "d263"
+     ]
+    ],
+    "a": {
+     "he": "30 boulevard National, אוראן",
+     "en": "30 boulevard National, Oran",
+     "fr": "30 boulevard National, Oran"
+    },
+    "at": "oran/boulevard National 30",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1892",
+      "d266"
+     ]
+    ],
+    "a": {
+     "he": "34 boulevard National, אוראן",
+     "en": "34 boulevard National, Oran",
+     "fr": "34 boulevard National, Oran"
+    },
+    "at": "oran/boulevard National 34",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1894",
+      "d267"
+     ]
+    ],
+    "a": {
+     "he": "boulevard National, בית Valero, אוראן",
+     "en": "boulevard National, the Valero house, Oran",
+     "fr": "boulevard National, maison Valero, Oran"
+    },
+    "at": "oran/boulevard National",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1896",
+      "d268"
+     ]
+    ],
+    "a": {
+     "he": "rue des Carrières, בית Valero, אוראן",
+     "en": "rue des Carrières, the Valero house, Oran",
+     "fr": "rue des Carrières, maison Valero, Oran"
+    },
+    "at": "oran/rue des Carrières",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1898",
+      "d261"
+     ]
+    ],
+    "a": {
+     "he": "boulevard National, אוראן",
+     "en": "boulevard National, Oran",
+     "fr": "boulevard National, Oran"
+    },
+    "at": "oran/boulevard National",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1900",
+      "d262"
+     ]
+    ],
+    "a": {
+     "he": "2 boulevard Charlemagne, אוראן",
+     "en": "2 boulevard Charlemagne, Oran",
+     "fr": "2 boulevard Charlemagne, Oran"
+    },
+    "now": "boulevard Commandant Djaoudi Abderrahmane",
+    "at": "oran/boulevard Charlemagne 2",
+    "k": "h"
+   },
+   {
+    "s": [
+     [
+      "1903",
+      "d264"
+     ]
+    ],
+    "a": {
+     "he": "43 boulevard National, אוראן",
+     "en": "43 boulevard National, Oran",
+     "fr": "43 boulevard National, Oran"
+    },
+    "at": "oran/boulevard National 43",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "jue",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Judas EL MEDIONI",
+  "life": "1861–?",
+  "conf": "likely",
+  "parents": [
+   "jel"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [
+   "d258"
+  ],
+  "src": [
+   [
+    "d258"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "נולד ב-Oran בינואר 1861, ברחוב Mustapha Ismaël. אביו, לפי התעודה, הוא Joseph EL MEDIONI, בעל נכסים, ואמו Farhi BENICHOU. הקשר אל המשפחה שלנו משוער ולא מתועד.",
+   "fr": "Né à Oran en janvier 1861, rue Mustapha Ismaël. Son père, selon l’acte, est Joseph EL MÉDIONI, propriétaire, et sa mère Farhi BENICHOU. Le lien avec notre famille reste probable et non documenté.",
+   "en": "Born at Oran in January 1861, in rue Mustapha Ismaël. His father, by the act, is Joseph EL MÉDIONI, a property owner, and his mother Farhi BENICHOU. The link to our family stays likely, not documented."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "20 בינואר 1861, Oran, בבית הוריו; נרשם למחרת, תעודה 82"
+    ],
+    [
+     "אמו",
+     "התעודה רושמת את Farhi BENICHOU, בת שלושים ושתיים, אשתו של המצהיר"
+    ],
+    [
+     "פתוח",
+     "הקשר אל Joseph EL MEDIONI נשען על שם האב, מקצועו והרחוב, ולא על שם האם, ולכן הוא משוער"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "20 janvier 1861, Oran, au domicile de ses parents ; déclaré le lendemain, acte 82"
+    ],
+    [
+     "Sa mère",
+     "l’acte nomme Farhi BENICHOU, trente-deux ans, épouse du déclarant"
+    ],
+    [
+     "Point ouvert",
+     "le lien avec Joseph EL MÉDIONI repose sur le prénom du père, son métier et sa rue, non sur le nom de la mère : il reste probable"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "20 January 1861, Oran, at his parents’ home; registered the next day, act 82"
+    ],
+    [
+     "His mother",
+     "the act names Farhi BENICHOU, thirty-two, the declarant’s wife"
+    ],
+    [
+     "Open point",
+     "the link to Joseph EL MÉDIONI rests on the father’s given name, trade and street, not on the mother’s name, so it stays likely"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1861",
+      "d258"
+     ]
+    ],
+    "a": {
+     "he": "rue Mustapha Ismaël, אוראן",
+     "en": "rue Mustapha Ismaël, Oran",
+     "fr": "rue Mustapha Ismaël, Oran"
+    },
+    "at": "oran/rue Mustapha Ismaël",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "ra9",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Rachel EL MEDIONI",
+  "life": "1889–?",
+  "conf": "documented",
+  "parents": [
+   "aem",
+   "ebo"
+  ],
+  "docs": [
+   "d260",
+   "d259"
+  ],
+  "src": [
+   [
+    "d260"
+   ],
+   [
+    "d259"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "בתם הבכורה. נולדה ב-Oran ב-20 באוגוסט 1889, ובגיל שבע-עשרה נישאה ל-Jacob BEN BANOUN.",
+   "fr": "Leur fille aînée. Née à Oran le 20 août 1889, elle épouse Jacob Ben Banoun à dix-sept ans.",
+   "en": "Their eldest daughter. Born at Oran on 20 August 1889, she married Jacob Ben Banoun at seventeen."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "20 באוגוסט 1889, Oran, תעודה 1608"
+    ],
+    [
+     "נישואין",
+     "ביוני 1907, Oran, עם Jacob BEN BANOUN, לפי הערת השוליים בתעודת הלידה"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "20 août 1889, Oran, acte 1608"
+    ],
+    [
+     "Mariage",
+     "juin 1907, Oran, avec Jacob Ben Banoun, d’après la mention marginale de son acte de naissance"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "20 August 1889, Oran, act 1608"
+    ],
+    [
+     "Marriage",
+     "June 1907, Oran, to Jacob Ben Banoun, by the margin note on her birth act"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1889",
+      "d260"
+     ]
+    ],
+    "a": {
+     "he": "boulevard National, בית Deros, אוראן",
+     "en": "boulevard National, the Deros house, Oran",
+     "fr": "boulevard National, maison Deros, Oran"
+    },
+    "at": "oran/boulevard National",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "gl1",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Guenouna Léonie EL MEDIONI",
+  "life": "1891–?",
+  "conf": "documented",
+  "parents": [
+   "aem",
+   "ebo"
+  ],
+  "docs": [
+   "d263",
+   "d259"
+  ],
+  "src": [
+   [
+    "d263"
+   ],
+   [
+    "d259"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "נולדה ב-Oran ב-21 בפברואר 1891. ב-22 ביוני 1910, בגיל תשע-עשרה, נישאה ל-Maklouf BEN HAMOU, ושני הדברים כתובים בתעודת לידתה.",
+   "fr": "Née à Oran le 21 février 1891. Le 22 juin 1910, à dix-neuf ans, elle épouse Maklouf BEN HAMOU ; les deux faits sont écrits sur son acte de naissance.",
+   "en": "Born at Oran on 21 February 1891. On 22 June 1910, at nineteen, she married Maklouf BEN HAMOU; both facts stand on her birth act."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "21 בפברואר 1891, Oran, תעודה 272"
+    ],
+    [
+     "נישואין",
+     "22 ביוני 1910, Oran, עם Maklouf BEN HAMOU, לפי הערת השוליים"
+    ],
+    [
+     "דודה",
+     "Salomon BEN OLLIEL, אחיה של אמה, היה עד בלידתה"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "21 février 1891, Oran, acte 272"
+    ],
+    [
+     "Mariage",
+     "22 juin 1910, Oran, avec Maklouf BEN HAMOU, d’après la mention marginale"
+    ],
+    [
+     "Son oncle",
+     "Salomon BEN OLLIEL, frère de sa mère, témoin à sa naissance"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "21 February 1891, Oran, act 272"
+    ],
+    [
+     "Marriage",
+     "22 June 1910, Oran, to Maklouf BEN HAMOU, by the margin note"
+    ],
+    [
+     "Her uncle",
+     "Salomon BEN OLLIEL, her mother’s brother, a witness at her birth"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1891",
+      "d263"
+     ]
+    ],
+    "a": {
+     "he": "30 boulevard National, אוראן",
+     "en": "30 boulevard National, Oran",
+     "fr": "30 boulevard National, Oran"
+    },
+    "at": "oran/boulevard National 30",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "dj2",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Diamante Jeanne EL MEDIONI",
+  "life": "1892–?",
+  "conf": "documented",
+  "parents": [
+   "aem",
+   "ebo"
+  ],
+  "docs": [
+   "d266",
+   "d259"
+  ],
+  "src": [
+   [
+    "d266"
+   ],
+   [
+    "d259"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "נולדה ב-Oran ב-12 ביוני 1892. ב-1922, בגיל שלושים, נישאה ל-Maxime Victor GAURION, ושני הדברים כתובים בתעודת לידתה.",
+   "fr": "Née à Oran le 12 juin 1892. En 1922, à trente ans, elle épouse Maxime Victor Gaurion ; les deux faits sont écrits sur son acte de naissance.",
+   "en": "Born at Oran on 12 June 1892. In 1922, at thirty, she married Maxime Victor Gaurion; both facts stand on her birth act."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "12 ביוני 1892, Oran, תעודה 1309"
+    ],
+    [
+     "נישואין",
+     "20 בספטמבר 1922, Oran, עם Maxime Victor GAURION, לפי הערת השוליים"
+    ],
+    [
+     "שם הבעל",
+     "בית המשפט ב-Oran הורה ב-1946 לכתוב Gaurion ולא Gaurhion"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "12 juin 1892, Oran, acte 1309"
+    ],
+    [
+     "Mariage",
+     "20 septembre 1922, Oran, avec Maxime Victor Gaurion, d’après la mention marginale"
+    ],
+    [
+     "Le nom du mari",
+     "le tribunal d’Oran a ordonné en 1946 d’écrire Gaurion et non Gaurhion"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "12 June 1892, Oran, act 1309"
+    ],
+    [
+     "Marriage",
+     "20 September 1922, Oran, to Maxime Victor Gaurion, by the margin note"
+    ],
+    [
+     "Her husband’s name",
+     "the Oran court ordered in 1946 that it be spelled Gaurion, not Gaurhion"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1892",
+      "d266"
+     ]
+    ],
+    "a": {
+     "he": "34 boulevard National, אוראן",
+     "en": "34 boulevard National, Oran",
+     "fr": "34 boulevard National, Oran"
+    },
+    "at": "oran/boulevard National 34",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "jo9",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Joseph EL MEDIONI",
+  "life": "1894–?",
+  "conf": "documented",
+  "parents": [
+   "aem",
+   "ebo"
+  ],
+  "docs": [
+   "d267",
+   "d259"
+  ],
+  "src": [
+   [
+    "d267"
+   ],
+   [
+    "d259"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "נולד ב-Oran ב-18 בספטמבר 1894, ונקרא על שם סבו Joseph. ב-5 בינואר 1926 נישא ל-Lucie SCHEROUN, לפי הערת השוליים בתעודת לידתו.",
+   "fr": "Né à Oran le 18 septembre 1894, il porte le nom de son grand-père Joseph. Le 5 janvier 1926 il épouse Lucie Scheroun, d’après la mention marginale de son acte de naissance.",
+   "en": "Born at Oran on 18 September 1894, he carries his grandfather Joseph’s name. On 5 January 1926 he married Lucie Scheroun, by the margin note on his birth act."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "18 בספטמבר 1894, Oran, תעודה 1833"
+    ],
+    [
+     "נישואין",
+     "5 בינואר 1926, Oran, עם Lucie SCHEROUN, לפי הערת השוליים"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "18 septembre 1894, Oran, acte 1833"
+    ],
+    [
+     "Mariage",
+     "5 janvier 1926, Oran, avec Lucie Scheroun, d’après la mention marginale"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "18 September 1894, Oran, act 1833"
+    ],
+    [
+     "Marriage",
+     "5 January 1926, Oran, to Lucie Scheroun, by the margin note"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1894",
+      "d267"
+     ]
+    ],
+    "a": {
+     "he": "boulevard National, בית Valero, אוראן",
+     "en": "boulevard National, the Valero house, Oran",
+     "fr": "boulevard National, maison Valero, Oran"
+    },
+    "at": "oran/boulevard National",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "mm6",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Maklouf Maxime EL MEDIONI",
+  "life": "1896–?",
+  "conf": "documented",
+  "parents": [
+   "aem",
+   "ebo"
+  ],
+  "docs": [
+   "d268",
+   "d259"
+  ],
+  "src": [
+   [
+    "d268"
+   ],
+   [
+    "d259"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "נולד ב-Oran ב-17 בינואר 1896 ונקרא על שם דודו Maklouf. ב-22 בפברואר 1926 נישא ל-Suzanne Jeanne Adèle RESCHES, לפי הערת השוליים בתעודת לידתו.",
+   "fr": "Né à Oran le 17 janvier 1896, il porte le nom de son oncle Maklouf. Le 22 février 1926 il épouse Suzanne Jeanne Adèle Resches, d’après la mention marginale de son acte de naissance.",
+   "en": "Born at Oran on 17 January 1896, he carries his uncle Maklouf’s name. On 22 February 1926 he married Suzanne Jeanne Adèle Resches, by the margin note on his birth act."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "17 בינואר 1896, Oran, תעודה 151"
+    ],
+    [
+     "נישואין",
+     "22 בפברואר 1926, Oran, עם Suzanne Jeanne Adèle RESCHES, לפי הערת השוליים"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "17 janvier 1896, Oran, acte 151"
+    ],
+    [
+     "Mariage",
+     "22 février 1926, Oran, avec Suzanne Jeanne Adèle Resches, d’après la mention marginale"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "17 January 1896, Oran, act 151"
+    ],
+    [
+     "Marriage",
+     "22 February 1926, Oran, to Suzanne Jeanne Adèle Resches, by the margin note"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1896",
+      "d268"
+     ]
+    ],
+    "a": {
+     "he": "rue des Carrières, בית Valero, אוראן",
+     "en": "rue des Carrières, the Valero house, Oran",
+     "fr": "rue des Carrières, maison Valero, Oran"
+    },
+    "at": "oran/rue des Carrières",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "al8",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Alice EL MEDIONI",
+  "life": "1898–?",
+  "conf": "documented",
+  "parents": [
+   "aem",
+   "ebo"
+  ],
+  "docs": [
+   "d261",
+   "d259"
+  ],
+  "src": [
+   [
+    "d261"
+   ],
+   [
+    "d259"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "נולדה ב-Oran ב-26 באפריל 1898. ב-1934 נישאה ליד Paris ל-Louis André GUITTON, וכך עבר הענף הזה לצרפת. האילן של Jean Carcassonne מוסיף שהייתה מהנדסת.",
+   "fr": "Née à Oran le 26 avril 1898. En 1934 elle épouse près de Paris Louis André Guitton, et cette branche passe ainsi en France. L’arbre de Jean Carcassonne ajoute qu’elle était ingénieure.",
+   "en": "Born at Oran on 26 April 1898. In 1934 she married Louis André Guitton near Paris, and so this branch moved to France. Jean Carcassonne’s tree adds that she was an engineer."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "26 באפריל 1898, Oran, תעודה 1030"
+    ],
+    [
+     "נישואין",
+     "10 בפברואר 1934, Sceaux, עם Louis André GUITTON, לפי הערת השוליים בתעודת הלידה"
+    ],
+    [
+     "מקצוע",
+     "מהנדסת, לפי האילן של Jean Carcassonne ב-Geneanet"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "26 avril 1898, Oran, acte 1030"
+    ],
+    [
+     "Mariage",
+     "10 février 1934, Sceaux, avec Louis André Guitton, d’après la mention marginale de son acte de naissance"
+    ],
+    [
+     "Métier",
+     "ingénieure, d’après l’arbre de Jean Carcassonne sur Geneanet"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "26 April 1898, Oran, act 1030"
+    ],
+    [
+     "Marriage",
+     "10 February 1934, Sceaux, to Louis André Guitton, by the margin note on her birth act"
+    ],
+    [
+     "Trade",
+     "an engineer, by Jean Carcassonne’s tree on Geneanet"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1898",
+      "d261"
+     ]
+    ],
+    "a": {
+     "he": "boulevard National, אוראן",
+     "en": "boulevard National, Oran",
+     "fr": "boulevard National, Oran"
+    },
+    "at": "oran/boulevard National",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "mg0",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Messaoud Georges EL MEDIONI",
+  "life": "1900–?",
+  "conf": "documented",
+  "parents": [
+   "aem",
+   "ebo"
+  ],
+  "docs": [
+   "d262",
+   "d259"
+  ],
+  "src": [
+   [
+    "d262"
+   ],
+   [
+    "d259"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "נולד ב-Oran ב-17 באפריל 1900 ונרשם למחרת. נושא את שם סב-סבו, הרב Messaoud, ואת השם Georges, שכמה מבני המשפחה נשאו באותן שנים.",
+   "fr": "Né à Oran le 17 avril 1900, déclaré le lendemain. Il porte le nom de son arrière-grand-père le rabbin Messaoud et celui de Georges, que plusieurs de la famille portent à la même époque.",
+   "en": "Born at Oran on 17 April 1900 and declared the next day. He carries the name of his great-grandfather the rabbi Messaoud, and Georges, which several of the family bore in those years."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "17 באפריל 1900, Oran, תעודה 970"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "17 avril 1900, Oran, acte 970"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "17 April 1900, Oran, act 970"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1900",
+      "d262"
+     ]
+    ],
+    "a": {
+     "he": "2 boulevard Charlemagne, אוראן",
+     "en": "2 boulevard Charlemagne, Oran",
+     "fr": "2 boulevard Charlemagne, Oran"
+    },
+    "now": "boulevard Commandant Djaoudi Abderrahmane",
+    "at": "oran/boulevard Charlemagne 2",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "re3",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Rahmona Éliane EL MEDIONI",
+  "life": "1903–?",
+  "conf": "documented",
+  "parents": [
+   "aem",
+   "ebo"
+  ],
+  "docs": [
+   "d264",
+   "d259"
+  ],
+  "src": [
+   [
+    "d264"
+   ],
+   [
+    "d259"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "הצעירה בשמונת הילדים. נולדה ב-Oran ב-27 באוגוסט 1903, כשאביה בן ארבעים ושישה ואמה בת שלושים ושתיים.",
+   "fr": "La dernière des huit enfants. Née à Oran le 27 août 1903, son père ayant quarante-six ans et sa mère trente-deux.",
+   "en": "The youngest of the eight children. Born at Oran on 27 August 1903, her father forty-six and her mother thirty-two."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "27 באוגוסט 1903, Oran, תעודה 1992"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "27 août 1903, Oran, acte 1992"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "27 August 1903, Oran, act 1992"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1903",
+      "d264"
+     ]
+    ],
+    "a": {
+     "he": "43 boulevard National, אוראן",
+     "en": "43 boulevard National, Oran",
+     "fr": "43 boulevard National, Oran"
+    },
+    "at": "oran/boulevard National 43",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "ch9",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Chaloum EL MEDIONI",
+  "life": "1862–?",
+  "conf": "corroborated",
+  "parents": [
+   "jel",
+   "rgb"
+  ],
+  "spouse": [
+   "eh9"
+  ],
+  "children": [
+   "jo0"
+  ],
+  "docs": [
+   "d265",
+   "d259"
+  ],
+  "src": [
+   [
+    "d265"
+   ],
+   [
+    "d259"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "סוחר ב-Oran, יליד העיר ב-16 בספטמבר 1862, בנם של Joseph ושל Rachel GABISSON. גילו בתעודת לידת בנו ב-1897 מתאים לשנה הזאת, והאילן של Jean Carcassonne מוסיף את התאריך ואת שם אשתו.",
+   "fr": "Négociant à Oran, né dans la ville le 16 septembre 1862, fils de Joseph et de Rachel GABISSON. Son âge dans l’acte de naissance de son fils, en 1897, s’accorde avec cette année, et l’arbre de Jean Carcassonne y ajoute la date et le nom de son épouse.",
+   "en": "A merchant at Oran, born there on 16 September 1862, the son of Joseph and Rachel GABISSON. His age in his son’s birth act of 1897 agrees with that year, and Jean Carcassonne’s tree adds the date and his wife’s name."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "16 בספטמבר 1862, Oran, לפי האילן של Jean Carcassonne; גילו בתעודת 1897 מתאים"
+    ],
+    [
+     "נישואין",
+     "13 בספטמבר 1893, Oran, עם Djohar HAZIZA, לפי אותו אילן"
+    ],
+    [
+     "מקצוע",
+     "סוחר"
+    ],
+    [
+     "ילדיו",
+     "Rachel 1895, Joseph 1897 שנפטר באותה שנה, ו-Reinette 1899, לפי אותו אילן"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "16 septembre 1862, Oran, d’après l’arbre de Jean Carcassonne ; son âge dans l’acte de 1897 s’y accorde"
+    ],
+    [
+     "Mariage",
+     "13 septembre 1893, Oran, avec Djohar HAZIZA, d’après le même arbre"
+    ],
+    [
+     "Métier",
+     "négociant"
+    ],
+    [
+     "Ses enfants",
+     "Rachel 1895, Joseph 1897 mort la même année, et Reinette 1899, d’après le même arbre"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "16 September 1862, Oran, by Jean Carcassonne’s tree; his age in the 1897 act agrees"
+    ],
+    [
+     "Marriage",
+     "13 September 1893, Oran, to Djohar HAZIZA, by the same tree"
+    ],
+    [
+     "Trade",
+     "a merchant"
+    ],
+    [
+     "His children",
+     "Rachel 1895, Joseph 1897 who died that year, and Reinette 1899, by the same tree"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1897",
+      "d265"
+     ]
+    ],
+    "a": {
+     "he": "17 rue Leoben, אוראן",
+     "en": "17 rue Leoben, Oran",
+     "fr": "17 rue Leoben, Oran"
+    },
+    "now": "rue Houari Lakhdar",
+    "at": "oran/rue Leoben 17"
+   }
+  ]
+ },
+ {
+  "id": "eh9",
+  "row": "gg",
+  "gen": "gg",
+  "name": "Djohar HAZIZA",
+  "life": "1874–?",
+  "conf": "documented",
+  "parents": [],
+  "spouse": [
+   "ch9"
+  ],
+  "children": [
+   "jo0"
+  ],
+  "docs": [
+   "d265"
+  ],
+  "src": [
+   [
+    "d265"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "אשתו של Chaloum EL MEDIONI, שנישאו ב-Oran ב-1893. בתעודת לידת בנם ב-1897 היא בת עשרים ושלוש. שמה נכתב בתעודה בקושי, והאילן של Jean Carcassonne קורא Djohar.",
+   "fr": "Épouse de Chaloum EL MÉDIONI, mariée à Oran en 1893. L’acte de naissance de leur fils, en 1897, lui donne vingt-trois ans. Son prénom est difficile à lire sur l’acte ; l’arbre de Jean Carcassonne lit Djohar.",
+   "en": "The wife of Chaloum EL MÉDIONI, married at Oran in 1893. Their son’s birth act of 1897 makes her twenty-three. Her given name is hard to read on the act; Jean Carcassonne’s tree reads Djohar."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "בערך 1874"
+    ],
+    [
+     "נישואין",
+     "13 בספטמבר 1893, Oran, עם Chaloum EL MEDIONI"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "vers 1874"
+    ],
+    [
+     "Mariage",
+     "13 septembre 1893, Oran, avec Chaloum EL MÉDIONI"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "about 1874"
+    ],
+    [
+     "Marriage",
+     "13 September 1893, Oran, to Chaloum EL MÉDIONI"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1897",
+      "d265"
+     ]
+    ],
+    "a": {
+     "he": "17 rue Leoben, אוראן",
+     "en": "17 rue Leoben, Oran",
+     "fr": "17 rue Leoben, Oran"
+    },
+    "now": "rue Houari Lakhdar",
+    "at": "oran/rue Leoben 17",
+    "k": "h"
+   }
+  ]
+ },
+ {
+  "id": "jo0",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Joseph EL MEDIONI",
+  "life": "1897–1897",
+  "conf": "documented",
+  "parents": [
+   "ch9",
+   "eh9"
+  ],
+  "docs": [
+   "d265"
+  ],
+  "src": [
+   [
+    "d265"
+   ]
+  ],
+  "ext": [],
+  "bio": {
+   "he": "נולד ב-Oran ב-13 במאי 1897, בנם של Chaloum ושל Djohar HAZIZA, ונקרא על שם סבו Joseph. לפי האילן של Jean Carcassonne נפטר עוד באותה שנה, ומפתח ANOM אכן מראה פטירה של Joseph EL MEDIONI ב-Oran ב-1897.",
+   "fr": "Né à Oran le 13 mai 1897, fils de Chaloum et de Djohar HAZIZA, il porte le nom de son grand-père Joseph. D’après l’arbre de Jean Carcassonne il meurt la même année, et l’index de l’ANOM montre en effet un décès de Joseph EL MÉDIONI à Oran en 1897.",
+   "en": "Born at Oran on 13 May 1897, the son of Chaloum and Djohar HAZIZA, he carries his grandfather Joseph’s name. By Jean Carcassonne’s tree he died that same year, and the ANOM index does show a death of Joseph EL MÉDIONI at Oran in 1897."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "13 במאי 1897, Oran, תעודה 1117"
+    ],
+    [
+     "פטירה",
+     "1897, Oran, לפי האילן של Jean Carcassonne ולפי מפתח ANOM; התעודה עוד לא נקראה"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "13 mai 1897, Oran, acte 1117"
+    ],
+    [
+     "Décès",
+     "1897, Oran, d’après l’arbre de Jean Carcassonne et l’index de l’ANOM ; l’acte n’a pas encore été lu"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "13 May 1897, Oran, act 1117"
+    ],
+    [
+     "Death",
+     "1897, Oran, by Jean Carcassonne’s tree and the ANOM index; the act has not been read yet"
+    ]
+   ]
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1897",
+      "d265"
+     ]
+    ],
+    "a": {
+     "he": "17 rue Leoben, אוראן",
+     "en": "17 rue Leoben, Oran",
+     "fr": "17 rue Leoben, Oran"
+    },
+    "now": "rue Houari Lakhdar",
+    "at": "oran/rue Leoben 17",
+    "k": "h"
+   }
+  ]
  }
 ];
 const EVENTS=[
@@ -26156,7 +30821,8 @@ const EVENTS=[
   },
   {
    "d": [
-    "d27"
+    "d27",
+    "d256"
    ],
    "w": []
   }
@@ -26219,7 +30885,7 @@ const EVENTS=[
   1877,
   "24.12.1877",
   "jo7",
-  null,
+  "oran",
   "death",
   {
    "he": "פטירת Joseph MEDIONI.",
@@ -26228,7 +30894,8 @@ const EVENTS=[
   },
   {
    "d": [
-    "d93"
+    "d93",
+    "d255"
    ],
    "w": []
   }
@@ -29564,6 +34231,366 @@ const EVENTS=[
    "d": [],
    "w": []
   }
+ ],
+ [
+  1857,
+  "28.01.1857",
+  "aem",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Abraham EL MEDIONI, בנו של Joseph ושל Rachel GABISSON.",
+   "fr": "Naissance d’Abraham EL MEDIONI, fils de Joseph et de Rachel GABISSON.",
+   "en": "Birth of Abraham EL MÉDIONI, son of Joseph and Rachel GABISSON."
+  },
+  {
+   "d": [
+    "d257"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1861,
+  "20.01.1861",
+  "jue",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Judas EL MEDIONI ב-Oran, ברחוב Mustapha Ismaël.",
+   "fr": "Naissance de Judas EL MEDIONI à Oran, rue Mustapha Ismaël.",
+   "en": "Birth of Judas EL MÉDIONI at Oran, in rue Mustapha Ismaël."
+  },
+  {
+   "d": [
+    "d258"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1863,
+  "23.07.1863",
+  "jel",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Joseph EL MEDIONI ב-Oran, כפי שרשומה בתעודת הנישואין של בנו ב-1888.",
+   "fr": "Décès de Joseph EL MEDIONI à Oran, tel que l’indique l’acte de mariage de son fils en 1888.",
+   "en": "Death of Joseph EL MÉDIONI at Oran, as given in his son’s marriage act of 1888."
+  },
+  {
+   "d": [
+    "d257"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1888,
+  "29.08.1888",
+  "aem",
+  "oran",
+  "marriage",
+  {
+   "he": "Abraham EL MEDIONI נושא את Esther BEN OLLIEL ב-Oran. שתי האמהות נוכחות ומסכימות.",
+   "fr": "Abraham EL MEDIONI épouse Esther BEN OLLIEL à Oran. Les deux mères sont présentes et consentantes.",
+   "en": "Abraham EL MÉDIONI marries Esther BEN OLLIEL at Oran. Both mothers are present and consenting."
+  },
+  {
+   "d": [
+    "d257"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1888,
+  "29.08.1888",
+  "ebo",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Esther BEN OLLIEL ו-Abraham EL MEDIONI.",
+   "fr": "Mariage d’Esther BEN OLLIEL et d’Abraham EL MEDIONI.",
+   "en": "The marriage of Esther BEN OLLIEL and Abraham EL MÉDIONI."
+  },
+  {
+   "d": [
+    "d257"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1889,
+  "20.08.1889",
+  "ra9",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Rachel EL MEDIONI, בתם הבכורה של Abraham ו-Esther.",
+   "fr": "Naissance de Rachel EL MEDIONI, fille aînée d’Abraham et d’Esther.",
+   "en": "The birth of Rachel EL MÉDIONI, the eldest daughter of Abraham and Esther."
+  },
+  {
+   "d": [
+    "d260"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1898,
+  "26.04.1898",
+  "al8",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Alice EL MEDIONI.",
+   "fr": "Naissance d’Alice EL MEDIONI.",
+   "en": "The birth of Alice EL MÉDIONI."
+  },
+  {
+   "d": [
+    "d261"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1900,
+  "17.04.1900",
+  "mg0",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Messaoud Georges EL MEDIONI.",
+   "fr": "Naissance de Messaoud Georges EL MEDIONI.",
+   "en": "The birth of Messaoud Georges EL MÉDIONI."
+  },
+  {
+   "d": [
+    "d262"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1907,
+  "20.06.1907",
+  "ra9",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Rachel EL MEDIONI ו-Jacob BEN BANOUN, לפי הערת השוליים בתעודת לידתה.",
+   "fr": "Mariage de Rachel EL MEDIONI et de Jacob Ben Banoun, d’après la mention marginale de son acte de naissance.",
+   "en": "The marriage of Rachel EL MÉDIONI and Jacob Ben Banoun, by the margin note on her birth act."
+  },
+  {
+   "d": [
+    "d260"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1934,
+  "10.02.1934",
+  "al8",
+  "sceaux",
+  "marriage",
+  {
+   "he": "נישואי Alice EL MEDIONI ו-Louis André GUITTON ב-Sceaux שליד Paris. זו העדות המתועדת הראשונה למעבר הענף לצרפת.",
+   "fr": "Mariage d’Alice EL MEDIONI et de Louis André Guitton à Sceaux, près de Paris. C’est la première preuve documentée du passage de cette branche en France.",
+   "en": "The marriage of Alice EL MÉDIONI and Louis André Guitton at Sceaux near Paris, the first documented sign that this branch moved to France."
+  },
+  {
+   "d": [
+    "d261"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1891,
+  "21.02.1891",
+  "gl1",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Guenouna Léonie EL MEDIONI.",
+   "fr": "Naissance de Guenouna Léonie EL MEDIONI.",
+   "en": "The birth of Guenouna Léonie EL MÉDIONI."
+  },
+  {
+   "d": [
+    "d263"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1897,
+  "13.05.1897",
+  "jo0",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Joseph EL MEDIONI, בנם של Chaloum ושל Esther HAZIZA.",
+   "fr": "Naissance de Joseph EL MEDIONI, fils de Chaloum et d’Esther HAZIZA.",
+   "en": "The birth of Joseph EL MÉDIONI, son of Chaloum and Esther HAZIZA."
+  },
+  {
+   "d": [
+    "d265"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1903,
+  "27.08.1903",
+  "re3",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Rahmona Éliane EL MEDIONI, הצעירה בשמונת הילדים.",
+   "fr": "Naissance de Rahmona Éliane EL MEDIONI, la dernière des huit enfants.",
+   "en": "The birth of Rahmona Éliane EL MÉDIONI, the youngest of the eight children."
+  },
+  {
+   "d": [
+    "d264"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1910,
+  "22.06.1910",
+  "gl1",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Guenouna Léonie EL MEDIONI ו-Maklouf BEN HAMOU, לפי הערת השוליים בתעודת לידתה.",
+   "fr": "Mariage de Guenouna Léonie EL MEDIONI et de Maklouf BEN HAMOU, d’après la mention marginale de son acte de naissance.",
+   "en": "The marriage of Guenouna Léonie EL MÉDIONI and Maklouf BEN HAMOU, by the margin note on her birth act."
+  },
+  {
+   "d": [
+    "d263"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1892,
+  "12.06.1892",
+  "dj2",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Diamante Jeanne EL MEDIONI.",
+   "fr": "Naissance de Diamante Jeanne EL MEDIONI.",
+   "en": "The birth of Diamante Jeanne EL MÉDIONI."
+  },
+  {
+   "d": [
+    "d266"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1894,
+  "18.09.1894",
+  "jo9",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Joseph EL MEDIONI.",
+   "fr": "Naissance de Joseph EL MEDIONI.",
+   "en": "The birth of Joseph EL MÉDIONI."
+  },
+  {
+   "d": [
+    "d267"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1896,
+  "17.01.1896",
+  "mm6",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Maklouf Maxime EL MEDIONI.",
+   "fr": "Naissance de Maklouf Maxime EL MEDIONI.",
+   "en": "The birth of Maklouf Maxime EL MÉDIONI."
+  },
+  {
+   "d": [
+    "d268"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1922,
+  "20.09.1922",
+  "dj2",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Diamante Jeanne EL MEDIONI ו-Maxime Victor GAURION.",
+   "fr": "Mariage de Diamante Jeanne EL MEDIONI et de Maxime Victor Gaurion.",
+   "en": "The marriage of Diamante Jeanne EL MÉDIONI and Maxime Victor Gaurion."
+  },
+  {
+   "d": [
+    "d266"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1926,
+  "05.01.1926",
+  "jo9",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Joseph EL MEDIONI ו-Lucie SCHEROUN.",
+   "fr": "Mariage de Joseph EL MEDIONI et de Lucie Scheroun.",
+   "en": "The marriage of Joseph EL MÉDIONI and Lucie Scheroun."
+  },
+  {
+   "d": [
+    "d267"
+   ],
+   "w": []
+  }
+ ],
+ [
+  1926,
+  "22.02.1926",
+  "mm6",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Maklouf Maxime EL MEDIONI ו-Suzanne Jeanne Adèle RESCHES.",
+   "fr": "Mariage de Maklouf Maxime EL MEDIONI et de Suzanne Jeanne Adèle Resches.",
+   "en": "The marriage of Maklouf Maxime EL MÉDIONI and Suzanne Jeanne Adèle Resches."
+  },
+  {
+   "d": [
+    "d268"
+   ],
+   "w": []
+  }
  ]
 ];
 const STORY={
@@ -29621,6 +34648,10 @@ const STORY={
 };
 const MISSING={
  "he": [
+  "תעודת הפטירה של Joseph EL MEDIONI הקטן, שנפטר ב-Oran ב-1897, ותעודות הלידה של אחיותיו Rachel 1895 ו-Reinette 1899, ילדיהם של Chaloum ושל Djohar HAZIZA. שלושתן מופיעות במפתח של ANOM ועוד לא נקראו.",
+  "מה עלה בגורלם של שמונת ילדיהם של Abraham ו-Esther. כל לידותיהם נקראו עכשיו בפנקסי Oran, וחמישה מהנישואין רשומים בשוליים, אבל פטירותיהם וילדיהם עדיין חסרים. איש מהם אינו בקובץ הפטירות הצרפתי, ולכן כנראה נפטרו לפני 1970 או מחוץ לצרפת.",
+  "מיהו Chaloum EL MEDIONI האחר, יליד Tlemcen בערך ב-1851, חייט ב-Oran, שנשוי ל-Dona bent Saïd ושבנו Jacob נולד ב-21 במאי 1894 (תעודה 1132). הוא בן גילו של דור הרב Messaoud ויכול להיות קרוב, אך אין עדיין תעודה שקושרת אותו.",
+  "צאצאיהם של שמונת הילדים. האילן של Jean Carcassonne עוצר בדור שלהם, ואיש מהם אינו מופיע בקובץ הפטירות הצרפתי, כך שרובם כנראה נפטרו לפני 1970 או מחוץ לצרפת. הכיוון הטוב ביותר הוא שמות הנישואין: BEN BANOUN, BEN HAMOU, GAURHION, SCHEROUN, RESCHES ו-GUITTON.",
   "תעודת הנישואין של Chaloum MEDIONI ו-Esther SAYAC, בערך 1848 עד 1853. אינה במפתח של אוראן, וייתכן שהנישואין נערכו רק בבית הדין הרבני ולא נרשמו.",
   "מי היה Chaloum BEN MOUHA, יליד 1905 ונפטר ב-1959, הקבור בבית הקברות היהודי של פריז. שמו וגילו מתאימים לאח או לבן דוד של Isaac BEN MOUHA, ועדיין אין תעודה שקושרת אותו אלינו.",
   "Jacques, דוד שהמשפחה זוכרת. לא ידוע אם היה אחיו של Georges, אחיה של Sylviane, או קרוב אחר. מועמד אחד: Jacques Lucien MOUHA (Sidi-Bel-Abbès 1924, פריז 2012), אולי בנו של Nessim BEN MOUHA.",
@@ -29674,9 +34705,18 @@ const MISSING={
   "התעודה שבה הכירה Cota BENLEZRAH ב-Alice Aziza כבתה, אוראן, 23 בינואר 1926, או תעודת הפטירה של Cota: שתיהן היו נוקבות בשמות הוריה.",
   "שנת פטירתו של Jacques Isaac MEDIONI: 1999 לפי רשימת המשפחה, 28 במאי 2002 במרשם הפטירות הצרפתי. תעודת הפטירה בעיריית Bondy תכריע, ואותה תעודה תיתן גם את שמות הוריו.",
   "שנת פטירתו של Jacques Isaac MEDIONI: 1999 לפי רשימת המשפחה, 2002 במרשם הפטירות הצרפתי. וכן תעודות הלידה והפטירה של אחיותיו Lydie ו-Sylviane, שמתה בגיל שלוש.",
-  "תעודת הנישואין של Eliaou MEDIONI ושל Rachel TOUBOUL, כדי להשוות את גילה עם תעודת הפטירה של 1920 ולדעת אם הוריה הם Isaac TEBOUL ו-Messaouda SAYAC."
+  "תעודת הנישואין של Eliaou MEDIONI ושל Rachel TOUBOUL, כדי להשוות את גילה עם תעודת הפטירה של 1920 ולדעת אם הוריה הם Isaac TEBOUL ו-Messaouda SAYAC.",
+  "ילדיהם של Abraham EL MEDIONI ושל Esther BEN OLLIEL ב-Oran. המפתח של ANOM מראה לידות EL MEDIONI באוראן בין 1889 ל-1905, ואת התעודות עצמן עוד לא קראנו.",
+  "מי היה Makhlouf EL MEDIONI, סוחר ברחוב Austerlitz 14 ב-Oran, בן עשרים ותשע ב-1890, ואם גם הוא בנו של Joseph.",
+  "אם ל-Joseph EL MEDIONI היו שתי נשים: Rachel GABISSON, שנישאה לו ב-1852 והייתה בחיים ב-1888, ו-Farhi BENICHOU, שתעודת 1861 קוראת לה אשתו.",
+  "אם Nessim EL MEDIONI, 1818 בערך עד 1883, ו-Malionna MEDIONI, 1805 בערך עד 1875, הם אחיו ואחותו של Joseph, כלומר ילדיו של הרב Messaoud. כך רשום באילן של Jean Carcassonne, ואין לכך תעודה אצלנו.",
+  "באיזה יום של יולי 1863 נפטר Joseph EL MEDIONI: 23 לפי תעודת הנישואין של בנו, 28 לפי האילן של Jean Carcassonne. תעודת הפטירה עצמה, Oran 1863, תכריע."
  ],
  "en": [
+  "The death act of the little Joseph EL MÉDIONI, who died at Oran in 1897, and the birth acts of his sisters Rachel 1895 and Reinette 1899, children of Chaloum and Djohar HAZIZA. All three stand in the ANOM index and have not been read yet.",
+  "What became of the eight children of Abraham and Esther. All their births have now been read in the Oran registers and five marriages stand in the margins, but their deaths and their children are still missing. None of them is in the French death file, so they probably died before 1970 or outside France.",
+  "Who the other Chaloum EL MÉDIONI is: born at Tlemcen about 1851, a tailor at Oran, married to Dona bent Saïd, whose son Jacob was born on 21 May 1894 (act 1132). His age puts him in the rabbi Messaoud’s generation and he may be a relative, but no act ties him in yet.",
+  "The descendants of the eight children. Jean Carcassonne’s tree stops at their generation and none of them is in the French death file, so most probably died before 1970 or outside France. The best lead is the married names: Ben Banoun, BEN HAMOU, Gaurhion, Scheroun, Resches and Guitton.",
   "The marriage record of Chaloum MEDIONI and Esther SAYAC, about 1848 to 1853. It is not in the Oran index, and the marriage may have been rabbinical only and never registered.",
   "Who Chaloum BEN MOUHA, born 1905 and died 1959, buried in the Paris cemetery of Pantin, was. The years fit a brother or a cousin of Raoul, and no link is documented yet.",
   "The registers of the Oran community from the 1830s and 1840s. {{d100|Messaoud MEDIONI’s death record}} of 1851 calls him \"rabbin\", so the title itself is documented; what is missing is where he served and in which synagogue. The consistory’s rabbi in the 1850s was Lazare COHEN, so Messaoud was probably a community rabbi or a judge and not the chief rabbi.",
@@ -29730,9 +34770,18 @@ const MISSING={
   "The record by which Cota BENLEZRAH recognised Alice Aziza as her daughter, Oran, 23 January 1926, or Cota’s own death record: either would name her parents.",
   "The year of death of Jacques Isaac MEDIONI: 1999 by the family’s list, 28 May 2002 in the French death index. The death record at the town hall of Bondy would settle it, and would also give his parents’ names.",
   "The year of death of Jacques Isaac MEDIONI: 1999 by the family’s list, 2002 in the French death index. And the birth and death records of his sisters Lydie and Sylviane, who died at the age of three.",
-  "The marriage record of Eliaou MEDIONI and Rachel TOUBOUL, to compare her age with the death record of 1920 and learn whether her parents were Isaac TEBOUL and Messaouda SAYAC."
+  "The marriage record of Eliaou MEDIONI and Rachel TOUBOUL, to compare her age with the death record of 1920 and learn whether her parents were Isaac TEBOUL and Messaouda SAYAC.",
+  "The children of Abraham EL MÉDIONI and Esther BEN OLLIEL at Oran. The ANOM index shows EL MÉDIONI births at Oran between 1889 and 1905, and we have not yet read the acts.",
+  "Who Makhlouf EL MÉDIONI was, a merchant at 14 rue d’Austerlitz in Oran, aged twenty-nine in 1890, and whether he too was a son of Joseph.",
+  "Whether Joseph EL MÉDIONI had two wives: Rachel GABISSON, whom he married in 1852 and who was still alive in 1888, and Farhi BENICHOU, whom the act of 1861 calls his wife.",
+  "Whether Nessim EL MÉDIONI, about 1818 to 1883, and Malionna MÉDIONI, about 1805 to 1875, are Joseph’s brother and sister, and so the rabbi Messaoud’s children. Jean Carcassonne’s tree says so, and we have no act for it.",
+  "Which day in July 1863 Joseph EL MÉDIONI died: the 23rd by his son’s marriage act, the 28th by Jean Carcassonne’s tree. The death act itself, Oran 1863, will settle it."
  ],
  "fr": [
+  "L’acte de décès du petit Joseph EL MÉDIONI, mort à Oran en 1897, et les actes de naissance de ses sœurs Rachel 1895 et Reinette 1899, enfants de Chaloum et de Djohar HAZIZA. Les trois figurent dans l’index de l’ANOM et n’ont pas encore été lus.",
+  "Ce que sont devenus les huit enfants d’Abraham et d’Esther. Toutes leurs naissances sont maintenant lues dans les registres d’Oran et cinq mariages figurent en marge, mais leurs décès et leurs enfants manquent encore. Aucun d’eux n’est au fichier des décès français : ils sont sans doute morts avant 1970 ou hors de France.",
+  "Qui est l’autre Chaloum EL MÉDIONI, né à Tlemcen vers 1851, tailleur à Oran, marié à Dona bent Saïd, dont le fils Jacob naît le 21 mai 1894 (acte 1132). Son âge le place dans la génération du rabbin Messaoud et il pourrait être un parent, mais aucun acte ne le rattache encore.",
+  "Les descendants des huit enfants. L’arbre de Jean Carcassonne s’arrête à leur génération et aucun d’eux ne figure au fichier des décès français, donc la plupart sont sans doute morts avant 1970 ou hors de France. La meilleure piste est les noms de mariage : Ben Banoun, BEN HAMOU, Gaurhion, Scheroun, Resches et Guitton.",
   "L’acte de mariage de Chaloum MEDIONI et d’Esther SAYAC, vers 1848-1853. Il ne figure pas à l’index d’Oran : le mariage a peut-être été seulement rabbinique et jamais enregistré.",
   "Qui était Chaloum BEN MOUHA, né en 1905, mort en 1959, inhumé au cimetière parisien de Pantin. Les dates conviendraient à un frère ou un cousin de Raoul ; aucun lien n’est encore établi.",
   "Les registres de la communauté d’Oran des années 1830 et 1840. {{d100|L’acte de décès de Messaoud MÉDIONI}}, en 1851, le dit « rabbin » : le titre lui-même est donc documenté ; ce qui manque, c’est où il officiait et dans quelle synagogue. Le rabbin du consistoire dans les années 1850 était Lazare COHEN : Messaoud était donc sans doute un rabbin de communauté ou un juge, et non le grand rabbin.",
@@ -29786,7 +34835,12 @@ const MISSING={
   "L’acte par lequel Cota BENLEZRAH a reconnu Alice Aziza pour sa fille, Oran, 23 janvier 1926, ou l’acte de décès de Cota : l’un ou l’autre nommerait ses parents.",
   "L’année du décès de Jacques Isaac MÉDIONI : 1999 d’après la liste de la famille, le 28 mai 2002 dans le fichier des décès. L’acte de décès à la mairie de Bondy trancherait, et donnerait aussi les noms de ses parents.",
   "L’année du décès de Jacques Isaac MÉDIONI : 1999 d’après la liste de la famille, 2002 au fichier des décès français. Et les actes de naissance et de décès de ses sœurs Lydie et Sylviane, morte à trois ans.",
-  "L’acte de mariage d’Eliaou MÉDIONI et de Rachel TOUBOUL, pour comparer son âge avec l’acte de décès de 1920 et savoir si ses parents étaient Isaac TEBOUL et Messaouda SAYAC."
+  "L’acte de mariage d’Eliaou MÉDIONI et de Rachel TOUBOUL, pour comparer son âge avec l’acte de décès de 1920 et savoir si ses parents étaient Isaac TEBOUL et Messaouda SAYAC.",
+  "Les enfants d’Abraham EL MÉDIONI et d’Esther BEN OLLIEL à Oran. L’index de l’ANOM montre des naissances EL MÉDIONI à Oran entre 1889 et 1905, et nous n’avons pas encore lu les actes.",
+  "Qui était Makhlouf EL MÉDIONI, négociant au 14 rue d’Austerlitz à Oran, âgé de vingt-neuf ans en 1890, et s’il était lui aussi un fils de Joseph.",
+  "Si Joseph EL MÉDIONI a eu deux épouses : Rachel GABISSON, qu’il épouse en 1852 et qui vit encore en 1888, et Farhi BENICHOU, que l’acte de 1861 appelle son épouse.",
+  "Si Nessim EL MÉDIONI, vers 1818-1883, et Malionna MÉDIONI, vers 1805-1875, sont bien le frère et la sœur de Joseph, donc les enfants du rabbin Messaoud. C’est ce que dit l’arbre de Jean Carcassonne, et nous n’en avons pas d’acte.",
+  "Quel jour de juillet 1863 Joseph EL MÉDIONI est mort : le 23 d’après l’acte de mariage de son fils, le 28 d’après l’arbre de Jean Carcassonne. L’acte de décès lui-même, Oran 1863, tranchera."
  ]
 };
 const NTR={};
