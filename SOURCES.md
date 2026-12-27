@@ -1,6 +1,6 @@
 # Sources
 
-267 records. This file is written by the script that builds the site.
+268 records. This file is written by the script that builds the site.
 
 | | Record | Date | People | Kept at | Certainty | Scan |
 |---|---|---|---|---|---|---|
@@ -271,3 +271,4 @@
 | d284 | Birth record: Samuel MEDIONI, Oran 1850, act 349 | 1850-04-19 | Samuel MEDIONI, Messaoud MEDIONI, Zahra YAHYAH | [ANOM, the Oran registers](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b4690930c77840b37bb621c6f647e41e>) | Documented | [1](scans/anom-oran-1850-349-samuel-medioni-acte.jpg) [2](scans/anom-oran-1850-349-samuel-medioni-page.jpg) |
 | d285 | Extract of marriage act no. 342, Oran, 18 March 1957 | 1957-03-18 | Nehamia Georges MEDIONI, Sylviane BEN MOUHA, Messaoud MEDIONI, Alice Aziza BENDAHAN, Raoul Messaoud BEN MOUHA, Clothilde ABEKACERA | Family collection (livret de famille) | Documented | [1](photos/mariage-oran-1957-acte-342.jpg) |
 | d287 | Framed portrait of Messaoud MEDIONI | vers 1960 | Messaoud MEDIONI | Family collection | Likely | [1](photos/messaoud-portrait-recadre.jpg) |
+| d289 | The public records for Sauveur MEDIONI, 1917-2012 | 2012 | Sauveur MEDIONI, Messaoud MEDIONI | [The INSEE death file and the official list of prisoners of war 1939-45, through Geneanet’s index](<https://en.geneanet.org/fonds/individus/?go=1&nom=MEDIONI&prenom=SAUVEUR>) | corroborated |  |

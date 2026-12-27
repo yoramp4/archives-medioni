@@ -10669,6 +10669,48 @@ const DOCS=[
    "en": "The portrait is framed together with the firemen’s attestation of 1956 and the medal of 1945, which are his. The family says it is him. Comparing it with the wedding photograph of 1926 settles nothing either way: forty years lie between the two pictures, and nothing in them contradicts the identification.",
    "he": "התצלום ממוסגר יחד עם אישור מכבי האש מ-1956 ועם העיטור מ-1945, ששניהם שלו. במשפחה אומרים שזה הוא. ההשוואה לתצלום החתונה מ-1926 אינה מכריעה: ארבעים שנה מפרידות בין שתי התמונות, ואין בהן דבר הסותר את הזיהוי."
   }
+ },
+ {
+  "id": "d289",
+  "kind": "other",
+  "conf": "corroborated",
+  "date": "2012",
+  "act": "",
+  "place": {
+   "fr": "Frenda et Créteil",
+   "en": "Frenda and Créteil",
+   "he": "Frenda ו-Créteil"
+  },
+  "repo": {
+   "fr": "Fichier des décès de l’INSEE et Liste officielle des prisonniers de guerre 39-45, par l’index de Geneanet",
+   "en": "The INSEE death file and the official list of prisoners of war 1939-45, through Geneanet’s index",
+   "he": "קובץ הפטירות של INSEE והרשימה הרשמית של שבויי המלחמה 1939-1945, דרך המפתח של Geneanet"
+  },
+  "url": "https://en.geneanet.org/fonds/individus/?go=1&nom=MEDIONI&prenom=SAUVEUR",
+  "how": {
+   "fr": "Index public consulté le 27 décembre 2026 ; les relevés eux-mêmes n’ont pas été ouverts",
+   "en": "A public index read on 27 December 2026; the records themselves were not opened",
+   "he": "מפתח ציבורי שנקרא ב-27 בדצמבר 2026; הרשומות עצמן לא נפתחו"
+  },
+  "people": [
+   "sv7",
+   "s76"
+  ],
+  "title": {
+   "fr": "Les relevés publics pour Sauveur MEDIONI, 1917-2012",
+   "en": "The public records for Sauveur MEDIONI, 1917-2012",
+   "he": "הרשומות הציבוריות על Sauveur MEDIONI, ‏1917-2012"
+  },
+  "transcript": {
+   "fr": "Fichier des décès de l’INSEE : MEDIONI Sauveur Joseph, né en 1917 à Frenda (Oran, Algérie), mort en 2012 à Créteil (Val-de-Marne). Liste officielle des prisonniers de guerre 1939-45 : MEDIONI Sauveur, né en 1917 à Frenda.",
+   "en": "The INSEE death file: MEDIONI Sauveur Joseph, born 1917 at Frenda (Oran, Algeria), died 2012 at Créteil (Val-de-Marne). The official list of prisoners of war 1939-45: MEDIONI Sauveur, born 1917 at Frenda.",
+   "he": "קובץ הפטירות של INSEE: ‏MEDIONI Sauveur Joseph, נולד ב-1917 ב-Frenda שבמחוז Oran, נפטר ב-2012 ב-Créteil. הרשימה הרשמית של שבויי המלחמה 1939-1945: ‏MEDIONI Sauveur, יליד 1917, ‏Frenda."
+  },
+  "note": {
+   "fr": "Deux relevés publics indépendants, lus dans l’index de Geneanet et non dans les documents eux-mêmes. Ils confirment ce qu’une liste de la famille donne pour lui, à la date près : la liste dit né le 13 avril 1917. C’est le seul des huit enfants de Frenda qu’une source hors de la famille nomme.",
+   "en": "Two independent public records, read in Geneanet’s index and not in the documents themselves. They confirm what a family list gives for him, but for the day: the list says born 13 April 1917. He is the only one of the eight Frenda children whom a source outside the family names.",
+   "he": "שתי רשומות ציבוריות בלתי תלויות, שנקראו במפתח של Geneanet ולא במסמכים עצמם. הן מאשרות את מה שרשימה של המשפחה אומרת עליו, חוץ מן היום: הרשימה אומרת שנולד ב-13 באפריל 1917. הוא היחיד מבין שמונת ילדי Frenda שמקור מחוץ למשפחה מזכיר בשמו."
+  }
  }
 ];
 const PLACES=[
@@ -24012,11 +24054,22 @@ const PEOPLE=[
    "sm2",
    "nd2"
   ],
-  "spouse": [],
-  "children": [],
+  "spouse": [
+   "rbt"
+  ],
+  "children": [
+   "ab3",
+   "ch5",
+   "fo7",
+   "et0",
+   "vv2",
+   "th4",
+   "sv7"
+  ],
   "docs": [
    "d107",
-   "d186"
+   "d186",
+   "d289"
   ],
   "src": [
    [
@@ -24024,6 +24077,9 @@ const PEOPLE=[
    ],
    [
     "d186"
+   ],
+   [
+    "d289"
    ]
   ],
   "ext": [],
@@ -33609,6 +33665,305 @@ const PEOPLE=[
   },
   "src": [],
   "docs": []
+ },
+ {
+  "id": "rbt",
+  "name": "Rebecca TEBOUL",
+  "life": "~1880–1955",
+  "gen": "gg",
+  "row": "gg",
+  "conf": "reported",
+  "parents": [],
+  "spouse": [
+   "s76"
+  ],
+  "children": [
+   "ab3",
+   "ch5",
+   "fo7",
+   "et0",
+   "vv2",
+   "th4",
+   "sv7"
+  ],
+  "docs": [],
+  "bio": {
+   "fr": "Femme de Messaoud MEDIONI, née vers 1880 à Tiaret et morte à Frenda en 1955, d’après une liste de la famille. Huit enfants, nés à Mascara puis à Frenda entre 1903 et 1919.",
+   "en": "The wife of Messaoud MEDIONI, born about 1880 at Tiaret and dead at Frenda in 1955, by a family list. Eight children, born at Mascara and then at Frenda between 1903 and 1919.",
+   "he": "אשתו של Messaoud MEDIONI, נולדה בערך ב-1880 ב-Tiaret ונפטרה ב-Frenda ב-1955, לפי רשימה של המשפחה. שמונה ילדים, שנולדו ב-Mascara ואחר כך ב-Frenda בין 1903 ל-1919."
+  },
+  "f": {
+   "fr": [
+    [
+     "Mariage",
+     "Vers 1900 à Frenda, avec Messaoud MEDIONI"
+    ],
+    [
+     "D’où cela vient",
+     "Une liste de la famille ; l’index des noms de l’ANOM ne la porte pas"
+    ]
+   ],
+   "en": [
+    [
+     "Marriage",
+     "About 1900 at Frenda, to Messaoud MEDIONI"
+    ],
+    [
+     "Where this comes from",
+     "A family list; ANOM’s name index does not hold her"
+    ]
+   ],
+   "he": [
+    [
+     "נישואין",
+     "בערך 1900 ב-Frenda, עם Messaoud MEDIONI"
+    ],
+    [
+     "מניין זה",
+     "רשימה של המשפחה; מפתח השמות של ANOM אינו מחזיק אותה"
+    ]
+   ]
+  },
+  "src": []
+ },
+ {
+  "id": "ab3",
+  "name": "Albert MEDIONI",
+  "life": "1903–1971",
+  "gen": "gp",
+  "row": "gp",
+  "conf": "reported",
+  "parents": [
+   "s76",
+   "rbt"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "f": {
+   "fr": [],
+   "en": [],
+   "he": []
+  },
+  "bio": {
+   "fr": "Fils aîné de Messaoud MEDIONI et de Rebecca TEBOUL, né à Mascara en 1903, d’après une liste de la famille.",
+   "en": "The eldest son of Messaoud MEDIONI and Rebecca TEBOUL, born at Mascara in 1903, by a family list.",
+   "he": "בנם הבכור של Messaoud MEDIONI ושל Rebecca TEBOUL, נולד ב-Mascara ב-1903, לפי רשימה של המשפחה."
+  },
+  "src": []
+ },
+ {
+  "id": "ch5",
+  "name": "Charles MEDIONI",
+  "life": "1905–1985",
+  "gen": "gp",
+  "row": "gp",
+  "conf": "reported",
+  "parents": [
+   "s76",
+   "rbt"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "f": {
+   "fr": [],
+   "en": [],
+   "he": []
+  },
+  "bio": {
+   "fr": "Fils de Messaoud MEDIONI, né à Mascara en 1905 et mort à Nice en 1985, d’après une liste de la famille.",
+   "en": "A son of Messaoud MEDIONI, born at Mascara in 1905 and dead at Nice in 1985, by a family list.",
+   "he": "בנו של Messaoud MEDIONI, נולד ב-Mascara ב-1905 ונפטר ב-Nice ב-1985, לפי רשימה של המשפחה."
+  },
+  "src": []
+ },
+ {
+  "id": "fo7",
+  "name": "Fortune MEDIONI",
+  "life": "1907–?",
+  "gen": "gp",
+  "row": "gp",
+  "conf": "reported",
+  "parents": [
+   "s76",
+   "rbt"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "f": {
+   "fr": [],
+   "en": [],
+   "he": []
+  },
+  "bio": {
+   "fr": "Fille de Messaoud MEDIONI, née à Frenda en 1907, d’après une liste de la famille.",
+   "en": "A daughter of Messaoud MEDIONI, born at Frenda in 1907, by a family list.",
+   "he": "בתו של Messaoud MEDIONI, נולדה ב-Frenda ב-1907, לפי רשימה של המשפחה."
+  },
+  "src": []
+ },
+ {
+  "id": "et0",
+  "name": "Étoile MEDIONI",
+  "life": "1910–?",
+  "gen": "gp",
+  "row": "gp",
+  "conf": "reported",
+  "parents": [
+   "s76",
+   "rbt"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "f": {
+   "fr": [],
+   "en": [],
+   "he": []
+  },
+  "bio": {
+   "fr": "Fille de Messaoud MEDIONI, née à Frenda en 1910, d’après une liste de la famille.",
+   "en": "A daughter of Messaoud MEDIONI, born at Frenda in 1910, by a family list.",
+   "he": "בתו של Messaoud MEDIONI, נולדה ב-Frenda ב-1910, לפי רשימה של המשפחה."
+  },
+  "src": []
+ },
+ {
+  "id": "vv2",
+  "name": "Viviane MEDIONI",
+  "life": "1912–?",
+  "gen": "gp",
+  "row": "gp",
+  "conf": "reported",
+  "parents": [
+   "s76",
+   "rbt"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "f": {
+   "fr": [],
+   "en": [],
+   "he": []
+  },
+  "bio": {
+   "fr": "Fille de Messaoud MEDIONI, née à Frenda en 1912, d’après une liste de la famille.",
+   "en": "A daughter of Messaoud MEDIONI, born at Frenda in 1912, by a family list.",
+   "he": "בתו של Messaoud MEDIONI, נולדה ב-Frenda ב-1912, לפי רשימה של המשפחה."
+  },
+  "src": []
+ },
+ {
+  "id": "th4",
+  "name": "Théodore MEDIONI",
+  "life": "1914–?",
+  "gen": "gp",
+  "row": "gp",
+  "conf": "reported",
+  "parents": [
+   "s76",
+   "rbt"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "f": {
+   "fr": [],
+   "en": [],
+   "he": []
+  },
+  "bio": {
+   "fr": "Fils de Messaoud MEDIONI, né à Frenda en 1914, d’après une liste de la famille.",
+   "en": "A son of Messaoud MEDIONI, born at Frenda in 1914, by a family list.",
+   "he": "בנו של Messaoud MEDIONI, נולד ב-Frenda ב-1914, לפי רשימה של המשפחה."
+  },
+  "src": []
+ },
+ {
+  "id": "sv7",
+  "name": "Sauveur MEDIONI",
+  "life": "1917–2012",
+  "gen": "gp",
+  "row": "gp",
+  "conf": "corroborated",
+  "parents": [
+   "s76",
+   "rbt"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [
+   "d289"
+  ],
+  "f": {
+   "fr": [
+    [
+     "Naissance",
+     "13 avril 1917, Frenda"
+    ],
+    [
+     "Guerre",
+     "Prisonnier de guerre, liste officielle de 1939-45"
+    ],
+    [
+     "Décès",
+     "2012, Créteil (Val-de-Marne) ; des arbres disent Maisons-Alfort"
+    ],
+    [
+     "D’où cela vient",
+     "Le fichier des décès de l’INSEE et la liste des prisonniers, pour les années ; une liste de la famille pour le jour"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "13 April 1917, Frenda"
+    ],
+    [
+     "The war",
+     "A prisoner of war, in the official list of 1939-45"
+    ],
+    [
+     "Death",
+     "2012, Créteil (Val-de-Marne); trees say Maisons-Alfort"
+    ],
+    [
+     "Where this comes from",
+     "The INSEE death file and the prisoners’ list, for the years; a family list for the day"
+    ]
+   ],
+   "he": [
+    [
+     "לידה",
+     "13 באפריל 1917, ‏Frenda"
+    ],
+    [
+     "במלחמה",
+     "שבוי מלחמה, ברשימה הרשמית של 1939-1945"
+    ],
+    [
+     "פטירה",
+     "2012, ‏Créteil; בעצים כתוב Maisons-Alfort"
+    ],
+    [
+     "מניין זה",
+     "קובץ הפטירות של INSEE ורשימת השבויים, לשנים; רשימה של המשפחה ליום הלידה"
+    ]
+   ]
+  },
+  "bio": {
+   "fr": "Fils de Messaoud MEDIONI, né à Frenda en 1917, prisonnier de guerre en 1939-45, mort en 2012 dans le Val-de-Marne.",
+   "en": "A son of Messaoud MEDIONI, born at Frenda in 1917, a prisoner of war in 1939-45, dead in 2012 in the Val-de-Marne.",
+   "he": "בנו של Messaoud MEDIONI, נולד ב-Frenda ב-1917, שבוי מלחמה ב-1939-1945, ונפטר ב-2012 ב-Val-de-Marne."
+  },
+  "src": [
+   [
+    "d289"
+   ]
+  ]
  }
 ];
 const EVENTS=[
@@ -39317,6 +39672,28 @@ const EVENTS=[
  ],
  [
   1900,
+  "~1900",
+  "rbt",
+  "frenda",
+  "marriage",
+  {
+   "he": "נישואי Messaoud MEDIONI ו-Rebecca TEBOUL ב-Frenda, לפי רשימה של המשפחה.",
+   "en": "Marriage of Messaoud MEDIONI and Rebecca TEBOUL at Frenda, from a family list.",
+   "fr": "Mariage de Messaoud MEDIONI et de Rebecca TEBOUL à Frenda, d’après une liste de la famille."
+  },
+  {
+   "d": [],
+   "w": [
+    "s76"
+   ],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1900,
   "1900",
   "q2",
   "misserghin",
@@ -41827,6 +42204,28 @@ const EVENTS=[
    "a": 1,
    "b": [
     "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1917,
+  "13.04.1917",
+  "sv7",
+  "frenda",
+  "birth",
+  {
+   "he": "לידת Sauveur MEDIONI.",
+   "en": "Birth of Sauveur MEDIONI.",
+   "fr": "Naissance de Sauveur MEDIONI."
+  },
+  {
+   "d": [
+    "d289"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -45226,6 +45625,27 @@ const EVENTS=[
    "b": [
     "MEDIONI",
     "COHEN"
+   ]
+  }
+ ],
+ [
+  2012,
+  "2012",
+  "sv7",
+  null,
+  "death",
+  {
+   "he": "פטירת Sauveur MEDIONI ב-Créteil, לפי מרשם הפטירות הצרפתי.",
+   "en": "Death of Sauveur MEDIONI at Créteil, by the French death index.",
+   "fr": "Décès de Sauveur MEDIONI à Créteil, d’après le fichier des décès."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
