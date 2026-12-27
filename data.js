@@ -6885,7 +6885,7 @@ const DOCS=[
   "note": {
    "he": "בתעודה עצמה: Samuel MEDIONI, סוחר בגדים משומשים, בן עשרים, ו-Semha bent LABOUSSE, בת שבע עשרה, גרים יחד ב-place de l’Argoub. עדים: Berouk ISAOUI, בעל נכסים, בן חמישים ושבע, ו-Salomon GABIZON, מתווך, בן ארבעים וארבע. בתחתית התעודה חתימות בעברית. צילום: ANOM, ארכיון צרפת שמעבר לים.",
    "en": "In the act itself: Samuel MEDIONI, dealer in second-hand clothes, twenty, and Semha bent LABOUSSE, seventeen, living together at the place de l’Argoub. Witnesses: Berouk ISAOUI, property owner, fifty-seven, and Salomon GABIZON, broker, forty-four. There are Hebrew signatures at the foot. Image: ANOM, the French overseas archives.",
-   "fr": "Dans l’acte même : Samuel MEDIONI, fripier, âgé de vingt ans, et Semha bent LABOUSSE, âgée de dix-sept ans, demeurant ensemble place de l’Argoub. Témoins : Berouk ISAOUI, propriétaire, cinquante-sept ans, et Salomon GABIZON, courtier, quarante-quatre ans. Des signatures en hébreu figurent au bas de l’acte. Image : ANOM, Archives nationales d’outre-mer."
+   "fr": "Dans l’acte même : Samuel MEDIONI, marchand fripier, âgé de vingt ans, et Semha bent LABOUSE, âgée de dix-sept ans, demeurant ensemble place de l’Argoub. Témoins : Berouk ISAOUI, propriétaire, cinquante-sept ans, et Salomon GABIZON, courtier, quarante-quatre ans. Des signatures en hébreu figurent au bas de l’acte. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s71",
@@ -20103,7 +20103,8 @@ const PEOPLE=[
   ],
   "spouse": [
    "sac"
-  ]
+  ],
+  "children": []
  },
  {
   "id": "jsp",
@@ -20181,6 +20182,7 @@ const PEOPLE=[
   "spouse": [
    "mrs"
   ],
+  "children": [],
   "res": [
    {
     "s": [
@@ -23858,8 +23860,8 @@ const PEOPLE=[
   "row": "g5",
   "gen": "g5",
   "name": "Semha LABOUSE",
-  "life": "?–?",
-  "conf": "likely",
+  "life": "~1854–?",
+  "conf": "documented",
   "parents": [],
   "spouse": [
    "sm2"
@@ -23868,38 +23870,66 @@ const PEOPLE=[
    "s71"
   ],
   "docs": [
-   "d107"
+   "d107",
+   "d185"
   ],
   "src": [
    [
     "d107"
+   ],
+   [
+    "d185"
    ]
   ],
   "ext": [],
   "f": {
    "he": [
     [
+     "לידה",
+     "בערך 1854: בלידת בתה, במאי 1871, היא בת שבע עשרה"
+    ],
+    [
      "נישואין",
      "עם Samuel MEDIONI, לפני 1874"
+    ],
+    [
+     "מניין זה",
+     "תעודת הלידה של בתה Messaouda, ‏Mascara ‏1871, תעודה 92, קוראת לה «Semha bent Labouse, ללא מקצוע, בת שבע עשרה», החיה עם Samuel ב-place de l’Argoub."
     ]
    ],
    "en": [
     [
+     "Birth",
+     "About 1854: she is seventeen when her daughter is born, in May 1871"
+    ],
+    [
      "Married",
      "to Samuel MEDIONI, before 1874"
+    ],
+    [
+     "Where this comes from",
+     "The birth act of her daughter Messaouda, Mascara 1871, act 92, names her “Semha bent Labouse, no occupation, aged seventeen”, living with Samuel at the place de l’Argoub."
     ]
    ],
    "fr": [
     [
+     "Naissance",
+     "Vers 1854 : elle a dix-sept ans à la naissance de sa fille, en mai 1871"
+    ],
+    [
      "Mariage",
      "avec Samuel MEDIONI, avant 1874"
+    ],
+    [
+     "D’où cela vient",
+     "L’acte de naissance de sa fille Messaouda, Mascara 1871, acte 92, la nomme « Semha bent Labouse, sans profession, âgée de dix-sept ans », vivant avec Samuel place de l’Argoub."
     ]
    ]
   },
   "bio": {
-   "he": "אשתו הראשונה של Samuel MEDIONI, לפי אילן יוחסין. תעודת הנישואין של 1874 מתארת את Samuel כרווק, ולכן נראה שהיא נפטרה לפניה.",
-   "en": "The first wife of Samuel MEDIONI, per a family tree. The marriage record of 1874 describes Samuel as unmarried, so she seems to have died before it.",
-   "fr": "La première femme de Samuel MEDIONI, selon un arbre. L’acte de mariage de 1874 décrit Samuel comme célibataire : elle semble donc morte avant."
+   "he": "אשתו הראשונה של Samuel MEDIONI. כך עולה מתעודת הלידה של בתם Messaouda, ‏Mascara ‏1871. תעודת הנישואין של 1874 מתארת את Samuel כרווק, ולכן נראה שהיא נפטרה לפניה.",
+   "en": "The first wife of Samuel MEDIONI, as the birth act of their daughter Messaouda shows, Mascara 1871. The marriage record of 1874 describes Samuel as unmarried, so she seems to have died before it.",
+   "fr": "La première femme de Samuel MEDIONI, comme le montre l’acte de naissance de leur fille Messaouda, Mascara 1871. L’acte de mariage de 1874 décrit Samuel comme célibataire : elle semble donc morte avant."
   },
   "res": [
    {
@@ -25608,6 +25638,7 @@ const PEOPLE=[
    "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
    "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
   },
+  "children": [],
   "docs": []
  },
  {
@@ -25652,6 +25683,7 @@ const PEOPLE=[
    "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
    "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
   },
+  "children": [],
   "docs": []
  },
  {
@@ -34258,6 +34290,26 @@ const EVENTS=[
    "he": "לידת Maklouf LASRY: 1854 בערך, Kelaïa, מרוקו.",
    "en": "Birth of Maklouf LASRY: about 1854, Kelaïa, Morocco.",
    "fr": "Naissance de Maklouf LASRY : vers 1854, Kelaïa, Maroc."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1854,
+  "~1854",
+  "sml",
+  null,
+  "birth",
+  {
+   "he": "לידת Semha LABOUSE. היא בת שבע עשרה בלידת בתה, במאי 1871.",
+   "en": "Birth of Semha LABOUSE. She is seventeen when her daughter is born, in May 1871.",
+   "fr": "Naissance de Semha LABOUSE. Elle a dix-sept ans à la naissance de sa fille, en mai 1871."
   },
   {
    "d": [],
@@ -45489,7 +45541,6 @@ const MISSING={
   "אחיה ואחיותיה של Esther ROBAS, ילדיהם של Salomon ROBAS ו-Hanna DARMON. באינדקס של ANOM יש שמונה תעודות ROBAS בלבד בכל אלג’יריה, ושלוש מהן שלנו; לכן יש לחפש באינדקסים השיתופיים של אוראן ב-Geneanet. עץ ב-Geni מדבר על אחות, Sultana, 1862 עד 1901, שנישאה ב-1892 ל-Israël ENKAOUA.",
   "תעודת הפטירה של Hanna DARMON. עץ ב-Geni נוקב ב-10 באפריל 1901 באוראן, ובאינדקס של ANOM אין פטירה שלה באוראן מלבד אחת מ-1849, שאינה שלה.",
   "תעודת הפטירה של Messaouda SANANES. פנקס הנפטרים של הקהילה היהודית ב-Tetouan, 1896 עד 1970, נקרא עכשיו בתמלול פתוח: אין בו Messaouda, ואין בו כלל BEN MOUHA או MOHA. יש בו שלושה בני SANANES שאינם שלנו: אשתו של Shemuel (1924), Abraham (1936) ו-Zohra אשת Yitshak (1936). שני שלישים מן השמות בתמלול לא פוענחו, ולכן היעדרה אינו ראיה, אך הוא מחזק את ההשערה שנפטרה באלג’יריה ולא ב-Tetouan.",
-  "רשימה של המשפחה נותנת ל-Samuel (נולד 1850) אישה ראשונה, ‏Semha Bent LABOUSE, ובת, ‏Messaouda, שנולדה ב-14 במאי 1871 ב-Mascara, לפני נישואיו ל-Nedjma ב-1874. יש לחפש את תעודת הנישואין הראשונה ואת לידתה של Messaouda.",
   "רשימה של המשפחה אומרת שאשתו של Chaloum מ-Bou-Tlélis היא Fortunée TEBOUL, ואילו תעודת הפטירה של בנם Nathan מ-1906 כותבת Messaouda TEBOUL. יש לברר אם מדובר באישה אחת בשני שמות."
  ],
  "en": [
@@ -45560,7 +45611,6 @@ const MISSING={
   "The brothers and sisters of Esther ROBAS, children of Salomon ROBAS and Hanna DARMON. ANOM’s index holds only eight ROBAS acts in all Algeria, three of them ours, so the place to look is Geneanet’s collaborative indexes for Oran. A tree on Geni speaks of a sister, Sultana, 1862-1901, married in 1892 to Israël ENKAOUA.",
   "The death act of Hanna DARMON. A tree on Geni gives 10 April 1901 at Oran; ANOM’s index holds no death of hers at Oran but one of 1849, which is not hers.",
   "The death act of Messaouda SANANES. The death register of the Jewish community of Tetouan, 1896 to 1970, can now be read in an open transcription: she is not in it, and there is no BEN MOUHA or MOHA in it at all. It holds three people called SANANES, none of them ours: the wife of Shemuel (1924), Abraham (1936) and Zohra, wife of Yitshak (1936). Two thirds of the names in the transcription were not deciphered, so her absence is no proof, but it strengthens the idea that she died in Algeria and not at Tetouan.",
-  "A family list gives Samuel (born 1850) a first wife, Semha Bent LABOUSE, and a daughter, Messaouda, born 14 May 1871 at Mascara, before his marriage to Nedjma in 1874. The first marriage act and Messaouda’s birth are to be looked for.",
   "A family list calls the wife of Chaloum of Bou-Tlélis Fortunée TEBOUL, while their son Nathan’s death act of 1906 writes Messaouda TEBOUL. Whether this is one woman under two names is to be settled."
  ],
  "fr": [
@@ -45631,7 +45681,6 @@ const MISSING={
   "Les frères et sœurs d’Esther ROBAS, enfants de Salomon ROBAS et de Hanna DARMON. L’index de l’ANOM ne contient que huit actes ROBAS dans toute l’Algérie, dont trois sont les nôtres ; il faut donc chercher dans les index collaboratifs d’Oran sur Geneanet. Un arbre sur Geni parle d’une sœur, Sultana, 1862-1901, mariée en 1892 à Israël ENKAOUA.",
   "L’acte de décès de Hanna DARMON. Un arbre sur Geni donne le 10 avril 1901 à Oran ; l’index de l’ANOM ne contient aucun décès d’elle à Oran, hormis un de 1849 qui n’est pas le sien.",
   "L’acte de décès de Messaouda SANANES. Le registre des décès de la communauté juive de Tétouan, 1896 à 1970, se lit maintenant dans une transcription ouverte : elle n’y est pas, et il n’y a aucun BEN MOUHA ni MOHA. On y trouve trois SANANES qui ne sont pas les nôtres : l’épouse de Shemuel (1924), Abraham (1936) et Zohra, épouse de Yitshak (1936). Les deux tiers des noms de la transcription n’ont pas été déchiffrés, donc son absence ne prouve rien, mais elle renforce l’idée qu’elle est morte en Algérie et non à Tétouan.",
-  "Une liste de la famille donne à Samuel (né en 1850) une première femme, Semha Bent LABOUSE, et une fille, Messaouda, née le 14 mai 1871 à Mascara, avant son mariage avec Nedjma en 1874. L’acte de ce premier mariage et la naissance de Messaouda restent à chercher.",
   "Une liste de la famille appelle Fortunée TEBOUL la femme de Chaloum de Bou-Tlélis, tandis que l’acte de décès de leur fils Nathan, en 1906, écrit Messaouda TEBOUL. Reste à savoir s’il s’agit d’une seule femme sous deux noms."
  ]
 };
