@@ -10194,9 +10194,9 @@ const DOCS=[
    "en": "Birth act of Rachel EL MÉDIONI, daughter of Chaloum, Oran 1895, act 1210"
   },
   "transcript": {
-   "he": "ב-20 במאי 1895, בשתיים וחצי אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Schaloum el MEDIONI, סוחר יליד Oran, מתגורר ב-rue de la Révolution 10, והציג תינוקת שנולדה ב-18 במאי בצהריים מנישואיו עם Djohar HAZIZA, בת עשרים ואחת. שמה Rachel. עדים: Abraham BENHAIM, בעל רכוש, ו-Makhlouf Krief, בן שלושים ושמונה, פקיד, שניהם מ-Oran. חתמו: Chalom MEDIONI, A. BENHAIM, M. Krief. בשוליים: נישאה ב-Oran ב-20 בפברואר 1923 ל-Abraham BEN ATTAR.",
-   "fr": "Le 20 mai 1895, à deux heures et demie du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Schaloum el MEDIONI, négociant né à Oran, demeurant à Oran, rue de la Révolution numéro dix, qui a présenté un enfant du sexe féminin né le dix-huit mai à l’heure de midi, de son union légitime avec dame Djohar HAZIZA, âgée de vingt et un ans ; prénommée Rachel. Témoins : Abraham BENHAIM, propriétaire, et Makhlouf Krief, âgé de trente-huit ans, employé, tous deux domiciliés à Oran. Signé : Chalom MEDIONI, A. BENHAIM, M. Krief. En marge : mariée à Oran le 20 février 1923 avec Abraham BEN ATTAR.",
-   "en": "On 20 May 1895, at half past two in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Schaloum el MEDIONI, a merchant born at Oran, living at Oran, rue de la Révolution number ten, who presented a female child born on 18 May at midday of his lawful union with Djohar HAZIZA, twenty-one; named Rachel. Witnesses: Abraham BENHAIM, a man of property, and Makhlouf Krief, thirty-eight, a clerk, both of Oran. Signed: Chalom MEDIONI, A. BENHAIM, M. Krief. In the margin: married at Oran on 20 February 1923 to Abraham BEN ATTAR."
+   "he": "ב-20 במאי 1895, בשתיים וחצי אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Schaloum el MEDIONI, סוחר יליד Oran, מתגורר ב-rue de la Révolution 10, והציג תינוקת שנולדה ב-18 במאי בצהריים מנישואיו עם Djohar HAZIZA, בת עשרים ואחת. שמה Rachel. עדים: Abraham BENHAIM, בעל רכוש, ו-Makhlouf KRIEF, בן שלושים ושמונה, פקיד, שניהם מ-Oran. חתמו: Chalom MEDIONI, A. BENHAIM, M. KRIEF. בשוליים: נישאה ב-Oran ב-20 בפברואר 1923 ל-Abraham BEN ATTAR.",
+   "fr": "Le 20 mai 1895, à deux heures et demie du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Schaloum el MEDIONI, négociant né à Oran, demeurant à Oran, rue de la Révolution numéro dix, qui a présenté un enfant du sexe féminin né le dix-huit mai à l’heure de midi, de son union légitime avec dame Djohar HAZIZA, âgée de vingt et un ans ; prénommée Rachel. Témoins : Abraham BENHAIM, propriétaire, et Makhlouf KRIEF, âgé de trente-huit ans, employé, tous deux domiciliés à Oran. Signé : Chalom MEDIONI, A. BENHAIM, M. KRIEF. En marge : mariée à Oran le 20 février 1923 avec Abraham BEN ATTAR.",
+   "en": "On 20 May 1895, at half past two in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Schaloum el MEDIONI, a merchant born at Oran, living at Oran, rue de la Révolution number ten, who presented a female child born on 18 May at midday of his lawful union with Djohar HAZIZA, twenty-one; named Rachel. Witnesses: Abraham BENHAIM, a man of property, and Makhlouf KRIEF, thirty-eight, a clerk, both of Oran. Signed: Chalom MEDIONI, A. BENHAIM, M. KRIEF. In the margin: married at Oran on 20 February 1923 to Abraham BEN ATTAR."
   },
   "note": {
    "he": "התעודה מוכיחה בת נוספת ל-Chaloum ול-Djohar, שנולדה שנתיים לפני אחיה Joseph. הגיל של האב כתוב \"vingt deux\", עשרים ושתיים, ואי אפשר לקבל אותו: בתעודות 1897 ו-1899 הוא בן שלושים וחמישה ושלושים ושישה, ולכן הפקיד כתב vingt במקום trente. הגיל של Abraham BENHAIM כתוב בצורה לא ברורה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -10232,14 +10232,14 @@ const DOCS=[
    "en": "Birth act of Reinette EL MÉDIONI, daughter of Chaloum, Oran 1899, act 984"
   },
   "transcript": {
-   "he": "ב-24 באפריל 1899, בשלוש ורבע אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Schaloum el MEDIONI, בן שלושים ושישה, יליד Oran, סוחר, מתגורר ב-rue Randon 5, והציג תינוקת שנולדה ב-22 באפריל בתשע בבוקר מנישואיו עם Djohar HAZIZA, בת עשרים וחמש. שמה Reinette. עדים: Salomon Saïman, בן ארבעים ושלושה, פחח, ו-Abraham Bentoudda, בן עשרים וחמישה, רפד, שניהם מ-Oran. חתמו: Chalom MÉDIONI, S. Saïman, Bentoudda.",
-   "fr": "Le 24 avril 1899, à trois heures un quart du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Schaloum el MEDIONI, âgé de trente-six ans, né à Oran, négociant, demeurant à Oran, rue Randon numéro cinq, qui a présenté un enfant du sexe féminin né le vingt-deux avril à neuf heures du matin, de son union légitime avec dame Djohar HAZIZA, âgée de vingt-cinq ans ; prénommée Reinette. Témoins : Salomon Saïman, âgé de quarante-trois ans, ferblantier, et Abraham Bentoudda, âgé de vingt-cinq ans, tapissier, tous deux domiciliés à Oran. Signé : Chalom MÉDIONI, S. Saïman, Bentoudda.",
-   "en": "On 24 April 1899, at a quarter past three in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Schaloum el MEDIONI, thirty-six, born at Oran, a merchant, living at Oran, rue Randon number five, who presented a female child born on 22 April at nine in the morning of his lawful union with Djohar HAZIZA, twenty-five; named Reinette. Witnesses: Salomon Saïman, forty-three, a tinsmith, and Abraham Bentoudda, twenty-five, an upholsterer, both of Oran. Signed: Chalom MÉDIONI, S. Saïman, Bentoudda."
+   "he": "ב-24 באפריל 1899, בשלוש ורבע אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Schaloum el MEDIONI, בן שלושים ושישה, יליד Oran, סוחר, מתגורר ב-rue Randon 5, והציג תינוקת שנולדה ב-22 באפריל בתשע בבוקר מנישואיו עם Djohar HAZIZA, בת עשרים וחמש. שמה Reinette. עדים: Salomon SAÏMAN, בן ארבעים ושלושה, פחח, ו-Abraham BENTOUDDA, בן עשרים וחמישה, רפד, שניהם מ-Oran. חתמו: Chalom MÉDIONI, S. SAÏMAN, BENTOUDDA.",
+   "fr": "Le 24 avril 1899, à trois heures un quart du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Schaloum el MEDIONI, âgé de trente-six ans, né à Oran, négociant, demeurant à Oran, rue Randon numéro cinq, qui a présenté un enfant du sexe féminin né le vingt-deux avril à neuf heures du matin, de son union légitime avec dame Djohar HAZIZA, âgée de vingt-cinq ans ; prénommée Reinette. Témoins : Salomon SAÏMAN, âgé de quarante-trois ans, ferblantier, et Abraham BENTOUDDA, âgé de vingt-cinq ans, tapissier, tous deux domiciliés à Oran. Signé : Chalom MÉDIONI, S. SAÏMAN, BENTOUDDA.",
+   "en": "On 24 April 1899, at a quarter past three in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Schaloum el MEDIONI, thirty-six, born at Oran, a merchant, living at Oran, rue Randon number five, who presented a female child born on 22 April at nine in the morning of his lawful union with Djohar HAZIZA, twenty-five; named Reinette. Witnesses: Salomon SAÏMAN, forty-three, a tinsmith, and Abraham BENTOUDDA, twenty-five, an upholsterer, both of Oran. Signed: Chalom MÉDIONI, S. SAÏMAN, BENTOUDDA."
   },
   "note": {
-   "he": "הילדה השלישית שאנו מוצאים לזוג, ארבע שנים אחרי Rachel. גיל האב, שלושים ושישה באפריל 1899, מתאים ללידה ב-16 בספטמבר 1862. שם המשפחה של העד השני נקרא בקושי, אולי Bentoudda או Bentouddan. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "Le troisième enfant que nous trouvons au couple, quatre ans après Rachel. L’âge du père, trente-six ans en avril 1899, s’accorde avec une naissance le 16 septembre 1862. Le nom du second témoin se lit mal, peut-être Bentoudda ou Bentouddan. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The third child we find for the couple, four years after Rachel. The father’s age, thirty-six in April 1899, agrees with a birth on 16 September 1862. The second witness’s surname is hard to read, perhaps Bentoudda or Bentouddan. Image: ANOM, the French overseas archives."
+   "he": "הילדה השלישית שאנו מוצאים לזוג, ארבע שנים אחרי Rachel. גיל האב, שלושים ושישה באפריל 1899, מתאים ללידה ב-16 בספטמבר 1862. שם המשפחה של העד השני נקרא בקושי, אולי BENTOUDDA או BENTOUDDAN. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Le troisième enfant que nous trouvons au couple, quatre ans après Rachel. L’âge du père, trente-six ans en avril 1899, s’accorde avec une naissance le 16 septembre 1862. Le nom du second témoin se lit mal, peut-être BENTOUDDA ou BENTOUDDAN. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The third child we find for the couple, four years after Rachel. The father’s age, thirty-six in April 1899, agrees with a birth on 16 September 1862. The second witness’s surname is hard to read, perhaps BENTOUDDA or BENTOUDDAN. Image: ANOM, the French overseas archives."
   }
  },
  {
@@ -30675,7 +30675,7 @@ const PEOPLE=[
     ],
     [
      "Mariage",
-     "1933, Oran, avec Haïm Émile Madar, d’après cinq arbres de Geneanet (pierrebenoliel, hsaudignon, ccf, dgordon, misspeggy) ; sans acte, l’index des mariages d’Oran aux ANOM s’arrêtant en 1904"
+     "1933, Oran, avec Haïm Émile MADAR, d’après cinq arbres de Geneanet (pierrebenoliel, hsaudignon, ccf, dgordon, misspeggy) ; sans acte, l’index des mariages d’Oran aux ANOM s’arrêtant en 1904"
     ]
    ],
    "en": [
@@ -30685,14 +30685,14 @@ const PEOPLE=[
     ],
     [
      "Marriage",
-     "1933, Oran, to Haïm Émile Madar, from five Geneanet trees (pierrebenoliel, hsaudignon, ccf, dgordon, misspeggy); no act, the ANOM index of Oran marriages stopping at 1904"
+     "1933, Oran, to Haïm Émile MADAR, from five Geneanet trees (pierrebenoliel, hsaudignon, ccf, dgordon, misspeggy); no act, the ANOM index of Oran marriages stopping at 1904"
     ]
    ]
   },
   "bio": {
    "he": "נולדה ב-Oran ב-22 באפריל 1899 בתשע בבוקר, בתם של Chaloum EL MEDIONI ושל Djohar HAZIZA. המשפחה גרה אז ב-rue Randon 5. חמישה אילנות ב-Geneanet, ובהם אלה של Jean Carcassonne ושל David GORDON, מוסיפים שנישאה ב-Oran ב-1933 ל-Haïm Émile MADAR. אין לכך תעודה, כי מפתח הנישואין של Oran ב-ANOM נגמר ב-1904.",
-   "fr": "Née à Oran le 22 avril 1899 à neuf heures du matin, fille de Chaloum EL MÉDIONI et de Djohar HAZIZA. La famille habitait alors rue Randon numéro cinq. Cinq arbres de Geneanet, dont ceux de Jean Carcassonne et de David GORDON, ajoutent qu’elle s’est mariée à Oran en 1933 avec Haïm Émile Madar. Aucun acte ne le dit, l’index des mariages d’Oran aux ANOM s’arrêtant en 1904.",
-   "en": "Born at Oran on 22 April 1899 at nine in the morning, daughter of Chaloum EL MÉDIONI and Djohar HAZIZA. The family was then living at rue Randon number five. Five Geneanet trees, among them Jean Carcassonne’s and David GORDON’s, add that she married at Oran in 1933 to Haïm Émile Madar. No act says so, the ANOM index of Oran marriages stopping at 1904."
+   "fr": "Née à Oran le 22 avril 1899 à neuf heures du matin, fille de Chaloum EL MÉDIONI et de Djohar HAZIZA. La famille habitait alors rue Randon numéro cinq. Cinq arbres de Geneanet, dont ceux de Jean Carcassonne et de David GORDON, ajoutent qu’elle s’est mariée à Oran en 1933 avec Haïm Émile MADAR. Aucun acte ne le dit, l’index des mariages d’Oran aux ANOM s’arrêtant en 1904.",
+   "en": "Born at Oran on 22 April 1899 at nine in the morning, daughter of Chaloum EL MÉDIONI and Djohar HAZIZA. The family was then living at rue Randon number five. Five Geneanet trees, among them Jean Carcassonne’s and David GORDON’s, add that she married at Oran in 1933 to Haïm Émile MADAR. No act says so, the ANOM index of Oran marriages stopping at 1904."
   },
   "res": [
    {
@@ -35274,7 +35274,7 @@ const MISSING={
   "באיזה יום של יולי 1863 נפטר Joseph EL MEDIONI: 23 לפי תעודת הנישואין של בנו, 28 לפי האילן של Jean Carcassonne. תעודת הפטירה עצמה, Oran 1863, תכריע."
  ],
  "en": [
-  "What became of Reinette EL MÉDIONI, born 1899, after her 1933 marriage to Haïm Émile Madar.",
+  "What became of Reinette EL MÉDIONI, born 1899, after her 1933 marriage to Haïm Émile MADAR.",
   "The death act itself of Rachel EL MÉDIONI, Paris 12, 5 March 1972, at the Archives de Paris, 12D 522, and her children with Abraham BEN ATTAR.",
   "What became of the eight children of Abraham and Esther. All their births have now been read in the Oran registers and five marriages stand in the margins, but their deaths and their children are still missing. None of them is in the French death file, so they probably died before 1970 or outside France.",
   "Who the other Chaloum EL MÉDIONI is: born at Tlemcen about 1851, a tailor at Oran, married to Dona bent Saïd, whose son Jacob was born on 21 May 1894 (act 1132). His age puts him in the rabbi Messaoud’s generation and he may be a relative, but no act ties him in yet.",
@@ -35340,7 +35340,7 @@ const MISSING={
   "Which day in July 1863 Joseph EL MÉDIONI died: the 23rd by his son’s marriage act, the 28th by Jean Carcassonne’s tree. The death act itself, Oran 1863, will settle it."
  ],
  "fr": [
-  "Ce qu’est devenue Reinette EL MÉDIONI, née en 1899, après son mariage de 1933 avec Haïm Émile Madar.",
+  "Ce qu’est devenue Reinette EL MÉDIONI, née en 1899, après son mariage de 1933 avec Haïm Émile MADAR.",
   "L’acte de décès lui-même de Rachel EL MÉDIONI, Paris 12, 5 mars 1972, aux Archives de Paris, 12D 522, et ses enfants avec Abraham BEN ATTAR.",
   "Ce que sont devenus les huit enfants d’Abraham et d’Esther. Toutes leurs naissances sont maintenant lues dans les registres d’Oran et cinq mariages figurent en marge, mais leurs décès et leurs enfants manquent encore. Aucun d’eux n’est au fichier des décès français : ils sont sans doute morts avant 1970 ou hors de France.",
   "Qui est l’autre Chaloum EL MÉDIONI, né à Tlemcen vers 1851, tailleur à Oran, marié à Dona bent Saïd, dont le fils Jacob naît le 21 mai 1894 (acte 1132). Son âge le place dans la génération du rabbin Messaoud et il pourrait être un parent, mais aucun acte ne le rattache encore.",
