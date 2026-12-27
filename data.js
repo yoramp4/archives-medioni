@@ -724,7 +724,7 @@ const DOCS=[
   "transcript": {
    "he": "שנת 1855, ב-19 בנובמבר בתשע וחצי בבוקר, לפני Gustave Alfred CARITÉ, סגן ראש העיר הראשון של אוראן, פקיד מרשם האוכלוסין, בנוכחות Joseph Alban, המתורגמן של העירייה, התייצב Chaloum MEDIONI, בן שלושים ואחת, גנן, תושב אוראן, הגר בפרוור Karguentah. הוא הצהיר שב-17 בנובמבר, בארבע אחר הצהריים, נולד בביתו בן זכר, שלו ולאשתו Esther SAYAG, בת עשרים ושבע, ללא מקצוע, הגרה עמו, ונתן לילד את השם Samuel. עדים: Eliaou TEBOUL, בן שלושים, קצב, מתגורר ב-rue Mustapha, ו-Moïse COHEN, בן שלושים ושמונה, גנן, מפרוור Karguentah. הנוכחים אמרו שאינם יודעים לכתוב. תעודה 890.",
    "fr": "L’an mil huit cent cinquante-cinq, le dix-neuf novembre à neuf heures et demie du matin, devant nous Gustave Alfred CARITÉ, premier adjoint au maire de la ville d’Oran, officier de l’état civil, assisté du sieur Joseph Alban, interprète attaché à la mairie, est comparu le nommé Chaloum MEDIONI, âgé de trente et un ans, jardinier, domicilié à Oran, y demeurant au faubourg de Karguentah, lequel nous a déclaré que le dix-sept novembre courant à quatre heures du soir il est né dans son habitation un enfant du sexe masculin, de lui déclarant et de dame Esther SAYAG, âgée de vingt-sept ans, sans profession, son épouse demeurant avec lui ; il donne à l’enfant le prénom de Samuel. Témoins : Eliaou TEBOUL, trente ans, boucher, demeurant rue Mustapha, et Moïse COHEN, trente-huit ans, jardinier, au faubourg de Karguentah. Les comparants ont dit ne savoir écrire. Acte 890.",
-   "en": "In the year 1855, on 19 November at half past nine in the morning, before Gustave Alfred CARITÉ, first deputy mayor of the town of Oran, registrar, assisted by Joseph Alban, the interpreter attached to the town hall, appeared Chaloum MEDIONI, aged thirty-one, gardener, living at Oran in the Karguentah suburb, who declared that on 17 November, at four in the afternoon, a male child was born in his house, of himself and of his wife Esther SAYAG, aged twenty-seven, of no trade, living with him; he gives the child the first name Samuel. Witnesses: Eliaou TEBOUL, thirty, butcher, living in rue Mustapha, and Moïse COHEN, thirty-eight, gardener, of the Karguentah suburb. Those present said they could not write. Act 890."
+   "en": "In the year 1855, on 19 November at half past nine in the morning, before Gustave Alfred CARITÉ, first deputy mayor of the town of Oran, registrar, assisted by Joseph Alban, the interpreter attached to the town hall, appeared Chaloum MEDIONI, aged thirty-one, gardener, living at Oran in the Karguentah suburb, who declared that on 17 November, at four in the afternoon, a male child was born in his house, of himself and of his wife Esther SAYAG, aged twenty-seven, of no trade, living with him; he gives the child the first name Samuel. Witnesses: Eliaou TEBOUL, thirty, butcher, living in rue Mustapha, and Moïse COHEN, thirty-eight, gardener, in the Karguentah suburb. Those who appeared said they could not write. Act 890."
   },
   "note": {
    "he": "צילום: ANOM, ארכיון צרפת שמעבר לים. התעודה נושאת שני תאריכים: היא נרשמה ב-19 בנובמבר, והלידה עצמה הייתה ב-17 בנובמבר. תעודת הנישואין של 1879 חוזרת על תאריך הרישום.",
@@ -754,9 +754,9 @@ const DOCS=[
    "erb",
    "c1a",
    "c1b",
+   "mkl",
    "slr",
-   "hdm",
-   "mkl"
+   "hdm"
   ],
   "conf": "documented",
   "img": [
@@ -10385,7 +10385,7 @@ const DOCS=[
    "en": "On 22 October 1859, at two in the afternoon, before Gustave Alfred CARITÉ, first deputy mayor of Oran, assisted by Joseph SALAS, sworn interpreter, appeared Salomon ROBAS, aged twenty-eight, pedlar, living at Oran, rue Napoléon, who declared that on 20 October, at eight in the morning, a daughter was born in his house, of himself and of his wife Hanna DARMON, aged twenty-five, no profession, living with him, and that he gives the child the name Maria. Witnesses: Judas EMZELLEK, twenty-seven, tailor, rue Napoléon, and Messaoud DARMON, twenty-four, pedlar, rue Wagram. The act was read in French and in Arabic by the interpreter; those present said they could not write, and the registrar and the interpreter signed."
   },
   "note": {
-   "he": "זו התעודה הראשונה שבידינו שבה Salomon ROBAS ו-Hanna DARMON מופיעים בעצמם, עם גילם, מקצועו וכתובתם. הגילים נותנים לידה בערך ב-1831 ובערך ב-1834. תעודת הנישואין של Esther ROBAS מ-1879, שאליה צורפה תמצית מתעודת לידתה, נותנת לה את אותם הורים ואת התאריך 22 באוקטובר 1859, שהוא יום הרישום של התעודה הזאת. לכן קרוב לוודאי שזו היא, רשומה בשם Maria. זו מסקנה שלנו ולא עובדה בתעודה. העד Messaoud DARMON, רוכל בן 24, הוא כנראה אחיה של Hanna.  צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "he": "זו התעודה הראשונה שבידינו שבה Salomon ROBAS ו-Hanna DARMON מופיעים בעצמם, עם גילם, מקצועו וכתובתם. הגילים נותנים לידה בערך ב-1831 ובערך ב-1834. תעודת הנישואין של Esther ROBAS מ-1879, שאליה צורפה תמצית מתעודת לידתה, נותנת לה את אותם הורים ואת התאריך 22 באוקטובר 1859, שהוא יום הרישום של התעודה הזאת. לכן קרוב לוודאי שזו היא, רשומה בשם Maria. זו מסקנה שלנו ולא עובדה בתעודה. העד Messaoud DARMON, רוכל בן 24, הוא כנראה אחיה של Hanna. צילום: ANOM, ארכיון צרפת שמעבר לים.",
    "fr": "C’est le premier acte où Salomon ROBAS et Hanna DARMON paraissent eux-mêmes, avec leur âge, son métier et leur adresse. Les âges donnent une naissance vers 1831 et vers 1834. L’acte de mariage d’Esther ROBAS, en 1879, établi sur son extrait de naissance, lui donne les mêmes parents et la date du 22 octobre 1859, qui est le jour de l’enregistrement de cet acte : c’est donc très probablement elle, inscrite sous le prénom de Maria. C’est une conclusion de notre part et non ce que dit l’acte. Le témoin Messaoud DARMON, colporteur de vingt quatre ans, est vraisemblablement le frère de Hanna. Image : ANOM, Archives nationales d’outre-mer.",
    "en": "This is the first record in which Salomon ROBAS and Hanna DARMON appear themselves, with their ages, his trade and their address. The ages give births about 1831 and about 1834. Esther ROBAS’s marriage act of 1879, drawn up from the extract of her birth, gives her the same parents and the date 22 October 1859, which is this act’s day of registration, so she is most likely the child, entered under the name Maria. That is our conclusion and not what the act says. The witness Messaoud DARMON, a pedlar of twenty-four, is likely Hanna’s brother. Image: ANOM, the French overseas archives."
   },
@@ -26046,18 +26046,30 @@ const PEOPLE=[
     [
      "הערה",
      "אחיה של Esther SAYAC. בתעודת הלידה של אחייניתו Hanna, מיוני 1861, הוא רשום כעד: \"Jacob Sayac, אחי היולדת, בן שלושים ושלוש, פועל יומי\", מרחוב Wagram"
+    ],
+    [
+     "עקבות אפשריות",
+     "באינדקס של ANOM יש Jacob SAYAC אחר (או אותו אדם) באוראן באותן שנים: פועל יומי בן שלושים ב-1861, נשוי ל-Rachel BENAIM, ואביו של Nessim SAYAC שנולד ב-12 בספטמבר 1861 והתחתן ב-1884 עם Hanna DARMON. השם, המקצוע, העיר והשנה מתאימים, אבל הגיל שונה בשלוש שנים מן הגיל שבתעודה של אחותו, ולכן איש מהם אינו נרשם בעץ"
     ]
    ],
    "en": [
     [
      "Note",
      "The brother of Esther SAYAC. In the birth record of his niece Hanna, of June 1861, he stands as a witness: \"Jacob Sayac, brother of the mother, thirty-three, a day labourer\", of rue de Wagram"
+    ],
+    [
+     "A lead",
+     "ANOM’s index gives another Jacob SAYAC — or the same man — at Oran in those years: a day labourer of thirty in 1861, husband of Rachel BENAIM and father of Nessim SAYAC, born 12 September 1861 and married in 1884 to Hanna DARMON. The name, the trade, the town and the year agree, but the age differs by three years from the one his sister’s act gives, so nobody is put on the tree"
     ]
    ],
    "fr": [
     [
      "Note",
      "Le frère d’Esther SAYAC. Dans l’acte de naissance de sa nièce Hanna, en juin 1861, il figure comme témoin : « Jacob Sayac, frère de l’accouchée, âgé de trente-trois ans, journalier », rue de Wagram"
+    ],
+    [
+     "Une piste",
+     "L’index de l’ANOM donne un autre Jacob SAYAC — ou le même homme — à Oran dans ces années-là : journalier de trente ans en 1861, époux de Rachel BENAIM et père de Nessim SAYAC, né le 12 septembre 1861 et marié en 1884 à Hanna DARMON. Le nom, le métier, la ville et l’année concordent, mais l’âge diffère de trois ans de celui que donne l’acte de sa sœur ; personne n’est donc porté à l’arbre"
     ]
    ]
   },
