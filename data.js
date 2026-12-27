@@ -3175,9 +3175,9 @@ const DOCS=[
    "scans/anom-d87-page.jpg"
   ],
   "how": {
-   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 00S213, תצלום 0563.",
-   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 00S213, vue 0563.",
-   "en": "ANOM's name index has no record page for this act; the picture comes from reel 00S213, image 0563."
+   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת, גם לא לתעודות השכנות באותו עמוד (METZ, IBORRA, FAUGANTIER); התצלום הוא מסליל 00S213, תצלום 0563.",
+   "fr": "L'index nominatif de l'ANOM ne donne de notice ni pour cet acte ni pour ses voisins de la même vue (METZ, IBORRA, FAUGANTIER) ; l’image provient de la bobine 00S213, vue 0563.",
+   "en": "ANOM's name index has no record page for this act, nor for its neighbours on the same image (METZ, IBORRA, FAUGANTIER); the picture comes from reel 00S213, image 0563."
   }
  },
  {
@@ -3250,9 +3250,9 @@ const DOCS=[
   ],
   "act": "1168",
   "how": {
-   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 00S213, תצלום 0164.",
-   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 00S213, vue 0164.",
-   "en": "ANOM's name index has no record page for this act; the picture comes from reel 00S213, image 0164."
+   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת, גם לא לתעודות השכנות באותו עמוד (PICON, BELMOKHTAR); התצלום הוא מסליל 00S213, תצלום 0164.",
+   "fr": "L'index nominatif de l'ANOM ne donne de notice ni pour cet acte ni pour ses voisins de la même vue (PICON, BELMOKHTAR) ; l’image provient de la bobine 00S213, vue 0164.",
+   "en": "ANOM's name index has no record page for this act, nor for its neighbours on the same image (PICON, BELMOKHTAR); the picture comes from reel 00S213, image 0164."
   }
  },
  {
@@ -3320,7 +3320,7 @@ const DOCS=[
    "en": "Birth record: Messaoud MEDIONI, Oran 1867, act 1038",
    "fr": "Acte de naissance : Messaoud MEDIONI, Oran 1867, acte 1038"
   },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S115%2FDAFANCAOM02_ALGEC00S115_0666.jpg/full/2171,/0/default.jpg",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/d62b5ee7154e7410d634e05976f94a01",
   "transcript": {
    "he": "ב-10 באוקטובר 1867 התייצב Chaloum MEDIONI, בן 49, גנן, מאוראן, רחוב נפוליאון 10, והודיע שב-8 בחודש, באחת עשרה בבוקר, נולד בביתו בן, שהציג לנו, שלו ושל אשתו Esther SAYAC, בת 36, בלי מקצוע, הגרה עמו. הילד קיבל את השם Messaod. העדים: Haïm BEN CHIMOL, בן 23, פועל יומי, ו-Abraham DAHAN, פועל יומי, שניהם מאוראן.",
    "en": "On 10 October 1867 Chaloum MEDIONI, 49, gardener, of Oran, 10 rue Napoléon, appeared and declared that on the 8th of this month, at eleven in the morning, a son was born at his home, whom he presented to us, of himself and of his wife Esther SAYAC, 36, of no occupation, living with him. The child was given the name Messaod. Witnesses: Haïm BEN CHIMOL, 23, day labourer, and Abraham DAHAN, day labourer, both of Oran.",
@@ -3333,9 +3333,9 @@ const DOCS=[
   },
   "act": "1038",
   "how": {
-   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 00S115, תצלום 0666.",
-   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 00S115, vue 0666.",
-   "en": "ANOM's name index has no record page for this act; the picture comes from reel 00S115, image 0666."
+   "he": "עמוד הרשומה בארכיון רשום על שם תעודה אחרת באותו תצלום (תעודה 1039, LECLERC); שלנו היא תעודה 1038 באותו עמוד.",
+   "fr": "La notice de l'ANOM porte sur un autre acte de la même vue (n° 1039, LECLERC) ; le nôtre est l'acte 1038 sur la même page.",
+   "en": "ANOM's record page is for another act on the same image (no. 1039, LECLERC); ours is act 1038 on that page."
   }
  },
  {
@@ -5765,9 +5765,9 @@ const DOCS=[
   ],
   "pid": "misserghin",
   "how": {
-   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 00S256, תצלום 0055.",
-   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 00S256, vue 0055.",
-   "en": "ANOM's name index has no record page for this act; the picture comes from reel 00S256, image 0055."
+   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת, גם לא לתעודות השכנות באותו עמוד (DJELOUL, JUAN, BENCHOUREK); התצלום הוא מסליל 00S256, תצלום 0055.",
+   "fr": "L'index nominatif de l'ANOM ne donne de notice ni pour cet acte ni pour ses voisins de la même vue (DJELOUL, JUAN, BENCHOUREK) ; l’image provient de la bobine 00S256, vue 0055.",
+   "en": "ANOM's name index has no record page for this act, nor for its neighbours on the same image (DJELOUL, JUAN, BENCHOUREK); the picture comes from reel 00S256, image 0055."
   }
  },
  {
@@ -5830,7 +5830,7 @@ const DOCS=[
    "en": "ANOM, reel 00S256, image 0205",
    "fr": "ANOM, bobine 00S256, vue 0205"
   },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S256%2FDAFANCAOM02_ALGEC00S256_0205.jpg/full/2171,/0/default.jpg",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/e11a13af5491ff2a46a716f60e309fff",
   "img": [
    "scans/misserghin-1896-39-esther-medioni-acte.jpg",
    "scans/misserghin-1896-40-rachel-medioni-acte.jpg",
@@ -5860,9 +5860,9 @@ const DOCS=[
   ],
   "pid": "misserghin",
   "how": {
-   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 00S256, תצלום 0205.",
-   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 00S256, vue 0205.",
-   "en": "ANOM's name index has no record page for this act; the picture comes from reel 00S256, image 0205."
+   "he": "עמוד הרשומה בארכיון רשום על שם תעודה אחרת באותו תצלום (תעודה 41, FELICES); שלנו הן תעודות 39 ו-40 באותו עמוד.",
+   "fr": "La notice de l'ANOM porte sur un autre acte de la même vue (n° 41, FELICES) ; les nôtres sont les actes 39 et 40 sur la même page.",
+   "en": "ANOM's record page is for another act on the same image (no. 41, FELICES); ours are acts 39 and 40 on that page."
   }
  },
  {
@@ -6112,7 +6112,7 @@ const DOCS=[
    "en": "ANOM, reel 00S199, image 216",
    "fr": "ANOM, bobine 00S199, vue 216"
   },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S199%2FDAFANCAOM02_ALGEC00S199_0216.jpg/full/2171,/0/default.jpg",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/994dfcd9ef40aa8e3b3132ce464ec545",
   "img": [
    "scans/oran-1899-1557-david-medioni-deces-acte.jpg",
    "scans/oran-1899-1557-david-medioni-deces-page.jpg"
@@ -6140,9 +6140,9 @@ const DOCS=[
   ],
   "pid": "oran",
   "how": {
-   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 00S199, תצלום 0216.",
-   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 00S199, vue 0216.",
-   "en": "ANOM's name index has no record page for this act; the picture comes from reel 00S199, image 0216."
+   "he": "עמוד הרשומה בארכיון רשום על שם תעודה אחרת באותו תצלום (תעודה 1558, ALBALADEJO); שלנו היא תעודה 1557 באותו עמוד.",
+   "fr": "La notice de l'ANOM porte sur un autre acte de la même vue (n° 1558, ALBALADEJO) ; le nôtre est l'acte 1557 sur la même page.",
+   "en": "ANOM's record page is for another act on the same image (no. 1558, ALBALADEJO); ours is act 1557 on that page."
   }
  },
  {
@@ -7128,7 +7128,7 @@ const DOCS=[
    "en": "ANOM, reel 03S106, image 0376",
    "fr": "ANOM, bobine 03S106, vue 0376"
   },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F03S106%2FDAFANCAOM02_ALGEC03S106_0376.jpg/full/2171,/0/default.jpg",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/046c184894cbd11ef38c4842a2833397",
   "img": [
    "scans/mascara-1884-290-esther-medioni-acte.jpg",
    "scans/mascara-1884-290-esther-medioni-page.jpg"
@@ -7155,9 +7155,9 @@ const DOCS=[
    "nd2"
   ],
   "how": {
-   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 03S106, תצלום 0376.",
-   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 03S106, vue 0376.",
-   "en": "ANOM's name index has no record page for this act; the picture comes from reel 03S106, image 0376."
+   "he": "עמוד הרשומה בארכיון רשום על שם תעודה אחרת באותו תצלום (תעודה 291, HADIDA); שלנו היא תעודה 290 באותו עמוד.",
+   "fr": "La notice de l'ANOM porte sur un autre acte de la même vue (n° 291, HADIDA) ; le nôtre est l'acte 290 sur la même page.",
+   "en": "ANOM's record page is for another act on the same image (no. 291, HADIDA); ours is act 290 on that page."
   }
  },
  {
@@ -7204,9 +7204,9 @@ const DOCS=[
    "nd2"
   ],
   "how": {
-   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 03S119, תצלום 0497.",
-   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 03S119, vue 0497.",
-   "en": "ANOM's name index has no record page for this act; the picture comes from reel 03S119, image 0497."
+   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת, גם לא לתעודות השכנות באותו עמוד (BLANC, VESSIOT); התצלום הוא מסליל 03S119, תצלום 0497.",
+   "fr": "L'index nominatif de l'ANOM ne donne de notice ni pour cet acte ni pour ses voisins de la même vue (BLANC, VESSIOT) ; l’image provient de la bobine 03S119, vue 0497.",
+   "en": "ANOM's name index has no record page for this act, nor for its neighbours on the same image (BLANC, VESSIOT); the picture comes from reel 03S119, image 0497."
   }
  },
  {
