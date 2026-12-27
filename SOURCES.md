@@ -1,6 +1,6 @@
 # Sources
 
-262 records. This file is written by the script that builds the site.
+266 records. This file is written by the script that builds the site.
 
 | | Record | Date | People | Kept at | Certainty | Scan |
 |---|---|---|---|---|---|---|
@@ -266,3 +266,7 @@
 | d272 | Index entry for the death of Rachel EL MÉDIONI, Paris 12, 5 March 1972 | 1972-03-05 | Rachel EL MEDIONI | [Geneanet, index of the Paris 12 death register, from the Archives de Paris](<https://en.geneanet.org/archival-registers/view/201708/4>) | corroborated |  |
 | d273 | Birth act of Abraham BEN ATTAR, Aïn-Témouchent, 23 July 1885, act 74 | 1885-07-23 | Abraham BEN ATTAR, Rachel EL MEDIONI | [ANOM, civil register of Aïn-Témouchent 1885, reel 02S267, image 0501](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b0907b27855f7d4d16b04072db82f2c5>) | Documented | [1](scans/anom-1885-74-abraham-ben-attar-acte.jpg) [2](scans/anom-1885-74-abraham-ben-attar-page.jpg) |
 | d275 | Birth act: daughter of Salomon ROBAS and Hanna DARMON, Oran 1859, act 948 | 1859-10-22 | Esther ROBAS, Salomon ROBAS, Hanna DARMON | [ANOM, reel 00S134, image 0355](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/da720cc2e22e54fdd06042d9fd62aa3a>) | Documented | [1](scans/oran-1859-948-maria-robas-acte.jpg) [2](scans/oran-1859-948-maria-robas-page.jpg) |
+| d276 | Birth act: Nathan MEDIONI, Oran 1853, act 968 | 1853-12-24 | Nathan MEDIONI, Chaloum MEDIONI, Esther SAYAC | [ANOM, reel 00S137, image 0022](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/03bdbcb799c97115980723680aae4210>) | Documented | [1](scans/anom-oran-1853-968-nathan-medioni-acte.jpg) [2](scans/anom-oran-1853-968-nathan-medioni-page.jpg) |
+| d279 | Certificate of good conduct: Messaoud MEDIONI, 1st Zouaves, 1921 | 1921-12 | Messaoud MEDIONI | Family collection | Documented | [1](scans/messaoud-1921-zouaves-certificat-recadre.jpg) |
+| d280 | Silver medal of honour of the fire service: Messaoud MEDIONI, 1945 | 1945-07-14 | Messaoud MEDIONI | Family collection | Documented | [1](scans/messaoud-1945-medaille-pompiers-recadre.jpg) |
+| d281 | Attestation of the fire brigade of Oran: twenty years as a volunteer, 1956 | 1956-12-03 | Messaoud MEDIONI | Family collection | Documented | [1](scans/messaoud-1956-pompiers-attestation-recadre.jpg) |

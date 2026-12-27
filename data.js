@@ -3792,9 +3792,9 @@ const DOCS=[
    "fr": "Le 14 décembre 1854 à huit heures du matin ont comparu Chaloum MEDIONI, âgé de vingt-neuf ans, fripier, demeurant rue d’Austerlitz, et Samuel BEN ATTAR, âgé de vingt-neuf ans, portefaix, demeurant rue de Vienne, tous deux d’Oran, lesquels ont déclaré que Nathan ben MEDIONI, âgé d’un an, natif d’Oran, fils du premier comparant et d’Esther ESSAÏAG, est décédé hier 13 décembre à quatre heures du soir, au domicile de ses parents, rue d’Austerlitz."
   },
   "note": {
-   "he": "גם Nathan היה בעץ בלי תאריכים. הוא נולד בערך ב-1853 ונפטר בן שנה, ואביו עצמו הודיע על הפטירה. התעודה נותנת ל-Chaloum גיל 29 בדצמבר 1854, כלומר לידה בערך ב-1825, ומקצוע: משתלן, גידול שתילים. המשפחה עברה בינתיים מרחוב Zurich לרחוב Austerlitz. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "Nathan too was in the tree with no dates. He was born about 1853 and died at one year old, and his father himself reported the death. The record gives Chaloum’s age as 29 in December 1854, so a birth about 1825, and his trade as a nurseryman. The family had moved meanwhile from rue de Zurich to rue d’Austerlitz. Image: ANOM, the French overseas archives.",
-   "fr": "Nathan aussi figurait sans dates. Né vers 1853, mort à un an, et c’est son père qui déclare le décès. L’acte donne à Chaloum 29 ans en décembre 1854, soit une naissance vers 1825, et le métier de pépiniériste. La famille avait quitté la rue de Zurich pour la rue d’Austerlitz. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "גם Nathan היה בעץ בלי תאריכים. הוא נולד ב-22 בדצמבר 1853 ונפטר בן שנה, ואביו עצמו הודיע על הפטירה. התעודה נותנת ל-Chaloum גיל 29 בדצמבר 1854, כלומר לידה בערך ב-1825, ומקצוע: סוחר בבגדים משומשים. המשפחה עברה בינתיים מרחוב Zurich לרחוב Austerlitz. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Nathan too was in the tree with no dates. He was born on 22 December 1853 and died at one year old, and his father himself reported the death. The record gives Chaloum’s age as 29 in December 1854, so a birth about 1825, and his trade as a dealer in second-hand clothes. The family had moved meanwhile from rue de Zurich to rue d’Austerlitz. Image: ANOM, the French overseas archives.",
+   "fr": "Nathan aussi figurait sans dates. Né le 22 décembre 1853, mort à un an, et c’est son père qui déclare le décès. L’acte donne à Chaloum 29 ans en décembre 1854, soit une naissance vers 1825, et le métier de fripier. La famille avait quitté la rue de Zurich pour la rue d’Austerlitz. Image : ANOM, Archives nationales d’outre-mer."
   },
   "act": "1160"
  },
@@ -10394,6 +10394,175 @@ const DOCS=[
    "slr",
    "hdm"
   ]
+ },
+ {
+  "id": "d276",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1853-12-24",
+  "act": "968",
+  "place": {
+   "he": "Oran",
+   "fr": "Oran",
+   "en": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, סליל 00S137, תמונה 0022",
+   "fr": "ANOM, bobine 00S137, vue 0022",
+   "en": "ANOM, reel 00S137, image 0022"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/03bdbcb799c97115980723680aae4210",
+  "img": [
+   "scans/anom-oran-1853-968-nathan-medioni-acte.jpg",
+   "scans/anom-oran-1853-968-nathan-medioni-page.jpg"
+  ],
+  "credit": "ANOM",
+  "title": {
+   "he": "תעודת לידה: Nathan MEDIONI, אוראן 1853, תעודה 968",
+   "fr": "Acte de naissance : Nathan MEDIONI, Oran 1853, acte 968",
+   "en": "Birth act: Nathan MEDIONI, Oran 1853, act 968"
+  },
+  "transcript": {
+   "he": "תעודה 968. שנת 1853, ב-24 בדצמבר באחת אחר הצהריים, לפני Gustave Alfred CARITÉ, סגן ראש העיר הראשון של אוראן, בנוכחות Moïse Valensin, המתורגמן של העירייה, התייצב Salomon MEDIONI, בן עשרים ושמונה, סוחר בגדים משומשים, תושב אוראן, הגר ברחוב Zurich. הוא הצהיר שב-22 בדצמבר, בחמש בבוקר, נולד בביתו בן זכר, שלו ולאשתו Esther SAIAG, בת עשרים וחמש, ללא מקצוע, הגרה עמו, ונתן לילד את השם NATHAN. העדים: Eliaou ben Ichoua, בן עשרים ושמונה, סוחר בגדים משומשים, מרחוב Milan, ו-Sadiah ARBIA, בן עשרים ותשע, פועל יומי, מרחוב Napoléon. הנוכחים אמרו שאינם יודעים לכתוב.",
+   "fr": "Acte 968. L’an mil huit cent cinquante-trois, le vingt-quatre décembre à une heure de l’après-midi, devant nous Gustave Alfred CARITÉ, premier adjoint au maire de la ville d’Oran, remplissant les fonctions d’officier de l’état civil, assisté du sieur Moïse Valensin, interprète attaché à la mairie, est comparu le nommé Salomon MEDIONI, âgé de vingt-huit ans, marchand fripier, domicilié à Oran, y demeurant rue de Zurich, lequel nous a déclaré que le vingt-deux décembre courant, à cinq heures du matin, il est né dans son habitation un enfant du sexe masculin, qu’il nous présente, de lui déclarant et de dame Esther SAIAG, âgée de vingt-cinq ans, sans profession, son épouse, demeurant avec lui, et il donne à l’enfant le prénom de NATHAN. Déclaration faite en présence des sieurs Eliaou ben Ichoua, âgé de vingt-huit ans, fripier, demeurant rue de Milan, et Sadiah ARBIA, âgé de vingt-neuf ans, journalier, demeurant rue Napoléon. Les comparants ont dit ne savoir écrire.",
+   "en": "Act 968. In the year 1853, on 24 December at one in the afternoon, before Gustave Alfred CARITÉ, first deputy mayor of Oran, acting as registrar, assisted by Moïse Valensin, the town hall’s interpreter, appeared Salomon MEDIONI, twenty-eight, dealer in second-hand clothes, living at Oran in rue de Zurich, who declared that on 22 December, at five in the morning, a male child was born in his house, of himself and of his wife Esther SAIAG, twenty-five, of no trade, living with him, and he gives the child the first name NATHAN. Declared in the presence of Eliaou ben Ichoua, twenty-eight, second-hand clothes dealer, of rue de Milan, and Sadiah ARBIA, twenty-nine, day labourer, of rue Napoléon. Those who appeared said they could not write."
+  },
+  "note": {
+   "he": "האב נקרא כאן Salomon, הצורה הצרפתית של Chaloum. המקצוע ושם האישה זהים לאלה שבתעודת הפטירה של אותו ילד, שנה לאחר מכן, ושם האב נקרא Chaloum. גם הגיל מתאים: בן עשרים ושמונה כאן, ועשרים ותשע שנה אחר כך. בין 1853 ל-1854 עברה המשפחה מרחוב Zurich לרחוב Austerlitz. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Le père est appelé ici Salomon, la forme française de Chaloum. Le métier et le nom de sa femme sont ceux de l’acte de décès du même enfant, un an plus tard, où le père est Chaloum. Son âge s’accorde aussi : vingt-huit ans ici, vingt-neuf un an après. Entre 1853 et 1854 la famille a quitté la rue de Zurich pour la rue d’Austerlitz. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The father is called Salomon here, the French form of Chaloum. The trade and the wife’s name are those of the same child’s death act a year later, where the father is Chaloum. His age fits too: twenty-eight here, twenty-nine a year later. Between 1853 and 1854 the family moved from rue de Zurich to rue d’Austerlitz. Image: ANOM, the French overseas archives."
+  },
+  "people": [
+   "nat",
+   "c1a",
+   "c1b"
+  ]
+ },
+ {
+  "id": "d279",
+  "kind": "military",
+  "conf": "documented",
+  "date": "1921-12",
+  "place": {
+   "he": "Casablanca",
+   "fr": "Casablanca",
+   "en": "Casablanca"
+  },
+  "repo": {
+   "he": "אוסף המשפחה",
+   "fr": "Collection familiale",
+   "en": "Family collection"
+  },
+  "img": [
+   "scans/messaoud-1921-zouaves-certificat-recadre.jpg"
+  ],
+  "how": {
+   "he": "מסמך מקורי שנשמר במשפחה, צולם בדצמבר 2026",
+   "fr": "Document original conservé dans la famille, photographié en décembre 2026",
+   "en": "The original paper, kept in the family and photographed in December 2026"
+  },
+  "title": {
+   "he": "תעודת התנהגות טובה: Messaoud MEDIONI, הגדוד הראשון של הזואבים, 1921",
+   "fr": "Certificat de bonne conduite : Messaoud MEDIONI, 1er régiment de zouaves, 1921",
+   "en": "Certificate of good conduct: Messaoud MEDIONI, 1st Zouaves, 1921"
+  },
+  "transcript": {
+   "he": "כבוד — מולדת. תעודת התנהגות טובה, טופס מספר 11, סעיף 349 לתקנון מ-25 באוגוסט 1913. הגדוד הראשון של הזואבים. סגן-אלוף Pompey, מפקד הגדוד הראשון של הזואבים, מאשר שהזואב מדרגה שנייה MÉDIONI Messaoud, מספר 1423, יליד 23 בדצמבר 1900 ב-Misserghin, מחוז אוראן, נהג כשורה כל זמן שירותו תחת הדגל ושירת תמיד בכבוד ובנאמנות. קזבלנקה, דצמבר 1921. אושר: גנרל הבריגדה.",
+   "fr": "Honneur — Patrie. Certificat de bonne conduite, modèle nº 11, article 349 du règlement du 25 août 1913. 1er régiment de zouaves. Le lieutenant-colonel Pompey, commandant le 1er régiment de zouaves, certifie que le zouave de 2ème classe MÉDIONI Messaoud, nº 1423, né le 23 décembre 1900 à Misserghin, département d’Oran, a tenu une bonne conduite pendant tout le temps qu’il est resté sous les drapeaux, et qu’il a constamment servi avec honneur et fidélité. À Casablanca, le [jour] décembre 1921. Approuvé : le général de brigade.",
+   "en": "Honour — Homeland. Certificate of good conduct, form no. 11, article 349 of the regulation of 25 August 1913. 1st Regiment of Zouaves. Lieutenant-colonel Pompey, commanding the 1st Zouaves, certifies that zouave of the second class MÉDIONI Messaoud, no. 1423, born 23 December 1900 at Misserghin, department of Oran, kept good conduct all the time he was under the colours and always served with honour and faithfulness. At Casablanca, December 1921. Approved: the brigadier general."
+  },
+  "note": {
+   "he": "התעודה מאשרת את תאריך הלידה שבתעודת הלידה שלו, 23 בדצמבר 1900 ב-Misserghin. המספר 1423 הוא מספרו בגדוד, ואילו מספר הגיוס שלו בלשכת אוראן הוא 2717. בשוליים מודפסים שמות הקרבות של הגדוד במלחמת העולם הראשונה, ולמטה תחריט בשם \"Le Clairon\".",
+   "fr": "Le certificat confirme la date de naissance de son acte, le 23 décembre 1900 à Misserghin. Le numéro 1423 est celui du régiment ; son numéro de recrutement au bureau d’Oran est 2717. La marge imprime les batailles du régiment pendant la Première Guerre mondiale, et en bas se trouve une gravure intitulée « Le Clairon ».",
+   "en": "The certificate confirms the birth date in his own act, 23 December 1900 at Misserghin. The number 1423 is the regiment’s; his recruiting number at the Oran office is 2717. The margin prints the regiment’s battles of the First World War, and below is an engraving called \"Le Clairon\"."
+  },
+  "people": [
+   "pm"
+  ]
+ },
+ {
+  "id": "d280",
+  "kind": "other",
+  "conf": "documented",
+  "date": "1945-07-14",
+  "place": {
+   "he": "Paris",
+   "fr": "Paris",
+   "en": "Paris"
+  },
+  "repo": {
+   "he": "אוסף המשפחה",
+   "fr": "Collection familiale",
+   "en": "Family collection"
+  },
+  "img": [
+   "scans/messaoud-1945-medaille-pompiers-recadre.jpg"
+  ],
+  "how": {
+   "he": "מסמך מקורי שנשמר במשפחה, צולם בדצמבר 2026",
+   "fr": "Document original conservé dans la famille, photographié en décembre 2026",
+   "en": "The original paper, kept in the family and photographed in December 2026"
+  },
+  "title": {
+   "he": "מדליית הכבוד של מכבי האש, מכסף: Messaoud MEDIONI, 1945",
+   "fr": "Médaille d’honneur des sapeurs-pompiers en argent : Messaoud MEDIONI, 1945",
+   "en": "Silver medal of honour of the fire service: Messaoud MEDIONI, 1945"
+  },
+  "transcript": {
+   "he": "הרפובליקה הצרפתית. מדליית הכבוד של מכבי האש. שר הפנים מעניק מדליית כבוד מכסף למר MEDIONI Messaoud, רב-טוראי בחיל הכבאים של אוראן, על שירותו הטוב ועל המסירות שגילה. פריז, 14 ביולי 1945. שר הפנים. נראה ואושר: ראש הלשכה המרכזית לכוח אדם ולאותות כבוד. המוטו: להציל או לגווע.",
+   "fr": "République française. Médaille d’honneur des sapeurs-pompiers. Le ministre de l’Intérieur décerne une médaille d’honneur en argent à Monsieur MEDIONI Messaoud, caporal au corps de sapeurs-pompiers d’Oran, en récompense de ses bons services et du dévouement dont il a fait preuve. Paris, le 14 juillet 1945. Le ministre de l’Intérieur. Vu et certifié : le chef du bureau central du personnel et des distinctions honorifiques. Devise : sauver ou périr.",
+   "en": "French Republic. Medal of honour of the fire service. The Minister of the Interior awards a silver medal of honour to Mr MEDIONI Messaoud, corporal in the fire brigade of Oran, for his good service and the devotion he has shown. Paris, 14 July 1945. The Minister of the Interior. Seen and certified: the head of the central bureau of personnel and honorary distinctions. Motto: to save or to perish."
+  },
+  "note": {
+   "he": "המדליה ניתנה ב-14 ביולי 1945, חודשיים אחרי סוף המלחמה באירופה. הוא רב-טוראי בחיל הכבאים של אוראן.",
+   "fr": "La médaille est datée du 14 juillet 1945, deux mois après la fin de la guerre en Europe. Il y est caporal au corps des sapeurs-pompiers d’Oran.",
+   "en": "The medal is dated 14 July 1945, two months after the end of the war in Europe. He is a corporal in the fire brigade of Oran."
+  },
+  "people": [
+   "pm"
+  ]
+ },
+ {
+  "id": "d281",
+  "kind": "other",
+  "conf": "documented",
+  "date": "1956-12-03",
+  "place": {
+   "he": "Oran",
+   "fr": "Oran",
+   "en": "Oran"
+  },
+  "repo": {
+   "he": "אוסף המשפחה",
+   "fr": "Collection familiale",
+   "en": "Family collection"
+  },
+  "img": [
+   "scans/messaoud-1956-pompiers-attestation-recadre.jpg"
+  ],
+  "how": {
+   "he": "מסמך מקורי שנשמר במשפחה, צולם בדצמבר 2026",
+   "fr": "Document original conservé dans la famille, photographié en décembre 2026",
+   "en": "The original paper, kept in the family and photographed in December 2026"
+  },
+  "title": {
+   "he": "אישור חיל הכבאים של אוראן: עשרים שנות התנדבות, 1956",
+   "fr": "Attestation du corps des sapeurs-pompiers d’Oran : vingt ans de volontariat, 1956",
+   "en": "Attestation of the fire brigade of Oran: twenty years as a volunteer, 1956"
+  },
+  "transcript": {
+   "he": "עיריית אוראן, מכבי האש. אוראן, 3 בדצמבר 1956. אישור. מפקד הגדוד Chausson, אביר לגיון הכבוד, מפקד חיל הכבאים של אוראן, החתום מטה, מאשר שמר MEDIONI Messaoud היה בחיל הכבאים של אוראן ככבאי מתנדב בלא שכר מ-4 במאי 1923 עד 4 במאי 1943. ולראיה ניתן האישור הזה.",
+   "fr": "Ville d’Oran, sapeurs-pompiers. Oran, le 3 décembre 1956. Attestation. Le chef de bataillon Chausson, chevalier de la Légion d’honneur, commandant le corps de sapeurs-pompiers d’Oran, soussigné, atteste que Monsieur MEDIONI Messaoud a fait partie du corps de sapeurs-pompiers d’Oran à titre de sapeur volontaire bénévole du 4 mai 1923 au 4 mai 1943. En foi de quoi la présente attestation a été délivrée pour servir et valoir ce que de droit.",
+   "en": "Town of Oran, fire service. Oran, 3 December 1956. Attestation. Battalion chief Chausson, knight of the Legion of Honour, commanding the fire brigade of Oran, the undersigned, attests that Mr MEDIONI Messaoud was part of the fire brigade of Oran as an unpaid volunteer fireman from 4 May 1923 to 4 May 1943. In witness whereof this attestation has been delivered."
+  },
+  "note": {
+   "he": "עשרים שנה בדיוק, מ-4 במאי 1923 עד 4 במאי 1943. בתיקו הצבאי כתוב שגויס לכבאים ב-1939, ושני הדברים מתיישבים: הוא התנדב מ-1923, וב-1939 גויס לשירות באותו חיל. האישור ניתן ב-1956, כנראה לצורך זכויות או פנסיה.",
+   "fr": "Vingt ans jour pour jour, du 4 mai 1923 au 4 mai 1943. Son dossier militaire le dit affecté aux pompiers en 1939, ce qui s’accorde : il était volontaire depuis 1923 et a été mobilisé dans ce même corps en 1939. L’attestation est délivrée en 1956, sans doute pour faire valoir des droits.",
+   "en": "Twenty years to the day, from 4 May 1923 to 4 May 1943. His army file says he was posted to the firemen in 1939, which fits: he had been a volunteer since 1923 and was mobilised into that same corps in 1939. The attestation was issued in 1956, probably to claim an entitlement."
+  },
+  "people": [
+   "pm"
+  ]
  }
 ];
 const PLACES=[
@@ -11725,6 +11894,18 @@ const PEOPLE=[
     [
      "מקום הפטירה",
      "Bondy, לפי העצים, וזה מתאים לקבר שם"
+    ],
+    [
+     "שירות צבאי",
+     "זואב מדרגה שנייה בגדוד הראשון של הזואבים; תעודת התנהגות טובה בקזבלנקה, דצמבר 1921"
+    ],
+    [
+     "כבאי מתנדב",
+     "בחיל הכבאים של אוראן, בלא שכר, מ-4 במאי 1923 עד 4 במאי 1943"
+    ],
+    [
+     "אות כבוד",
+     "מדליית הכבוד של מכבי האש, מכסף, כרב-טוראי, 14 ביולי 1945"
     ]
    ],
    "en": [
@@ -11771,6 +11952,18 @@ const PEOPLE=[
     [
      "Where he died",
      "Bondy, by the trees, which fits the grave there"
+    ],
+    [
+     "Military service",
+     "zouave of the second class in the 1st Zouaves; certificate of good conduct at Casablanca, December 1921"
+    ],
+    [
+     "Volunteer fireman",
+     "in the Oran brigade, unpaid, from 4 May 1923 to 4 May 1943"
+    ],
+    [
+     "Honour",
+     "the silver medal of honour of the fire service, as a corporal, 14 July 1945"
     ]
    ],
    "fr": [
@@ -11817,13 +12010,25 @@ const PEOPLE=[
     [
      "Lieu du décès",
      "Bondy, d’après les arbres, ce qui s’accorde avec la tombe"
+    ],
+    [
+     "Service militaire",
+     "zouave de 2ème classe au 1er régiment de zouaves ; certificat de bonne conduite à Casablanca, décembre 1921"
+    ],
+    [
+     "Sapeur-pompier volontaire",
+     "au corps d’Oran, bénévole, du 4 mai 1923 au 4 mai 1943"
+    ],
+    [
+     "Distinction",
+     "médaille d’honneur des sapeurs-pompiers en argent, comme caporal, 14 juillet 1945"
     ]
    ]
   },
   "bio": {
-   "he": "נולד ב-Misserghin ב-23 בדצמבר 1900. בתעודת הלידה ובתיק הצבאי שמו הפרטי הוא Messaoud בלבד.\nהשם Georges מופיע רק באילן יוחסין אחד שגולש העלה ל-Geneanet, ולא ידוע על מה הוא מתבסס. ייתכן שהוא נלקח בטעות מאדם אחר: Messaoud Georges EL MEDIONI, שנולד באוראן באפריל 1900 להורים אחרים. תעודת הנישואין מ-1926 ותעודת הפטירה עוד לא נמצאו, ואולי הן יכריעו.\nאיך יודעים שהתעודה מ-Misserghin היא שלו? בשוליים שלה נרשמו נישואיו ל-Alice Aziza BENDAHAN, באוראן, ב-3 בפברואר 1926.\nשנת הפטירה, 1972, באה גם היא מאילן ב-Geneanet ועוד לא אומתה.\nהיה אופה, ושירת בצבא במרוקו ב-1920 וב-1921. מ-1931 גר באוראן ועבד במכולת. ב-1939 גויס שוב, למאפייה הצבאית ואחר כך לכבאי אוראן. באוקטובר 1939 היה אב לארבעה.\nתמונת החתונה שלו ושל Alice Aziza שמורה אצל המשפחה. העותק שבידינו צבוע בצבע.\nהוא ואשתו קבורים זה לצד זה בחלקה IV של בית הקברות הבין־עירוני של Bondy, סמוך לפריז, והכתובת על המצבה בעברית. באותה חלקה קבור Isaac MEDIONI, 1927 עד 2002, ואיננו יודעים מה הקשר בינו לביניהם.",
-   "en": "Born at Misserghin on 23 December 1900. In his birth record and his military file, his only first name is Messaoud.\nThe name Georges appears only in one family tree that a user put on Geneanet, and we do not know what it rests on. It may have been taken by mistake from another man: Messaoud Georges EL MEDIONI, born at Oran in April 1900 to other parents. His 1926 marriage record and his death record have not been found yet and may settle it.\nHow do we know the Misserghin record is his? Its margin notes his marriage to Alice Aziza BENDAHAN, at Oran, on 3 February 1926.\nThe year of his death, 1972, also comes from a Geneanet tree and is not yet confirmed.\nHe was a baker and served with the army in Morocco in 1920 and 1921. From 1931 he lived at Oran and worked for a grocer. In 1939 he was called up again, to the army bakery and then the Oran fire brigade. In October 1939 he was a father of four.\nThe family keeps the wedding photograph of him and Alice Aziza. The copy we hold has been colorized.\nHe and his wife lie side by side in division IV of the intercommunal cemetery of Bondy, near Paris, the stone inscribed in Hebrew. In the same plot lies Isaac MEDIONI, 1927 to 2002, and we do not know how he is related to them.",
-   "fr": "Né à Misserghin le 23 décembre 1900. Dans son acte de naissance et son registre matricule, son seul prénom est Messaoud.\nLe prénom Georges ne figure que dans un arbre mis en ligne par un utilisateur de Geneanet, et l’on ignore sur quoi il repose. Il vient peut-être par erreur d’un autre homme : Messaoud Georges EL MEDIONI, né à Oran en avril 1900 d’autres parents. L’acte de mariage de 1926 et l’acte de décès n’ont pas encore été retrouvés ; ils trancheront peut-être.\nComment sait-on que l’acte de Misserghin est le sien ? La marge mentionne son mariage avec Alice Aziza BENDAHAN, à Oran, le 3 février 1926.\nL’année de son décès, 1972, vient elle aussi d’un arbre Geneanet et n’est pas encore confirmée.\nBoulanger, il sert dans l’armée au Maroc en 1920 et 1921. À partir de 1931, il habite Oran et travaille chez un épicier. En 1939, il est rappelé, à la boulangerie de campagne puis chez les sapeurs-pompiers d’Oran. En octobre 1939, il est père de quatre enfants.\nLa famille conserve la photographie de son mariage avec Alice Aziza. La copie que nous avons a été colorisée.\nLui et son épouse reposent côte à côte à la division IV du cimetière intercommunal de Bondy, près de Paris, la pierre portant une inscription en hébreu. Dans la même concession repose Isaac MEDIONI, 1927-2002, dont nous ignorons le lien avec eux."
+   "he": "נולד ב-Misserghin ב-23 בדצמבר 1900. בתעודת הלידה ובתיק הצבאי שמו הפרטי הוא Messaoud בלבד.\nהשם Georges מופיע רק באילן יוחסין אחד שגולש העלה ל-Geneanet, ולא ידוע על מה הוא מתבסס. ייתכן שהוא נלקח בטעות מאדם אחר: Messaoud Georges EL MEDIONI, שנולד באוראן באפריל 1900 להורים אחרים. תעודת הנישואין מ-1926 ותעודת הפטירה עוד לא נמצאו, ואולי הן יכריעו.\nאיך יודעים שהתעודה מ-Misserghin היא שלו? בשוליים שלה נרשמו נישואיו ל-Alice Aziza BENDAHAN, באוראן, ב-3 בפברואר 1926.\nשנת הפטירה, 1972, באה גם היא מאילן ב-Geneanet ועוד לא אומתה.\nהיה אופה, ושירת בצבא במרוקו ב-1920 וב-1921. מ-1931 גר באוראן ועבד במכולת. ב-1939 גויס שוב, למאפייה הצבאית ואחר כך לכבאי אוראן, שבהם התנדב בלא שכר מ-1923 עד 1943. ב-1945 קיבל על כך מדליית כסף. באוקטובר 1939 היה אב לארבעה.\nתמונת החתונה שלו ושל Alice Aziza שמורה אצל המשפחה. העותק שבידינו צבוע בצבע.\nהוא ואשתו קבורים זה לצד זה בחלקה IV של בית הקברות הבין־עירוני של Bondy, סמוך לפריז, והכתובת על המצבה בעברית. באותה חלקה קבור Isaac MEDIONI, 1927 עד 2002, ואיננו יודעים מה הקשר בינו לביניהם.",
+   "en": "Born at Misserghin on 23 December 1900. In his birth record and his military file, his only first name is Messaoud.\nThe name Georges appears only in one family tree that a user put on Geneanet, and we do not know what it rests on. It may have been taken by mistake from another man: Messaoud Georges EL MEDIONI, born at Oran in April 1900 to other parents. His 1926 marriage record and his death record have not been found yet and may settle it.\nHow do we know the Misserghin record is his? Its margin notes his marriage to Alice Aziza BENDAHAN, at Oran, on 3 February 1926.\nThe year of his death, 1972, also comes from a Geneanet tree and is not yet confirmed.\nHe was a baker and served with the army in Morocco in 1920 and 1921. From 1931 he lived at Oran and worked for a grocer. In 1939 he was called up again, to the army bakery and then the Oran fire brigade, where he was an unpaid volunteer from 1923 to 1943. In 1945 he received a silver medal for it. In October 1939 he was a father of four.\nThe family keeps the wedding photograph of him and Alice Aziza. The copy we hold has been colorized.\nHe and his wife lie side by side in division IV of the intercommunal cemetery of Bondy, near Paris, the stone inscribed in Hebrew. In the same plot lies Isaac MEDIONI, 1927 to 2002, and we do not know how he is related to them.",
+   "fr": "Né à Misserghin le 23 décembre 1900. Dans son acte de naissance et son registre matricule, son seul prénom est Messaoud.\nLe prénom Georges ne figure que dans un arbre mis en ligne par un utilisateur de Geneanet, et l’on ignore sur quoi il repose. Il vient peut-être par erreur d’un autre homme : Messaoud Georges EL MEDIONI, né à Oran en avril 1900 d’autres parents. L’acte de mariage de 1926 et l’acte de décès n’ont pas encore été retrouvés ; ils trancheront peut-être.\nComment sait-on que l’acte de Misserghin est le sien ? La marge mentionne son mariage avec Alice Aziza BENDAHAN, à Oran, le 3 février 1926.\nL’année de son décès, 1972, vient elle aussi d’un arbre Geneanet et n’est pas encore confirmée.\nBoulanger, il sert dans l’armée au Maroc en 1920 et 1921. À partir de 1931, il habite Oran et travaille chez un épicier. En 1939, il est rappelé, à la boulangerie de campagne puis chez les sapeurs-pompiers d’Oran, dont il est volontaire bénévole de 1923 à 1943. En 1945, il en reçoit une médaille en argent. En octobre 1939, il est père de quatre enfants.\nLa famille conserve la photographie de son mariage avec Alice Aziza. La copie que nous avons a été colorisée.\nLui et son épouse reposent côte à côte à la division IV du cimetière intercommunal de Bondy, près de Paris, la pierre portant une inscription en hébreu. Dans la même concession repose Isaac MEDIONI, 1927-2002, dont nous ignorons le lien avec eux."
   },
   "src": [
    [
@@ -11853,6 +12058,15 @@ const PEOPLE=[
    ],
    [
     "d236"
+   ],
+   [
+    "d279"
+   ],
+   [
+    "d280"
+   ],
+   [
+    "d281"
    ]
   ],
   "docs": [
@@ -11864,7 +12078,10 @@ const PEOPLE=[
    "d2",
    "d143",
    "d235",
-   "d236"
+   "d236",
+   "d279",
+   "d280",
+   "d281"
   ],
   "ext": [
    [
@@ -12181,7 +12398,7 @@ const PEOPLE=[
     ],
     [
      "מקצוע",
-     "גנן ברוב התעודות, ובדצמבר 1854 \"fripier\", סוחר בבגדים משומשים"
+     "גנן ברוב התעודות, ובדצמבר 1853 ובדצמבר 1854 \"fripier\", סוחר בבגדים משומשים"
     ],
     [
      "פטירה",
@@ -12201,7 +12418,7 @@ const PEOPLE=[
     ],
     [
      "גילו במסמכים",
-     "28 ביוני 1851, 29 בדצמבר 1854, 50 במרץ 1867, 49 באוקטובר 1867, 55 בספטמבר 1874, 78 בתעודת הפטירה ב-1892. שבע קריאות הפרושות על עשור, כפי שקורה אצל מי שנולד לפני שהיה רישום אזרחי"
+     "28 ביוני 1851, 28 בדצמבר 1853, 29 בדצמבר 1854, 50 במרץ 1867, 49 באוקטובר 1867, 55 בספטמבר 1874, 78 בתעודת הפטירה ב-1892. שמונה קריאות הפרושות על עשור, כפי שקורה אצל מי שנולד לפני שהיה רישום אזרחי"
     ],
     [
      "בתעודת 1877",
@@ -12219,7 +12436,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "A gardener in most of the records, and in December 1854 a “fripier”, a dealer in second-hand clothes"
+     "A gardener in most of the records, and in December 1853 and December 1854 a “fripier”, a dealer in second-hand clothes"
     ],
     [
      "Died",
@@ -12239,7 +12456,7 @@ const PEOPLE=[
     ],
     [
      "His age in the records",
-     "Twenty-eight in June 1851, twenty-nine in December 1854, fifty in March 1867, forty-nine in October 1867, fifty-five in September 1874, seventy-eight on his death record in 1892. Seven readings spread over a decade, as happens with someone born before civil registration"
+     "Twenty-eight in June 1851 and again in December 1853, twenty-nine in December 1854, fifty in March 1867, forty-nine in October 1867, fifty-five in September 1874, seventy-eight on his death record in 1892. Eight readings spread over a decade, as happens with someone born before civil registration"
     ],
     [
      "In the act of 1877",
@@ -12257,7 +12474,7 @@ const PEOPLE=[
     ],
     [
      "Métier",
-     "Jardinier dans la plupart des actes, et en décembre 1854 « fripier », marchand d’habits d’occasion"
+     "Jardinier dans la plupart des actes, et en décembre 1853 et 1854 « fripier », marchand d’habits d’occasion"
     ],
     [
      "Décès",
@@ -12277,7 +12494,7 @@ const PEOPLE=[
     ],
     [
      "Son âge dans les actes",
-     "Vingt-huit en juin 1851, vingt-neuf en décembre 1854, cinquante en mars 1867, quarante-neuf en octobre 1867, cinquante-cinq en septembre 1874, soixante-dix-huit sur son acte de décès en 1892. Sept lectures étalées sur une dizaine d’années, comme il arrive pour quelqu’un né avant l’état civil"
+     "Vingt-huit en juin 1851 et encore en décembre 1853, vingt-neuf en décembre 1854, cinquante en mars 1867, quarante-neuf en octobre 1867, cinquante-cinq en septembre 1874, soixante-dix-huit sur son acte de décès en 1892. Huit lectures étalées sur une dizaine d’années, comme il arrive pour quelqu’un né avant l’état civil"
     ],
     [
      "Dans l’acte de 1877",
@@ -12365,6 +12582,9 @@ const PEOPLE=[
    ],
    [
     "d256"
+   ],
+   [
+    "d276"
    ]
   ],
   "ext": [
@@ -12398,7 +12618,8 @@ const PEOPLE=[
    "d213",
    "d214",
    "d230",
-   "d256"
+   "d256",
+   "d276"
   ],
   "parents": [
    "smd",
@@ -12410,6 +12631,10 @@ const PEOPLE=[
      [
       "1851",
       "d101"
+     ],
+     [
+      "1853",
+      "d276"
      ]
     ],
     "a": {
@@ -12625,6 +12850,9 @@ const PEOPLE=[
    ],
    [
     "d230"
+   ],
+   [
+    "d276"
    ]
   ],
   "ext": [
@@ -12650,7 +12878,8 @@ const PEOPLE=[
    "d143",
    "d145",
    "d178",
-   "d230"
+   "d230",
+   "d276"
   ],
   "parents": [
    "nsy",
@@ -12662,6 +12891,10 @@ const PEOPLE=[
      [
       "1851",
       "d101"
+     ],
+     [
+      "1853",
+      "d276"
      ]
     ],
     "a": {
@@ -16679,7 +16912,7 @@ const PEOPLE=[
   "row": "g5",
   "gen": "g5",
   "name": "Nathan MEDIONI",
-  "life": "~1853–1854",
+  "life": "1853–1854",
   "conf": "documented",
   "parents": [
    "c1a",
@@ -16689,7 +16922,7 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "בערך 1853, אוראן"
+     "22 בדצמבר 1853 בחמש בבוקר, אוראן, רחוב Zurich (תעודה 968)"
     ],
     [
      "פטירה",
@@ -16699,7 +16932,7 @@ const PEOPLE=[
    "en": [
     [
      "Born",
-     "about 1853, Oran"
+     "22 December 1853 at five in the morning, Oran, rue de Zurich (act 968)"
     ],
     [
      "Died",
@@ -16709,7 +16942,7 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "vers 1853, Oran"
+     "22 décembre 1853 à cinq heures du matin, Oran, rue de Zurich (acte 968)"
     ],
     [
      "Décédé",
@@ -16729,14 +16962,34 @@ const PEOPLE=[
    ]
   ],
   "docs": [
-   "d102"
+   "d102",
+   "d276"
   ],
   "src": [
    [
     "d102"
+   ],
+   [
+    "d276"
    ]
   ],
   "res": [
+   {
+    "s": [
+     [
+      "1853",
+      "d276"
+     ]
+    ],
+    "a": {
+     "he": "rue de Zurich, אוראן",
+     "en": "rue de Zurich, Oran",
+     "fr": "rue de Zurich, Oran"
+    },
+    "now": "rue de Frenda",
+    "at": "oran/rue de Zurich",
+    "k": "h"
+   },
    {
     "s": [
      [
@@ -31681,7 +31934,7 @@ const EVENTS=[
  ],
  [
   1853,
-  "~1853",
+  "22.12.1853",
   "nat",
   "oran",
   "birth",
@@ -31691,7 +31944,31 @@ const EVENTS=[
    "fr": "Naissance de Nathan MEDIONI."
   },
   {
-   "d": [],
+   "d": [
+    "d276"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1853,
+  "24.12.1853",
+  "c1a",
+  "oran",
+  "work",
+  {
+   "he": "Chaloum MEDIONI רשום כסוחר בבגדים משומשים, ברחוב Zurich.",
+   "en": "Chaloum MEDIONI is entered as a dealer in second-hand clothes, in rue de Zurich.",
+   "fr": "Chaloum MEDIONI est dit marchand fripier, rue de Zurich."
+  },
+  {
+   "d": [
+    "d276"
+   ],
    "w": [],
    "a": 1,
    "b": [
@@ -39505,6 +39782,29 @@ const EVENTS=[
   }
  ],
  [
+  1921,
+  "12.1921",
+  "pm",
+  null,
+  "war",
+  {
+   "he": "Messaoud MEDIONI, זואב בגדוד הראשון, מקבל בקזבלנקה תעודת התנהגות טובה.",
+   "en": "Messaoud MEDIONI, a zouave of the 1st Regiment, receives a certificate of good conduct at Casablanca.",
+   "fr": "Messaoud MEDIONI, zouave au 1er régiment, reçoit à Casablanca un certificat de bonne conduite."
+  },
+  {
+   "d": [
+    "d279"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
   1922,
   "03.1922",
   "pm",
@@ -39593,6 +39893,29 @@ const EVENTS=[
    ],
    "b": [
     "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1923,
+  "04.05.1923",
+  "pm",
+  "oran",
+  "other",
+  {
+   "he": "Messaoud MEDIONI מתחיל להתנדב בחיל הכבאים של אוראן. הוא יתנדב שם עשרים שנה, עד 4 במאי 1943.",
+   "en": "Messaoud MEDIONI becomes an unpaid volunteer fireman at Oran. He will serve twenty years, until 4 May 1943.",
+   "fr": "Messaoud MEDIONI devient sapeur-pompier volontaire bénévole à Oran. Il le restera vingt ans, jusqu’au 4 mai 1943."
+  },
+  {
+   "d": [
+    "d281"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
    ]
   }
  ],
@@ -40759,6 +41082,29 @@ const EVENTS=[
  ],
  [
   1945,
+  "14.07.1945",
+  "pm",
+  "oran",
+  "other",
+  {
+   "he": "שר הפנים מעניק ל-Messaoud MEDIONI, רב-טוראי בכבאי אוראן, את מדליית הכבוד של מכבי האש, מכסף.",
+   "en": "The Minister of the Interior awards Messaoud MEDIONI, a corporal in the Oran fire brigade, the silver medal of honour of the fire service.",
+   "fr": "Le ministre de l’Intérieur décerne à Messaoud MEDIONI, caporal des sapeurs-pompiers d’Oran, la médaille d’honneur en argent."
+  },
+  {
+   "d": [
+    "d280"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1945,
   "06.12.1945",
   "mo9",
   null,
@@ -40929,6 +41275,29 @@ const EVENTS=[
    "w": [],
    "a": 1,
    "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1956,
+  "03.12.1956",
+  "pm",
+  "oran",
+  "other",
+  {
+   "he": "מפקד הכבאים של אוראן מאשר בכתב את עשרים שנות ההתנדבות של Messaoud MEDIONI.",
+   "en": "The commander of the Oran firemen certifies Messaoud MEDIONI’s twenty years as a volunteer.",
+   "fr": "Le commandant des sapeurs-pompiers d’Oran atteste les vingt ans de volontariat de Messaoud MEDIONI."
+  },
+  {
+   "d": [
+    "d281"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
     "COHEN"
    ]
   }
@@ -41740,7 +42109,7 @@ const STORY={
 };
 const MISSING={
  "he": [
-  "תאריך פטירתו של Abraham BEN ATTAR, בעלה של Rachel, ואם נולדו להם ילדים.",
+  "תאריך פטירתו של Abraham BEN ATTAR, בעלה של Rachel, ואם נולדו להם ילדים. בקובץ הפטירות הצרפתי אין אדם בשם הזה שנולד בין 1880 ל-1890, ולכן נפטר לפני 1970 או מחוץ לצרפת; ילדים אין באף עץ ובאף אינדקס, ורישומי אוראן שאחרי 1905 אינם מקוונים.",
   "מה עלה ב-Reinette EL MEDIONI, ילידת 1899, אחרי נישואיה ב-1933 ל-Haïm Émile MADAR.",
   "תעודת הפטירה עצמה של Rachel EL MEDIONI, Paris 12, 5 במרץ 1972, ב-Archives de Paris, 12D 522, וילדיה עם Abraham BEN ATTAR.",
   "מה עלה בגורלם של שמונת ילדיהם של Abraham ו-Esther. כל לידותיהם נקראו עכשיו בפנקסי Oran, וחמישה מהנישואין רשומים בשוליים, אבל פטירותיהם וילדיהם עדיין חסרים. איש מהם אינו בקובץ הפטירות הצרפתי, ולכן כנראה נפטרו לפני 1970 או מחוץ לצרפת.",
@@ -41804,10 +42173,12 @@ const MISSING={
   "מי היה Makhlouf EL MEDIONI, סוחר ברחוב Austerlitz 14 ב-Oran, בן עשרים ותשע ב-1890, ואם גם הוא בנו של Joseph.",
   "אם ל-Joseph EL MEDIONI היו שתי נשים: Rachel GABISSON, שנישאה לו ב-1852 והייתה בחיים ב-1888, ו-Farhi BENICHOU, שתעודת 1861 קוראת לה אשתו.",
   "אם Nessim EL MEDIONI, 1818 בערך עד 1883, ו-Malionna MEDIONI, 1805 בערך עד 1875, הם אחיו ואחותו של Joseph, כלומר ילדיו של הרב Messaoud. כך רשום באילן של Jean CARCASSONNE, ואין לכך תעודה אצלנו.",
-  "באיזה יום של יולי 1863 נפטר Joseph EL MEDIONI: 23 לפי תעודת הנישואין של בנו, 28 לפי האילן של Jean CARCASSONNE. תעודת הפטירה עצמה, Oran 1863, תכריע."
+  "באיזה יום של יולי 1863 נפטר Joseph EL MEDIONI: 23 לפי תעודת הנישואין של בנו, 28 לפי האילן של Jean CARCASSONNE. תעודת הפטירה עצמה, Oran 1863, תכריע.",
+  "אחיה ואחיותיה של Esther ROBAS, ילדיהם של Salomon ROBAS ו-Hanna DARMON. באינדקס של ANOM יש שמונה תעודות ROBAS בלבד בכל אלג’יריה, ושלוש מהן שלנו; לכן יש לחפש באינדקסים השיתופיים של אוראן ב-Geneanet. עץ ב-Geni מדבר על אחות, Sultana, 1862 עד 1901, שנישאה ב-1892 ל-Israël ENKAOUA.",
+  "תעודת הפטירה של Hanna DARMON. עץ ב-Geni נוקב ב-10 באפריל 1901 באוראן, ובאינדקס של ANOM אין פטירה שלה באוראן מלבד אחת מ-1849, שאינה שלה."
  ],
  "en": [
-  "The date of Abraham BEN ATTAR’s death, Rachel’s husband, and whether they had children.",
+  "The date of Abraham BEN ATTAR’s death, Rachel’s husband, and whether they had children. The French death file holds no man of that name born between 1880 and 1890, so he died before 1970 or outside France; no children in any tree or index, and Oran’s registers after 1905 are not online.",
   "What became of Reinette EL MÉDIONI, born 1899, after her 1933 marriage to Haïm Émile MADAR.",
   "The death act itself of Rachel EL MÉDIONI, Paris 12, 5 March 1972, at the Archives de Paris, 12D 522, and her children with Abraham BEN ATTAR.",
   "What became of the eight children of Abraham and Esther. All their births have now been read in the Oran registers and five marriages stand in the margins, but their deaths and their children are still missing. None of them is in the French death file, so they probably died before 1970 or outside France.",
@@ -41871,10 +42242,12 @@ const MISSING={
   "Who Makhlouf EL MÉDIONI was, a merchant at 14 rue d’Austerlitz in Oran, aged twenty-nine in 1890, and whether he too was a son of Joseph.",
   "Whether Joseph EL MÉDIONI had two wives: Rachel GABISSON, whom he married in 1852 and who was still alive in 1888, and Farhi BENICHOU, whom the act of 1861 calls his wife.",
   "Whether Nessim EL MÉDIONI, about 1818 to 1883, and Malionna MÉDIONI, about 1805 to 1875, are Joseph’s brother and sister, and so the rabbi Messaoud’s children. Jean CARCASSONNE’s tree says so, and we have no act for it.",
-  "Which day in July 1863 Joseph EL MÉDIONI died: the 23rd by his son’s marriage act, the 28th by Jean CARCASSONNE’s tree. The death act itself, Oran 1863, will settle it."
+  "Which day in July 1863 Joseph EL MÉDIONI died: the 23rd by his son’s marriage act, the 28th by Jean CARCASSONNE’s tree. The death act itself, Oran 1863, will settle it.",
+  "The brothers and sisters of Esther ROBAS, children of Salomon ROBAS and Hanna DARMON. ANOM’s index holds only eight ROBAS acts in all Algeria, three of them ours, so the place to look is Geneanet’s collaborative indexes for Oran. A tree on Geni speaks of a sister, Sultana, 1862-1901, married in 1892 to Israël ENKAOUA.",
+  "The death act of Hanna DARMON. A tree on Geni gives 10 April 1901 at Oran; ANOM’s index holds no death of hers at Oran but one of 1849, which is not hers."
  ],
  "fr": [
-  "La date de la mort d’Abraham BEN ATTAR, mari de Rachel, et s’ils ont eu des enfants.",
+  "La date de la mort d’Abraham BEN ATTAR, mari de Rachel, et s’ils ont eu des enfants. Le fichier des décès français ne contient aucun homme de ce nom né entre 1880 et 1890 : il est donc mort avant 1970 ou hors de France ; aucun enfant dans les arbres ni dans les index, et les registres d’Oran postérieurs à 1905 ne sont pas en ligne.",
   "Ce qu’est devenue Reinette EL MÉDIONI, née en 1899, après son mariage de 1933 avec Haïm Émile MADAR.",
   "L’acte de décès lui-même de Rachel EL MÉDIONI, Paris 12, 5 mars 1972, aux Archives de Paris, 12D 522, et ses enfants avec Abraham BEN ATTAR.",
   "Ce que sont devenus les huit enfants d’Abraham et d’Esther. Toutes leurs naissances sont maintenant lues dans les registres d’Oran et cinq mariages figurent en marge, mais leurs décès et leurs enfants manquent encore. Aucun d’eux n’est au fichier des décès français : ils sont sans doute morts avant 1970 ou hors de France.",
@@ -41938,7 +42311,9 @@ const MISSING={
   "Qui était Makhlouf EL MÉDIONI, négociant au 14 rue d’Austerlitz à Oran, âgé de vingt-neuf ans en 1890, et s’il était lui aussi un fils de Joseph.",
   "Si Joseph EL MÉDIONI a eu deux épouses : Rachel GABISSON, qu’il épouse en 1852 et qui vit encore en 1888, et Farhi BENICHOU, que l’acte de 1861 appelle son épouse.",
   "Si Nessim EL MÉDIONI, vers 1818-1883, et Malionna MÉDIONI, vers 1805-1875, sont bien le frère et la sœur de Joseph, donc les enfants du rabbin Messaoud. C’est ce que dit l’arbre de Jean CARCASSONNE, et nous n’en avons pas d’acte.",
-  "Quel jour de juillet 1863 Joseph EL MÉDIONI est mort : le 23 d’après l’acte de mariage de son fils, le 28 d’après l’arbre de Jean CARCASSONNE. L’acte de décès lui-même, Oran 1863, tranchera."
+  "Quel jour de juillet 1863 Joseph EL MÉDIONI est mort : le 23 d’après l’acte de mariage de son fils, le 28 d’après l’arbre de Jean CARCASSONNE. L’acte de décès lui-même, Oran 1863, tranchera.",
+  "Les frères et sœurs d’Esther ROBAS, enfants de Salomon ROBAS et de Hanna DARMON. L’index de l’ANOM ne contient que huit actes ROBAS dans toute l’Algérie, dont trois sont les nôtres ; il faut donc chercher dans les index collaboratifs d’Oran sur Geneanet. Un arbre sur Geni parle d’une sœur, Sultana, 1862-1901, mariée en 1892 à Israël ENKAOUA.",
+  "L’acte de décès de Hanna DARMON. Un arbre sur Geni donne le 10 avril 1901 à Oran ; l’index de l’ANOM ne contient aucun décès d’elle à Oran, hormis un de 1849 qui n’est pas le sien."
  ]
 };
 const NTR={};
