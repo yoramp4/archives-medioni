@@ -109,6 +109,11 @@ nav button[aria-current=true]{background:var(--accent);color:#fff}
 .ev .yr{font-size:12.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
 .ev .tx{margin-top:1px}
 .ev.context .tx{color:var(--ink2)}
+.ev.death::before,.ev.burial::before{border-color:var(--ink2)} .ev.marriage::before{border-color:var(--gold)} .ev.move::before,.ev.work::before{width:7px;height:7px;top:9px;inset-inline-start:-21px;border-color:var(--line);background:var(--line)}
+.ev.star{border:1px solid var(--gold);border-radius:14px;background:var(--paper);padding:11px 14px;margin-block:6px 20px;box-shadow:var(--sh)} .ev.star .tx{font-size:1.12em} .ev.star::before{inset-inline-start:-26px;top:16px;width:15px;height:15px;background:var(--gold);border-color:var(--gold)}
+.dec{font-size:17px;margin:22px 0 12px;scroll-margin-top:130px}.dec:first-child{margin-top:4px}
+.tlf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px;margin:10px 0}.tlf span{display:block;font-size:13px;color:var(--ink2);margin-bottom:3px}
+@media(max-width:560px){.tlf{grid-template-columns:repeat(2,minmax(0,1fr))}.tlf label:last-child{grid-column:1/-1}}
 
 /* ---- map ---- */
 #mapbox{position:relative;background:var(--paper);border:1px solid var(--line);
@@ -330,7 +335,7 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
  <div class="mbody" id="mbody"></div>
 </div>
 
-<script src="data.js?v=7e152f5d48"></script>
+<script src="data.js?v=f4848effa3"></script>
 <script src="stories.js?v=690efc71fb"></script>
 <script src="read.js?v=efde4a4eba"></script>
 <script src="map.js?v=1a5cb1863b"></script>
@@ -390,6 +395,10 @@ const U={
  pend1:{he:'הסריקה עוד לא נפתחת באתר הארכיון',en:'The scan does not open on the archive’s site yet',fr:'L’image ne s’ouvre pas encore sur le site des archives'},
  index:{he:'מה ידוע בינתיים',en:'What is known so far',fr:'Ce que l’on sait déjà'},
  today:{he:'היום:',en:'Today:',fr:'Aujourd’hui :'},
+ tlKind:{he:'סוג האירוע',en:'Kind of event',fr:'Type d’événement'},tlFam:{he:'ענף',en:'Family',fr:'Branche'},tlYear:{he:'קפיצה לשנים',en:'Jump to',fr:'Aller aux années'},
+ tlAll:{he:'הכול',en:'All',fr:'Tous'},tlAllF:{he:'כל הענפים',en:'All families',fr:'Toutes'},tlPick:{he:'בחירה',en:'Choose',fr:'Choisir'},tlN:{he:'$ אירועים',en:'$ events',fr:'$ événements'},tlOne:{he:'אירוע אחד',en:'1 event',fr:'1 événement'},tlNone:{he:'אין כאן אירועים מהסוג הזה.',en:'No events of this kind here.',fr:'Aucun événement de ce type ici.'},
+ tl_birth:{he:'לידות',en:'Births',fr:'Naissances'},tl_marriage:{he:'נישואים',en:'Marriages',fr:'Mariages'},tl_death:{he:'פטירות וקבורה',en:'Deaths and burials',fr:'Décès et inhumations'},tl_move:{he:'כתובות ומעברים',en:'Addresses and moves',fr:'Domiciles et départs'},
+ tl_work:{he:'מקצועות',en:'Occupations',fr:'Professions'},tl_war:{he:'צבא, מלחמה ושואה',en:'Army, war and the Holocaust',fr:'Armée, guerre et Shoah'},tl_other:{he:'אירועים אחרים',en:'Other events',fr:'Autres événements'},tl_context:{he:'רקע היסטורי',en:'Historical background',fr:'Contexte historique'},
  events:{he:'אירועים',en:'events',fr:'événements'},
  fix:{he:'הצעת תיקון',en:'Suggest a correction',fr:'Proposer une correction'},
  fixLead:{he:'מצאתם טעות או שאתם יודעים יותר? סמנו את המקום, כתבו מה נכון, ובסוף העתיקו הכול ושלחו למי ששלח לכם את האתר. ההערות נשמרות רק במכשיר הזה.',en:'Found a mistake, or know more? Mark the spot, write what is right, then copy everything and send it to whoever shared this site with you. Notes are kept on this device only.',fr:'Une erreur, ou vous en savez plus ? Marquez l’endroit, écrivez ce qui est juste, puis copiez le tout et envoyez-le à la personne qui vous a transmis ce site. Les notes restent sur cet appareil.'},
@@ -722,20 +731,37 @@ function show(i,k,jump){
 }
 
 /* ---------------- timeline ---------------- */
+let TLK='',TLB='';
+/* what each kind of event is filed under in the filter; a man killed in battle stands under deaths too */
+const TLKIND={birth:'birth',marriage:'marriage',death:'death',burial:'death',war:'war',move:'move',work:'work',context:'context',other:'other'};
+const tlIn=e=>(!TLK||TLKIND[e[4]]===TLK||e[6].k===TLK)&&(!TLB||(e[6].b||[]).includes(TLB));
+/* an address: every name in it opens its own card */
+const tlText=e=>{const s=e[5][L],n=[e[2],...e[6].w].filter(i=>P[i]).map(i=>P[i].name).join(', '),k=e[6].r?s.indexOf(n):-1;
+ if(k>=0)return B(s.slice(0,k))+[e[2],...e[6].w].filter(i=>P[i]).map(i=>'<span class="lk" role="button" tabindex="0" data-p="'+i+'">'+N(P[i].name)+'</span>'+ofh(i)).join(', ')+B(s.slice(k+n.length));
+ return B(s)+(e[2]&&P[e[2]]&&s.includes(P[e[2]].name)&&s.length<90?ofh(e[2]):'')};
 function drawTL(){
- $('tlArea').innerHTML='<div class="sect">'+esc(t('timeline'))+'</div><div class="tl">'+
-  EVENTS.slice().sort((a,b)=>a[0]-b[0]).map(([y,lab,pid,plid,kind,tx,ln])=>
-   '<div class="ev '+kind+'"'+(pid?' data-p="'+pid+'"':'')+' style="'+(pid?'cursor:pointer':'')+'">'+
-   '<div class="yr"><bdi dir="ltr">'+esc(lab)+'</bdi>'+(plid?' · '+esc(PL[plid].name):'')+'</div>'+
-   '<div class="tx">'+B(tx[L])+(ln.d[0]?' <span class="lk rec" role="button" tabindex="0" data-d="'+ln.d[0]+'" style="font-size:14px">'+esc(u('rec'))+'</span>':'')+'</div></div>').join('')+'</div>';
- [...$('tlArea').querySelectorAll('[data-p]')].forEach(b=>b.onclick=()=>openPerson(b.dataset.p));
+ const fam=[...new Set(EVENTS.flatMap(e=>e[6].b||[]))].sort(),v=EVENTS.filter(tlIn),dec=y=>Math.floor(y/10)*10;
+ const sel=(id,lab,opts,on)=>'<label><span>'+esc(u(lab))+'</span><select id="'+id+'">'+opts.map(([k,x])=>'<option value="'+k+'"'+(String(on)===String(k)?' selected':'')+'>'+esc(x)+'</option>').join('')+'</select></label>';
+ let last=null;
+ $('tlArea').innerHTML='<div class="sect">'+esc(t('timeline'))+'</div><div class="tlf">'+
+  sel('tlk','tlKind',[['',u('tlAll')],...['birth','marriage','death','move','work','war','other','context'].map(k=>[k,u('tl_'+k)])],TLK)+
+  sel('tlb','tlFam',[['',u('tlAllF')],...fam.map(f=>[f,f])],TLB)+
+  sel('tly','tlYear',[['',u('tlPick')],...[...new Set(v.map(e=>dec(e[0])))].map(y=>[y,y+'–'+(y+9)])],'')+'</div>'+
+  '<p class="chk" aria-live="polite">'+(v.length?esc(v.length===1?u('tlOne'):u('tlN').replace('$',v.length))+' · <bdi dir="ltr">'+v[0][0]+'–'+v[v.length-1][0]+'</bdi>':esc(u('tlNone')))+'</p><div class="tl">'+
+  v.map(e=>{const [y,lab,pid,plid,kind,,ln]=e,d=dec(y),h=d!==last?'<h3 class="dec" id="dec'+d+'"><bdi dir="ltr">'+d+'–'+(d+9)+'</bdi></h3>':'';last=d;
+   return h+'<div class="ev '+kind+(ln.s?' star':'')+'"'+(pid&&P[pid]?' data-p="'+pid+'"':'')+' style="'+(pid?'cursor:pointer':'')+'">'+
+   '<div class="yr"><bdi dir="ltr">'+esc(lab)+'</bdi>'+(plid?' · '+esc(PL[plid].name):'')+(ln.q?' · '+esc(t('likely')):'')+'</div>'+
+   '<div class="tx">'+tlText(e)+(ln.d[0]?' <span class="lk rec" role="button" tabindex="0" data-d="'+ln.d[0]+'" style="font-size:14px">'+esc(u('rec'))+'</span>':'')+'</div></div>'}).join('')+'</div>';
+ [...$('tlArea').querySelectorAll('[data-p]')].forEach(b=>b.onclick=e=>{e.stopPropagation();openPerson(b.dataset.p)});
  [...$('tlArea').querySelectorAll('[data-d]')].forEach(b=>b.onclick=e=>{e.stopPropagation();openDoc(b.dataset.d)});
+ $('tlk').onchange=e=>{TLK=e.target.value;drawTL()};$('tlb').onchange=e=>{TLB=e.target.value;drawTL()};
+ $('tly').onchange=e=>{const h=$('dec'+e.target.value);if(h)h.scrollIntoView({block:'start',behavior:'smooth'})};
 }
 
 /* ---------------- places ---------------- */
 let WHO='';
 /* the stops of one life: that person's dated events that have a place */
-function stopsOf(id){return EVENTS.filter(e=>e[3]&&(e[2]===id||(e[6].w||[]).includes(id)))}
+function stopsOf(id){return EVENTS.filter(e=>e[3]&&!e[6].r&&(e[2]===id||(e[6].w||[]).includes(id)))}
 const LANDS=LAND.split(';').map(l=>l.split(' ').map(p=>p.split(',').map(Number)));
 /* nodes: {id,name,lat,lng,label,r}; route: ids in order */
 function mapSVG(nodes,route){
@@ -822,10 +848,10 @@ function drawPlaces(){
    st.map((s,k)=>'<div class="stop"><span class="n">'+(k+1)+'</span><div><b class="ser"><bdi>'+esc(PL[s.pl].name)+'</bdi></b>'+s.ev.map(evRow).join('')+'</div></div>').join('');
  }else{
   const REG={na:{he:'אלג׳יריה ומרוקו',en:'Algeria and Morocco',fr:'Algérie et Maroc'},fr:{he:'צרפת ובלגיה',en:'France and Belgium',fr:'France et Belgique'},pl:{he:'פולין',en:'Poland',fr:'Pologne'},il:{he:'ישראל',en:'Israel',fr:'Israël'}};
-  const cnt=p=>EVENTS.filter(e=>e[3]===p.id).length,used=PLACES.filter(cnt);
+  const cnt=p=>EVENTS.filter(e=>e[3]===p.id&&!e[6].r).length,used=PLACES.filter(cnt);
   for(const rg of ['na','fr','pl','il']){const g=used.filter(p=>p.region===rg);if(!g.length)continue;
    h+='<div class="sect">'+esc(REG[rg][L])+'</div>'+(g.length>1?mapSVG(g.map(p=>({...p,label:cnt(p),r:12+Math.sqrt(cnt(p))*2.4}))):'')+
-    g.sort((x,y)=>cnt(y)-cnt(x)).map(p=>'<details class="tale" data-at="'+p.id+'"><summary style="padding:12px 16px"><h2 style="font-size:18px"><bdi>'+esc(p.name)+'</bdi>'+(STREETS[p.id]?' <small style="font:400 13px system-ui;color:var(--red);white-space:nowrap">'+esc(u('stT'))+'</small>':'')+'</h2><span class="y">'+(cnt(p)>1?cnt(p)+' '+esc(u('events')):esc({he:'אירוע אחד',en:'1 event',fr:'1 événement'}[L]))+'</span></summary><div class="txt" style="font-size:16px">'+(STREETS[p.id]?'<div class="stm" data-town="'+p.id+'"></div>':'')+(p.now||p.note?'<p class="chk">'+(p.now?esc(u('today'))+' <bdi>'+esc(p.now)+'</bdi>. ':'')+(p.note?B(p.note[L]):'')+'</p>':'')+EVENTS.filter(e=>e[3]===p.id).map(evRow).join('')+'</div></details>').join('')}
+    g.sort((x,y)=>cnt(y)-cnt(x)).map(p=>'<details class="tale" data-at="'+p.id+'"><summary style="padding:12px 16px"><h2 style="font-size:18px"><bdi>'+esc(p.name)+'</bdi>'+(STREETS[p.id]?' <small style="font:400 13px system-ui;color:var(--red);white-space:nowrap">'+esc(u('stT'))+'</small>':'')+'</h2><span class="y">'+(cnt(p)>1?cnt(p)+' '+esc(u('events')):esc({he:'אירוע אחד',en:'1 event',fr:'1 événement'}[L]))+'</span></summary><div class="txt" style="font-size:16px">'+(STREETS[p.id]?'<div class="stm" data-town="'+p.id+'"></div>':'')+(p.now||p.note?'<p class="chk">'+(p.now?esc(u('today'))+' <bdi>'+esc(p.now)+'</bdi>. ':'')+(p.note?B(p.note[L]):'')+'</p>':'')+EVENTS.filter(e=>e[3]===p.id&&!e[6].r).map(evRow).join('')+'</div></details>').join('')}
  }
  a.innerHTML=h;wire(a);
  /* a street map is drawn when its town is opened, so its picture loads only then */

@@ -30839,10 +30839,53 @@ const PEOPLE=[
 ];
 const EVENTS=[
  [
+  1804,
+  "~1804",
+  "mdr",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Messaoud MEDIONI: בערך 1804, אוראן, לפי הגיל 47 בתעודת הפטירה.",
+   "en": "Birth of Messaoud MEDIONI: about 1804, Oran, from the age of 47 in the death record.",
+   "fr": "Naissance de Messaoud MEDIONI : vers 1804, Oran, d’après les 47 ans de l’acte de décès."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1817,
+  "~1817",
+  "ico",
+  "jerusalem",
+  "birth",
+  {
+   "he": "לידת Isaac COHEN בירושלים. כך כתוב בתעודת הפטירה שלו. השנה אינה בטוחה: לפי הגילים בתעודות הוא נולד בין 1817 ל-1829.",
+   "en": "Birth of Isaac COHEN at Jerusalem, as his death record says. The year is not certain: the ages in the records put it between 1817 and 1829.",
+   "fr": "Naissance d’Isaac COHEN à Jérusalem, comme le dit son acte de décès. L’année n’est pas sûre : les âges des actes la placent entre 1817 et 1829."
+  },
+  {
+   "d": [
+    "d149"
+   ],
+   "w": [],
+   "a": 1,
+   "s": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
   1820,
   "~1820",
   "c1a",
-  null,
+  "tlemcen",
   "birth",
   {
    "he": "Chaloum MEDIONI נולד ב-Tlemcen. השנה אינה ידועה: התעודות נותנות גילים הפרושים מ-1814 עד 1825.",
@@ -30851,23 +30894,49 @@ const EVENTS=[
   },
   {
    "d": [],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1824,
+  "~1824",
+  "jel",
+  "tlemcen",
+  "birth",
+  {
+   "he": "לידת Joseph EL MEDIONI: בערך 1824, Tlemcen. במעשה הנישואין שלו, בספטמבר 1852, הוא \"בן עשרים ושמונה בערך, יליד Tlemcen\".",
+   "en": "Birth of Joseph EL MEDIONI: about 1824 at Tlemcen. His marriage record of September 1852 calls him \"twenty-eight years old or thereabouts, born at Tlemcen\".",
+   "fr": "Naissance de Joseph EL MEDIONI : vers 1824, à Tlemcen. Son acte de mariage de septembre 1852 le dit « âgé de vingt-huit ans environ, né à Tlemcen »."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
   1828,
   "~1828",
   "c1b",
-  null,
+  "oran",
   "birth",
   {
-   "he": "Esther SAYAC נולדת.",
-   "en": "Esther SAYAC is born.",
-   "fr": "Naissance d’Esther SAYAC."
+   "he": "לידת Esther SAYAC, כנראה באוראן. היא בת 62 בתעודת הפטירה שלה, בינואר 1891.",
+   "en": "Birth of Esther SAYAC, probably at Oran. Her death record of January 1891 makes her 62.",
+   "fr": "Naissance d’Esther SAYAC, sans doute à Oran. Son acte de décès, en janvier 1891, lui donne 62 ans."
   },
   {
    "d": [],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -30887,26 +30956,208 @@ const EVENTS=[
   }
  ],
  [
+  1836,
+  "~1836",
+  "rgb",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Rachel GABISSON: בערך 1836, אוראן. במעשה הנישואין היא \"בת שש-עשרה בערך\", קטינה.",
+   "en": "Birth of Rachel GABISSON: about 1836 at Oran. The marriage record calls her \"sixteen years old or thereabouts\", a minor.",
+   "fr": "Naissance de Rachel GABISSON : vers 1836, à Oran. L’acte de mariage la dit « âgée de seize ans environ », mineure."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1848,
+  "~1848",
+  "zar",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Zara MEDIONI.",
+   "en": "Birth of Zara MEDIONI.",
+   "fr": "Naissance de Zara MEDIONI."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1848,
+  "~1848",
+  "moa",
+  "tlemcen",
+  "birth",
+  {
+   "he": "לידת Moïse AYACHE: Tlemcen, 1848 לערך, לפי גילו במעשה הפטירה.",
+   "en": "Birth of Moïse AYACHE: Tlemcen, about 1848, by his age in the death record.",
+   "fr": "Naissance de Moïse AYACHE : Tlemcen, vers 1848, d’après son âge dans l’acte de décès."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
+  }
+ ],
+ [
+  1850,
+  "18.04.1850",
+  "sm2",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Samuel MEDIONI.",
+   "en": "Birth of Samuel MEDIONI.",
+   "fr": "Naissance de Samuel MEDIONI."
+  },
+  {
+   "d": [
+    "d99"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1850,
+  "13.08.1850",
+  "nd2",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Nedjma BEN SAÏD.",
+   "en": "Birth of Nedjma BEN SAÏD.",
+   "fr": "Naissance de Nedjma BEN SAÏD."
+  },
+  {
+   "d": [
+    "d99"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
   1851,
   "~1851",
   "ib",
   "tetouan",
   "birth",
   {
-   "he": "Isaac BEN MOUHA נולד ב-Tétouan שבמרוקו.",
-   "en": "Isaac BEN MOUHA is born at Tétouan in Morocco.",
-   "fr": "Naissance d’Isaac BEN MOUHA à Tétouan, au Maroc."
+   "he": "לידת Isaac BEN MOUHA: 1851 בערך, Tétouan, מרוקו.",
+   "en": "Birth of Isaac BEN MOUHA: about 1851, Tétouan, Morocco.",
+   "fr": "Naissance d’Isaac BEN MOUHA : vers 1851, Tétouan, Maroc."
   },
   {
    "d": [],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1851,
+  "1851",
+  "mdr",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue de Zurich, אוראן: Messaoud MEDIONI, Zahra YAHYAH.",
+   "en": "Living at rue de Zurich, Oran: Messaoud MEDIONI, Zahra YAHYAH.",
+   "fr": "Domicile, rue de Zurich, Oran : Messaoud MEDIONI, Zahra YAHYAH."
+  },
+  {
+   "d": [
+    "d100"
+   ],
+   "w": [
+    "zbh"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1851,
+  "1851",
+  "c1a",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue de Zurich, אוראן: Chaloum MEDIONI, Esther SAYAC, Eliaou MEDIONI, Zara MEDIONI.",
+   "en": "Living at rue de Zurich, Oran: Chaloum MEDIONI, Esther SAYAC, Eliaou MEDIONI, Zara MEDIONI.",
+   "fr": "Domicile, rue de Zurich, Oran : Chaloum MEDIONI, Esther SAYAC, Eliaou MEDIONI, Zara MEDIONI."
+  },
+  {
+   "d": [
+    "d101"
+   ],
+   "w": [
+    "c1b",
+    "elm",
+    "zar"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1851,
+  "1851",
+  "jel",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-8 rue de Vienne, אוראן: Joseph EL MEDIONI.",
+   "en": "Living at 8 rue de Vienne, Oran: Joseph EL MEDIONI.",
+   "fr": "Domicile, 8 rue de Vienne, Oran : Joseph EL MEDIONI."
+  },
+  {
+   "d": [
+    "d100"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
   1851,
   "01.06.1851",
   "mdr",
-  null,
+  "oran",
   "death",
   {
    "he": "פטירת Messaoud MEDIONI.",
@@ -30917,7 +31168,10 @@ const EVENTS=[
    "d": [
     "d100"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -30935,14 +31189,17 @@ const EVENTS=[
    "d": [
     "d26"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
   1851,
   "24.08.1851",
   "zar",
-  null,
+  "oran",
   "death",
   {
    "he": "פטירת Zara MEDIONI.",
@@ -30953,7 +31210,56 @@ const EVENTS=[
    "d": [
     "d101"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1852,
+  "1852",
+  "jel",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue Mustapha, אוראן: Joseph EL MEDIONI.",
+   "en": "Living at rue Mustapha, Oran: Joseph EL MEDIONI.",
+   "fr": "Domicile, rue Mustapha, Oran : Joseph EL MEDIONI."
+  },
+  {
+   "d": [
+    "d94"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1852,
+  "1852",
+  "rgb",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue d’Austerlitz, בבית אמה, אוראן: Rachel GABISSON.",
+   "en": "Living at rue d’Austerlitz, at her mother’s, Oran: Rachel GABISSON.",
+   "fr": "Domicile, rue d’Austerlitz, chez sa mère, Oran : Rachel GABISSON."
+  },
+  {
+   "d": [
+    "d94"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -30971,14 +31277,85 @@ const EVENTS=[
    "d": [
     "d94"
    ],
-   "w": []
+   "w": [
+    "rgb"
+   ],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1853,
+  "~1853",
+  "nat",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Nathan MEDIONI.",
+   "en": "Birth of Nathan MEDIONI.",
+   "fr": "Naissance de Nathan MEDIONI."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1854,
+  "~1854",
+  "mkl",
+  null,
+  "birth",
+  {
+   "he": "לידת Maklouf LASRY: 1854 בערך, Kelaïa, מרוקו.",
+   "en": "Birth of Maklouf LASRY: about 1854, Kelaïa, Morocco.",
+   "fr": "Naissance de Maklouf LASRY : vers 1854, Kelaïa, Maroc."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1854,
+  "1854",
+  "c1a",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue d’Austerlitz, אוראן: Chaloum MEDIONI, Esther SAYAC, Nathan MEDIONI.",
+   "en": "Living at rue d’Austerlitz, Oran: Chaloum MEDIONI, Esther SAYAC, Nathan MEDIONI.",
+   "fr": "Domicile, rue d’Austerlitz, Oran : Chaloum MEDIONI, Esther SAYAC, Nathan MEDIONI."
+  },
+  {
+   "d": [
+    "d102"
+   ],
+   "w": [
+    "c1b",
+    "nat"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
   1854,
   "13.12.1854",
   "nat",
-  null,
+  "oran",
   "death",
   {
    "he": "פטירת Nathan MEDIONI.",
@@ -30989,7 +31366,58 @@ const EVENTS=[
    "d": [
     "d102"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1854,
+  "13.12.1854",
+  "c1a",
+  "oran",
+  "work",
+  {
+   "he": "Chaloum MEDIONI רשום כסוחר בבגדים משומשים. ברוב התעודות האחרות הוא גנן.",
+   "en": "Chaloum MEDIONI is entered as a dealer in second-hand clothes. Most other records call him a gardener.",
+   "fr": "Chaloum MEDIONI est dit fripier, marchand d’habits d’occasion. La plupart des autres actes le disent jardinier."
+  },
+  {
+   "d": [
+    "d102"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1855,
+  "1855",
+  "c1a",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-faubourg de Karguentah, אוראן: Chaloum MEDIONI, Samuel MEDIONI, Esther SAYAC.",
+   "en": "Living at faubourg de Karguentah, Oran: Chaloum MEDIONI, Samuel MEDIONI, Esther SAYAC.",
+   "fr": "Domicile, faubourg de Karguentah, Oran : Chaloum MEDIONI, Samuel MEDIONI, Esther SAYAC."
+  },
+  {
+   "d": [
+    "d16"
+   ],
+   "w": [
+    "q1",
+    "c1b"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31007,7 +31435,99 @@ const EVENTS=[
    "d": [
     "d16"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1857,
+  "28.01.1857",
+  "aem",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Abraham EL MEDIONI, בנו של Joseph ושל Rachel GABISSON.",
+   "fr": "Naissance d’Abraham EL MEDIONI, fils de Joseph et de Rachel GABISSON.",
+   "en": "Birth of Abraham EL MÉDIONI, son of Joseph and Rachel GABISSON."
+  },
+  {
+   "d": [
+    "d257"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1858,
+  "1858",
+  "jsy",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue de Zurich, אוראן: Joseph SAYAG.",
+   "en": "Living at rue de Zurich, Oran: Joseph SAYAG.",
+   "fr": "Domicile, rue de Zurich, Oran : Joseph SAYAG."
+  },
+  {
+   "d": [
+    "d178"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1858,
+  "1858",
+  "hte",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue de Zurich, בבית בנה Joseph, אוראן: Hanna TEBOUL.",
+   "en": "Living at rue de Zurich, at her son Joseph’s, Oran: Hanna TEBOUL.",
+   "fr": "Domicile, rue de Zurich, chez son fils Joseph, Oran : Hanna TEBOUL."
+  },
+  {
+   "d": [
+    "d178"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1858,
+  "25.04.1858",
+  "nd2",
+  null,
+  "death",
+  {
+   "he": "פטירת Jacob BEN SAÏD, אביה של Nedjma.",
+   "en": "Death of Jacob BEN SAÏD, Nedjma’s father.",
+   "fr": "Décès de Jacob BEN SAÏD, père de Nedjma."
+  },
+  {
+   "d": [
+    "d99"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31025,7 +31545,10 @@ const EVENTS=[
    "d": [
     "d55"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31043,7 +31566,10 @@ const EVENTS=[
    "d": [
     "d145"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31061,7 +31587,57 @@ const EVENTS=[
    "d": [
     "d178"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1858,
+  "16.12.1858",
+  "nd2",
+  null,
+  "death",
+  {
+   "he": "פטירת Zahra COHEN, אמה של Nedjma BEN SAÏD, שהייתה אז בת שמונה.",
+   "en": "Death of Zahra COHEN, mother of Nedjma BEN SAÏD, who was eight.",
+   "fr": "Décès de Zahra COHEN, mère de Nedjma BEN SAÏD, qui avait huit ans."
+  },
+  {
+   "d": [
+    "d99"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1859,
+  "1859",
+  "ico",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue d’Austerlitz, אוראן: Isaac COHEN, Hanna TOUBOUL. לפי מקום הלידה של ילד.",
+   "en": "Living at rue d’Austerlitz, Oran: Isaac COHEN, Hanna TOUBOUL. From where a child was born.",
+   "fr": "Domicile, rue d’Austerlitz, Oran : Isaac COHEN, Hanna TOUBOUL. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d150"
+   ],
+   "w": [
+    "hto"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -31079,7 +31655,10 @@ const EVENTS=[
    "d": [
     "d150"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -31097,7 +31676,100 @@ const EVENTS=[
    "d": [
     "d17"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1861,
+  "~1861",
+  "gab",
+  null,
+  "birth",
+  {
+   "he": "לידת Gabriela CASORLA.",
+   "en": "Birth of Gabriela CASORLA.",
+   "fr": "Naissance de Gabriela CASORLA."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1861,
+  "1861",
+  "jcs",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue de Wagram, אוראן: Jacob SAYAC.",
+   "en": "Living at rue de Wagram, Oran: Jacob SAYAC.",
+   "fr": "Domicile, rue de Wagram, Oran : Jacob SAYAC."
+  },
+  {
+   "d": [
+    "d168"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1861,
+  "1861",
+  "jel",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue Mustapha Ismaël, אוראן: Joseph EL MEDIONI, Rachel GABISSON, Judas EL MEDIONI.",
+   "en": "Living at rue Mustapha Ismaël, Oran: Joseph EL MEDIONI, Rachel GABISSON, Judas EL MEDIONI.",
+   "fr": "Domicile, rue Mustapha Ismaël, Oran : Joseph EL MEDIONI, Rachel GABISSON, Judas EL MEDIONI."
+  },
+  {
+   "d": [
+    "d258"
+   ],
+   "w": [
+    "rgb",
+    "jue"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1861,
+  "20.01.1861",
+  "jue",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Judas EL MEDIONI ב-Oran, ברחוב Mustapha Ismaël.",
+   "fr": "Naissance de Judas EL MEDIONI à Oran, rue Mustapha Ismaël.",
+   "en": "Birth of Judas EL MÉDIONI at Oran, in rue Mustapha Ismaël."
+  },
+  {
+   "d": [
+    "d258"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31115,7 +31787,140 @@ const EVENTS=[
    "d": [
     "d55"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1862,
+  "27.04.1862",
+  "mc2",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Messaouda COHEN.",
+   "en": "Birth of Messaouda COHEN.",
+   "fr": "Naissance de Messaouda COHEN."
+  },
+  {
+   "d": [
+    "d158"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1862,
+  "16.09.1862",
+  "ch9",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Chaloum EL MEDIONI: 16 בספטמבר 1862, Oran, לפי האילן של Jean CARCASSONNE; גילו בתעודות 1897 ו-1899 מתאים.",
+   "en": "Birth of Chaloum EL MEDIONI: 16 September 1862, Oran, from Jean CARCASSONNE’s tree; his age in the acts of 1897 and 1899 agrees.",
+   "fr": "Naissance de Chaloum EL MEDIONI : 16 septembre 1862, Oran, d’après l’arbre de Jean CARCASSONNE ; son âge dans les actes de 1897 et de 1899 s’y accorde."
+  },
+  {
+   "d": [
+    "d265"
+   ],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1863,
+  "23.07.1863",
+  "jel",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Joseph EL MEDIONI ב-Oran, כפי שרשומה בתעודת הנישואין של בנו ב-1888.",
+   "fr": "Décès de Joseph EL MEDIONI à Oran, tel que l’indique l’acte de mariage de son fils en 1888.",
+   "en": "Death of Joseph EL MÉDIONI at Oran, as given in his son’s marriage act of 1888."
+  },
+  {
+   "d": [
+    "d257"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1864,
+  "1864",
+  "erb",
+  null,
+  "death",
+  {
+   "he": "פטירת Salomon ROBAS, אביה של Esther.",
+   "en": "Death of Salomon ROBAS, Esther’s father.",
+   "fr": "Décès de Salomon ROBAS, père d’Esther."
+  },
+  {
+   "d": [
+    "d17"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1864,
+  "06.11.1864",
+  "mc3",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Messaoud COHEN.",
+   "en": "Birth of Messaoud COHEN.",
+   "fr": "Naissance de Messaoud COHEN."
+  },
+  {
+   "d": [
+    "d155"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1865,
+  "~1865",
+  "mse",
+  null,
+  "birth",
+  {
+   "he": "לידת Messaouda SEBAAN: בערך 1865, לפי גילה בתעודות ילדיה.",
+   "en": "Birth of Messaouda SEBAAN: about 1865, from her ages in her children’s records.",
+   "fr": "Naissance de Messaouda SEBAAN : vers 1865, d’après ses âges dans les actes de ses enfants."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -31133,7 +31938,32 @@ const EVENTS=[
    "d": [
     "d9"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1865,
+  "26.07.1865",
+  "bra",
+  "tlemcen",
+  "birth",
+  {
+   "he": "לידת Braham BEN HAMOU.",
+   "en": "Birth of Braham BEN HAMOU.",
+   "fr": "Naissance de Braham BEN HAMOU."
+  },
+  {
+   "d": [
+    "d75"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
   }
  ],
  [
@@ -31149,14 +31979,91 @@ const EVENTS=[
   },
   {
    "d": [],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1867,
+  "1867",
+  "c1a",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-10 rue Napoléon, אוראן: Chaloum MEDIONI, Esther SAYAC, Messaoud MEDIONI.",
+   "en": "Living at 10 rue Napoléon, Oran: Chaloum MEDIONI, Esther SAYAC, Messaoud MEDIONI.",
+   "fr": "Domicile, 10 rue Napoléon, Oran : Chaloum MEDIONI, Esther SAYAC, Messaoud MEDIONI."
+  },
+  {
+   "d": [
+    "d91"
+   ],
+   "w": [
+    "c1b",
+    "mes"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1867,
+  "1867",
+  "ico",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue Napoléon, אוראן: Isaac COHEN, Hanna TOUBOUL. לפי מקום הלידה של ילד.",
+   "en": "Living at rue Napoléon, Oran: Isaac COHEN, Hanna TOUBOUL. From where a child was born.",
+   "fr": "Domicile, rue Napoléon, Oran : Isaac COHEN, Hanna TOUBOUL. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d151"
+   ],
+   "w": [
+    "hto"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1867,
+  "1867",
+  "zhs",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue Friedland, אוראן: Zahra SAYAG.",
+   "en": "Living at rue Friedland, Oran: Zahra SAYAG.",
+   "fr": "Domicile, rue Friedland, Oran : Zahra SAYAG."
+  },
+  {
+   "d": [
+    "d90"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
   1867,
   "08.03.1867",
   "zhs",
-  null,
+  "oran",
   "death",
   {
    "he": "פטירת Zahra SAYAG.",
@@ -31167,7 +32074,10 @@ const EVENTS=[
    "d": [
     "d90"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31185,14 +32095,17 @@ const EVENTS=[
    "d": [
     "d8"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
   1867,
   "08.10.1867",
   "mes",
-  null,
+  "oran",
   "birth",
   {
    "he": "לידת Messaoud MEDIONI.",
@@ -31203,7 +32116,10 @@ const EVENTS=[
    "d": [
     "d91"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31221,7 +32137,30 @@ const EVENTS=[
    "d": [
     "d227"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1870,
+  "03.09.1870",
+  "ebo",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Esther BEN OLLIEL.",
+   "en": "Birth of Esther BEN OLLIEL.",
+   "fr": "Naissance d’Esther BEN OLLIEL."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31242,6 +32181,31 @@ const EVENTS=[
  ],
  [
   1871,
+  "1871",
+  "sm2",
+  "mascara",
+  "move",
+  {
+   "he": "מגורים ב-place de l’Argoub, Mascara: Samuel MEDIONI, Semha LABOUSE. לפי מקום הלידה של ילד.",
+   "en": "Living at place de l’Argoub, Mascara: Samuel MEDIONI, Semha LABOUSE. From where a child was born.",
+   "fr": "Domicile, place de l’Argoub, Mascara : Samuel MEDIONI, Semha LABOUSE. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d185"
+   ],
+   "w": [
+    "sml"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1871,
   "19.04.1871",
   "for",
   "misserghin",
@@ -31255,7 +32219,10 @@ const EVENTS=[
    "d": [
     "d9"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31273,7 +32240,35 @@ const EVENTS=[
    "d": [
     "d185"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1872,
+  "1872",
+  "ico",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-7 rue d’Austerlitz, אוראן: Isaac COHEN, Hanna TOUBOUL. לפי מקום הלידה של ילד.",
+   "en": "Living at 7 rue d’Austerlitz, Oran: Isaac COHEN, Hanna TOUBOUL. From where a child was born.",
+   "fr": "Domicile, 7 rue d’Austerlitz, Oran : Isaac COHEN, Hanna TOUBOUL. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d152"
+   ],
+   "w": [
+    "hto"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -31291,7 +32286,149 @@ const EVENTS=[
    "d": [
     "d36"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1873,
+  "20.01.1873",
+  "sea",
+  "tlemcen",
+  "birth",
+  {
+   "he": "לידת Semha AYACHE.",
+   "en": "Birth of Semha AYACHE.",
+   "fr": "Naissance de Semha AYACHE."
+  },
+  {
+   "d": [
+    "d75"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
+  }
+ ],
+ [
+  1873,
+  "15.09.1873",
+  "ch3",
+  "misserghin",
+  "birth",
+  {
+   "he": "לידת Chaloum MEDIONI: 15 בספטמבר 1873, Misserghin (לפי הרישום הצבאי, סביר).",
+   "en": "Birth of Chaloum MEDIONI: 15 September 1873, Misserghin (army index, likely).",
+   "fr": "Naissance de Chaloum MEDIONI : 15 septembre 1873, Misserghin (fichier militaire, probable)."
+  },
+  {
+   "d": [
+    "d66"
+   ],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1874,
+  "~1874",
+  "eh9",
+  null,
+  "birth",
+  {
+   "he": "לידת Djohar HAZIZA: בערך 1874. בתעודות ילדיה היא בת עשרים ואחת ב-1895, עשרים ושלוש ב-1897 ועשרים וחמש ב-1899.",
+   "en": "Birth of Djohar HAZIZA: about 1874. Her children’s acts make her twenty-one in 1895, twenty-three in 1897 and twenty-five in 1899.",
+   "fr": "Naissance de Djohar HAZIZA : vers 1874. Les actes de ses enfants lui donnent vingt et un ans en 1895, vingt-trois en 1897 et vingt-cinq en 1899."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1874,
+  "1874",
+  "ico",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-7 rue de Wagram, אוראן: Isaac COHEN, Hanna TOUBOUL. לפי מקום הלידה של ילד.",
+   "en": "Living at 7 rue de Wagram, Oran: Isaac COHEN, Hanna TOUBOUL. From where a child was born.",
+   "fr": "Domicile, 7 rue de Wagram, Oran : Isaac COHEN, Hanna TOUBOUL. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d153"
+   ],
+   "w": [
+    "hto"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1874,
+  "1874",
+  "zbh",
+  "mascara",
+  "move",
+  {
+   "he": "מגורים ב-Mascara: Zahra YAHYAH, Samuel MEDIONI.",
+   "en": "Living at Mascara: Zahra YAHYAH, Samuel MEDIONI.",
+   "fr": "Domicile, Mascara : Zahra YAHYAH, Samuel MEDIONI."
+  },
+  {
+   "d": [
+    "d99"
+   ],
+   "w": [
+    "sm2"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1874,
+  "01.09.1874",
+  "zbh",
+  "oran",
+  "other",
+  {
+   "he": "התובע באוראן מאשר ששמה של אלמנת הרב הוא Zahra YAHYAH, ולא DARMON כמו שנכתב בטעות ב-1851. למחרת בנה מתחתן.",
+   "en": "The public prosecutor at Oran certifies that the rabbi’s widow is Zahra YAHYAH, not DARMON as written by mistake in 1851. Her son marries the next day.",
+   "fr": "Le procureur d’Oran certifie que la veuve du rabbin se nomme Zahra YAHYAH, et non DARMON comme écrit par erreur en 1851. Son fils se marie le lendemain."
+  },
+  {
+   "d": [
+    "d99"
+   ],
+   "w": [
+    "sm2"
+   ],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31309,25 +32446,12 @@ const EVENTS=[
    "d": [
     "d99"
    ],
-   "w": []
-  }
- ],
- [
-  1874,
-  "02.09.1874",
-  "nd2",
-  "oran",
-  "marriage",
-  {
-   "he": "נישואי Nedjma BEN SAÏD ו-Samuel MEDIONI.",
-   "fr": "Mariage de Nedjma BEN SAÏD et de Samuel MEDIONI.",
-   "en": "The marriage of Nedjma BEN SAÏD and Samuel MEDIONI."
-  },
-  {
-   "d": [
-    "d99"
+   "w": [
+    "nd2"
    ],
-   "w": []
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31345,7 +32469,95 @@ const EVENTS=[
    "d": [
     "d153"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1875,
+  "~1875",
+  "mst",
+  null,
+  "birth",
+  {
+   "he": "לידת Messaouda TEBOUL.",
+   "en": "Birth of Messaouda TEBOUL.",
+   "fr": "Naissance de Messaouda TEBOUL."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1876,
+  "~1876",
+  "caz",
+  null,
+  "birth",
+  {
+   "he": "לידת Cota BENLEZRAH: בערך 1876. בתעודת הלידה של בתה, מפברואר 1906, היא בת שלושים, בלי מקצוע, רווקה, הגרה עם Nehamia ב-9 rue de l’Aqueduc.",
+   "en": "Birth of Cota BENLEZRAH: about 1876. In her daughter’s birth record, of February 1906, she is thirty, no occupation, unmarried, living with Nehamia at 9 rue de l’Aqueduc.",
+   "fr": "Naissance de Cota BENLEZRAH : vers 1876. Dans l’acte de naissance de sa fille, en février 1906, elle a trente ans, sans profession, célibataire, demeurant avec Nehamia au 9 rue de l’Aqueduc."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1876,
+  "~1876",
+  "ee0",
+  "misserghin",
+  "birth",
+  {
+   "he": "לידת Isaac Eliaou MEDIONI.",
+   "en": "Birth of Isaac Eliaou MEDIONI.",
+   "fr": "Naissance d’Isaac Eliaou MEDIONI."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1876,
+  "1876",
+  "sm2",
+  "mascara",
+  "move",
+  {
+   "he": "מגורים ב-quartier de l’Argoub, Mascara: Samuel MEDIONI, Nedjma BEN SAÏD. לפי מקום הלידה של ילד.",
+   "en": "Living at quartier de l’Argoub, Mascara: Samuel MEDIONI, Nedjma BEN SAÏD. From where a child was born.",
+   "fr": "Domicile, quartier de l’Argoub, Mascara : Samuel MEDIONI, Nedjma BEN SAÏD. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d186"
+   ],
+   "w": [
+    "nd2"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31363,25 +32575,87 @@ const EVENTS=[
    "d": [
     "d186"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
   1877,
-  "14.02.1877",
-  "mkl",
+  "1877",
+  "c1a",
   "misserghin",
-  "marriage",
+  "move",
   {
-   "he": "נישואי Maklouf LASRY ו-Zahra MEDIONI.",
-   "fr": "Mariage de Maklouf LASRY et de Zahra MEDIONI.",
-   "en": "The marriage of Maklouf LASRY and Zahra MEDIONI."
+   "he": "מגורים ב-Misserghin: Chaloum MEDIONI, Esther SAYAC, Zahra MEDIONI, Maklouf LASRY.",
+   "en": "Living at Misserghin: Chaloum MEDIONI, Esther SAYAC, Zahra MEDIONI, Maklouf LASRY.",
+   "fr": "Domicile, Misserghin : Chaloum MEDIONI, Esther SAYAC, Zahra MEDIONI, Maklouf LASRY."
   },
   {
    "d": [
     "d145"
    ],
-   "w": []
+   "w": [
+    "c1b",
+    "zah",
+    "mkl"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1877,
+  "1877",
+  "elm",
+  "misserghin",
+  "move",
+  {
+   "he": "מגורים ב-Misserghin: Eliaou MEDIONI, Rachel TOUBOUL, Joseph MEDIONI.",
+   "en": "Living at Misserghin: Eliaou MEDIONI, Rachel TOUBOUL, Joseph MEDIONI.",
+   "fr": "Domicile, Misserghin : Eliaou MEDIONI, Rachel TOUBOUL, Joseph MEDIONI."
+  },
+  {
+   "d": [
+    "d148"
+   ],
+   "w": [
+    "rto",
+    "jo7"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1877,
+  "14.02.1877",
+  "zah",
+  "misserghin",
+  "marriage",
+  {
+   "he": "נישואי Zahra MEDIONI ו-Maklouf LASRY.",
+   "en": "Marriage of Zahra MEDIONI and Maklouf LASRY.",
+   "fr": "Mariage de Zahra MEDIONI et de Maklouf LASRY."
+  },
+  {
+   "d": [
+    "d145"
+   ],
+   "w": [
+    "mkl"
+   ],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31399,7 +32673,10 @@ const EVENTS=[
    "d": [
     "d187"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31418,7 +32695,30 @@ const EVENTS=[
     "d27",
     "d256"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1877,
+  "18.09.1877",
+  "fea",
+  "tlemcen",
+  "birth",
+  {
+   "he": "לידת Ferahi AYACHE.",
+   "en": "Birth of Ferahi AYACHE.",
+   "fr": "Naissance de Ferahi AYACHE."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
   }
  ],
  [
@@ -31436,7 +32736,10 @@ const EVENTS=[
    "d": [
     "d149"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -31454,7 +32757,10 @@ const EVENTS=[
    "d": [
     "d53"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31472,7 +32778,10 @@ const EVENTS=[
    "d": [
     "d148"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31491,7 +32800,10 @@ const EVENTS=[
     "d93",
     "d255"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31509,7 +32821,10 @@ const EVENTS=[
    "d": [
     "d188"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31527,7 +32842,32 @@ const EVENTS=[
    "d": [
     "d28"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1879,
+  "1879",
+  "q1",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Samuel MEDIONI, גנן.",
+   "en": "Occupation: Samuel MEDIONI, gardener.",
+   "fr": "Profession : Samuel MEDIONI, jardinier."
+  },
+  {
+   "d": [
+    "d17"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31545,7 +32885,10 @@ const EVENTS=[
    "d": [
     "d189"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31565,25 +32908,10 @@ const EVENTS=[
    ],
    "w": [
     "erb"
-   ]
-  }
- ],
- [
-  1879,
-  "29.09.1879",
-  "erb",
-  "misserghin",
-  "marriage",
-  {
-   "he": "נישואי Esther ROBAS ו-Samuel MEDIONI.",
-   "fr": "Mariage d’Esther ROBAS et de Samuel MEDIONI.",
-   "en": "The marriage of Esther ROBAS and Samuel MEDIONI."
-  },
-  {
-   "d": [
-    "d17"
    ],
-   "w": []
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31601,7 +32929,32 @@ const EVENTS=[
    "d": [
     "d54"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1881,
+  "~1881",
+  "aab",
+  "marrakech",
+  "marriage",
+  {
+   "he": "נישואי Abraham ABIHASSIRA ו-Esther AMAR, ב-1881 או ב-1882. כך לפי תעודות הלידה של ילדיהם.",
+   "en": "Marriage of Abraham ABIHASSIRA and Esther AMAR, in 1881 or 1882, from their children’s birth records.",
+   "fr": "Mariage d’Abraham ABIHASSIRA et d’Esther AMAR, en 1881 ou 1882, d’après les actes de naissance de leurs enfants."
+  },
+  {
+   "d": [],
+   "w": [
+    "eam"
+   ],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -31619,7 +32972,10 @@ const EVENTS=[
    "d": [
     "d20"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31637,7 +32993,30 @@ const EVENTS=[
    "d": [
     "d190"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1882,
+  "1882",
+  "jla",
+  null,
+  "birth",
+  {
+   "he": "לידת Jacob LASRY.",
+   "en": "Birth of Jacob LASRY.",
+   "fr": "Naissance de Jacob LASRY."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31655,7 +33034,32 @@ const EVENTS=[
    "d": [
     "d49"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1882,
+  "10.08.1882",
+  "mc2",
+  null,
+  "birth",
+  {
+   "he": "לידת Joseph, בנם של Messaouda COHEN ו-Chaloum AKNINE.",
+   "en": "Birth of Joseph, son of Messaouda COHEN and Chaloum AKNINE.",
+   "fr": "Naissance de Joseph, fils de Messaouda COHEN et de Chaloum AKNINE."
+  },
+  {
+   "d": [
+    "d158"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -31673,7 +33077,62 @@ const EVENTS=[
    "d": [
     "d29"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1884,
+  "1884",
+  "q1",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-77 rue de la Révolution, אוראן: Samuel MEDIONI, Esther ROBAS, Anna MEDIONI.",
+   "en": "Living at 77 rue de la Révolution, Oran: Samuel MEDIONI, Esther ROBAS, Anna MEDIONI.",
+   "fr": "Domicile, 77 rue de la Révolution, Oran : Samuel MEDIONI, Esther ROBAS, Anna MEDIONI."
+  },
+  {
+   "d": [
+    "d50"
+   ],
+   "w": [
+    "erb",
+    "ann"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1884,
+  "1884",
+  "sm2",
+  "mascara",
+  "move",
+  {
+   "he": "מגורים ב-quartier de l’Argoub, בית Salah, Mascara: Samuel MEDIONI, Nedjma BEN SAÏD, Esther MEDIONI.",
+   "en": "Living at quartier de l’Argoub, the Salah house, Mascara: Samuel MEDIONI, Nedjma BEN SAÏD, Esther MEDIONI.",
+   "fr": "Domicile, quartier de l’Argoub, maison Salah, Mascara : Samuel MEDIONI, Nedjma BEN SAÏD, Esther MEDIONI."
+  },
+  {
+   "d": [
+    "d191"
+   ],
+   "w": [
+    "nd2",
+    "s84"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31681,7 +33140,7 @@ const EVENTS=[
   "13.02.1884",
   "jbc",
   "oran",
-  "other",
+  "marriage",
   {
    "he": "בנישואיו נשבעים Joseph BENLEB COHEN ואמו שתעודת הפטירה שבידיהם אינה של אביהם, ומגישים תרגום מושבע של כתובת הנישואין של ההורים.",
    "en": "At his wedding Joseph BENLEB COHEN and his mother swear that the death record they hold is not their father’s, and hand in a sworn translation of their parents’ marriage contract.",
@@ -31691,7 +33150,12 @@ const EVENTS=[
    "d": [
     "d154"
    ],
-   "w": []
+   "w": [
+    "mse"
+   ],
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -31709,7 +33173,10 @@ const EVENTS=[
    "d": [
     "d127"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN HAMOU"
+   ]
   }
  ],
  [
@@ -31727,7 +33194,10 @@ const EVENTS=[
    "d": [
     "d50"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31745,7 +33215,10 @@ const EVENTS=[
    "d": [
     "d191"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31763,19 +33236,114 @@ const EVENTS=[
    "d": [
     "d192"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1885,
+  "~1885",
+  "nab",
+  null,
+  "birth",
+  {
+   "he": "לידת Nessim ABEKACERA.",
+   "en": "Birth of Nessim ABEKACERA.",
+   "fr": "Naissance de Nessim ABEKACERA."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1885,
+  "~1885",
+  "ysc",
+  null,
+  "birth",
+  {
+   "he": "לידת Yamina SCHOUKROUN.",
+   "en": "Birth of Yamina SCHOUKROUN.",
+   "fr": "Naissance de Yamina SCHOUKROUN."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
   1885,
   "1885",
+  "elm",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-79 rue de la Révolution, אוראן: Eliaou MEDIONI, Rachel TOUBOUL, Carmel MEDIONI.",
+   "en": "Living at 79 rue de la Révolution, Oran: Eliaou MEDIONI, Rachel TOUBOUL, Carmel MEDIONI.",
+   "fr": "Domicile, 79 rue de la Révolution, Oran : Eliaou MEDIONI, Rachel TOUBOUL, Carmel MEDIONI."
+  },
+  {
+   "d": [
+    "d165"
+   ],
+   "w": [
+    "rto",
+    "e85"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1885,
+  "1885",
+  "jbc",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-7 rue de Wagram, אוראן: Joseph BENLEB COHEN, Messaouda SEBAAN, Isaac BENLEB COHEN.",
+   "en": "Living at 7 rue de Wagram, Oran: Joseph BENLEB COHEN, Messaouda SEBAAN, Isaac BENLEB COHEN.",
+   "fr": "Domicile, 7 rue de Wagram, Oran : Joseph BENLEB COHEN, Messaouda SEBAAN, Isaac BENLEB COHEN."
+  },
+  {
+   "d": [
+    "d243"
+   ],
+   "w": [
+    "mse",
+    "ibc"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1885,
+  "05.03.1885",
   "ib",
   "tetouan",
   "marriage",
   {
-   "he": "Isaac BEN MOUHA ו-Messaouda SANANES נישאים ב-Tétouan. לפי אילן ב-Geneanet, ב-5 במרץ.",
-   "en": "Isaac BEN MOUHA and Messaouda SANANES marry at Tétouan. A Geneanet tree gives 5 March.",
-   "fr": "Isaac BEN MOUHA et Messaouda SANANES se marient à Tétouan. Un arbre Geneanet donne le 5 mars."
+   "he": "נישואי Isaac BEN MOUHA ו-Messaouda SANANES ב-Tétouan. התאריך כתוב בשלוש מתעודות הלידה של ילדיהם.",
+   "en": "Marriage of Isaac BEN MOUHA and Messaouda SANANES at Tétouan. Three of their children’s birth records give the date.",
+   "fr": "Mariage d’Isaac BEN MOUHA et de Messaouda SANANES à Tétouan. Trois actes de naissance de leurs enfants donnent la date."
   },
   {
    "d": [
@@ -31783,6 +33351,9 @@ const EVENTS=[
    ],
    "w": [
     "ms"
+   ],
+   "b": [
+    "BEN MOUHA"
    ]
   }
  ],
@@ -31801,7 +33372,10 @@ const EVENTS=[
    "d": [
     "d54"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31819,14 +33393,60 @@ const EVENTS=[
    "d": [
     "d243"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1885,
+  "22.07.1885",
+  "aba",
+  "aintemouchent",
+  "birth",
+  {
+   "he": "Abraham BEN ATTAR נולד ב-Aïn-Témouchent.",
+   "fr": "Naissance d’Abraham BEN ATTAR à Aïn-Témouchent.",
+   "en": "Abraham BEN ATTAR is born at Aïn-Témouchent."
+  },
+  {
+   "d": [
+    "d273"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1885,
+  "06.08.1885",
+  "mc2",
+  null,
+  "birth",
+  {
+   "he": "לידת Isaac, בנם של Messaouda COHEN ו-Chaloum AKNINE.",
+   "en": "Birth of Isaac, son of Messaouda COHEN and Chaloum AKNINE.",
+   "fr": "Naissance d’Isaac, fils de Messaouda COHEN et de Chaloum AKNINE."
+  },
+  {
+   "d": [
+    "d158"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
   1885,
   "12.11.1885",
   "e85",
-  null,
+  "misserghin",
   "birth",
   {
    "he": "לידת Carmel MEDIONI.",
@@ -31837,7 +33457,10 @@ const EVENTS=[
    "d": [
     "d114"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31855,7 +33478,85 @@ const EVENTS=[
    "d": [
     "d165"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1886,
+  "1886",
+  "ib",
+  "sba",
+  "move",
+  {
+   "he": "מגורים ב-rue Mogador, Sidi-Bel-Abbès: Isaac BEN MOUHA, Messaouda SANANES. לפי מקום הלידה של ילד.",
+   "en": "Living at rue Mogador, Sidi-Bel-Abbès: Isaac BEN MOUHA, Messaouda SANANES. From where a child was born.",
+   "fr": "Domicile, rue Mogador, Sidi-Bel-Abbès : Isaac BEN MOUHA, Messaouda SANANES. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d33"
+   ],
+   "w": [
+    "ms"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1886,
+  "1886",
+  "sm2",
+  "mascara",
+  "move",
+  {
+   "he": "מגורים ב-rue Masséna, בית האגא, Mascara: Samuel MEDIONI, Nedjma BEN SAÏD. לפי מקום הלידה של ילד.",
+   "en": "Living at rue Masséna, the Agha’s house, Mascara: Samuel MEDIONI, Nedjma BEN SAÏD. From where a child was born.",
+   "fr": "Domicile, rue Masséna, maison de l’Agha, Mascara : Samuel MEDIONI, Nedjma BEN SAÏD. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d193"
+   ],
+   "w": [
+    "nd2"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1886,
+  "1886",
+  "aab",
+  "sba",
+  "move",
+  {
+   "he": "מגורים ב-rue Gambetta, Sidi-Bel-Abbès: Abraham ABIHASSIRA, Esther AMAR. לפי מקום הלידה של ילד.",
+   "en": "Living at rue Gambetta, Sidi-Bel-Abbès: Abraham ABIHASSIRA, Esther AMAR. From where a child was born.",
+   "fr": "Domicile, rue Gambetta, Sidi-Bel-Abbès : Abraham ABIHASSIRA, Esther AMAR. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d183"
+   ],
+   "w": [
+    "eam"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -31873,7 +33574,10 @@ const EVENTS=[
    "d": [
     "d193"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31884,14 +33588,88 @@ const EVENTS=[
   "birth",
   {
    "he": "Rachel BEN MOUHA נולדת. היא תמות בגיל שש.",
-   "en": "Rachel BEN MOUHA is born. She will die at six.",
-   "fr": "Naissance de Rachel BEN MOUHA. Elle mourra à six ans."
+   "en": "Rachel BEN MOUHA is born. She will die at five.",
+   "fr": "Naissance de Rachel BEN MOUHA. Elle mourra à cinq ans."
   },
   {
    "d": [
     "d33"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1886,
+  "11.12.1886",
+  "aab",
+  "sba",
+  "birth",
+  {
+   "he": "לידת Messaouda, בתם של Abraham ABIHASSIRA ו-Esther AMAR.",
+   "en": "Birth of Messaouda, daughter of Abraham ABIHASSIRA and Esther AMAR.",
+   "fr": "Naissance de Messaouda, fille d’Abraham ABIHASSIRA et d’Esther AMAR."
+  },
+  {
+   "d": [
+    "d183"
+   ],
+   "w": [
+    "eam"
+   ],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1887,
+  "1887",
+  "erb",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue de la Révolution, בית האלמנה BOUHAIM, אוראן: Esther ROBAS, Samuel MEDIONI.",
+   "en": "Living at rue de la Révolution, the widow BOUHAIM’s house, Oran: Esther ROBAS, Samuel MEDIONI.",
+   "fr": "Domicile, rue de la Révolution, maison veuve BOUHAIM, Oran : Esther ROBAS, Samuel MEDIONI."
+  },
+  {
+   "d": [
+    "d234"
+   ],
+   "w": [
+    "q1"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1887,
+  "15.01.1887",
+  "ebo",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Makhlouf BEN OLLIEL, אביה של Esther.",
+   "en": "Death of Makhlouf BEN OLLIEL, Esther’s father.",
+   "fr": "Décès de Makhlouf BEN OLLIEL, père d’Esther."
+  },
+  {
+   "d": [
+    "d257"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31909,7 +33687,10 @@ const EVENTS=[
    "d": [
     "d21"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31927,7 +33708,10 @@ const EVENTS=[
    "d": [
     "d51"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31937,16 +33721,41 @@ const EVENTS=[
   "oran",
   "death",
   {
-   "he": "Esther ROBAS מתה באוראן, ברחוב המהפכה, בת 26.",
-   "en": "Esther ROBAS dies at Oran, rue de la Révolution, aged 26.",
-   "fr": "Esther ROBAS meurt à Oran, rue de la Révolution, à 26 ans."
+   "he": "Esther ROBAS מתה באוראן, ברחוב המהפכה, בת 27.",
+   "en": "Esther ROBAS dies at Oran, rue de la Révolution, aged 27.",
+   "fr": "Esther ROBAS meurt à Oran, rue de la Révolution, à 27 ans."
   },
   {
    "d": [
     "d234",
     "d8"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1887,
+  "04.12.1887",
+  "mc2",
+  null,
+  "birth",
+  {
+   "he": "לידת Rachel, בתם של Messaouda COHEN ו-Chaloum AKNINE.",
+   "en": "Birth of Rachel, daughter of Messaouda COHEN and Chaloum AKNINE.",
+   "fr": "Naissance de Rachel, fille de Messaouda COHEN et de Chaloum AKNINE."
+  },
+  {
+   "d": [
+    "d158"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -31964,7 +33773,35 @@ const EVENTS=[
    "d": [
     "d54"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1888,
+  "1888",
+  "sm2",
+  "mascara",
+  "move",
+  {
+   "he": "מגורים ב-rue d’Austerlitz, בית האגא, Mascara: Samuel MEDIONI, Nedjma BEN SAÏD. לפי מקום הלידה של ילד.",
+   "en": "Living at rue d’Austerlitz, the Agha’s house, Mascara: Samuel MEDIONI, Nedjma BEN SAÏD. From where a child was born.",
+   "fr": "Domicile, rue d’Austerlitz, maison de l’Agha, Mascara : Samuel MEDIONI, Nedjma BEN SAÏD. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d194"
+   ],
+   "w": [
+    "nd2"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31982,7 +33819,84 @@ const EVENTS=[
    "d": [
     "d194"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1888,
+  "29.08.1888",
+  "aem",
+  "oran",
+  "marriage",
+  {
+   "he": "Abraham EL MEDIONI נושא את Esther BEN OLLIEL ב-Oran. שתי האמהות נוכחות ומסכימות.",
+   "fr": "Abraham EL MEDIONI épouse Esther BEN OLLIEL à Oran. Les deux mères sont présentes et consentantes.",
+   "en": "Abraham EL MÉDIONI marries Esther BEN OLLIEL at Oran. Both mothers are present and consenting."
+  },
+  {
+   "d": [
+    "d257"
+   ],
+   "w": [
+    "ebo"
+   ],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1889,
+  "1889",
+  "aab",
+  "sba",
+  "move",
+  {
+   "he": "מגורים ב-faubourg Bugeaud, Sidi-Bel-Abbès: Abraham ABIHASSIRA, Esther AMAR. לפי מקום הלידה של ילד.",
+   "en": "Living at faubourg Bugeaud, Sidi-Bel-Abbès: Abraham ABIHASSIRA, Esther AMAR. From where a child was born.",
+   "fr": "Domicile, faubourg Bugeaud, Sidi-Bel-Abbès : Abraham ABIHASSIRA, Esther AMAR. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d206"
+   ],
+   "w": [
+    "eam"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1889,
+  "1889",
+  "aem",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-boulevard National, בית Deros, אוראן: Abraham EL MEDIONI, Esther BEN OLLIEL, Rachel EL MEDIONI.",
+   "en": "Living at boulevard National, the Deros house, Oran: Abraham EL MEDIONI, Esther BEN OLLIEL, Rachel EL MEDIONI.",
+   "fr": "Domicile, boulevard National, maison Deros, Oran : Abraham EL MEDIONI, Esther BEN OLLIEL, Rachel EL MEDIONI."
+  },
+  {
+   "d": [
+    "d260"
+   ],
+   "w": [
+    "ebo",
+    "ra9"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32000,7 +33914,10 @@ const EVENTS=[
    "d": [
     "d206"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -32018,7 +33935,31 @@ const EVENTS=[
    "d": [
     "d30"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1889,
+  "20.08.1889",
+  "ra9",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Rachel EL MEDIONI, בתם הבכורה של Abraham ו-Esther.",
+   "fr": "Naissance de Rachel EL MEDIONI, fille aînée d’Abraham et d’Esther.",
+   "en": "The birth of Rachel EL MÉDIONI, the eldest daughter of Abraham and Esther."
+  },
+  {
+   "d": [
+    "d260"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32028,15 +33969,115 @@ const EVENTS=[
   "oran",
   "marriage",
   {
-   "he": "נישואי Messaoud COHEN.",
-   "en": "Messaoud COHEN marries.",
-   "fr": "Mariage de Messaoud COHEN."
+   "he": "נישואי Messaoud COHEN ו-Estrella ABOUAB.",
+   "en": "Marriage of Messaoud COHEN and Estrella ABOUAB.",
+   "fr": "Mariage de Messaoud COHEN et d’Estrella ABOUAB."
   },
   {
    "d": [
     "d155"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1890,
+  "1890",
+  "han",
+  "misserghin",
+  "move",
+  {
+   "he": "מגורים ב-Misserghin: Hanna MEDIONI.",
+   "en": "Living at Misserghin: Hanna MEDIONI.",
+   "fr": "Domicile, Misserghin : Hanna MEDIONI."
+  },
+  {
+   "d": [
+    "d55"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1890,
+  "1890",
+  "bra",
+  "tlemcen",
+  "move",
+  {
+   "he": "מגורים ב-Tlemcen: Braham BEN HAMOU, Semha AYACHE, Maklouf BEN HAMOU, Djouhar bent Braham SICSIC, Hassouna TOUATI.",
+   "en": "Living at Tlemcen: Braham BEN HAMOU, Semha AYACHE, Maklouf BEN HAMOU, Djouhar bent Braham SICSIC, Hassouna TOUATI.",
+   "fr": "Domicile, Tlemcen : Braham BEN HAMOU, Semha AYACHE, Maklouf BEN HAMOU, Djouhar bent Braham SICSIC, Hassouna TOUATI."
+  },
+  {
+   "d": [
+    "d75"
+   ],
+   "w": [
+    "sea",
+    "mkh",
+    "msi",
+    "aya"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
+  }
+ ],
+ [
+  1890,
+  "03.02.1890",
+  "bra",
+  "tlemcen",
+  "marriage",
+  {
+   "he": "נישואי Braham BEN HAMOU ו-Semha AYACHE.",
+   "en": "Marriage of Braham BEN HAMOU and Semha AYACHE.",
+   "fr": "Mariage de Braham BEN HAMOU et de Semha AYACHE."
+  },
+  {
+   "d": [
+    "d75"
+   ],
+   "w": [
+    "sea"
+   ],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
+  }
+ ],
+ [
+  1890,
+  "15.05.1890",
+  "mc2",
+  null,
+  "birth",
+  {
+   "he": "לידת Maklouf, בנם של Messaouda COHEN ו-Chaloum AKNINE.",
+   "en": "Birth of Maklouf, son of Messaouda COHEN and Chaloum AKNINE.",
+   "fr": "Naissance de Maklouf, fils de Messaouda COHEN et de Chaloum AKNINE."
+  },
+  {
+   "d": [
+    "d158"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -32056,25 +34097,52 @@ const EVENTS=[
    ],
    "w": [
     "sbd"
+   ],
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
  [
   1890,
-  "21.05.1890",
-  "sbd",
-  "oran",
-  "marriage",
+  "08.1890",
+  "dvl",
+  "misserghin",
+  "birth",
   {
-   "he": "נישואי Salomon BEDDOH ו-Hanna MEDIONI.",
-   "fr": "Mariage de Salomon BEDDOH et de Hanna MEDIONI.",
-   "en": "The marriage of Salomon BEDDOH and Hanna MEDIONI."
+   "he": "לידת David LASRY.",
+   "en": "Birth of David LASRY.",
+   "fr": "Naissance de David LASRY."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1890,
+  "01.09.1890",
+  "al9",
+  null,
+  "death",
+  {
+   "he": "פטירת Alia ABECASSERA.",
+   "en": "Death of Alia ABECASSERA.",
+   "fr": "Décès d’Alia ABECASSERA."
   },
   {
    "d": [
-    "d55"
+    "d206"
    ],
-   "w": []
+   "w": [],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -32092,7 +34160,87 @@ const EVENTS=[
    "d": [
     "d24"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1891,
+  "1891",
+  "sbd",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-3 rue de Tlemcen, אוראן: Salomon BEDDOH, Hanna MEDIONI, Messaoud BEDDOH.",
+   "en": "Living at 3 rue de Tlemcen, Oran: Salomon BEDDOH, Hanna MEDIONI, Messaoud BEDDOH.",
+   "fr": "Domicile, 3 rue de Tlemcen, Oran : Salomon BEDDOH, Hanna MEDIONI, Messaoud BEDDOH."
+  },
+  {
+   "d": [
+    "d172"
+   ],
+   "w": [
+    "han",
+    "bd1"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1891,
+  "1891",
+  "sm2",
+  "mascara",
+  "move",
+  {
+   "he": "מגורים ב-rue de Frenda, בית Salah, Mascara: Samuel MEDIONI, Nedjma BEN SAÏD. לפי מקום הלידה של ילד.",
+   "en": "Living at rue de Frenda, the Salah house, Mascara: Samuel MEDIONI, Nedjma BEN SAÏD. From where a child was born.",
+   "fr": "Domicile, rue de Frenda, maison Salah, Mascara : Samuel MEDIONI, Nedjma BEN SAÏD. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d174"
+   ],
+   "w": [
+    "nd2"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1891,
+  "1891",
+  "aem",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-30 boulevard National, אוראן: Abraham EL MEDIONI, Esther BEN OLLIEL, Guenouna Léonie EL MEDIONI.",
+   "en": "Living at 30 boulevard National, Oran: Abraham EL MEDIONI, Esther BEN OLLIEL, Guenouna Léonie EL MEDIONI.",
+   "fr": "Domicile, 30 boulevard National, Oran : Abraham EL MEDIONI, Esther BEN OLLIEL, Guenouna Léonie EL MEDIONI."
+  },
+  {
+   "d": [
+    "d263"
+   ],
+   "w": [
+    "ebo",
+    "gl1"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32110,7 +34258,10 @@ const EVENTS=[
    "d": [
     "d8"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32128,7 +34279,31 @@ const EVENTS=[
    "d": [
     "d207"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1891,
+  "21.02.1891",
+  "gl1",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Guenouna Léonie EL MEDIONI.",
+   "fr": "Naissance de Guenouna Léonie EL MEDIONI.",
+   "en": "The birth of Guenouna Léonie EL MÉDIONI."
+  },
+  {
+   "d": [
+    "d263"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32146,7 +34321,32 @@ const EVENTS=[
    "d": [
     "d174"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1891,
+  "16.03.1891",
+  "mbh",
+  "tlemcen",
+  "birth",
+  {
+   "he": "לידת Moïse BEN HAMOU.",
+   "en": "Birth of Moïse BEN HAMOU.",
+   "fr": "Naissance de Moïse BEN HAMOU."
+  },
+  {
+   "d": [
+    "d74"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
   }
  ],
  [
@@ -32164,7 +34364,10 @@ const EVENTS=[
    "d": [
     "d172"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32182,7 +34385,10 @@ const EVENTS=[
    "d": [
     "d164"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32200,12 +34406,67 @@ const EVENTS=[
    "d": [
     "d159"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
   1892,
   "1892",
+  "ib",
+  "sba",
+  "move",
+  {
+   "he": "מגורים ב-rue Lord Byron, Sidi-Bel-Abbès: Isaac BEN MOUHA, Messaouda SANANES, Rachel BEN MOUHA.",
+   "en": "Living at rue Lord Byron, Sidi-Bel-Abbès: Isaac BEN MOUHA, Messaouda SANANES, Rachel BEN MOUHA.",
+   "fr": "Domicile, rue Lord Byron, Sidi-Bel-Abbès : Isaac BEN MOUHA, Messaouda SANANES, Rachel BEN MOUHA."
+  },
+  {
+   "d": [
+    "d169"
+   ],
+   "w": [
+    "ms",
+    "rbm"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1892,
+  "1892",
+  "aem",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-34 boulevard National, אוראן: Abraham EL MEDIONI, Esther BEN OLLIEL, Diamante Jeanne EL MEDIONI.",
+   "en": "Living at 34 boulevard National, Oran: Abraham EL MEDIONI, Esther BEN OLLIEL, Diamante Jeanne EL MEDIONI.",
+   "fr": "Domicile, 34 boulevard National, Oran : Abraham EL MEDIONI, Esther BEN OLLIEL, Diamante Jeanne EL MEDIONI."
+  },
+  {
+   "d": [
+    "d266"
+   ],
+   "w": [
+    "ebo",
+    "dj2"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1892,
+  "07.06.1892",
   "rbm",
   "sba",
   "death",
@@ -32216,7 +34477,31 @@ const EVENTS=[
   },
   {
    "d": [],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1892,
+  "12.06.1892",
+  "dj2",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Diamante Jeanne EL MEDIONI.",
+   "fr": "Naissance de Diamante Jeanne EL MEDIONI.",
+   "en": "The birth of Diamante Jeanne EL MÉDIONI."
+  },
+  {
+   "d": [
+    "d266"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32234,7 +34519,125 @@ const EVENTS=[
    "d": [
     "d8"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1892,
+  "25.08.1892",
+  "mc2",
+  null,
+  "birth",
+  {
+   "he": "לידת Anna, בתם של Messaouda COHEN ו-Chaloum AKNINE.",
+   "en": "Birth of Anna, daughter of Messaouda COHEN and Chaloum AKNINE.",
+   "fr": "Naissance d’Anna, fille de Messaouda COHEN et de Chaloum AKNINE."
+  },
+  {
+   "d": [
+    "d158"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1893,
+  "1893",
+  "q1",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Samuel MEDIONI, סוחר.",
+   "en": "Occupation: Samuel MEDIONI, merchant.",
+   "fr": "Profession : Samuel MEDIONI, commerçant."
+  },
+  {
+   "d": [
+    "d8"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1893,
+  "1893",
+  "ch3",
+  "oran",
+  "war",
+  {
+   "he": "Chaloum MEDIONI: רישום לצבא באוראן, מחזור 1893, מספר 435.",
+   "en": "Chaloum MEDIONI is entered in the army registers at Oran, class of 1893, number 435.",
+   "fr": "Chaloum MEDIONI : inscription au recrutement d’Oran, classe 1893, matricule 435."
+  },
+  {
+   "d": [
+    "d66"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1893,
+  "1893",
+  "q1",
+  "misserghin",
+  "move",
+  {
+   "he": "מגורים ב-Misserghin: Samuel MEDIONI.",
+   "en": "Living at Misserghin: Samuel MEDIONI.",
+   "fr": "Domicile, Misserghin : Samuel MEDIONI."
+  },
+  {
+   "d": [
+    "d8"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1893,
+  "1893",
+  "sbd",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-10 rue Mac Mahon, אוראן: Salomon BEDDOH, Hanna MEDIONI, Esther BEDDOH.",
+   "en": "Living at 10 rue Mac Mahon, Oran: Salomon BEDDOH, Hanna MEDIONI, Esther BEDDOH.",
+   "fr": "Domicile, 10 rue Mac Mahon, Oran : Salomon BEDDOH, Hanna MEDIONI, Esther BEDDOH."
+  },
+  {
+   "d": [
+    "d173"
+   ],
+   "w": [
+    "han",
+    "ebd"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32252,7 +34655,10 @@ const EVENTS=[
    "d": [
     "d173"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32272,25 +34678,11 @@ const EVENTS=[
    ],
    "w": [
     "q2"
-   ]
-  }
- ],
- [
-  1893,
-  "22.03.1893",
-  "q2",
-  "oran",
-  "marriage",
-  {
-   "he": "נישואי Zaharah COHEN ו-Samuel MEDIONI.",
-   "fr": "Mariage de Zaharah COHEN et de Samuel MEDIONI.",
-   "en": "The marriage of Zaharah COHEN and Samuel MEDIONI."
-  },
-  {
-   "d": [
-    "d8"
    ],
-   "w": []
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -32308,14 +34700,17 @@ const EVENTS=[
    "d": [
     "d196"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
   1893,
   "15.08.1893",
   "sea",
-  null,
+  "tlemcen",
   "death",
   {
    "he": "Semha AYACHE נפטרת ב-Tlemcen בגיל עשרים, כשבנה Moïse בן שנתיים וחצי.",
@@ -32326,7 +34721,35 @@ const EVENTS=[
    "d": [
     "d129"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN HAMOU"
+   ]
+  }
+ ],
+ [
+  1893,
+  "13.09.1893",
+  "ch9",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Chaloum EL MEDIONI ו-Djohar HAZIZA, לפי עץ משפחה.",
+   "en": "Marriage of Chaloum EL MEDIONI and Djohar HAZIZA, from a family tree.",
+   "fr": "Mariage de Chaloum EL MEDIONI et de Djohar HAZIZA, d’après un arbre."
+  },
+  {
+   "d": [
+    "d265"
+   ],
+   "w": [
+    "eh9"
+   ],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32344,7 +34767,10 @@ const EVENTS=[
    "d": [
     "d197"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32362,7 +34788,10 @@ const EVENTS=[
    "d": [
     "d208"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -32380,7 +34809,36 @@ const EVENTS=[
    "d": [
     "d195"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1894,
+  "1894",
+  "aem",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-boulevard National, בית Valero, אוראן: Abraham EL MEDIONI, Esther BEN OLLIEL, Joseph EL MEDIONI.",
+   "en": "Living at boulevard National, the Valero house, Oran: Abraham EL MEDIONI, Esther BEN OLLIEL, Joseph EL MEDIONI.",
+   "fr": "Domicile, boulevard National, maison Valero, Oran : Abraham EL MEDIONI, Esther BEN OLLIEL, Joseph EL MEDIONI."
+  },
+  {
+   "d": [
+    "d267"
+   ],
+   "w": [
+    "ebo",
+    "jo9"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32398,7 +34856,10 @@ const EVENTS=[
    "d": [
     "d14"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32416,7 +34877,11 @@ const EVENTS=[
    "d": [
     "d14"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -32434,7 +34899,10 @@ const EVENTS=[
    "d": [
     "d34"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
   }
  ],
  [
@@ -32452,7 +34920,146 @@ const EVENTS=[
    "d": [
     "d170"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1894,
+  "05.08.1894",
+  "ebh",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Élise BEN HAMMOU.",
+   "en": "Birth of Élise BEN HAMMOU.",
+   "fr": "Naissance d’Élise BEN HAMMOU."
+  },
+  {
+   "d": [
+    "d219"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1894,
+  "18.09.1894",
+  "jo9",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Joseph EL MEDIONI.",
+   "fr": "Naissance de Joseph EL MEDIONI.",
+   "en": "The birth of Joseph EL MÉDIONI."
+  },
+  {
+   "d": [
+    "d267"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1895,
+  "1895",
+  "c1b",
+  "oran",
+  "other",
+  {
+   "he": "פסק דין מתקן את שמה של Esther SAYAC ל-SAYAG, ארבע שנים אחרי פטירתה.",
+   "en": "A court ruling corrects the name of Esther SAYAC to SAYAG, four years after her death.",
+   "fr": "Un jugement rectifie le nom d’Esther SAYAC en SAYAG, quatre ans après sa mort."
+  },
+  {
+   "d": [
+    "d87"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1895,
+  "1895",
+  "ch9",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-10 rue de la Révolution, אוראן: Chaloum EL MEDIONI, Djohar HAZIZA, Rachel EL MEDIONI.",
+   "en": "Living at 10 rue de la Révolution, Oran: Chaloum EL MEDIONI, Djohar HAZIZA, Rachel EL MEDIONI.",
+   "fr": "Domicile, 10 rue de la Révolution, Oran : Chaloum EL MEDIONI, Djohar HAZIZA, Rachel EL MEDIONI."
+  },
+  {
+   "d": [
+    "d269"
+   ],
+   "w": [
+    "eh9",
+    "ra1"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1895,
+  "18.05.1895",
+  "ra1",
+  "oran",
+  "birth",
+  {
+   "he": "Rachel EL MEDIONI נולדה ב-Oran.",
+   "fr": "Naissance de Rachel EL MEDIONI à Oran.",
+   "en": "Rachel EL MÉDIONI is born at Oran."
+  },
+  {
+   "d": [
+    "d269"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1895,
+  "07.10.1895",
+  "fea",
+  "paris",
+  "other",
+  {
+   "he": "נשיא צרפת מתיר ל-Ferahi AYACHE להינשא ל-Braham BEN HAMOU, אלמנה של אחותה.",
+   "en": "The President of the Republic allows Ferahi AYACHE to marry Braham BEN HAMOU, her sister’s widower.",
+   "fr": "Dispense présidentielle : Ferahi AYACHE peut épouser Braham BEN HAMOU, veuf de sa sœur."
+  },
+  {
+   "d": [
+    "d129"
+   ],
+   "w": [
+    "bra"
+   ],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
   }
  ],
  [
@@ -32470,14 +35077,18 @@ const EVENTS=[
    "d": [
     "d15"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
   1895,
   "11.12.1895",
   "bra",
-  null,
+  "tlemcen",
   "marriage",
   {
    "he": "Braham BEN HAMOU נושא ב-Tlemcen את Ferahi AYACHE, אחותה של אשתו המנוחה, בהיתר נשיאותי.",
@@ -32488,7 +35099,12 @@ const EVENTS=[
    "d": [
     "d129"
    ],
-   "w": []
+   "w": [
+    "fea"
+   ],
+   "b": [
+    "BEN HAMOU"
+   ]
   }
  ],
  [
@@ -32506,7 +35122,57 @@ const EVENTS=[
    "d": [
     "d25"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1896,
+  "1896",
+  "aem",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue des Carrières, בית Valero, אוראן: Abraham EL MEDIONI, Esther BEN OLLIEL, Maklouf Maxime EL MEDIONI.",
+   "en": "Living at rue des Carrières, the Valero house, Oran: Abraham EL MEDIONI, Esther BEN OLLIEL, Maklouf Maxime EL MEDIONI.",
+   "fr": "Domicile, rue des Carrières, maison Valero, Oran : Abraham EL MEDIONI, Esther BEN OLLIEL, Maklouf Maxime EL MEDIONI."
+  },
+  {
+   "d": [
+    "d268"
+   ],
+   "w": [
+    "ebo",
+    "mm6"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1896,
+  "17.01.1896",
+  "mm6",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Maklouf Maxime EL MEDIONI.",
+   "fr": "Naissance de Maklouf Maxime EL MEDIONI.",
+   "en": "The birth of Maklouf Maxime EL MÉDIONI."
+  },
+  {
+   "d": [
+    "d268"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32526,6 +35192,9 @@ const EVENTS=[
    ],
    "w": [
     "ram"
+   ],
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -32544,7 +35213,10 @@ const EVENTS=[
    "d": [
     "d18"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32562,7 +35234,104 @@ const EVENTS=[
    "d": [
     "d209"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1897,
+  "1897",
+  "jbc",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-58 rue d’Austerlitz, אוראן: Joseph BENLEB COHEN, Messaouda SEBAAN, Samuel BENLEB COHEN.",
+   "en": "Living at 58 rue d’Austerlitz, Oran: Joseph BENLEB COHEN, Messaouda SEBAAN, Samuel BENLEB COHEN.",
+   "fr": "Domicile, 58 rue d’Austerlitz, Oran : Joseph BENLEB COHEN, Messaouda SEBAAN, Samuel BENLEB COHEN."
+  },
+  {
+   "d": [
+    "d244"
+   ],
+   "w": [
+    "mse",
+    "sbc"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1897,
+  "1897",
+  "ch9",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-17 rue Leoben, אוראן: Chaloum EL MEDIONI, Djohar HAZIZA, Joseph EL MEDIONI.",
+   "en": "Living at 17 rue Leoben, Oran: Chaloum EL MEDIONI, Djohar HAZIZA, Joseph EL MEDIONI.",
+   "fr": "Domicile, 17 rue Leoben, Oran : Chaloum EL MEDIONI, Djohar HAZIZA, Joseph EL MEDIONI."
+  },
+  {
+   "d": [
+    "d265"
+   ],
+   "w": [
+    "eh9",
+    "jo0"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1897,
+  "13.05.1897",
+  "jo0",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Joseph EL MEDIONI, בנם של Chaloum ושל Djohar HAZIZA.",
+   "fr": "Naissance de Joseph EL MEDIONI, fils de Chaloum et de Djohar HAZIZA.",
+   "en": "The birth of Joseph EL MÉDIONI, son of Chaloum and Djohar HAZIZA."
+  },
+  {
+   "d": [
+    "d265"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1897,
+  "15.06.1897",
+  "jo0",
+  "oran",
+  "death",
+  {
+   "he": "Joseph EL MEDIONI נפטר בן חודש.",
+   "fr": "Mort de Joseph EL MEDIONI, âgé d’un mois.",
+   "en": "Joseph EL MÉDIONI dies at a month old."
+  },
+  {
+   "d": [
+    "d271"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32580,7 +35349,10 @@ const EVENTS=[
    "d": [
     "d244"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -32598,7 +35370,83 @@ const EVENTS=[
    "d": [
     "d22"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1898,
+  "1898",
+  "mes",
+  "misserghin",
+  "move",
+  {
+   "he": "מגורים ב-Misserghin: Messaoud MEDIONI, Gabriela CASORLA, Joseph MEDIONI.",
+   "en": "Living at Misserghin: Messaoud MEDIONI, Gabriela CASORLA, Joseph MEDIONI.",
+   "fr": "Domicile, Misserghin : Messaoud MEDIONI, Gabriela CASORLA, Joseph MEDIONI."
+  },
+  {
+   "d": [
+    "d19"
+   ],
+   "w": [
+    "gab",
+    "jsp"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1898,
+  "1898",
+  "aem",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-boulevard National, אוראן: Abraham EL MEDIONI, Esther BEN OLLIEL, Alice EL MEDIONI.",
+   "en": "Living at boulevard National, Oran: Abraham EL MEDIONI, Esther BEN OLLIEL, Alice EL MEDIONI.",
+   "fr": "Domicile, boulevard National, Oran : Abraham EL MEDIONI, Esther BEN OLLIEL, Alice EL MEDIONI."
+  },
+  {
+   "d": [
+    "d261"
+   ],
+   "w": [
+    "ebo",
+    "al8"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1898,
+  "26.04.1898",
+  "al8",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Alice EL MEDIONI.",
+   "fr": "Naissance d’Alice EL MEDIONI.",
+   "en": "The birth of Alice EL MÉDIONI."
+  },
+  {
+   "d": [
+    "d261"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32616,7 +35464,10 @@ const EVENTS=[
    "d": [
     "d160"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32634,7 +35485,10 @@ const EVENTS=[
    "d": [
     "d19"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32654,6 +35508,56 @@ const EVENTS=[
    ],
    "w": [
     "for"
+   ],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1899,
+  "1899",
+  "ch9",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-5 rue Randon, אוראן: Chaloum EL MEDIONI, Djohar HAZIZA, Reinette EL MEDIONI.",
+   "en": "Living at 5 rue Randon, Oran: Chaloum EL MEDIONI, Djohar HAZIZA, Reinette EL MEDIONI.",
+   "fr": "Domicile, 5 rue Randon, Oran : Chaloum EL MEDIONI, Djohar HAZIZA, Reinette EL MEDIONI."
+  },
+  {
+   "d": [
+    "d270"
+   ],
+   "w": [
+    "eh9",
+    "rn1"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1899,
+  "22.04.1899",
+  "rn1",
+  "oran",
+  "birth",
+  {
+   "he": "Reinette EL MEDIONI נולדה ב-Oran.",
+   "fr": "Naissance de Reinette EL MEDIONI à Oran.",
+   "en": "Reinette EL MÉDIONI is born at Oran."
+  },
+  {
+   "d": [
+    "d270"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -32672,7 +35576,10 @@ const EVENTS=[
    "d": [
     "d166"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32690,7 +35597,139 @@ const EVENTS=[
    "d": [
     "d167"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1900,
+  "1900",
+  "q2",
+  "misserghin",
+  "move",
+  {
+   "he": "מגורים ב-Misserghin: Zaharah COHEN, Eliaou MEDIONI, Messaoud MEDIONI.",
+   "en": "Living at Misserghin: Zaharah COHEN, Eliaou MEDIONI, Messaoud MEDIONI.",
+   "fr": "Domicile, Misserghin : Zaharah COHEN, Eliaou MEDIONI, Messaoud MEDIONI."
+  },
+  {
+   "d": [
+    "d1"
+   ],
+   "w": [
+    "elm",
+    "pm"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1900,
+  "1900",
+  "hto",
+  "misserghin",
+  "move",
+  {
+   "he": "מגורים ב-Misserghin: Hanna TOUBOUL, Ichoua COHEN.",
+   "en": "Living at Misserghin: Hanna TOUBOUL, Ichoua COHEN.",
+   "fr": "Domicile, Misserghin : Hanna TOUBOUL, Ichoua COHEN."
+  },
+  {
+   "d": [
+    "d36"
+   ],
+   "w": [
+    "ich"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1900,
+  "1900",
+  "ib",
+  "boukanefis",
+  "move",
+  {
+   "he": "מגורים ב-Boukanéfis, ליד Sidi-Bel-Abbès: Isaac BEN MOUHA, Messaouda SANANES.",
+   "en": "Living at Boukanéfis, near Sidi-Bel-Abbès: Isaac BEN MOUHA, Messaouda SANANES.",
+   "fr": "Domicile, Boukanéfis, près de Sidi-Bel-Abbès : Isaac BEN MOUHA, Messaouda SANANES."
+  },
+  {
+   "d": [
+    "d10"
+   ],
+   "w": [
+    "ms"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1900,
+  "1900",
+  "jbc",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-64 rue d’Austerlitz, אוראן: Joseph BENLEB COHEN, Messaouda SEBAAN, Anna BENLEB COHEN.",
+   "en": "Living at 64 rue d’Austerlitz, Oran: Joseph BENLEB COHEN, Messaouda SEBAAN, Anna BENLEB COHEN.",
+   "fr": "Domicile, 64 rue d’Austerlitz, Oran : Joseph BENLEB COHEN, Messaouda SEBAAN, Anna BENLEB COHEN."
+  },
+  {
+   "d": [
+    "d245"
+   ],
+   "w": [
+    "mse",
+    "abc"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1900,
+  "1900",
+  "aem",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-2 boulevard Charlemagne, אוראן: Abraham EL MEDIONI, Esther BEN OLLIEL, Messaoud Georges EL MEDIONI.",
+   "en": "Living at 2 boulevard Charlemagne, Oran: Abraham EL MEDIONI, Esther BEN OLLIEL, Messaoud Georges EL MEDIONI.",
+   "fr": "Domicile, 2 boulevard Charlemagne, Oran : Abraham EL MEDIONI, Esther BEN OLLIEL, Messaoud Georges EL MEDIONI."
+  },
+  {
+   "d": [
+    "d262"
+   ],
+   "w": [
+    "ebo",
+    "mg0"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32710,25 +35749,32 @@ const EVENTS=[
    ],
    "w": [
     "ich"
+   ],
+   "b": [
+    "MEDIONI",
+    "COHEN"
    ]
   }
  ],
  [
   1900,
-  "21.03.1900",
-  "ich",
-  "misserghin",
-  "marriage",
+  "16.04.1900",
+  "mg0",
+  "oran",
+  "birth",
   {
-   "he": "נישואי Ichoua COHEN ו-Farget MEDIONI.",
-   "fr": "Mariage d’Ichoua COHEN et de Farget MEDIONI.",
-   "en": "The marriage of Ichoua COHEN and Farget MEDIONI."
+   "he": "לידת Messaoud Georges EL MEDIONI.",
+   "fr": "Naissance de Messaoud Georges EL MEDIONI.",
+   "en": "The birth of Messaoud Georges EL MÉDIONI."
   },
   {
    "d": [
-    "d36"
+    "d262"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32746,7 +35792,10 @@ const EVENTS=[
    "d": [
     "d31"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32764,7 +35813,10 @@ const EVENTS=[
    "d": [
     "d245"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -32782,7 +35834,10 @@ const EVENTS=[
    "d": [
     "d6"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32800,7 +35855,32 @@ const EVENTS=[
    "d": [
     "d7"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1900,
+  "01.11.1900",
+  "mc2",
+  null,
+  "birth",
+  {
+   "he": "לידת Meriem, בתם של Messaouda COHEN ו-Chaloum AKNINE.",
+   "en": "Birth of Meriem, daughter of Messaouda COHEN and Chaloum AKNINE.",
+   "fr": "Naissance de Meriem, fille de Messaouda COHEN et de Chaloum AKNINE."
+  },
+  {
+   "d": [
+    "d158"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -32818,7 +35898,10 @@ const EVENTS=[
    "d": [
     "d10"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
   }
  ],
  [
@@ -32836,7 +35919,11 @@ const EVENTS=[
    "d": [
     "d1"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -32846,15 +35933,18 @@ const EVENTS=[
   "oran",
   "marriage",
   {
-   "he": "נישואי Samuel COHEN.",
-   "en": "Samuel COHEN marries.",
-   "fr": "Mariage de Samuel COHEN."
+   "he": "נישואי Samuel COHEN ו-Kamra ERBIB.",
+   "en": "Marriage of Samuel COHEN and Kamra ERBIB.",
+   "fr": "Mariage de Samuel COHEN et de Kamra ERBIB."
   },
   {
    "d": [
     "d156"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -32872,7 +35962,11 @@ const EVENTS=[
    "d": [
     "d37"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32890,7 +35984,10 @@ const EVENTS=[
    "d": [
     "d32"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32908,7 +36005,104 @@ const EVENTS=[
    "d": [
     "d246"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1903,
+  "1903",
+  "q1",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Samuel MEDIONI, פועל יומי.",
+   "en": "Occupation: Samuel MEDIONI, day labourer.",
+   "fr": "Profession : Samuel MEDIONI, journalier."
+  },
+  {
+   "d": [
+    "d12"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1903,
+  "1903",
+  "aab",
+  "tenira",
+  "move",
+  {
+   "he": "מגורים ב-Tenira: Abraham ABIHASSIRA.",
+   "en": "Living at Tenira: Abraham ABIHASSIRA.",
+   "fr": "Domicile, Tenira : Abraham ABIHASSIRA."
+  },
+  {
+   "d": [
+    "d184"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1903,
+  "1903",
+  "eam",
+  "sba",
+  "move",
+  {
+   "he": "מגורים ב-Sidi-Bel-Abbès: Esther AMAR.",
+   "en": "Living at Sidi-Bel-Abbès: Esther AMAR.",
+   "fr": "Domicile, Sidi-Bel-Abbès : Esther AMAR."
+  },
+  {
+   "d": [
+    "d184"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1903,
+  "1903",
+  "aem",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-43 boulevard National, אוראן: Abraham EL MEDIONI, Esther BEN OLLIEL, Rahmona Éliane EL MEDIONI.",
+   "en": "Living at 43 boulevard National, Oran: Abraham EL MEDIONI, Esther BEN OLLIEL, Rahmona Éliane EL MEDIONI.",
+   "fr": "Domicile, 43 boulevard National, Oran : Abraham EL MEDIONI, Esther BEN OLLIEL, Rahmona Éliane EL MEDIONI."
+  },
+  {
+   "d": [
+    "d264"
+   ],
+   "w": [
+    "ebo",
+    "re3"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32926,7 +36120,35 @@ const EVENTS=[
    "d": [
     "d12"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1903,
+  "28.01.1903",
+  "aab",
+  "sba",
+  "birth",
+  {
+   "he": "לידת Joseph, בנם של Abraham ABIHASSIRA ו-Esther AMAR.",
+   "en": "Birth of Joseph, son of Abraham ABIHASSIRA and Esther AMAR.",
+   "fr": "Naissance de Joseph, fils d’Abraham ABIHASSIRA et d’Esther AMAR."
+  },
+  {
+   "d": [
+    "d184"
+   ],
+   "w": [
+    "eam"
+   ],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -32944,7 +36166,10 @@ const EVENTS=[
    "d": [
     "d201"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -32962,12 +36187,15 @@ const EVENTS=[
    "d": [
     "d23"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
   1903,
-  "03.08.1903",
+  "01.08.1903",
   "iac",
   "misserghin",
   "birth",
@@ -32980,25 +36208,94 @@ const EVENTS=[
    "d": [
     "d38"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
   }
  ],
  [
-  1904,
-  "19.8.1904?",
-  "ms",
-  "sba",
-  "death",
+  1903,
+  "27.08.1903",
+  "re3",
+  "oran",
+  "birth",
   {
-   "he": "ייתכן שזו שנת פטירתה של Messaouda SANANES. טרם אומת.",
-   "en": "Possibly the year Messaouda SANANES died. Not yet verified.",
-   "fr": "Peut-être l’année de la mort de Messaouda SANANES. Non vérifié."
+   "he": "לידת Rahmona Éliane EL MEDIONI, הצעירה בשמונת הילדים.",
+   "fr": "Naissance de Rahmona Éliane EL MEDIONI, la dernière des huit enfants.",
+   "en": "The birth of Rahmona Éliane EL MÉDIONI, the youngest of the eight children."
   },
   {
    "d": [
-    "d11"
+    "d264"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1903,
+  "01.09.1903",
+  "pel",
+  null,
+  "birth",
+  {
+   "he": "לידת Paul ELISCHER בהונגריה.",
+   "en": "Birth of Paul ELISCHER in Hungary.",
+   "fr": "Naissance de Paul ELISCHER en Hongrie."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1903,
+  "24.10.1903",
+  "dbl",
+  null,
+  "other",
+  {
+   "he": "David BENLEZRAH, אשתו ושלושת ילדיהם מקבלים אזרחות צרפתית.",
+   "en": "David BENLEZRAH, his wife and their three children become French citizens.",
+   "fr": "David BENLEZRAH, sa femme et leurs trois enfants sont naturalisés français."
+  },
+  {
+   "d": [
+    "d227"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1905,
+  "~1905",
+  "nm1",
+  "boutlelis",
+  "birth",
+  {
+   "he": "לידת Nathan MEDIONI: בערך ינואר 1905, Bou-Tlélis, לפי גילו בתעודת הפטירה.",
+   "en": "Birth of Nathan MEDIONI: about January 1905, Bou-Tlélis, from his age in the death record.",
+   "fr": "Naissance de Nathan MEDIONI : vers janvier 1905, Bou-Tlélis, d’après son âge dans l’acte de décès."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33016,7 +36313,108 @@ const EVENTS=[
    "d": [
     "d204"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1906,
+  "1906",
+  "rc5",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Rachel COHEN, הבת הראשונה של Ichoua ו-Farget, לפי ארבעה עצי משפחה.",
+   "en": "Death of Rachel COHEN, first daughter of Ichoua and Farget, from four family trees.",
+   "fr": "Décès de Rachel COHEN, première fille d’Ichoua et de Farget, d’après quatre arbres."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1906,
+  "1906",
+  "ja2",
+  "oran",
+  "war",
+  {
+   "he": "Jacob MEDIONI: רישום לצבא באוראן, מחזור 1906, מספר 1994.",
+   "en": "Jacob MEDIONI is entered in the army registers at Oran, class of 1906, number 1994.",
+   "fr": "Jacob MEDIONI : inscription au recrutement d’Oran, classe 1906, matricule 1994."
+  },
+  {
+   "d": [
+    "d115"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1906,
+  "1906",
+  "ch3",
+  "misserghin",
+  "move",
+  {
+   "he": "מגורים ב-Misserghin: Chaloum MEDIONI, Messaouda TEBOUL, Nathan MEDIONI.",
+   "en": "Living at Misserghin: Chaloum MEDIONI, Messaouda TEBOUL, Nathan MEDIONI.",
+   "fr": "Domicile, Misserghin : Chaloum MEDIONI, Messaouda TEBOUL, Nathan MEDIONI."
+  },
+  {
+   "d": [
+    "d241"
+   ],
+   "w": [
+    "mst",
+    "nm1"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1906,
+  "1906",
+  "ndh",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-9 rue de l’Aqueduc, אוראן: Nehamia BENDAHAN, Cota BENLEZRAH, David BENLEZRAH, Alice Aziza BENDAHAN.",
+   "en": "Living at 9 rue de l’Aqueduc, Oran: Nehamia BENDAHAN, Cota BENLEZRAH, David BENLEZRAH, Alice Aziza BENDAHAN.",
+   "fr": "Domicile, 9 rue de l’Aqueduc, Oran : Nehamia BENDAHAN, Cota BENLEZRAH, David BENLEZRAH, Alice Aziza BENDAHAN."
+  },
+  {
+   "d": [
+    "d177"
+   ],
+   "w": [
+    "caz",
+    "dbl",
+    "az"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "BENDAHAN"
+   ]
   }
  ],
  [
@@ -33034,7 +36432,32 @@ const EVENTS=[
    "d": [
     "d48"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1906,
+  "08.02.1906",
+  "ndh",
+  "oran",
+  "work",
+  {
+   "he": "מקצוע: Nehamia BENDAHAN, חורט נחושת.",
+   "en": "Occupation: Nehamia BENDAHAN, copper engraver.",
+   "fr": "Profession : Nehamia BENDAHAN, graveur sur cuivre."
+  },
+  {
+   "d": [
+    "d177"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BENDAHAN"
+   ]
   }
  ],
  [
@@ -33052,7 +36475,10 @@ const EVENTS=[
    "d": [
     "d157"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -33070,7 +36496,10 @@ const EVENTS=[
    "d": [
     "d202"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33088,7 +36517,10 @@ const EVENTS=[
    "d": [
     "d199"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33106,7 +36538,10 @@ const EVENTS=[
    "d": [
     "d225"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BENDAHAN"
+   ]
   }
  ],
  [
@@ -33124,7 +36559,79 @@ const EVENTS=[
    "d": [
     "d241"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1907,
+  "1907",
+  "nab",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Nessim ABEKACERA, סנדלר ב-Sidi-Bel-Abbès.",
+   "en": "Occupation: Nessim ABEKACERA, shoemaker at Sidi-Bel-Abbès.",
+   "fr": "Profession : Nessim ABEKACERA, cordonnier à Sidi-Bel-Abbès."
+  },
+  {
+   "d": [
+    "d47"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1907,
+  "1907",
+  "ee2",
+  "oran",
+  "war",
+  {
+   "he": "Eliaou Isaac MEDIONI: רישום לצבא באוראן, מחזור 1907, מספר 3302.",
+   "en": "Eliaou Isaac MEDIONI is entered in the army registers at Oran, class of 1907, number 3302.",
+   "fr": "Eliaou Isaac MEDIONI : inscription au recrutement d’Oran, classe 1907, matricule 3302."
+  },
+  {
+   "d": [
+    "d67"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1907,
+  "1907",
+  "nab",
+  "sba",
+  "move",
+  {
+   "he": "מגורים ב-rue Flatters, Sidi-Bel-Abbès: Nessim ABEKACERA, Yamina SCHOUKROUN. לפי מקום הלידה של ילד.",
+   "en": "Living at rue Flatters, Sidi-Bel-Abbès: Nessim ABEKACERA, Yamina SCHOUKROUN. From where a child was born.",
+   "fr": "Domicile, rue Flatters, Sidi-Bel-Abbès : Nessim ABEKACERA, Yamina SCHOUKROUN. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d47"
+   ],
+   "w": [
+    "ysc"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -33142,12 +36649,15 @@ const EVENTS=[
    "d": [
     "d47"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
   1907,
-  "22.02.1907",
+  "20.02.1907",
   "joc",
   "misserghin",
   "birth",
@@ -33160,12 +36670,37 @@ const EVENTS=[
    "d": [
     "d39"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
   }
  ],
  [
   1907,
-  "10.08.1907",
+  "20.06.1907",
+  "ra9",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Rachel EL MEDIONI ו-Jacob BEN BANOUN, לפי הערת השוליים בתעודת לידתה.",
+   "fr": "Mariage de Rachel EL MEDIONI et de Jacob BEN BANOUN, d’après la mention marginale de son acte de naissance.",
+   "en": "The marriage of Rachel EL MÉDIONI and Jacob BEN BANOUN, by the margin note on her birth act."
+  },
+  {
+   "d": [
+    "d260"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1907,
+  "09.08.1907",
   "mam",
   "misserghin",
   "birth",
@@ -33178,12 +36713,82 @@ const EVENTS=[
    "d": [
     "d40"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1907,
+  "03.09.1907",
+  "jla",
+  null,
+  "marriage",
+  {
+   "he": "נישואי Jacob LASRY.",
+   "en": "Marriage of Jacob LASRY.",
+   "fr": "Mariage de Jacob LASRY."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1907,
+  "12.1907",
+  "ee1",
+  "boutlelis",
+  "marriage",
+  {
+   "he": "נישואי Esther MEDIONI ו-Messaoud SEDOUCK.",
+   "en": "Marriage of Esther MEDIONI and Messaoud SEDOUCK.",
+   "fr": "Mariage d’Esther MEDIONI et de Messaoud SEDOUCK."
+  },
+  {
+   "d": [
+    "d20"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
   1908,
-  "06.05.1908",
+  "1908",
+  "nab",
+  "sba",
+  "move",
+  {
+   "he": "מגורים ב-8 rue Flatters, Sidi-Bel-Abbès: Nessim ABEKACERA, Yamina SCHOUKROUN. לפי מקום הלידה של ילד.",
+   "en": "Living at 8 rue Flatters, Sidi-Bel-Abbès: Nessim ABEKACERA, Yamina SCHOUKROUN. From where a child was born.",
+   "fr": "Domicile, 8 rue Flatters, Sidi-Bel-Abbès : Nessim ABEKACERA, Yamina SCHOUKROUN. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d181"
+   ],
+   "w": [
+    "ysc"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1908,
+  "03.05.1908",
   "rac",
   "misserghin",
   "birth",
@@ -33196,7 +36801,33 @@ const EVENTS=[
    "d": [
     "d41"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1908,
+  "19.06.1908",
+  "dbl",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Eléonore, בתם של David BENLEZRAH ו-Rica GARZON.",
+   "en": "Birth of Eléonore, daughter of David BENLEZRAH and Rica GARZON.",
+   "fr": "Naissance d’Eléonore, fille de David BENLEZRAH et de Rica GARZON."
+  },
+  {
+   "d": [
+    "d226"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BENDAHAN"
+   ]
   }
  ],
  [
@@ -33214,7 +36845,10 @@ const EVENTS=[
    "d": [
     "d198"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33232,7 +36866,10 @@ const EVENTS=[
    "d": [
     "d60"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33250,7 +36887,32 @@ const EVENTS=[
    "d": [
     "d181"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1909,
+  "1909",
+  "ja1",
+  "oran",
+  "war",
+  {
+   "he": "Jacob MEDIONI: רישום לצבא באוראן, מחזור 1909, מספר 795.",
+   "en": "Jacob MEDIONI is entered in the army registers at Oran, class of 1909, number 795.",
+   "fr": "Jacob MEDIONI : inscription au recrutement d’Oran, classe 1909, matricule 795."
+  },
+  {
+   "d": [
+    "d68"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33268,7 +36930,10 @@ const EVENTS=[
    "d": [
     "d224"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BENDAHAN"
+   ]
   }
  ],
  [
@@ -33286,12 +36951,37 @@ const EVENTS=[
    "d": [
     "d42"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
   1910,
-  "17.05.1910",
+  "10.02.1910",
+  "dbl",
+  "oran",
+  "work",
+  {
+   "he": "David BENLEZRAH מפרסם בעיתון את בית המלאכה שלו לכלי נחושת מרוקאיים.",
+   "en": "David BENLEZRAH advertises his Moroccan copperware workshop in the newspaper.",
+   "fr": "David BENLEZRAH fait paraître la réclame de sa manufacture de cuivrerie marocaine."
+  },
+  {
+   "d": [
+    "d228"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1910,
+  "15.05.1910",
   "esc",
   "misserghin",
   "birth",
@@ -33304,7 +36994,32 @@ const EVENTS=[
    "d": [
     "d43"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1910,
+  "22.06.1910",
+  "gl1",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Guenouna Léonie EL MEDIONI ו-Maklouf BEN HAMOU, לפי הערת השוליים בתעודת לידתה.",
+   "fr": "Mariage de Guenouna Léonie EL MEDIONI et de Maklouf BEN HAMOU, d’après la mention marginale de son acte de naissance.",
+   "en": "The marriage of Guenouna Léonie EL MÉDIONI and Maklouf BEN HAMOU, by the margin note on her birth act."
+  },
+  {
+   "d": [
+    "d263"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33314,15 +37029,62 @@ const EVENTS=[
   "oran",
   "marriage",
   {
-   "he": "נישואי Messaouda COHEN.",
-   "fr": "Mariage de Messaouda COHEN.",
-   "en": "The marriage of Messaouda COHEN."
+   "he": "נישואי Messaouda COHEN ו-Chaloum AKNINE.",
+   "en": "Marriage of Messaouda COHEN and Chaloum AKNINE.",
+   "fr": "Mariage de Messaouda COHEN et de Chaloum AKNINE."
   },
   {
    "d": [
     "d158"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1911,
+  "1911",
+  "jb",
+  "oran",
+  "war",
+  {
+   "he": "Jacob BEN MOUHA: רישום לצבא באוראן, מחזור 1911, מספר 1441.",
+   "en": "Jacob BEN MOUHA is entered in the army registers at Oran, class of 1911, number 1441.",
+   "fr": "Jacob BEN MOUHA : inscription au recrutement d’Oran, classe 1911, matricule 1441."
+  },
+  {
+   "d": [
+    "d63"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1911,
+  "1911",
+  "mbh",
+  "oran",
+  "war",
+  {
+   "he": "Moïse BEN HAMOU: רישום לצבא באוראן, מחזור 1911, מספר 1997.",
+   "en": "Moïse BEN HAMOU is entered in the army registers at Oran, class of 1911, number 1997.",
+   "fr": "Moïse BEN HAMOU : inscription au recrutement d’Oran, classe 1911, matricule 1997."
+  },
+  {
+   "d": [
+    "d74"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
   }
  ],
  [
@@ -33340,12 +37102,37 @@ const EVENTS=[
    "d": [
     "d171"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
   1911,
-  "25.10.1911",
+  "01.02.1911",
+  "fa2",
+  "sba",
+  "birth",
+  {
+   "he": "לידת אחותה התאומה של Fortunée ABEKACERA, שנולדה ללא רוח חיים.",
+   "en": "Birth of the twin sister of Fortunée ABEKACERA, who was stillborn.",
+   "fr": "Naissance de la sœur jumelle de Fortunée ABEKACERA, née sans vie."
+  },
+  {
+   "d": [
+    "d171"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1911,
+  "23.10.1911",
   "elc",
   "misserghin",
   "birth",
@@ -33358,12 +37145,60 @@ const EVENTS=[
    "d": [
     "d44"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
   }
  ],
  [
   1912,
-  "09.10.1912",
+  "20.03.1912",
+  "ibc",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Isaac BENLEB COHEN ו-Esther LÉVY.",
+   "en": "Marriage of Isaac BENLEB COHEN and Esther LÉVY.",
+   "fr": "Mariage d’Isaac BENLEB COHEN et d’Esther LÉVY."
+  },
+  {
+   "d": [
+    "d243"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1912,
+  "17.07.1912",
+  "fab",
+  "sba",
+  "death",
+  {
+   "he": "פטירת Fortunée ABEKACERA.",
+   "en": "Death of Fortunée ABEKACERA.",
+   "fr": "Décès de Fortunée ABEKACERA."
+  },
+  {
+   "d": [
+    "d171"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1912,
+  "08.10.1912",
   "lec",
   "misserghin",
   "birth",
@@ -33376,7 +37211,36 @@ const EVENTS=[
    "d": [
     "d45"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1913,
+  "1913",
+  "nab",
+  "sba",
+  "move",
+  {
+   "he": "מגורים ב-rue d’Austerlitz, Sidi-Bel-Abbès: Nessim ABEKACERA, Yamina SCHOUKROUN. לפי מקום הלידה של ילד.",
+   "en": "Living at rue d’Austerlitz, Sidi-Bel-Abbès: Nessim ABEKACERA, Yamina SCHOUKROUN. From where a child was born.",
+   "fr": "Domicile, rue d’Austerlitz, Sidi-Bel-Abbès : Nessim ABEKACERA, Yamina SCHOUKROUN. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d210"
+   ],
+   "w": [
+    "ysc"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -33386,15 +37250,62 @@ const EVENTS=[
   "oran",
   "marriage",
   {
-   "he": "Eliaou Isaac MEDIONI נישא באוראן.",
-   "en": "Eliaou Isaac MEDIONI marries at Oran.",
-   "fr": "Eliaou Isaac MEDIONI se marie à Oran."
+   "he": "נישואי Eliaou Isaac MEDIONI ו-Elise BENHAMOU.",
+   "en": "Marriage of Eliaou Isaac MEDIONI and Elise BENHAMOU.",
+   "fr": "Mariage d’Eliaou Isaac MEDIONI et d’Elise BENHAMOU."
   },
   {
    "d": [
     "d21"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1913,
+  "08.01.1913",
+  "ee2",
+  "oran",
+  "work",
+  {
+   "he": "מקצוע: Eliaou Isaac MEDIONI, יצרן סיבים צמחיים למילוי רהיטים.",
+   "en": "Occupation: Eliaou Isaac MEDIONI, maker of vegetable horsehair.",
+   "fr": "Profession : Eliaou Isaac MEDIONI, fabricant de crin végétal."
+  },
+  {
+   "d": [
+    "d219"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1913,
+  "08.01.1913",
+  "mbz",
+  "oran",
+  "work",
+  {
+   "he": "מקצוע: Moïse BEN HAMMOU, מוכר ירקות.",
+   "en": "Occupation: Moïse BEN HAMMOU, greengrocer.",
+   "fr": "Profession : Moïse BEN HAMMOU, marchand de légumes."
+  },
+  {
+   "d": [
+    "d219"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33414,6 +37325,31 @@ const EVENTS=[
    ],
    "w": [
     "jab"
+   ],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1913,
+  "15.01.1913",
+  "jab",
+  "oran",
+  "work",
+  {
+   "he": "מקצוע: José Antonio BENYAYA, ספר.",
+   "en": "Occupation: José Antonio BENYAYA, hairdresser.",
+   "fr": "Profession : José Antonio BENYAYA, coiffeur."
+  },
+  {
+   "d": [
+    "d220"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -33432,7 +37368,10 @@ const EVENTS=[
    "d": [
     "d210"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -33450,7 +37389,58 @@ const EVENTS=[
    "d": [
     "d223"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1914,
+  "1914",
+  "chm",
+  "oran",
+  "war",
+  {
+   "he": "Chaloum MEDIONI: רישום לצבא באוראן, מחזור 1914, מספר 1545.",
+   "en": "Chaloum MEDIONI is entered in the army registers at Oran, class of 1914, number 1545.",
+   "fr": "Chaloum MEDIONI : inscription au recrutement d’Oran, classe 1914, matricule 1545."
+  },
+  {
+   "d": [
+    "d65"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1914,
+  "1914",
+  "nab",
+  "sba",
+  "move",
+  {
+   "he": "מגורים ב-7 rue d’Austerlitz, Sidi-Bel-Abbès: Nessim ABEKACERA, Yamina SCHOUKROUN. לפי מקום הלידה של ילד.",
+   "en": "Living at 7 rue d’Austerlitz, Sidi-Bel-Abbès: Nessim ABEKACERA, Yamina SCHOUKROUN. From where a child was born.",
+   "fr": "Domicile, 7 rue d’Austerlitz, Sidi-Bel-Abbès : Nessim ABEKACERA, Yamina SCHOUKROUN. D’après le lieu de naissance d’un enfant."
+  },
+  {
+   "d": [
+    "d211"
+   ],
+   "w": [
+    "ysc"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -33466,14 +37456,43 @@ const EVENTS=[
   },
   {
    "d": [
-    "d193"
+    "d193",
+    "d106"
    ],
-   "w": []
+   "w": [
+    "ftb"
+   ],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
   1914,
-  "15.08.1914",
+  "06.08.1914",
+  "fxb",
+  null,
+  "birth",
+  {
+   "he": "לידת François Xavier BENYAYA, לפי עץ משפחה.",
+   "en": "Birth of François Xavier BENYAYA, from a family tree.",
+   "fr": "Naissance de François Xavier BENYAYA, d’après un arbre."
+  },
+  {
+   "d": [
+    "d240"
+   ],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1914,
+  "14.08.1914",
   "mac",
   "misserghin",
   "birth",
@@ -33486,7 +37505,11 @@ const EVENTS=[
    "d": [
     "d46"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33504,7 +37527,55 @@ const EVENTS=[
    "d": [
     "d211"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1914,
+  "23.11.1914",
+  "mbh",
+  null,
+  "war",
+  {
+   "he": "Moïse BEN HAMOU מתחיל לשרת בגדוד הזואבים השני.",
+   "en": "Moïse BEN HAMOU begins his service in the 2nd Zouaves.",
+   "fr": "Moïse BEN HAMOU commence son service au 2e zouaves."
+  },
+  {
+   "d": [
+    "d74"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
+  }
+ ],
+ [
+  1915,
+  "1915",
+  "ism",
+  "oran",
+  "war",
+  {
+   "he": "Isaac MEDIONI: רישום לצבא באוראן, מחזור 1915, מספר 3194.",
+   "en": "Isaac MEDIONI is entered in the army registers at Oran, class of 1915, number 3194.",
+   "fr": "Isaac MEDIONI : inscription au recrutement d’Oran, classe 1915, matricule 3194."
+  },
+  {
+   "d": [
+    "d64"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -33523,25 +37594,11 @@ const EVENTS=[
     "d231",
     "d217"
    ],
-   "w": []
-  }
- ],
- [
-  1915,
-  "23.04.1915",
-  "ja1",
-  "langemark",
-  "death",
-  {
-   "he": "פטירת Jacob MEDIONI.",
-   "en": "Death of Jacob MEDIONI.",
-   "fr": "Décès de Jacob MEDIONI."
-  },
-  {
-   "d": [
-    "d231"
-   ],
-   "w": []
+   "w": [],
+   "k": "death",
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33560,7 +37617,34 @@ const EVENTS=[
     "d218",
     "d147"
    ],
-   "w": []
+   "w": [],
+   "k": "death",
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1916,
+  "12.04.1916",
+  "jc6",
+  "misserghin",
+  "birth",
+  {
+   "he": "לידת Jacob COHEN.",
+   "en": "Birth of Jacob COHEN.",
+   "fr": "Naissance de Jacob COHEN."
+  },
+  {
+   "d": [
+    "d205"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33578,7 +37662,10 @@ const EVENTS=[
    "d": [
     "d232"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33596,7 +37683,11 @@ const EVENTS=[
    "d": [
     "d5"
    ],
-   "w": []
+   "w": [],
+   "k": "death",
+   "b": [
+    "BEN MOUHA"
+   ]
   }
  ],
  [
@@ -33614,7 +37705,32 @@ const EVENTS=[
    "d": [
     "d180"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1916,
+  "07.10.1916",
+  "jb",
+  "boukanefis",
+  "other",
+  {
+   "he": "פטירתו של Jacob BEN MOUHA בקרב נרשמת בספרי Boukanéfis.",
+   "en": "The death of Jacob BEN MOUHA in battle is entered in the registers of Boukanéfis.",
+   "fr": "Le décès de Jacob BEN MOUHA au combat est transcrit à Boukanéfis."
+  },
+  {
+   "d": [
+    "d85"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
   }
  ],
  [
@@ -33632,7 +37748,10 @@ const EVENTS=[
    "d": [
     "d59"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
   }
  ],
  [
@@ -33650,7 +37769,81 @@ const EVENTS=[
    "d": [
     "d205"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1918,
+  "1918",
+  "ism",
+  "misserghin",
+  "move",
+  {
+   "he": "מגורים ב-Misserghin: Isaac MEDIONI.",
+   "en": "Living at Misserghin: Isaac MEDIONI.",
+   "fr": "Domicile, Misserghin : Isaac MEDIONI."
+  },
+  {
+   "d": [
+    "d109"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1918,
+  "1918",
+  "jab",
+  null,
+  "move",
+  {
+   "he": "מגורים ב-בבניין העירייה, Valmy: José Antonio BENYAYA, Sultana MEDIONI.",
+   "en": "Living at at the town hall, Valmy: José Antonio BENYAYA, Sultana MEDIONI.",
+   "fr": "Domicile, à la mairie, Valmy : José Antonio BENYAYA, Sultana MEDIONI."
+  },
+  {
+   "d": [
+    "d238"
+   ],
+   "w": [
+    "stn"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1918,
+  "23.02.1918",
+  "chc",
+  "misserghin",
+  "birth",
+  {
+   "he": "לידת Charles COHEN.",
+   "en": "Birth of Charles COHEN.",
+   "fr": "Naissance de Charles COHEN."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33668,7 +37861,10 @@ const EVENTS=[
    "d": [
     "d239"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33686,7 +37882,10 @@ const EVENTS=[
    "d": [
     "d242"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33704,7 +37903,10 @@ const EVENTS=[
    "d": [
     "d58"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
   }
  ],
  [
@@ -33722,7 +37924,10 @@ const EVENTS=[
    "d": [
     "d58"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
   }
  ],
  [
@@ -33742,7 +37947,12 @@ const EVENTS=[
     "d111",
     "d179"
    ],
-   "w": []
+   "w": [],
+   "k": "death",
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -33760,7 +37970,11 @@ const EVENTS=[
    "d": [
     "d179"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -33778,7 +37992,55 @@ const EVENTS=[
    "d": [
     "d238"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1919,
+  "1919",
+  "mbh",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-26 rue de Wagram, אוראן: Moïse BEN HAMOU.",
+   "en": "Living at 26 rue de Wagram, Oran: Moïse BEN HAMOU.",
+   "fr": "Domicile, 26 rue de Wagram, Oran : Moïse BEN HAMOU."
+  },
+  {
+   "d": [
+    "d74"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
+  }
+ ],
+ [
+  1919,
+  "17.08.1919",
+  "mbh",
+  "oran",
+  "war",
+  {
+   "he": "Moïse BEN HAMOU משתחרר מהצבא וחוזר לאוראן.",
+   "en": "Moïse BEN HAMOU is discharged and returns to Oran.",
+   "fr": "Moïse BEN HAMOU est démobilisé et se retire à Oran."
+  },
+  {
+   "d": [
+    "d74"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
   }
  ],
  [
@@ -33796,7 +38058,10 @@ const EVENTS=[
    "d": [
     "d58"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
   }
  ],
  [
@@ -33814,7 +38079,33 @@ const EVENTS=[
    "d": [
     "d59"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1919,
+  "31.12.1919",
+  "ism",
+  "misserghin",
+  "other",
+  {
+   "he": "פטירתו של Isaac MEDIONI בקרב נרשמת בספרי Misserghin.",
+   "en": "The death of Isaac MEDIONI in battle is entered in the registers of Misserghin.",
+   "fr": "Le décès d’Isaac MEDIONI au combat est transcrit à Misserghin."
+  },
+  {
+   "d": [
+    "d216"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -33832,7 +38123,238 @@ const EVENTS=[
    "d": [
     "d57"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1920,
+  "1920",
+  "ch2",
+  "oran",
+  "war",
+  {
+   "he": "Chaloum MEDIONI: רישום לצבא באוראן, מחזור 1920, מספר 2716.",
+   "en": "Chaloum MEDIONI is entered in the army registers at Oran, class of 1920, number 2716.",
+   "fr": "Chaloum MEDIONI : inscription au recrutement d’Oran, classe 1920, matricule 2716."
+  },
+  {
+   "d": [
+    "d69"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1920,
+  "1920",
+  "pm",
+  "oran",
+  "war",
+  {
+   "he": "Messaoud MEDIONI: רישום לצבא באוראן, מחזור 1920, מספר 2717.",
+   "en": "Messaoud MEDIONI is entered in the army registers at Oran, class of 1920, number 2717.",
+   "fr": "Messaoud MEDIONI : inscription au recrutement d’Oran, classe 1920, matricule 2717."
+  },
+  {
+   "d": [
+    "d116"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1920,
+  "07.04.1920",
+  "rto",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Rachel TEBOUL, אלמנת MEDIONI, מ-Misserghin. כנראה Rachel TOUBOUL, אשתו של Eliaou, אבל התעודה אינה מזכירה את שם הבעל.",
+   "en": "Death of Rachel TEBOUL, widow MEDIONI, of Misserghin. Probably Rachel TOUBOUL, Eliaou’s wife, but the record does not name the husband.",
+   "fr": "Décès de Rachel TEBOUL, veuve MEDIONI, de Misserghin. Sans doute Rachel TOUBOUL, femme d’Eliaou, mais l’acte ne nomme pas le mari."
+  },
+  {
+   "d": [
+    "d233"
+   ],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1920,
+  "30.06.1920",
+  "ebd",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Esther BEDDOH ו-Elie BENHAMOU.",
+   "en": "Marriage of Esther BEDDOH and Elie BENHAMOU.",
+   "fr": "Mariage d’Esther BEDDOH et d’Elie BENHAMOU."
+  },
+  {
+   "d": [
+    "d173"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1921,
+  "1921",
+  "moi",
+  "misserghin",
+  "move",
+  {
+   "he": "מגורים ב-Misserghin: Moïse MEDIONI, Ichoua COHEN.",
+   "en": "Living at Misserghin: Moïse MEDIONI, Ichoua COHEN.",
+   "fr": "Domicile, Misserghin : Moïse MEDIONI, Ichoua COHEN."
+  },
+  {
+   "d": [
+    "d230"
+   ],
+   "w": [
+    "ich"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1921,
+  "1921",
+  "q1",
+  "misserghin",
+  "move",
+  {
+   "he": "מגורים ב-Vieux Village, Misserghin: Samuel MEDIONI.",
+   "en": "Living at Vieux Village, Misserghin: Samuel MEDIONI.",
+   "fr": "Domicile, Vieux Village, Misserghin : Samuel MEDIONI."
+  },
+  {
+   "d": [
+    "d230"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1921,
+  "02.1921",
+  "ai9",
+  null,
+  "death",
+  {
+   "he": "פטירת Aicha ABECASSERA.",
+   "en": "Death of Aicha ABECASSERA.",
+   "fr": "Décès d’Aicha ABECASSERA."
+  },
+  {
+   "d": [
+    "d208"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1921,
+  "02.03.1921",
+  "ja2",
+  "mascara",
+  "other",
+  {
+   "he": "בית המשפט ב-Mascara קובע את מותו של Jacob MEDIONI, שגופתו לא זוהתה.",
+   "en": "The court at Mascara establishes the death of Jacob MEDIONI, whose body was never identified.",
+   "fr": "Le tribunal de Mascara fixe par jugement la mort de Jacob MEDIONI, dont le corps n’a jamais été identifié."
+  },
+  {
+   "d": [
+    "d106"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1921,
+  "06.04.1921",
+  "abc",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Anna BENLEB COHEN ו-Jacques BENAROER.",
+   "en": "Marriage of Anna BENLEB COHEN and Jacques BENAROER.",
+   "fr": "Mariage d’Anna BENLEB COHEN et de Jacques BENAROER."
+  },
+  {
+   "d": [
+    "d245"
+   ],
+   "w": [
+    "jbr"
+   ],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1921,
+  "14.04.1921",
+  "rtd",
+  "oran",
+  "birth",
+  {
+   "he": "לידת René Maklouf TEDGUI.",
+   "en": "Birth of René Maklouf TEDGUI.",
+   "fr": "Naissance de René Maklouf TEDGUI."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -33850,7 +38372,79 @@ const EVENTS=[
    "d": [
     "d230"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1921,
+  "23.11.1921",
+  "ee3",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Abraham MEDIONI ו-Thamar ACHOUR. קריאת השם שלה אינה בטוחה.",
+   "en": "Marriage of Abraham MEDIONI and Thamar ACHOUR. The reading of her name is uncertain.",
+   "fr": "Mariage d’Abraham MEDIONI et de Thamar ACHOUR. La lecture de son nom est incertaine."
+  },
+  {
+   "d": [
+    "d14"
+   ],
+   "w": [
+    "tac"
+   ],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1922,
+  "03.1922",
+  "pm",
+  "misserghin",
+  "war",
+  {
+   "he": "Messaoud MEDIONI מסיים את השירות במרוקו וחוזר ל-Misserghin.",
+   "en": "Messaoud MEDIONI ends his service in Morocco and returns to Misserghin.",
+   "fr": "Messaoud MEDIONI achève son service au Maroc et se retire à Misserghin."
+  },
+  {
+   "d": [
+    "d57"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1922,
+  "20.09.1922",
+  "dj2",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Diamante Jeanne EL MEDIONI ו-Maxime Victor GAURION.",
+   "fr": "Mariage de Diamante Jeanne EL MEDIONI et de Maxime Victor GAURION.",
+   "en": "The marriage of Diamante Jeanne EL MÉDIONI and Maxime Victor GAURION."
+  },
+  {
+   "d": [
+    "d266"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33870,6 +38464,58 @@ const EVENTS=[
    ],
    "w": [
     "chm"
+   ],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1923,
+  "20.02.1923",
+  "ra1",
+  "oran",
+  "marriage",
+  {
+   "he": "Rachel EL MEDIONI נישאה ל-Abraham BEN ATTAR.",
+   "fr": "Mariage de Rachel EL MEDIONI et d’Abraham BEN ATTAR.",
+   "en": "Rachel EL MÉDIONI marries Abraham BEN ATTAR."
+  },
+  {
+   "d": [
+    "d269",
+    "d273"
+   ],
+   "w": [
+    "aba"
+   ],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1923,
+  "08.08.1923",
+  "jsp",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Joseph MEDIONI ו-Maria Remedios SANCHEZ.",
+   "en": "Marriage of Joseph MEDIONI and Maria Remedios SANCHEZ.",
+   "fr": "Mariage de Joseph MEDIONI et de Maria Remedios SANCHEZ."
+  },
+  {
+   "d": [
+    "d19"
+   ],
+   "w": [
+    "mrs"
+   ],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -33890,6 +38536,11 @@ const EVENTS=[
    ],
    "w": [
     "mbh"
+   ],
+   "b": [
+    "MEDIONI",
+    "COHEN",
+    "BEN HAMOU"
    ]
   }
  ],
@@ -33910,6 +38561,9 @@ const EVENTS=[
    ],
    "w": [
     "mhg"
+   ],
+   "b": [
+    "BEN MOUHA"
    ]
   }
  ],
@@ -33930,6 +38584,9 @@ const EVENTS=[
    ],
    "w": [
     "jdm"
+   ],
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -33948,7 +38605,80 @@ const EVENTS=[
    "d": [
     "d229"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1925,
+  "08.1925",
+  "cec",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Cécile MEDIONI ו-David Adolphe MEDIONI.",
+   "en": "Marriage of Cécile MEDIONI and David Adolphe MEDIONI.",
+   "fr": "Mariage de Cécile MEDIONI et de David Adolphe MEDIONI."
+  },
+  {
+   "d": [
+    "d31"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1926,
+  "1926",
+  "mbh",
+  null,
+  "move",
+  {
+   "he": "מגורים ב-5 rue Lapasset, Mostaganem: Moïse BEN HAMOU, Esther MEDIONI.",
+   "en": "Living at 5 rue Lapasset, Mostaganem: Moïse BEN HAMOU, Esther MEDIONI.",
+   "fr": "Domicile, 5 rue Lapasset, Mostaganem : Moïse BEN HAMOU, Esther MEDIONI."
+  },
+  {
+   "d": [
+    "d74"
+   ],
+   "w": [
+    "es"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "BEN HAMOU",
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1926,
+  "05.01.1926",
+  "jo9",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Joseph EL MEDIONI ו-Lucie SCHEROUN.",
+   "fr": "Mariage de Joseph EL MEDIONI et de Lucie SCHEROUN.",
+   "en": "The marriage of Joseph EL MÉDIONI and Lucie SCHEROUN."
+  },
+  {
+   "d": [
+    "d267"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -33968,6 +38698,100 @@ const EVENTS=[
    ],
    "w": [
     "az"
+   ],
+   "b": [
+    "MEDIONI",
+    "COHEN",
+    "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1926,
+  "22.02.1926",
+  "mm6",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Maklouf Maxime EL MEDIONI ו-Suzanne Jeanne Adèle RESCHES.",
+   "fr": "Mariage de Maklouf Maxime EL MEDIONI et de Suzanne Jeanne Adèle RESCHES.",
+   "en": "The marriage of Maklouf Maxime EL MÉDIONI and Suzanne Jeanne Adèle RESCHES."
+  },
+  {
+   "d": [
+    "d268"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1926,
+  "30.06.1926",
+  "sbc",
+  null,
+  "marriage",
+  {
+   "he": "נישואי Samuel BENLEB COHEN.",
+   "en": "Marriage of Samuel BENLEB COHEN.",
+   "fr": "Mariage de Samuel BENLEB COHEN."
+  },
+  {
+   "d": [
+    "d244"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1926,
+  "07.1926",
+  "isr",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Israël MEDIONI ו-Sultana ACHACH.",
+   "en": "Marriage of Israël MEDIONI and Sultana ACHACH.",
+   "fr": "Mariage d’Israël MEDIONI et de Sultana ACHACH."
+  },
+  {
+   "d": [
+    "d18"
+   ],
+   "w": [
+    "sac"
+   ],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1926,
+  "09.12.1926",
+  "pbh",
+  null,
+  "birth",
+  {
+   "he": "לידת Paul BENHAMOU: 9 בדצמבר 1926, Mostaganem (סביר).",
+   "en": "Birth of Paul BENHAMOU: 9 December 1926, Mostaganem (likely).",
+   "fr": "Naissance de Paul BENHAMOU : 9 décembre 1926, Mostaganem (probable)."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "BEN HAMOU",
+    "MEDIONI"
    ]
   }
  ],
@@ -33986,7 +38810,34 @@ const EVENTS=[
    "d": [
     "d236"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1929,
+  "22.03.1929",
+  "ldm",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Zahrie Lydie MEDIONI.",
+   "en": "Birth of Zahrie Lydie MEDIONI.",
+   "fr": "Naissance de Zahrie Lydie MEDIONI."
+  },
+  {
+   "d": [
+    "d237"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "BENDAHAN"
+   ]
   }
  ],
  [
@@ -34006,6 +38857,10 @@ const EVENTS=[
    ],
    "w": [
     "ehz"
+   ],
+   "b": [
+    "COHEN",
+    "MEDIONI"
    ]
   }
  ],
@@ -34024,7 +38879,10 @@ const EVENTS=[
    "d": [
     "d59"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
   }
  ],
  [
@@ -34043,7 +38901,32 @@ const EVENTS=[
     "d175",
     "d176"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1930,
+  "01.04.1930",
+  "ra",
+  "boukanefis",
+  "work",
+  {
+   "he": "מקצוע: Raoul BEN MOUHA, סוחר ב-Boukanéfis, לפי העיתון.",
+   "en": "Occupation: Raoul BEN MOUHA, shopkeeper at Boukanéfis, says the newspaper.",
+   "fr": "Profession : Raoul BEN MOUHA, commerçant à Boukanéfis, d’après le journal."
+  },
+  {
+   "d": [
+    "d175"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
   }
  ],
  [
@@ -34063,6 +38946,59 @@ const EVENTS=[
    ],
    "w": [
     "cl"
+   ],
+   "b": [
+    "BEN MOUHA",
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1931,
+  "1931",
+  "mbh",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-6 rue de Paris, אוראן: Moïse BEN HAMOU, Esther MEDIONI, Paul BENHAMOU.",
+   "en": "Living at 6 rue de Paris, Oran: Moïse BEN HAMOU, Esther MEDIONI, Paul BENHAMOU.",
+   "fr": "Domicile, 6 rue de Paris, Oran : Moïse BEN HAMOU, Esther MEDIONI, Paul BENHAMOU."
+  },
+  {
+   "d": [
+    "d74"
+   ],
+   "w": [
+    "es",
+    "pbh"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "BEN HAMOU",
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1931,
+  "08.01.1931",
+  "lbh",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Lucien BENHAMOU.",
+   "en": "Birth of Lucien BENHAMOU.",
+   "fr": "Naissance de Lucien BENHAMOU."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU",
+    "MEDIONI"
    ]
   }
  ],
@@ -34081,7 +39017,11 @@ const EVENTS=[
    "d": [
     "d57"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -34097,7 +39037,97 @@ const EVENTS=[
   },
   {
    "d": [],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1933,
+  "1933",
+  "isr",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Israël MEDIONI, לפי עץ משפחה.",
+   "en": "Death of Israël MEDIONI, from a family tree.",
+   "fr": "Décès d’Israël MEDIONI, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1933,
+  "1933",
+  "rn1",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Reinette EL MEDIONI ו-Haïm Émile MADAR, לפי עץ משפחה.",
+   "en": "Marriage of Reinette EL MEDIONI and Haïm Émile MADAR, from a family tree.",
+   "fr": "Mariage de Reinette EL MEDIONI et de Haïm Émile MADAR, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1934,
+  "20.01.1934",
+  "pau",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Paulette BEN MOUHA.",
+   "en": "Birth of Paulette BEN MOUHA.",
+   "fr": "Naissance de Paulette BEN MOUHA."
+  },
+  {
+   "d": [
+    "d92"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA",
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1934,
+  "10.02.1934",
+  "al8",
+  "sceaux",
+  "marriage",
+  {
+   "he": "נישואי Alice EL MEDIONI ו-Louis André GUITTON ב-Sceaux שליד Paris. זו העדות המתועדת הראשונה למעבר הענף לצרפת.",
+   "fr": "Mariage d’Alice EL MEDIONI et de Louis André GUITTON à Sceaux, près de Paris. C’est la première preuve documentée du passage de cette branche en France.",
+   "en": "The marriage of Alice EL MÉDIONI and Louis André GUITTON at Sceaux near Paris, the first documented sign that this branch moved to France."
+  },
+  {
+   "d": [
+    "d261"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -34117,6 +39147,77 @@ const EVENTS=[
    ],
    "w": [
     "jsl"
+   ],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1934,
+  "29.08.1934",
+  "fxb",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי François Xavier BENYAYA ו-Marie CHOUKROUN, לפי עץ משפחה.",
+   "en": "Marriage of François Xavier BENYAYA and Marie CHOUKROUN, from a family tree.",
+   "fr": "Mariage de François Xavier BENYAYA et de Marie CHOUKROUN, d’après un arbre."
+  },
+  {
+   "d": [
+    "d240"
+   ],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1935,
+  "1935",
+  "jsp",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Joseph MEDIONI, לפי עץ משפחה.",
+   "en": "Death of Joseph MEDIONI, from a family tree.",
+   "fr": "Décès de Joseph MEDIONI, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1935,
+  "1935",
+  "mbh",
+  "paris",
+  "move",
+  {
+   "he": "מגורים ב-rue Basfroi, פריז: Moïse BEN HAMOU.",
+   "en": "Living at rue Basfroi, Paris: Moïse BEN HAMOU.",
+   "fr": "Domicile, rue Basfroi, Paris : Moïse BEN HAMOU."
+  },
+  {
+   "d": [
+    "d74"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "BEN HAMOU"
    ]
   }
  ],
@@ -34137,6 +39238,10 @@ const EVENTS=[
    ],
    "w": [
     "afb"
+   ],
+   "b": [
+    "COHEN",
+    "MEDIONI"
    ]
   }
  ],
@@ -34157,6 +39262,11 @@ const EVENTS=[
    ],
    "w": [
     "mbh"
+   ],
+   "b": [
+    "MEDIONI",
+    "COHEN",
+    "BEN HAMOU"
    ]
   }
  ],
@@ -34175,7 +39285,10 @@ const EVENTS=[
    "d": [
     "d58"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
   }
  ],
  [
@@ -34191,7 +39304,11 @@ const EVENTS=[
   },
   {
    "d": [],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA",
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -34211,6 +39328,10 @@ const EVENTS=[
    ],
    "w": [
     "ysl"
+   ],
+   "b": [
+    "COHEN",
+    "MEDIONI"
    ]
   }
  ],
@@ -34218,7 +39339,7 @@ const EVENTS=[
   1938,
   "03.01.1938",
   "ee2",
-  null,
+  "thiais",
   "burial",
   {
    "he": "Eliaou Isaac MEDIONI נקבר ב-Thiais, בן חמישים.",
@@ -34229,7 +39350,10 @@ const EVENTS=[
    "d": [
     "d182"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -34245,7 +39369,11 @@ const EVENTS=[
   },
   {
    "d": [],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA",
+    "ABEKACERA"
+   ]
   }
  ],
  [
@@ -34263,7 +39391,11 @@ const EVENTS=[
    "d": [
     "d57"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -34281,7 +39413,32 @@ const EVENTS=[
    "d": [
     "d58"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1939,
+  "11.09.1939",
+  "mbh",
+  "paris",
+  "war",
+  {
+   "he": "Moïse BEN HAMOU נקרא שוב לשירות.",
+   "en": "Moïse BEN HAMOU is called up again.",
+   "fr": "Moïse BEN HAMOU est rappelé à l’activité."
+  },
+  {
+   "d": [
+    "d74"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
   }
  ],
  [
@@ -34298,6 +39455,51 @@ const EVENTS=[
   {
    "d": [],
    "w": []
+  }
+ ],
+ [
+  1943,
+  "1943",
+  "zah",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Zahra MEDIONI, לפי עץ משפחה.",
+   "en": "Death of Zahra MEDIONI, from a family tree.",
+   "fr": "Décès de Zahra MEDIONI, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1943,
+  "1943",
+  "es",
+  "paris",
+  "move",
+  {
+   "he": "מגורים ב-24 rue des Martyrs, פריז: Esther MEDIONI.",
+   "en": "Living at 24 rue des Martyrs, Paris: Esther MEDIONI.",
+   "fr": "Domicile, 24 rue des Martyrs, Paris : Esther MEDIONI."
+  },
+  {
+   "d": [
+    "d110"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -34331,7 +39533,11 @@ const EVENTS=[
    "d": [
     "d35"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -34349,7 +39555,11 @@ const EVENTS=[
    "d": [
     "d35"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -34367,7 +39577,11 @@ const EVENTS=[
    "d": [
     "d62"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -34383,9 +39597,17 @@ const EVENTS=[
   },
   {
    "d": [
-    "d3"
+    "d3",
+    "d61",
+    "d110",
+    "d117"
    ],
-   "w": []
+   "w": [],
+   "k": "death",
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
@@ -34405,6 +39627,75 @@ const EVENTS=[
    ],
    "w": [
     "pel"
+   ],
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1945,
+  "06.12.1945",
+  "mo9",
+  null,
+  "death",
+  {
+   "he": "פטירת Moïse ABECASSERA ב-Fès.",
+   "en": "Death of Moïse ABECASSERA at Fès.",
+   "fr": "Décès de Moïse ABECASSERA à Fès."
+  },
+  {
+   "d": [
+    "d207"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1946,
+  "08.05.1946",
+  "dj2",
+  "oran",
+  "other",
+  {
+   "he": "בית המשפט באוראן קובע איך כותבים את שם בעלה של Diamante Jeanne: GAURION.",
+   "en": "The court at Oran settles the spelling of Diamante Jeanne’s married name: GAURION.",
+   "fr": "Le tribunal d’Oran fixe l’orthographe du nom du mari de Diamante Jeanne : GAURION."
+  },
+  {
+   "d": [
+    "d266"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1946,
+  "06.07.1946",
+  "luc",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Lucie ABEKACERA ו-René Maklouf TEDGUI.",
+   "en": "Marriage of Lucie ABEKACERA and René Maklouf TEDGUI.",
+   "fr": "Mariage de Lucie ABEKACERA et de René Maklouf TEDGUI."
+  },
+  {
+   "d": [],
+   "w": [
+    "rtd"
+   ],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
    ]
   }
  ],
@@ -34423,7 +39714,56 @@ const EVENTS=[
    "d": [
     "d37"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1951,
+  "17.11.1951",
+  "ee3",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Abraham MEDIONI.",
+   "en": "Death of Abraham MEDIONI.",
+   "fr": "Décès d’Abraham MEDIONI."
+  },
+  {
+   "d": [
+    "d14"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1952,
+  "1952",
+  "fxb",
+  null,
+  "war",
+  {
+   "he": "François Xavier BENYAYA, ז׳נדרם, מקבל את המדליה הצבאית.",
+   "en": "François Xavier BENYAYA, a gendarme, receives the Médaille militaire.",
+   "fr": "François Xavier BENYAYA, gendarme, reçoit la médaille militaire."
+  },
+  {
+   "d": [
+    "d240"
+   ],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -34441,7 +39781,32 @@ const EVENTS=[
    "d": [
     "d54"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1953,
+  "26.11.1953",
+  "abc",
+  "paris",
+  "death",
+  {
+   "he": "פטירת Anna BENLEB COHEN.",
+   "en": "Death of Anna BENLEB COHEN.",
+   "fr": "Décès d’Anna BENLEB COHEN."
+  },
+  {
+   "d": [
+    "d245"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
   }
  ],
  [
@@ -34459,7 +39824,55 @@ const EVENTS=[
    "d": [
     "d10"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1958,
+  "1958",
+  "fxb",
+  null,
+  "other",
+  {
+   "he": "François Xavier BENYAYA מחליף את שם משפחתו ל-JAVIER.",
+   "en": "François Xavier BENYAYA changes his surname to JAVIER.",
+   "fr": "François Xavier BENYAYA change son nom en JAVIER."
+  },
+  {
+   "d": [
+    "d240"
+   ],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1959,
+  "05.07.1959",
+  "s76",
+  "frenda",
+  "death",
+  {
+   "he": "פטירת Messaoud MEDIONI.",
+   "en": "Death of Messaoud MEDIONI.",
+   "fr": "Décès de Messaoud MEDIONI."
+  },
+  {
+   "d": [
+    "d186"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -34480,6 +39893,27 @@ const EVENTS=[
  ],
  [
   1962,
+  "1962",
+  "mb9",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Moïse BEDDOK, לפי שני עצי משפחה.",
+   "en": "Death of Moïse BEDDOK, from two family trees.",
+   "fr": "Décès de Moïse BEDDOK, d’après deux arbres."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1962,
   "12.01.1962",
   "far",
   "misserghin",
@@ -34493,770 +39927,148 @@ const EVENTS=[
    "d": [
     "d28"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
-  1972,
-  "1972",
-  "pm",
+  1962,
+  "03.1962",
+  "sy",
   null,
-  "death",
+  "move",
   {
-   "he": "Messaoud MEDIONI נפטר. השנה לפי אילן ב-Geneanet.",
-   "en": "Messaoud MEDIONI dies. The year is from a Geneanet tree.",
-   "fr": "Mort de Messaoud MEDIONI. Année donnée par un arbre Geneanet."
+   "he": "Sylviane BEN MOUHA עוזבת את אלג׳יריה לצרפת, לפי המשפחה.",
+   "en": "Sylviane BEN MOUHA leaves Algeria for France, as the family recalls.",
+   "fr": "Sylviane BEN MOUHA quitte l’Algérie pour la France, d’après la famille."
   },
   {
-   "d": [],
-   "w": []
+   "d": [
+    "d79"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA",
+    "ABEKACERA"
+   ]
   }
  ],
  [
-  1977,
-  "1977",
-  "cl",
+  1962,
+  "07.1962",
+  "ge",
   null,
-  "death",
+  "move",
   {
-   "he": "Clothilde ABEKACERA נפטרת.",
-   "en": "Clothilde ABEKACERA dies.",
-   "fr": "Mort de Clothilde ABEKACERA."
-  },
-  {
-   "d": [],
-   "w": []
-  }
- ],
- [
-  1980,
-  "~1980",
-  "az",
-  null,
-  "death",
-  {
-   "he": "Alice Aziza BENDAHAN נפטרת.",
-   "en": "Alice Aziza BENDAHAN dies.",
-   "fr": "Mort d’Alice Aziza BENDAHAN."
-  },
-  {
-   "d": [],
-   "w": []
-  }
- ],
- [
-  1990,
-  "27.04.1990",
-  "mac",
-  "bobigny",
-  "death",
-  {
-   "he": "פטירת Marie COHEN.",
-   "en": "Death of Marie COHEN.",
-   "fr": "Décès de Marie COHEN."
+   "he": "Nehamia Georges MEDIONI עוזב את אלג׳יריה לצרפת, לפי המשפחה.",
+   "en": "Nehamia Georges MEDIONI leaves Algeria for France, as the family recalls.",
+   "fr": "Nehamia Georges MEDIONI quitte l’Algérie pour la France, d’après la famille."
   },
   {
    "d": [
-    "d141"
+    "d79"
    ],
-   "w": []
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "BENDAHAN"
+   ]
   }
  ],
  [
-  1990,
-  "20.06.1990",
-  "pel",
-  "brie",
-  "death",
-  {
-   "he": "פטירת Paul ELISCHER.",
-   "en": "Death of Paul ELISCHER.",
-   "fr": "Décès de Paul ELISCHER."
-  },
-  {
-   "d": [
-    "d138"
-   ],
-   "w": []
-  }
- ],
- [
-  1993,
-  "22.02.1993",
-  "esa",
-  "saintouen",
-  "death",
-  {
-   "he": "פטירת Esther ABEKACERA.",
-   "en": "Death of Esther ABEKACERA.",
-   "fr": "Décès d’Esther ABEKACERA."
-  },
-  {
-   "d": [
-    "d137"
-   ],
-   "w": []
-  }
- ],
- [
-  1994,
-  "11.08.1994",
-  "rac",
-  "aix",
-  "death",
-  {
-   "he": "פטירת Rachel COHEN.",
-   "en": "Death of Rachel COHEN.",
-   "fr": "Décès de Rachel COHEN."
-  },
-  {
-   "d": [
-    "d140"
-   ],
-   "w": []
-  }
- ],
- [
-  1994,
-  "02.10.1994",
-  "chc",
-  "aix",
-  "death",
-  {
-   "he": "פטירת Charles COHEN.",
-   "en": "Death of Charles COHEN.",
-   "fr": "Décès de Charles COHEN."
-  },
-  {
-   "d": [
-    "d142"
-   ],
-   "w": []
-  }
- ],
- [
-  1996,
-  "1996",
-  "lbh",
-  "bagneux",
-  "burial",
-  {
-   "he": "קבורת Lucien BENHAMOU.",
-   "en": "Lucien BENHAMOU is buried.",
-   "fr": "Inhumation de Lucien BENHAMOU."
-  },
-  {
-   "d": [
-    "d128"
-   ],
-   "w": []
-  }
- ],
- [
-  1996,
-  "25.11.1996",
-  "lbh",
+  1963,
+  "22.02.1963",
+  "es",
   "paris",
-  "death",
+  "other",
   {
-   "he": "פטירת Lucien BENHAMOU.",
-   "en": "Death of Lucien BENHAMOU.",
-   "fr": "Décès de Lucien BENHAMOU."
+   "he": "בית משפט בפריז מצהיר על מותה של Esther MEDIONI. ב-8 במאי פסק הדין נרשם ברובע התשיעי.",
+   "en": "A Paris court declares Esther MEDIONI dead. The ruling is entered in the 9th arrondissement on 8 May.",
+   "fr": "Le tribunal de la Seine déclare le décès d’Esther MEDIONI. Le jugement est transcrit dans le 9e arrondissement le 8 mai."
   },
   {
    "d": [
-    "d135"
+    "d122"
    ],
-   "w": []
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
-  2000,
-  "16.02.2000",
-  "pbh",
-  "boulogne",
-  "death",
+  1965,
+  "26.03.1965",
+  "es",
+  "paris",
+  "other",
   {
-   "he": "פטירת Paul BENHAMOU.",
-   "en": "Death of Paul BENHAMOU.",
-   "fr": "Décès de Paul BENHAMOU."
+   "he": "צרפת מכירה ב-Esther MEDIONI כמי שמתה למען צרפת.",
+   "en": "France recognises Esther MEDIONI as having died for France.",
+   "fr": "Esther MEDIONI est reconnue « Mort pour la France »."
   },
   {
    "d": [
-    "d134"
+    "d122"
    ],
-   "w": []
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
-  2002,
-  "28.05.2002",
-  "jqm",
-  "bondy",
-  "death",
-  {
-   "he": "Jacques Isaac מת ב-Bondy, בן 75.",
-   "en": "Jacques Isaac dies at Bondy, aged 75.",
-   "fr": "Jacques Isaac meurt à Bondy, à 75 ans."
-  },
-  {
-   "d": [
-    "d236"
-   ],
-   "w": []
-  }
- ],
- [
-  2002,
-  "28.10.2002",
-  "jpi",
-  null,
-  "death",
-  {
-   "he": "Jean Pierre Isaac MAUBAN נפטר במרסיי, בגיל 63.",
-   "en": "Jean Pierre Isaac MAUBAN dies at Marseille, aged 63.",
-   "fr": "Mort de Jean Pierre Isaac MAUBAN à Marseille, à 63 ans."
-  },
-  {
-   "d": [],
-   "w": []
-  }
- ],
- [
-  2007,
-  "04.09.2007",
+  1967,
+  "1967–1969",
   "es",
   null,
-  "context",
+  "other",
   {
-   "he": "צו בעיתון הרשמי הצרפתי מורה לתקן את תעודת הפטירה של Esther ולהוסיף לה את הכיתוב \"מת בגירוש\".",
-   "en": "An order in the French official journal directs that Esther’s death record be corrected and the mention \"Died in deportation\" added.",
-   "fr": "Un arrêté au Journal officiel ordonne la rectification de l’acte de décès d’Esther et l’apposition de la mention « Mort en déportation »."
+   "he": "מישהו מברר על גורלה של Esther בארכיון שבגרמניה, ונפתח שם תיק על שמה.",
+   "en": "Someone asks the archives in Germany about Esther’s fate, and a file is opened in her name.",
+   "fr": "Quelqu’un se renseigne sur le sort d’Esther aux archives d’Allemagne, où un dossier est ouvert à son nom."
   },
   {
    "d": [
-    "d3"
+    "d77"
    ],
-   "w": []
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
-  2016,
-  "09.02.2016",
-  "luc",
-  "paris",
+  1968,
+  "26.05.1968",
+  "ram",
+  null,
   "death",
   {
-   "he": "Lucie מתה בפריז, בת 90.",
-   "en": "Lucie dies at Paris, aged 90.",
-   "fr": "Lucie meurt à Paris, à 90 ans."
+   "he": "פטירת Rachel MEDIONI.",
+   "en": "Death of Rachel MEDIONI.",
+   "fr": "Décès de Rachel MEDIONI."
   },
   {
    "d": [
-    "d229"
+    "d143"
    ],
-   "w": []
-  }
- ],
- [
-  2023,
-  "27.01.2023",
-  "ldm",
-  "paris",
-  "death",
-  {
-   "he": "פטירת Zahrie Lydie MEDIONI.",
-   "en": "Death of Zahrie Lydie MEDIONI.",
-   "fr": "Décès de Zahrie Lydie MEDIONI."
-  },
-  {
-   "d": [
-    "d237"
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ],
-   "w": []
-  }
- ],
- [
-  2025,
-  "21.01.2025",
-  "pau",
-  "paris",
-  "death",
-  {
-   "he": "פטירת Paulette BEN MOUHA.",
-   "en": "Death of Paulette BEN MOUHA.",
-   "fr": "Décès de Paulette BEN MOUHA."
-  },
-  {
-   "d": [
-    "d133"
-   ],
-   "w": []
-  }
- ],
- [
-  2025,
-  "04.07.2025",
-  "ge",
-  "toulouse",
-  "death",
-  {
-   "he": "Nehamia Georges MEDIONI נפטר בטולוז בגיל תשעים ושלוש. רישום 1536.",
-   "en": "Nehamia Georges MEDIONI dies at Toulouse, aged ninety-three. Act 1536.",
-   "fr": "Nehamia Georges MEDIONI meurt à Toulouse, à quatre-vingt-treize ans. Acte 1536."
-  },
-  {
-   "d": [],
-   "w": []
-  }
- ],
- [
-  2025,
-  "22.10.2025",
-  "sy",
-  "storens",
-  "death",
-  {
-   "he": "Sylviane BEN MOUHA נפטרת ב-Saint-Orens-de-Gameville, שלושה חודשים וחצי אחרי בעלה. רישום 135.",
-   "en": "Sylviane BEN MOUHA dies at Saint-Orens-de-Gameville, three and a half months after her husband. Act 135.",
-   "fr": "Sylviane BEN MOUHA meurt à Saint-Orens-de-Gameville, trois mois et demi après son mari. Acte 135."
-  },
-  {
-   "d": [],
-   "w": []
-  }
- ],
- [
-  1857,
-  "28.01.1857",
-  "aem",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Abraham EL MEDIONI, בנו של Joseph ושל Rachel GABISSON.",
-   "fr": "Naissance d’Abraham EL MEDIONI, fils de Joseph et de Rachel GABISSON.",
-   "en": "Birth of Abraham EL MÉDIONI, son of Joseph and Rachel GABISSON."
-  },
-  {
-   "d": [
-    "d257"
-   ],
-   "w": []
-  }
- ],
- [
-  1861,
-  "20.01.1861",
-  "jue",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Judas EL MEDIONI ב-Oran, ברחוב Mustapha Ismaël.",
-   "fr": "Naissance de Judas EL MEDIONI à Oran, rue Mustapha Ismaël.",
-   "en": "Birth of Judas EL MÉDIONI at Oran, in rue Mustapha Ismaël."
-  },
-  {
-   "d": [
-    "d258"
-   ],
-   "w": []
-  }
- ],
- [
-  1863,
-  "23.07.1863",
-  "jel",
-  "oran",
-  "death",
-  {
-   "he": "פטירת Joseph EL MEDIONI ב-Oran, כפי שרשומה בתעודת הנישואין של בנו ב-1888.",
-   "fr": "Décès de Joseph EL MEDIONI à Oran, tel que l’indique l’acte de mariage de son fils en 1888.",
-   "en": "Death of Joseph EL MÉDIONI at Oran, as given in his son’s marriage act of 1888."
-  },
-  {
-   "d": [
-    "d257"
-   ],
-   "w": []
-  }
- ],
- [
-  1888,
-  "29.08.1888",
-  "aem",
-  "oran",
-  "marriage",
-  {
-   "he": "Abraham EL MEDIONI נושא את Esther BEN OLLIEL ב-Oran. שתי האמהות נוכחות ומסכימות.",
-   "fr": "Abraham EL MEDIONI épouse Esther BEN OLLIEL à Oran. Les deux mères sont présentes et consentantes.",
-   "en": "Abraham EL MÉDIONI marries Esther BEN OLLIEL at Oran. Both mothers are present and consenting."
-  },
-  {
-   "d": [
-    "d257"
-   ],
-   "w": []
-  }
- ],
- [
-  1888,
-  "29.08.1888",
-  "ebo",
-  "oran",
-  "marriage",
-  {
-   "he": "נישואי Esther BEN OLLIEL ו-Abraham EL MEDIONI.",
-   "fr": "Mariage d’Esther BEN OLLIEL et d’Abraham EL MEDIONI.",
-   "en": "The marriage of Esther BEN OLLIEL and Abraham EL MÉDIONI."
-  },
-  {
-   "d": [
-    "d257"
-   ],
-   "w": []
-  }
- ],
- [
-  1889,
-  "20.08.1889",
-  "ra9",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Rachel EL MEDIONI, בתם הבכורה של Abraham ו-Esther.",
-   "fr": "Naissance de Rachel EL MEDIONI, fille aînée d’Abraham et d’Esther.",
-   "en": "The birth of Rachel EL MÉDIONI, the eldest daughter of Abraham and Esther."
-  },
-  {
-   "d": [
-    "d260"
-   ],
-   "w": []
-  }
- ],
- [
-  1898,
-  "26.04.1898",
-  "al8",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Alice EL MEDIONI.",
-   "fr": "Naissance d’Alice EL MEDIONI.",
-   "en": "The birth of Alice EL MÉDIONI."
-  },
-  {
-   "d": [
-    "d261"
-   ],
-   "w": []
-  }
- ],
- [
-  1900,
-  "16.04.1900",
-  "mg0",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Messaoud Georges EL MEDIONI.",
-   "fr": "Naissance de Messaoud Georges EL MEDIONI.",
-   "en": "The birth of Messaoud Georges EL MÉDIONI."
-  },
-  {
-   "d": [
-    "d262"
-   ],
-   "w": []
-  }
- ],
- [
-  1907,
-  "20.06.1907",
-  "ra9",
-  "oran",
-  "marriage",
-  {
-   "he": "נישואי Rachel EL MEDIONI ו-Jacob BEN BANOUN, לפי הערת השוליים בתעודת לידתה.",
-   "fr": "Mariage de Rachel EL MEDIONI et de Jacob BEN BANOUN, d’après la mention marginale de son acte de naissance.",
-   "en": "The marriage of Rachel EL MÉDIONI and Jacob BEN BANOUN, by the margin note on her birth act."
-  },
-  {
-   "d": [
-    "d260"
-   ],
-   "w": []
-  }
- ],
- [
-  1934,
-  "10.02.1934",
-  "al8",
-  "sceaux",
-  "marriage",
-  {
-   "he": "נישואי Alice EL MEDIONI ו-Louis André GUITTON ב-Sceaux שליד Paris. זו העדות המתועדת הראשונה למעבר הענף לצרפת.",
-   "fr": "Mariage d’Alice EL MEDIONI et de Louis André GUITTON à Sceaux, près de Paris. C’est la première preuve documentée du passage de cette branche en France.",
-   "en": "The marriage of Alice EL MÉDIONI and Louis André GUITTON at Sceaux near Paris, the first documented sign that this branch moved to France."
-  },
-  {
-   "d": [
-    "d261"
-   ],
-   "w": []
-  }
- ],
- [
-  1891,
-  "21.02.1891",
-  "gl1",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Guenouna Léonie EL MEDIONI.",
-   "fr": "Naissance de Guenouna Léonie EL MEDIONI.",
-   "en": "The birth of Guenouna Léonie EL MÉDIONI."
-  },
-  {
-   "d": [
-    "d263"
-   ],
-   "w": []
-  }
- ],
- [
-  1897,
-  "13.05.1897",
-  "jo0",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Joseph EL MEDIONI, בנם של Chaloum ושל Djohar HAZIZA.",
-   "fr": "Naissance de Joseph EL MEDIONI, fils de Chaloum et de Djohar HAZIZA.",
-   "en": "The birth of Joseph EL MÉDIONI, son of Chaloum and Djohar HAZIZA."
-  },
-  {
-   "d": [
-    "d265"
-   ],
-   "w": []
-  }
- ],
- [
-  1903,
-  "27.08.1903",
-  "re3",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Rahmona Éliane EL MEDIONI, הצעירה בשמונת הילדים.",
-   "fr": "Naissance de Rahmona Éliane EL MEDIONI, la dernière des huit enfants.",
-   "en": "The birth of Rahmona Éliane EL MÉDIONI, the youngest of the eight children."
-  },
-  {
-   "d": [
-    "d264"
-   ],
-   "w": []
-  }
- ],
- [
-  1910,
-  "22.06.1910",
-  "gl1",
-  "oran",
-  "marriage",
-  {
-   "he": "נישואי Guenouna Léonie EL MEDIONI ו-Maklouf BEN HAMOU, לפי הערת השוליים בתעודת לידתה.",
-   "fr": "Mariage de Guenouna Léonie EL MEDIONI et de Maklouf BEN HAMOU, d’après la mention marginale de son acte de naissance.",
-   "en": "The marriage of Guenouna Léonie EL MÉDIONI and Maklouf BEN HAMOU, by the margin note on her birth act."
-  },
-  {
-   "d": [
-    "d263"
-   ],
-   "w": []
-  }
- ],
- [
-  1892,
-  "12.06.1892",
-  "dj2",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Diamante Jeanne EL MEDIONI.",
-   "fr": "Naissance de Diamante Jeanne EL MEDIONI.",
-   "en": "The birth of Diamante Jeanne EL MÉDIONI."
-  },
-  {
-   "d": [
-    "d266"
-   ],
-   "w": []
-  }
- ],
- [
-  1894,
-  "18.09.1894",
-  "jo9",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Joseph EL MEDIONI.",
-   "fr": "Naissance de Joseph EL MEDIONI.",
-   "en": "The birth of Joseph EL MÉDIONI."
-  },
-  {
-   "d": [
-    "d267"
-   ],
-   "w": []
-  }
- ],
- [
-  1896,
-  "17.01.1896",
-  "mm6",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Maklouf Maxime EL MEDIONI.",
-   "fr": "Naissance de Maklouf Maxime EL MEDIONI.",
-   "en": "The birth of Maklouf Maxime EL MÉDIONI."
-  },
-  {
-   "d": [
-    "d268"
-   ],
-   "w": []
-  }
- ],
- [
-  1922,
-  "20.09.1922",
-  "dj2",
-  "oran",
-  "marriage",
-  {
-   "he": "נישואי Diamante Jeanne EL MEDIONI ו-Maxime Victor GAURION.",
-   "fr": "Mariage de Diamante Jeanne EL MEDIONI et de Maxime Victor GAURION.",
-   "en": "The marriage of Diamante Jeanne EL MÉDIONI and Maxime Victor GAURION."
-  },
-  {
-   "d": [
-    "d266"
-   ],
-   "w": []
-  }
- ],
- [
-  1926,
-  "05.01.1926",
-  "jo9",
-  "oran",
-  "marriage",
-  {
-   "he": "נישואי Joseph EL MEDIONI ו-Lucie SCHEROUN.",
-   "fr": "Mariage de Joseph EL MEDIONI et de Lucie SCHEROUN.",
-   "en": "The marriage of Joseph EL MÉDIONI and Lucie SCHEROUN."
-  },
-  {
-   "d": [
-    "d267"
-   ],
-   "w": []
-  }
- ],
- [
-  1926,
-  "22.02.1926",
-  "mm6",
-  "oran",
-  "marriage",
-  {
-   "he": "נישואי Maklouf Maxime EL MEDIONI ו-Suzanne Jeanne Adèle RESCHES.",
-   "fr": "Mariage de Maklouf Maxime EL MEDIONI et de Suzanne Jeanne Adèle RESCHES.",
-   "en": "The marriage of Maklouf Maxime EL MÉDIONI and Suzanne Jeanne Adèle RESCHES."
-  },
-  {
-   "d": [
-    "d268"
-   ],
-   "w": []
-  }
- ],
- [
-  1895,
-  "18.05.1895",
-  "ra1",
-  "oran",
-  "birth",
-  {
-   "he": "Rachel EL MEDIONI נולדה ב-Oran.",
-   "fr": "Naissance de Rachel EL MEDIONI à Oran.",
-   "en": "Rachel EL MÉDIONI is born at Oran."
-  },
-  {
-   "d": [
-    "d269"
-   ],
-   "w": []
-  }
- ],
- [
-  1897,
-  "15.06.1897",
-  "jo0",
-  "oran",
-  "death",
-  {
-   "he": "Joseph EL MEDIONI נפטר בן חודש.",
-   "fr": "Mort de Joseph EL MEDIONI, âgé d’un mois.",
-   "en": "Joseph EL MÉDIONI dies at a month old."
-  },
-  {
-   "d": [
-    "d271"
-   ],
-   "w": []
-  }
- ],
- [
-  1899,
-  "22.04.1899",
-  "rn1",
-  "oran",
-  "birth",
-  {
-   "he": "Reinette EL MEDIONI נולדה ב-Oran.",
-   "fr": "Naissance de Reinette EL MEDIONI à Oran.",
-   "en": "Reinette EL MÉDIONI is born at Oran."
-  },
-  {
-   "d": [
-    "d270"
-   ],
-   "w": []
-  }
- ],
- [
-  1923,
-  "20.02.1923",
-  "ra1",
-  "oran",
-  "marriage",
-  {
-   "he": "Rachel EL MEDIONI נישאה ל-Abraham BEN ATTAR.",
-   "fr": "Mariage de Rachel EL MEDIONI et d’Abraham BEN ATTAR.",
-   "en": "Rachel EL MÉDIONI marries Abraham BEN ATTAR."
-  },
-  {
-   "d": [
-    "d269",
-    "d273"
-   ],
-   "w": []
+   "q": 1
   }
  ],
  [
@@ -35274,25 +40086,478 @@ const EVENTS=[
    "d": [
     "d272"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
-  1885,
-  "22.07.1885",
-  "aba",
-  "aintemouchent",
-  "birth",
+  1972,
+  "12.11.1972",
+  "pm",
+  "bondy",
+  "death",
   {
-   "he": "Abraham BEN ATTAR נולד ב-Aïn-Témouchent.",
-   "fr": "Naissance d’Abraham BEN ATTAR à Aïn-Témouchent.",
-   "en": "Abraham BEN ATTAR is born at Aïn-Témouchent."
+   "he": "פטירת Messaoud MEDIONI ב-Bondy, לפי עץ של קרוב משפחה.",
+   "en": "Death of Messaoud MEDIONI at Bondy, from a relative’s family tree.",
+   "fr": "Décès de Messaoud MEDIONI à Bondy, d’après l’arbre d’un parent."
+  },
+  {
+   "d": [],
+   "w": [],
+   "q": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1977,
+  "10.02.1977",
+  "cl",
+  null,
+  "death",
+  {
+   "he": "Clothilde ABEKACERA נפטרת.",
+   "en": "Clothilde ABEKACERA dies.",
+   "fr": "Mort de Clothilde ABEKACERA."
+  },
+  {
+   "d": [],
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1980,
+  "~1980",
+  "az",
+  null,
+  "death",
+  {
+   "he": "Alice Aziza BENDAHAN נפטרת.",
+   "en": "Alice Aziza BENDAHAN dies.",
+   "fr": "Mort d’Alice Aziza BENDAHAN."
+  },
+  {
+   "d": [],
+   "w": [],
+   "b": [
+    "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1990,
+  "1990",
+  "rm8",
+  null,
+  "death",
+  {
+   "he": "פטירת Rachel Marcelle MEDIONI ב-Saintry-sur-Seine.",
+   "en": "Death of Rachel Marcelle MEDIONI at Saintry-sur-Seine.",
+   "fr": "Décès de Rachel Marcelle MEDIONI à Saintry-sur-Seine."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1990,
+  "27.04.1990",
+  "mac",
+  "bobigny",
+  "death",
+  {
+   "he": "פטירת Marie COHEN.",
+   "en": "Death of Marie COHEN.",
+   "fr": "Décès de Marie COHEN."
   },
   {
    "d": [
-    "d273"
+    "d141"
    ],
-   "w": []
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1990,
+  "20.06.1990",
+  "pel",
+  "brie",
+  "death",
+  {
+   "he": "פטירת Paul ELISCHER.",
+   "en": "Death of Paul ELISCHER.",
+   "fr": "Décès de Paul ELISCHER."
+  },
+  {
+   "d": [
+    "d138"
+   ],
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1992,
+  "26.05.1992",
+  "lbh",
+  "paris",
+  "other",
+  {
+   "he": "Lucien BENHAMOU ממלא ביד ושם דף עד לזכר אמו Esther.",
+   "en": "Lucien BENHAMOU fills in a Page of Testimony at Yad Vashem for his mother Esther.",
+   "fr": "Lucien BENHAMOU remplit à Yad Vashem une Feuille de témoignage pour sa mère Esther."
+  },
+  {
+   "d": [
+    "d61"
+   ],
+   "w": [
+    "es"
+   ],
+   "a": 1,
+   "b": [
+    "BEN HAMOU",
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1993,
+  "22.02.1993",
+  "esa",
+  "saintouen",
+  "death",
+  {
+   "he": "פטירת Esther ABEKACERA.",
+   "en": "Death of Esther ABEKACERA.",
+   "fr": "Décès d’Esther ABEKACERA."
+  },
+  {
+   "d": [
+    "d137"
+   ],
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1994,
+  "11.08.1994",
+  "rac",
+  "aix",
+  "death",
+  {
+   "he": "פטירת Rachel COHEN.",
+   "en": "Death of Rachel COHEN.",
+   "fr": "Décès de Rachel COHEN."
+  },
+  {
+   "d": [
+    "d140"
+   ],
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1994,
+  "02.10.1994",
+  "chc",
+  "aix",
+  "death",
+  {
+   "he": "פטירת Charles COHEN.",
+   "en": "Death of Charles COHEN.",
+   "fr": "Décès de Charles COHEN."
+  },
+  {
+   "d": [
+    "d142"
+   ],
+   "w": [],
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1995,
+  "1995",
+  "mr9",
+  null,
+  "death",
+  {
+   "he": "פטירת Marie BEDDOK ב-Épinay-sur-Seine.",
+   "en": "Death of Marie BEDDOK at Épinay-sur-Seine.",
+   "fr": "Décès de Marie BEDDOK à Épinay-sur-Seine."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1996,
+  "25.11.1996",
+  "lbh",
+  "paris",
+  "death",
+  {
+   "he": "פטירת Lucien BENHAMOU.",
+   "en": "Death of Lucien BENHAMOU.",
+   "fr": "Décès de Lucien BENHAMOU."
+  },
+  {
+   "d": [
+    "d135",
+    "d128"
+   ],
+   "w": [],
+   "b": [
+    "BEN HAMOU",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  2000,
+  "16.02.2000",
+  "pbh",
+  "boulogne",
+  "death",
+  {
+   "he": "פטירת Paul BENHAMOU.",
+   "en": "Death of Paul BENHAMOU.",
+   "fr": "Décès de Paul BENHAMOU."
+  },
+  {
+   "d": [
+    "d134"
+   ],
+   "w": [],
+   "b": [
+    "BEN HAMOU",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  2002,
+  "28.05.2002",
+  "jqm",
+  "bondy",
+  "death",
+  {
+   "he": "Jacques Isaac מת ב-Bondy, בן 75.",
+   "en": "Jacques Isaac dies at Bondy, aged 75.",
+   "fr": "Jacques Isaac meurt à Bondy, à 75 ans."
+  },
+  {
+   "d": [
+    "d236"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  2002,
+  "28.10.2002",
+  "jpi",
+  "marseille",
+  "death",
+  {
+   "he": "Jean Pierre Isaac MAUBAN נפטר במרסיי, בגיל 63.",
+   "en": "Jean Pierre Isaac MAUBAN dies at Marseille, aged 63.",
+   "fr": "Mort de Jean Pierre Isaac MAUBAN à Marseille, à 63 ans."
+  },
+  {
+   "d": [],
+   "w": [],
+   "b": [
+    "BEN MOUHA",
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  2007,
+  "04.09.2007",
+  "es",
+  null,
+  "context",
+  {
+   "he": "צו בעיתון הרשמי הצרפתי מורה לתקן את תעודת הפטירה של Esther ולהוסיף לה את הכיתוב \"מת בגירוש\".",
+   "en": "An order in the French official journal directs that Esther’s death record be corrected and the mention \"Died in deportation\" added.",
+   "fr": "Un arrêté au Journal officiel ordonne la rectification de l’acte de décès d’Esther et l’apposition de la mention « Mort en déportation »."
+  },
+  {
+   "d": [
+    "d3"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  2016,
+  "09.02.2016",
+  "luc",
+  "paris",
+  "death",
+  {
+   "he": "Lucie מתה בפריז, בת 90.",
+   "en": "Lucie dies at Paris, aged 90.",
+   "fr": "Lucie meurt à Paris, à 90 ans."
+  },
+  {
+   "d": [
+    "d229"
+   ],
+   "w": [],
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  2023,
+  "27.01.2023",
+  "ldm",
+  null,
+  "death",
+  {
+   "he": "פטירת Zahrie Lydie MEDIONI ב-Le Port-Marly.",
+   "en": "Death of Zahrie Lydie MEDIONI at Le Port-Marly.",
+   "fr": "Décès de Zahrie Lydie MEDIONI au Port-Marly."
+  },
+  {
+   "d": [
+    "d237"
+   ],
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  2023,
+  "02.05.2023",
+  "rtd",
+  null,
+  "death",
+  {
+   "he": "פטירת René Maklouf TEDGUI, לפי עץ משפחה.",
+   "en": "Death of René Maklouf TEDGUI, from a family tree.",
+   "fr": "Décès de René Maklouf TEDGUI, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  2025,
+  "21.01.2025",
+  "pau",
+  "paris",
+  "death",
+  {
+   "he": "פטירת Paulette BEN MOUHA.",
+   "en": "Death of Paulette BEN MOUHA.",
+   "fr": "Décès de Paulette BEN MOUHA."
+  },
+  {
+   "d": [
+    "d133"
+   ],
+   "w": [],
+   "b": [
+    "BEN MOUHA",
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  2025,
+  "04.07.2025",
+  "ge",
+  "toulouse",
+  "death",
+  {
+   "he": "Nehamia Georges MEDIONI נפטר בטולוז בגיל תשעים ושלוש. רישום 1536.",
+   "en": "Nehamia Georges MEDIONI dies at Toulouse, aged ninety-three. Act 1536.",
+   "fr": "Nehamia Georges MEDIONI meurt à Toulouse, à quatre-vingt-treize ans. Acte 1536."
+  },
+  {
+   "d": [],
+   "w": [],
+   "b": [
+    "MEDIONI",
+    "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  2025,
+  "22.10.2025",
+  "sy",
+  "storens",
+  "death",
+  {
+   "he": "Sylviane BEN MOUHA נפטרת ב-Saint-Orens-de-Gameville, שלושה חודשים וחצי אחרי בעלה. רישום 135.",
+   "en": "Sylviane BEN MOUHA dies at Saint-Orens-de-Gameville, three and a half months after her husband. Act 135.",
+   "fr": "Sylviane BEN MOUHA meurt à Saint-Orens-de-Gameville, trois mois et demi après son mari. Acte 135."
+  },
+  {
+   "d": [],
+   "w": [],
+   "b": [
+    "BEN MOUHA",
+    "ABEKACERA"
+   ]
   }
  ]
 ];
