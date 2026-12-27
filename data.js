@@ -16321,9 +16321,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "אשתו של Eliaou MEDIONI ואימה של Fortunée. לא ידוע אם הייתה קרובה של Hanna או של Sultana TOUBOUL.",
-   "en": "Wife of Eliaou MEDIONI and mother of Fortunée. Whether she was related to Hanna or Sultana TOUBOUL is unknown.",
-   "fr": "Épouse d’Eliaou MEDIONI et mère de Fortunée. On ignore si elle était parente de Hanna ou de Sultana TOUBOUL."
+   "he": "אשתו של Eliaou MEDIONI ואימה של Fortunée.",
+   "en": "Wife of Eliaou MEDIONI and mother of Fortunée.",
+   "fr": "Épouse d’Eliaou MEDIONI et mère de Fortunée."
   },
   "docs": [
    "d9",
