@@ -306,7 +306,7 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
  <div class="mbody" id="mbody"></div>
 </div>
 
-<script src="data.js?v=0b908b3c80"></script>
+<script src="data.js?v=4e3878eefe"></script>
 <script src="stories.js?v=41fc655cd3"></script>
 <script src="read.js?v=c91df3e195"></script>
 <script src="map.js?v=1a5cb1863b"></script>
@@ -577,7 +577,7 @@ function paintTabs(){
  if(TAB==='sources'){
   const ds=(p.src||[]).map(a=>DC[a[0]]).filter(Boolean);
   const ex=(p.ext||[]).map(a=>'<a class="linkrow" href="'+a[1]+'" target="_blank" rel="noopener"><bdi>'+esc(a[0])+'</bdi></a>').join('');
-  h=ds.length||ex?ds.map(d=>'<button class="linkrow" data-d="'+d.id+'"><b>'+esc(d.title[L])+'</b><br><span style="color:var(--ink2);font-size:13px">'+esc(d.repo[L])+' · <bdi dir="ltr">'+esc(DT(d.date))+'</bdi>'+(d.pending?'<br>'+esc(u('pend1')):'')+'</span></button>').join('')+ex
+  h=ds.length||ex?ds.map(d=>'<button class="linkrow" data-d="'+d.id+'"><b>'+esc(d.title[L])+'</b><br><span style="color:var(--ink2);font-size:13px">'+esc(d.repo[L])+(d.date?' · <bdi dir="ltr">'+esc(DT(d.date))+'</bdi>':'')+(d.pending?'<br>'+esc(u('pend1')):'')+'</span></button>').join('')+ex
    :'<p class="empty">'+esc(t('noSources'))+'</p>';
  }
  if(TAB==='notes'){
