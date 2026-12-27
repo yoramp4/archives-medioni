@@ -9848,9 +9848,9 @@ const DOCS=[
    "en": "On 22 August 1889, at a quarter to nine in the morning, before Alexis COGNIER, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-two, born at Oran, a commercial employee, living on the boulevard National, Deros house, who presented a girl born on 20 August at seven in the morning of his lawful union with Esther BEN OLLIEL, eighteen, named Rachel, the name Esther struck out. Witnesses: Makhlouf MECHALI, thirty-four, a merchant, and Eliaou DJEAN, twenty-six, a tradesman, both of Oran. In the margin: by an act of June 1907, entered the same day at the Oran town hall, Rachel EL MÉDIONI married Jacob BEN BANOUN."
   },
   "note": {
-   "he": "התעודה הראשונה של אחד משמונת ילדיהם. היא גם מאשרת את הנישואין ל-Jacob BEN BANOUN, שעד כה עמדו רק על האילן של Jean CARCASSONNE. היום בשוליים נקרא \"עשרים ביוני\", והאילן אומר 20 ביוני 1907. מספר התעודה בשוליים תוקן: 1608 נמחק ומעליו נכתב 1644. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "Le premier acte d’un des huit enfants. Il confirme aussi le mariage avec Jacob BEN BANOUN, qui ne reposait que sur l’arbre de Jean CARCASSONNE. Le jour inscrit en marge se lit « vingt juin » ; l’arbre donne le 20 juin 1907. Le numéro de l’acte est corrigé en marge : 1608 est rayé et 1644 écrit au-dessus. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The first act of one of the eight children. It also confirms the marriage to Jacob BEN BANOUN, which rested only on Jean CARCASSONNE’s tree. The day in the margin reads \"the twentieth of June\"; the tree gives 20 June 1907. The act number is corrected in the margin: 1608 is struck out and 1644 written above it. Image: ANOM, the French overseas archives."
+   "he": "התעודה הראשונה של אחד משמונת ילדיהם. היא גם מאשרת את הנישואין ל-Jacob BEN BANOUN, שעד כה עמדו רק על האילן של Jean CARCASSONNE. היום בשוליים נקרא \"עשרים ביוני\", והאילן אומר 20 ביוני 1907. מספר התעודה בשוליים תוקן: 1608 נמחק ומעליו נכתב 1644. החתימה של העד הראשון היא \"M. Michali\". צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Le premier acte d’un des huit enfants. Il confirme aussi le mariage avec Jacob BEN BANOUN, qui ne reposait que sur l’arbre de Jean CARCASSONNE. Le jour inscrit en marge se lit « vingt juin » ; l’arbre donne le 20 juin 1907. Le numéro de l’acte est corrigé en marge : 1608 est rayé et 1644 écrit au-dessus. Le premier témoin a signé « M. Michali ». Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The first act of one of the eight children. It also confirms the marriage to Jacob BEN BANOUN, which rested only on Jean CARCASSONNE’s tree. The day in the margin reads \"the twentieth of June\"; the tree gives 20 June 1907. The act number is corrected in the margin: 1608 is struck out and 1644 written above it. The first witness signed \"M. Michali\". Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1889, acte 1608 (bobine 00S093, vue 0413)."
  },
@@ -9965,9 +9965,9 @@ const DOCS=[
    "en": "On 23 February 1891, at a quarter past seven in the evening, before Louis ROMAN, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-four, born at Oran, a commercial employee, living at 30 boulevard National, who presented a girl born on 21 February at six in the evening of his lawful union with Esther BEN OLLIEL, twenty, named Guenouna Léonie. Witnesses: Salomon BEN OLLIEL, thirty-one, a merchant, the child’s uncle, and Élie GRIGUA, twenty-nine, a photographer. In the margin: \"By an act of 22 June 1910, entered the same day at the Oran town hall, Guenouna Léonie El Médioni married Maklouf Ben Hamou; noted by us, clerk of the Oran court, on 28 June 1910.\""
   },
   "note": {
-   "he": "התעודה מאשרת את התאריך ואת הנישואין שהאילן של Jean CARCASSONNE מסר. היא גם מגלה את Salomon BEN OLLIEL, אחיה של Esther, שהיה עד ונקרא בתעודה \"דודו של הנולד\". מספר התעודה הוא 474: באותו דף, בטור שמשמאל, עומדות התעודות 472 ו-473. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "L’acte confirme la date et le mariage donnés par l’arbre de Jean CARCASSONNE. Il révèle aussi Salomon BEN OLLIEL, frère d’Esther, témoin et dit « oncle du nouveau-né ». Le numéro est 474 : sur la même page, dans la colonne de gauche, se trouvent les actes 472 et 473. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The act confirms the date and the marriage given by Jean CARCASSONNE’s tree. It also brings out Salomon BEN OLLIEL, Esther’s brother, a witness called \"the child’s uncle\". The number is 474: on the same page, in the left column, stand acts 472 and 473. Image: ANOM, the French overseas archives."
+   "he": "התעודה מאשרת את התאריך ואת הנישואין שהאילן של Jean CARCASSONNE מסר. היא גם מגלה את Salomon BEN OLLIEL, אחיה של Esther, שהיה עד ונקרא בתעודה \"דודו של הנולד\". מספר התעודה הוא 474: באותו דף, בטור שמשמאל, עומדות התעודות 472 ו-473. שם העד השני נקרא Griguer באקט ובחתימה; בתעודה של 1903 מופיע Joseph GRIGUA, ייתכן שמאותה משפחה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte confirme la date et le mariage donnés par l’arbre de Jean CARCASSONNE. Il révèle aussi Salomon BEN OLLIEL, frère d’Esther, témoin et dit « oncle du nouveau-né ». Le numéro est 474 : sur la même page, dans la colonne de gauche, se trouvent les actes 472 et 473. Le nom du second témoin se lit Griguer dans l’acte et dans sa signature ; l’acte de 1903 porte Joseph GRIGUA, peut-être de la même famille. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act confirms the date and the marriage given by Jean CARCASSONNE’s tree. It also brings out Salomon BEN OLLIEL, Esther’s brother, a witness called \"the child’s uncle\". The number is 474: on the same page, in the left column, stand acts 472 and 473. The second witness’s name reads Griguer in the act and in his signature; the 1903 act has Joseph GRIGUA, perhaps of the same family. Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1891, acte 272 (bobine 00S110, vue 0499)."
  },
@@ -10232,14 +10232,14 @@ const DOCS=[
    "en": "Birth act of Reinette EL MÉDIONI, daughter of Chaloum, Oran 1899, act 984"
   },
   "transcript": {
-   "he": "ב-24 באפריל 1899, בשלוש ורבע אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Schaloum el MEDIONI, בן שלושים ושישה, יליד Oran, סוחר, מתגורר ב-rue Randon 5, והציג תינוקת שנולדה ב-22 באפריל בתשע בבוקר מנישואיו עם Djohar HAZIZA, בת עשרים וחמש. שמה Reinette. עדים: Salomon SAÏMAN, בן ארבעים ושלושה, פחח, ו-Abraham BENSOUSSAN, בן עשרים וחמישה, רפד, שניהם מ-Oran. חתמו: Chalom MÉDIONI, S. SAÏMAN, BEN SOUSSAN.",
-   "fr": "Le 24 avril 1899, à trois heures un quart du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Schaloum el MEDIONI, âgé de trente-six ans, né à Oran, négociant, demeurant à Oran, rue Randon numéro cinq, qui a présenté un enfant du sexe féminin né le vingt-deux avril à neuf heures du matin, de son union légitime avec dame Djohar HAZIZA, âgée de vingt-cinq ans ; prénommée Reinette. Témoins : Salomon SAÏMAN, âgé de quarante-trois ans, ferblantier, et Abraham BENSOUSSAN, âgé de vingt-cinq ans, tapissier, tous deux domiciliés à Oran. Signé : Chalom MÉDIONI, S. SAÏMAN, BEN SOUSSAN.",
-   "en": "On 24 April 1899, at a quarter past three in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Schaloum el MEDIONI, thirty-six, born at Oran, a merchant, living at Oran, rue Randon number five, who presented a female child born on 22 April at nine in the morning of his lawful union with Djohar HAZIZA, twenty-five; named Reinette. Witnesses: Salomon SAÏMAN, forty-three, a tinsmith, and Abraham BENSOUSSAN, twenty-five, an upholsterer, both of Oran. Signed: Chalom MÉDIONI, S. SAÏMAN, BEN SOUSSAN."
+   "he": "ב-24 באפריל 1899, בשלוש ורבע אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Schaloum el MEDIONI, בן שלושים ושישה, יליד Oran, סוחר, מתגורר ב-rue Randon 5, והציג תינוקת שנולדה ב-22 באפריל בתשע בבוקר מנישואיו עם Djohar HAZIZA, בת עשרים וחמש. שמה Reinette. עדים: Salomon SAÏMAN, בן ארבעים ושלושה, פחח, ו-Abraham BEN SOUSSAN, בן עשרים וחמישה, רפד, שניהם מ-Oran. חתמו: Chalom MÉDIONI, S. SAÏMAN, BENTOUDDA.",
+   "fr": "Le 24 avril 1899, à trois heures un quart du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Schaloum el MEDIONI, âgé de trente-six ans, né à Oran, négociant, demeurant à Oran, rue Randon numéro cinq, qui a présenté un enfant du sexe féminin né le vingt-deux avril à neuf heures du matin, de son union légitime avec dame Djohar HAZIZA, âgée de vingt-cinq ans ; prénommée Reinette. Témoins : Salomon SAÏMAN, âgé de quarante-trois ans, ferblantier, et Abraham BEN SOUSSAN, âgé de vingt-cinq ans, tapissier, tous deux domiciliés à Oran. Signé : Chalom MÉDIONI, S. SAÏMAN, BENTOUDDA.",
+   "en": "On 24 April 1899, at a quarter past three in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Schaloum el MEDIONI, thirty-six, born at Oran, a merchant, living at Oran, rue Randon number five, who presented a female child born on 22 April at nine in the morning of his lawful union with Djohar HAZIZA, twenty-five; named Reinette. Witnesses: Salomon SAÏMAN, forty-three, a tinsmith, and Abraham BEN SOUSSAN, twenty-five, an upholsterer, both of Oran. Signed: Chalom MÉDIONI, S. SAÏMAN, BENTOUDDA."
   },
   "note": {
    "he": "הילדה השלישית שאנו מוצאים לזוג, ארבע שנים אחרי Rachel. גיל האב, שלושים ושישה באפריל 1899, מתאים ללידה ב-16 בספטמבר 1862. העד השני חתם BEN SOUSSAN, ולכן שמו Abraham BENSOUSSAN. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "Le troisième enfant que nous trouvons au couple, quatre ans après Rachel. L’âge du père, trente-six ans en avril 1899, s’accorde avec une naissance le 16 septembre 1862. Le second témoin a signé « Ben Soussan » : son nom est donc Abraham BENSOUSSAN. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The third child we find for the couple, four years after Rachel. The father’s age, thirty-six in April 1899, agrees with a birth on 16 September 1862. The second witness signed \"Ben Soussan\", so his name is Abraham BENSOUSSAN. Image: ANOM, the French overseas archives."
+   "fr": "Le troisième enfant que nous trouvons au couple, quatre ans après Rachel. L’âge du père, trente-six ans en avril 1899, s’accorde avec une naissance le 16 septembre 1862. Le second témoin a signé « Ben Soussan » : son nom est donc Abraham BEN SOUSSAN. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The third child we find for the couple, four years after Rachel. The father’s age, thirty-six in April 1899, agrees with a birth on 16 September 1862. The second witness signed \"Ben Soussan\", so his name is Abraham BEN SOUSSAN. Image: ANOM, the French overseas archives."
   }
  },
  {
@@ -10330,8 +10330,8 @@ const DOCS=[
   },
   "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b0907b27855f7d4d16b04072db82f2c5",
   "img": [
-   "scans/anom-1885-76-abraham-ben-attar-acte.jpg",
-   "scans/anom-1885-76-abraham-ben-attar-page.jpg"
+   "scans/anom-1885-74-abraham-ben-attar-acte.jpg",
+   "scans/anom-1885-74-abraham-ben-attar-page.jpg"
   ],
   "title": {
    "he": "תעודת הלידה של Abraham BEN ATTAR, Aïn-Témouchent, 23 ביולי 1885, תעודה 74",
@@ -35300,7 +35300,7 @@ const EVENTS=[
   "birth",
   {
    "he": "לידת Joseph EL MEDIONI, בנם של Chaloum ושל Djohar HAZIZA.",
-   "fr": "Naissance de Joseph EL MEDIONI, fils de Chaloum et de Djohar HAZIZA.",
+   "fr": "Naissance de Joseph EL MÉDIONI, fils de Chaloum et de Djohar HAZIZA.",
    "en": "The birth of Joseph EL MÉDIONI, son of Chaloum and Djohar HAZIZA."
   },
   {
