@@ -11391,7 +11391,7 @@ const PEOPLE=[
    "he": [
     [
      "עיסוק",
-     "פועל יומי, סוחר"
+     "גנן (1877), סוחר (1881–1885), פועל יומי (1887–1900)"
     ],
     [
      "קשר",
@@ -11405,7 +11405,7 @@ const PEOPLE=[
    "en": [
     [
      "Occupation",
-     "day labourer, merchant"
+     "gardener (1877), merchant (1881–1885), day labourer (1887–1900)"
     ],
     [
      "Relation",
@@ -11419,7 +11419,7 @@ const PEOPLE=[
    "fr": [
     [
      "Profession",
-     "journalier, commerçant"
+     "jardinier (1877), commerçant (1881–1885), journalier (1887–1900)"
     ],
     [
      "Lien",
@@ -11703,7 +11703,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "אופה, עוזר במכולת"
+     "אופה, עוזר במכולת (לפי תיקו הצבאי, 1920–1944)"
     ],
     [
      "תיק צבאי",
@@ -11749,7 +11749,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "baker, grocer’s assistant"
+     "baker, grocer’s assistant (by his army file, 1920–1944)"
     ],
     [
      "Army file",
@@ -11795,7 +11795,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "boulanger, garçon épicier"
+     "boulanger, garçon épicier (d’après son dossier militaire, 1920–1944)"
     ],
     [
      "Dossier militaire",
@@ -12772,7 +12772,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "סנדלר"
+     "סנדלר (1886–1900)"
     ],
     [
      "נישואין",
@@ -12790,7 +12790,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "shoemaker"
+     "shoemaker (1886–1900)"
     ],
     [
      "Married",
@@ -12808,7 +12808,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "cordonnier"
+     "cordonnier (1886–1900)"
     ],
     [
      "Mariage",
@@ -13443,7 +13443,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "מכין תרופות בבית מרקחת"
+     "מכין תרופות בבית מרקחת (לפי תיקו הצבאי, 1918–1941)"
     ],
     [
      "נישואין",
@@ -13477,7 +13477,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "pharmacy preparer"
+     "pharmacy preparer (by his army file, 1918–1941)"
     ],
     [
      "Married",
@@ -13511,7 +13511,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "préparateur en pharmacie"
+     "préparateur en pharmacie (d’après son dossier militaire, 1918–1941)"
     ],
     [
      "Mariage",
@@ -14135,7 +14135,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "מוכרת"
+     "מוכרת (1943)"
     ],
     [
      "גירוש",
@@ -14185,7 +14185,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "saleswoman"
+     "saleswoman (1943)"
     ],
     [
      "Deported",
@@ -14235,7 +14235,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "vendeuse"
+     "vendeuse (1943)"
     ],
     [
      "Déportation",
@@ -14445,7 +14445,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "חייט"
+     "חייט (1911–1939)"
     ],
     [
      "נישואין",
@@ -14475,7 +14475,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "tailor"
+     "tailor (1911–1939)"
     ],
     [
      "Married",
@@ -14505,7 +14505,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "tailleur d’habits"
+     "tailleur d’habits (1911–1939)"
     ],
     [
      "Mariage",
@@ -15046,7 +15046,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "אופה"
+     "אופה (1918)"
     ],
     [
      "שירת",
@@ -15072,7 +15072,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "a baker"
+     "a baker (1918)"
     ],
     [
      "Served",
@@ -15098,7 +15098,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "boulanger"
+     "boulanger (1918)"
     ],
     [
      "Service",
@@ -15665,7 +15665,7 @@ const PEOPLE=[
     ],
     [
      "מקצוע",
-     "שומר שדות ב-Valmy"
+     "שומר שדות ב-Valmy (1918)"
     ]
    ],
    "en": [
@@ -15679,7 +15679,7 @@ const PEOPLE=[
     ],
     [
      "Trade",
-     "A rural policeman at Valmy"
+     "A rural policeman at Valmy (1918)"
     ]
    ],
    "fr": [
@@ -15693,7 +15693,7 @@ const PEOPLE=[
     ],
     [
      "Métier",
-     "Garde champêtre à Valmy"
+     "Garde champêtre à Valmy (1918)"
     ]
    ]
   },
@@ -16397,7 +16397,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "סוחר"
+     "סוחר (1898–1907)"
     ],
     [
      "נישואין",
@@ -16415,7 +16415,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "merchant"
+     "merchant (1898–1907)"
     ],
     [
      "Married",
@@ -16433,7 +16433,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "commerçant"
+     "commerçant (1898–1907)"
     ],
     [
      "Mariage",
@@ -16907,7 +16907,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "פועל יומי, גנן, סוחר"
+     "פועל יומי, גנן, סוחר (1877)"
     ]
    ],
    "en": [
@@ -16921,7 +16921,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "day labourer, gardener, merchant"
+     "day labourer, gardener, merchant (1877)"
     ]
    ],
    "fr": [
@@ -16935,7 +16935,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "journalier, jardinier, commerçant"
+     "journalier, jardinier, commerçant (1877)"
     ]
    ]
   },
@@ -17151,7 +17151,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "מפרזל סוסים"
+     "מפרזל סוסים (לפי תיקו הצבאי, 1908–1915)"
     ]
    ],
    "en": [
@@ -17161,7 +17161,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "farrier"
+     "farrier (by his army file, 1908–1915)"
     ]
    ],
    "fr": [
@@ -17171,7 +17171,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "maréchal-ferrant"
+     "maréchal-ferrant (d’après son dossier militaire, 1908–1915)"
     ]
    ]
   },
@@ -17431,7 +17431,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "סוחר"
+     "סוחר (1890–1903)"
     ]
    ],
    "en": [
@@ -17445,7 +17445,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "merchant"
+     "merchant (1890–1903)"
     ]
    ],
    "fr": [
@@ -17459,7 +17459,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "négociant"
+     "négociant (1890–1903)"
     ]
    ]
   },
@@ -17541,7 +17541,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "פועל יומי"
+     "פועל יומי (1896–1900)"
     ],
     [
      "פטירה",
@@ -17559,7 +17559,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "day labourer"
+     "day labourer (1896–1900)"
     ],
     [
      "Died",
@@ -17577,7 +17577,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "journalier"
+     "journalier (1896–1900)"
     ],
     [
      "Décès",
@@ -17759,7 +17759,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "עובד חנות, מנהל חשבונות"
+     "עובד חנות, מנהל חשבונות (לפי תיקו הצבאי, 1917–1944)"
     ],
     [
      "לידה",
@@ -17773,7 +17773,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "shop employee, accountant"
+     "shop employee, accountant (by his army file, 1917–1944)"
     ],
     [
      "Born",
@@ -17787,7 +17787,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "employé de commerce, comptable"
+     "employé de commerce, comptable (d’après son dossier militaire, 1917–1944)"
     ],
     [
      "Naissance",
@@ -18153,7 +18153,7 @@ const PEOPLE=[
     ],
     [
      "מקצוע",
-     "סבל, ולאחר מכן סוכן"
+     "סבל, ולאחר מכן סוכן (1859–1877)"
     ],
     [
      "פטירה",
@@ -18171,7 +18171,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "porter, later commission agent"
+     "porter, later commission agent (1859–1877)"
     ],
     [
      "Died",
@@ -18189,7 +18189,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "portefaix, puis commissionnaire"
+     "portefaix, puis commissionnaire (1859–1877)"
     ],
     [
      "Décès",
@@ -20363,7 +20363,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "אופה ב-Misserghin"
+     "אופה ב-Misserghin (1900–1921)"
     ],
     [
      "נישואין",
@@ -20377,7 +20377,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "baker at Misserghin"
+     "baker at Misserghin (1900–1921)"
     ],
     [
      "Married",
@@ -20391,7 +20391,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "boulanger à Misserghin"
+     "boulanger à Misserghin (1900–1921)"
     ],
     [
      "Mariage",
@@ -22298,7 +22298,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "רב"
+     "רב (1851)"
     ],
     [
      "פטירה",
@@ -22328,7 +22328,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "rabbi"
+     "rabbi (1851)"
     ],
     [
      "Died",
@@ -22358,7 +22358,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "rabbin"
+     "rabbin (1851)"
     ],
     [
      "Décès",
@@ -22631,7 +22631,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "סוחר"
+     "סוחר (1874)"
     ],
     [
      "נישואין",
@@ -22645,7 +22645,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "merchant"
+     "merchant (1874)"
     ],
     [
      "Married",
@@ -22659,7 +22659,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "commerçant"
+     "commerçant (1874)"
     ],
     [
      "Mariage",
@@ -24025,7 +24025,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "חייט בגדים"
+     "חייט בגדים (1890, 1895)"
     ],
     [
      "אב",
@@ -24051,7 +24051,7 @@ const PEOPLE=[
     ],
     [
      "Trade",
-     "tailor of clothes"
+     "tailor of clothes (1890, 1895)"
     ],
     [
      "Father",
@@ -24077,7 +24077,7 @@ const PEOPLE=[
     ],
     [
      "Métier",
-     "tailleur d’habits"
+     "tailleur d’habits (1890, 1895)"
     ],
     [
      "Père",
@@ -24270,7 +24270,7 @@ const PEOPLE=[
    "he": [
     [
      "עיסוק",
-     "בנאי"
+     "בנאי (1890, 1895)"
     ],
     [
      "בן",
@@ -24280,7 +24280,7 @@ const PEOPLE=[
    "en": [
     [
      "Trade",
-     "mason"
+     "mason (1890, 1895)"
     ],
     [
      "Son",
@@ -24290,7 +24290,7 @@ const PEOPLE=[
    "fr": [
     [
      "Métier",
-     "maçon"
+     "maçon (1890, 1895)"
     ],
     [
      "Fils",
@@ -25539,7 +25539,7 @@ const PEOPLE=[
     ],
     [
      "מקצוע",
-     "סוחר בדים"
+     "סוחר בדים (1884)"
     ],
     [
      "נישואין",
@@ -25561,7 +25561,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "draper"
+     "draper (1884)"
     ],
     [
      "Married",
@@ -25583,7 +25583,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "drapier"
+     "drapier (1884)"
     ],
     [
      "Mariage",
@@ -25691,7 +25691,7 @@ const PEOPLE=[
     ],
     [
      "מקצוע",
-     "מסגר"
+     "מסגר (1889)"
     ],
     [
      "נישואין",
@@ -25709,7 +25709,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "locksmith"
+     "locksmith (1889)"
     ],
     [
      "Married",
@@ -25727,7 +25727,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "serrurier"
+     "serrurier (1889)"
     ],
     [
      "Mariage",
@@ -25783,7 +25783,7 @@ const PEOPLE=[
     ],
     [
      "מקצוע",
-     "סוחר ירקות"
+     "סוחר ירקות (1901–1913)"
     ],
     [
      "נישואין",
@@ -25801,7 +25801,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "vegetable merchant"
+     "vegetable merchant (1901–1913)"
     ],
     [
      "Married",
@@ -25819,7 +25819,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "marchand de légumes"
+     "marchand de légumes (1901–1913)"
     ],
     [
      "Mariage",
@@ -26110,7 +26110,7 @@ const PEOPLE=[
     ],
     [
      "מקצוע",
-     "סוחר, ובתעודות אחרות רוכל"
+     "סוחר, ובתעודות אחרות רוכל (1886–1903)"
     ],
     [
      "כתיבת השם",
@@ -26124,7 +26124,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "A merchant, and in other records a pedlar"
+     "A merchant, and in other records a pedlar (1886–1903)"
     ],
     [
      "The name",
@@ -26138,7 +26138,7 @@ const PEOPLE=[
     ],
     [
      "Métier",
-     "Négociant, et dans d’autres actes colporteur"
+     "Négociant, et dans d’autres actes colporteur (1886–1903)"
     ],
     [
      "Le nom",
@@ -27377,7 +27377,7 @@ const PEOPLE=[
     ],
     [
      "מקצוע",
-     "חרט מתכת, ואחר כך בעל בית מלאכה לכלי נחושת מרוקאיים באוראן"
+     "חרט מתכת, ואחר כך בעל בית מלאכה לכלי נחושת מרוקאיים באוראן (1903–1912)"
     ],
     [
      "התאזרחות",
@@ -27391,7 +27391,7 @@ const PEOPLE=[
     ],
     [
      "Trade",
-     "A metal engraver, later the owner of a Moroccan copperware workshop at Oran"
+     "A metal engraver, later the owner of a Moroccan copperware workshop at Oran (1903–1912)"
     ],
     [
      "Naturalisation",
@@ -27405,7 +27405,7 @@ const PEOPLE=[
     ],
     [
      "Métier",
-     "Graveur sur métaux, puis patron d’une manufacture de cuivrerie marocaine à Oran"
+     "Graveur sur métaux, puis patron d’une manufacture de cuivrerie marocaine à Oran (1903–1912)"
     ],
     [
      "Naturalisation",
@@ -28140,7 +28140,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "חייט מוסמך, ואחר כך בעל רכוש"
+     "חייט מוסמך, ואחר כך בעל רכוש (1851–1863)"
     ],
     [
      "נישואין",
@@ -28178,7 +28178,7 @@ const PEOPLE=[
     ],
     [
      "Trade",
-     "A master tailor, and earlier a man of property"
+     "A master tailor, and earlier a man of property (1851–1863)"
     ],
     [
      "Marriage",
@@ -28216,7 +28216,7 @@ const PEOPLE=[
     ],
     [
      "Métier",
-     "Maître tailleur d’habits, et auparavant propriétaire"
+     "Maître tailleur d’habits, et auparavant propriétaire (1851–1863)"
     ],
     [
      "Mariage",
@@ -29072,7 +29072,7 @@ const PEOPLE=[
     ],
     [
      "מקצוע",
-     "פקיד מסחר"
+     "פקיד מסחר (1888–1903)"
     ],
     [
      "משפחתו",
@@ -29094,7 +29094,7 @@ const PEOPLE=[
     ],
     [
      "Métier",
-     "employé de commerce"
+     "employé de commerce (1888–1903)"
     ],
     [
      "Sa famille",
@@ -29116,7 +29116,7 @@ const PEOPLE=[
     ],
     [
      "Trade",
-     "a commercial employee"
+     "a commercial employee (1888–1903)"
     ],
     [
      "His family",
@@ -30295,7 +30295,7 @@ const PEOPLE=[
     ],
     [
      "עיסוק",
-     "סוחר"
+     "סוחר (1895–1899)"
     ],
     [
      "ילדיו",
@@ -30317,7 +30317,7 @@ const PEOPLE=[
     ],
     [
      "Métier",
-     "négociant"
+     "négociant (1895–1899)"
     ],
     [
      "Ses enfants",
@@ -30339,7 +30339,7 @@ const PEOPLE=[
     ],
     [
      "Trade",
-     "merchant"
+     "merchant (1895–1899)"
     ],
     [
      "His children",
@@ -30926,7 +30926,7 @@ const PEOPLE=[
     ],
     [
      "מקצוע",
-     "רוכל (colporteur), אוראן"
+     "רוכל, אוראן (1859)"
     ],
     [
      "נישואין",
@@ -30944,7 +30944,7 @@ const PEOPLE=[
     ],
     [
      "Métier",
-     "colporteur, à Oran"
+     "colporteur, à Oran (1859)"
     ],
     [
      "Mariage",
@@ -30962,7 +30962,7 @@ const PEOPLE=[
     ],
     [
      "Trade",
-     "pedlar (colporteur), at Oran"
+     "pedlar, at Oran (1859)"
     ],
     [
      "Married",
@@ -31386,6 +31386,48 @@ const EVENTS=[
    "w": [],
    "b": [
     "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1851,
+  "1851",
+  "mdr",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Messaoud MEDIONI, רב.",
+   "en": "Occupation: Messaoud MEDIONI, rabbi.",
+   "fr": "Profession : Messaoud MEDIONI, rabbin."
+  },
+  {
+   "d": [
+    "d100"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1851,
+  "1851",
+  "jel",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Joseph EL MEDIONI, חייט מוסמך, ואחר כך בעל רכוש (1851–1863).",
+   "en": "Occupation: Joseph EL MEDIONI, a master tailor, and earlier a man of property (1851–1863).",
+   "fr": "Profession : Joseph EL MEDIONI, maître tailleur d’habits, et auparavant propriétaire (1851–1863)."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -31918,6 +31960,48 @@ const EVENTS=[
   {
    "d": [
     "d99"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1859,
+  "1859",
+  "ico",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Isaac COHEN, סבל, ולאחר מכן סוכן (1859–1877).",
+   "en": "Occupation: Isaac COHEN, porter, later commission agent (1859–1877).",
+   "fr": "Profession : Isaac COHEN, portefaix, puis commissionnaire (1859–1877)."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1859,
+  "1859",
+  "slr",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Salomon ROBAS, רוכל, אוראן.",
+   "en": "Occupation: Salomon ROBAS, pedlar, at Oran.",
+   "fr": "Profession : Salomon ROBAS, colporteur, à Oran."
+  },
+  {
+   "d": [
+    "d275"
    ],
    "w": [],
    "a": 1,
@@ -32676,6 +32760,28 @@ const EVENTS=[
  ],
  [
   1874,
+  "1874",
+  "sm2",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Samuel MEDIONI, סוחר.",
+   "en": "Occupation: Samuel MEDIONI, merchant.",
+   "fr": "Profession : Samuel MEDIONI, commerçant."
+  },
+  {
+   "d": [
+    "d99"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1874,
   "~1874",
   "eh9",
   null,
@@ -32913,6 +33019,48 @@ const EVENTS=[
     "d186"
    ],
    "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1877,
+  "1877",
+  "elm",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Eliaou MEDIONI, גנן.",
+   "en": "Occupation: Eliaou MEDIONI, gardener.",
+   "fr": "Profession : Eliaou MEDIONI, jardinier."
+  },
+  {
+   "d": [
+    "d93"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1877,
+  "1877",
+  "mkl",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Maklouf LASRY, פועל יומי, גנן, סוחר.",
+   "en": "Occupation: Maklouf LASRY, day labourer, gardener, merchant.",
+   "fr": "Profession : Maklouf LASRY, journalier, jardinier, commerçant."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
    "b": [
     "MEDIONI"
    ]
@@ -33274,6 +33422,28 @@ const EVENTS=[
  ],
  [
   1881,
+  "1881",
+  "elm",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Eliaou MEDIONI, סוחר (1881–1885).",
+   "en": "Occupation: Eliaou MEDIONI, merchant (1881–1885).",
+   "fr": "Profession : Eliaou MEDIONI, commerçant (1881–1885)."
+  },
+  {
+   "d": [
+    "d20"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1881,
   "~1881",
   "aab",
   "marrakech",
@@ -33417,6 +33587,28 @@ const EVENTS=[
    "w": [],
    "b": [
     "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1884,
+  "1884",
+  "jbc",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Joseph BENLEB COHEN, סוחר בדים.",
+   "en": "Occupation: Joseph BENLEB COHEN, draper.",
+   "fr": "Profession : Joseph BENLEB COHEN, drapier."
+  },
+  {
+   "d": [
+    "d154"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
    ]
   }
  ],
@@ -33825,6 +34017,50 @@ const EVENTS=[
   1886,
   "1886",
   "ib",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Isaac BEN MOUHA, סנדלר (1886–1900).",
+   "en": "Occupation: Isaac BEN MOUHA, shoemaker (1886–1900).",
+   "fr": "Profession : Isaac BEN MOUHA, cordonnier (1886–1900)."
+  },
+  {
+   "d": [
+    "d33"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1886,
+  "1886",
+  "aab",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Abraham ABIHASSIRA, סוחר, ובתעודות אחרות רוכל (1886–1903).",
+   "en": "Occupation: Abraham ABIHASSIRA, a merchant, and in other records a pedlar (1886–1903).",
+   "fr": "Profession : Abraham ABIHASSIRA, négociant, et dans d’autres actes colporteur (1886–1903)."
+  },
+  {
+   "d": [
+    "d183"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1886,
+  "1886",
+  "ib",
   "sba",
   "move",
   {
@@ -33959,6 +34195,28 @@ const EVENTS=[
    "a": 1,
    "b": [
     "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1887,
+  "1887",
+  "elm",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Eliaou MEDIONI, פועל יומי (1887–1900).",
+   "en": "Occupation: Eliaou MEDIONI, day labourer (1887–1900).",
+   "fr": "Profession : Eliaou MEDIONI, journalier (1887–1900)."
+  },
+  {
+   "d": [
+    "d21"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -34119,6 +34377,28 @@ const EVENTS=[
  [
   1888,
   "1888",
+  "aem",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Abraham EL MEDIONI, פקיד מסחר (1888–1903).",
+   "en": "Occupation: Abraham EL MEDIONI, a commercial employee (1888–1903).",
+   "fr": "Profession : Abraham EL MEDIONI, employé de commerce (1888–1903)."
+  },
+  {
+   "d": [
+    "d257"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1888,
+  "1888",
   "sm2",
   "mascara",
   "move",
@@ -34182,6 +34462,28 @@ const EVENTS=[
    ],
    "b": [
     "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1889,
+  "1889",
+  "mc3",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Messaoud COHEN, מסגר.",
+   "en": "Occupation: Messaoud COHEN, locksmith.",
+   "fr": "Profession : Messaoud COHEN, serrurier."
+  },
+  {
+   "d": [
+    "d155"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
    ]
   }
  ],
@@ -34317,6 +34619,72 @@ const EVENTS=[
    "w": [],
    "b": [
     "COHEN"
+   ]
+  }
+ ],
+ [
+  1890,
+  "1890",
+  "sbd",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Salomon BEDDOH, סוחר (1890–1903).",
+   "en": "Occupation: Salomon BEDDOH, merchant (1890–1903).",
+   "fr": "Profession : Salomon BEDDOH, négociant (1890–1903)."
+  },
+  {
+   "d": [
+    "d55"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1890,
+  "1890",
+  "bra",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Braham BEN HAMOU, חייט בגדים (1890, 1895).",
+   "en": "Occupation: Braham BEN HAMOU, tailor of clothes (1890, 1895).",
+   "fr": "Profession : Braham BEN HAMOU, tailleur d’habits (1890, 1895)."
+  },
+  {
+   "d": [
+    "d75"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
+   ]
+  }
+ ],
+ [
+  1890,
+  "1890",
+  "mkh",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Maklouf BEN HAMOU, בנאי (1890, 1895).",
+   "en": "Occupation: Maklouf BEN HAMOU, mason (1890, 1895).",
+   "fr": "Profession : Maklouf BEN HAMOU, maçon (1890, 1895)."
+  },
+  {
+   "d": [
+    "d75"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
    ]
   }
  ],
@@ -34891,9 +35259,9 @@ const EVENTS=[
   null,
   "work",
   {
-   "he": "מקצוע: Samuel MEDIONI, סוחר.",
-   "en": "Occupation: Samuel MEDIONI, merchant.",
-   "fr": "Profession : Samuel MEDIONI, commerçant."
+   "he": "מקצוע: Samuel MEDIONI, סוחר (1893–1895).",
+   "en": "Occupation: Samuel MEDIONI, merchant (1893–1895).",
+   "fr": "Profession : Samuel MEDIONI, commerçant (1893–1895)."
   },
   {
    "d": [
@@ -35309,6 +35677,28 @@ const EVENTS=[
  [
   1895,
   "1895",
+  "ch9",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Chaloum EL MEDIONI, סוחר (1895–1899).",
+   "en": "Occupation: Chaloum EL MEDIONI, merchant (1895–1899).",
+   "fr": "Profession : Chaloum EL MEDIONI, négociant (1895–1899)."
+  },
+  {
+   "d": [
+    "d269"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1895,
+  "1895",
   "c1b",
   "oran",
   "other",
@@ -35462,6 +35852,28 @@ const EVENTS=[
    "w": [],
    "b": [
     "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1896,
+  "1896",
+  "mes",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Messaoud MEDIONI, פועל יומי (1896–1900).",
+   "en": "Occupation: Messaoud MEDIONI, day labourer (1896–1900).",
+   "fr": "Profession : Messaoud MEDIONI, journalier (1896–1900)."
+  },
+  {
+   "d": [
+    "d18"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -35716,6 +36128,28 @@ const EVENTS=[
  [
   1898,
   "1898",
+  "moi",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Moïse MEDIONI, סוחר (1898–1907).",
+   "en": "Occupation: Moïse MEDIONI, merchant (1898–1907).",
+   "fr": "Profession : Moïse MEDIONI, commerçant (1898–1907)."
+  },
+  {
+   "d": [
+    "d9"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1898,
+  "1898",
   "mes",
   "misserghin",
   "move",
@@ -35937,6 +36371,28 @@ const EVENTS=[
    "w": [],
    "b": [
     "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1900,
+  "1900",
+  "ich",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Ichoua COHEN, אופה ב-Misserghin (1900–1921).",
+   "en": "Occupation: Ichoua COHEN, baker at Misserghin (1900–1921).",
+   "fr": "Profession : Ichoua COHEN, boulanger à Misserghin (1900–1921)."
+  },
+  {
+   "d": [
+    "d36"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
    ]
   }
  ],
@@ -36265,6 +36721,28 @@ const EVENTS=[
  ],
  [
   1901,
+  "1901",
+  "sc4",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Samuel COHEN, סוחר ירקות (1901–1913).",
+   "en": "Occupation: Samuel COHEN, vegetable merchant (1901–1913).",
+   "fr": "Profession : Samuel COHEN, marchand de légumes (1901–1913)."
+  },
+  {
+   "d": [
+    "d156"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1901,
   "30.01.1901",
   "sc4",
   "oran",
@@ -36388,6 +36866,28 @@ const EVENTS=[
    "a": 1,
    "b": [
     "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1903,
+  "1903",
+  "dbl",
+  null,
+  "work",
+  {
+   "he": "מקצוע: David BENLEZRAH, חורט מתכת, ואחר כך בעל בית מלאכה לכלי נחושת מרוקאיים באוראן (1903–1912).",
+   "en": "Occupation: David BENLEZRAH, a metal engraver, later the owner of a Moroccan copperware workshop at Oran (1903–1912).",
+   "fr": "Profession : David BENLEZRAH, graveur sur métaux, puis patron d’une manufacture de cuivrerie marocaine à Oran (1903–1912)."
+  },
+  {
+   "d": [
+    "d227"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BENDAHAN"
    ]
   }
  ],
@@ -37122,6 +37622,28 @@ const EVENTS=[
  [
   1908,
   "1908",
+  "chl",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Chaloum LASRY, מפרזל סוסים (לפי תיקו הצבאי, 1908–1915).",
+   "en": "Occupation: Chaloum LASRY, farrier (by his army file, 1908–1915).",
+   "fr": "Profession : Chaloum LASRY, maréchal-ferrant (d’après son dossier militaire, 1908–1915)."
+  },
+  {
+   "d": [
+    "d60"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1908,
+  "1908",
   "nab",
   "sba",
   "move",
@@ -37398,6 +37920,28 @@ const EVENTS=[
    "w": [],
    "b": [
     "COHEN"
+   ]
+  }
+ ],
+ [
+  1911,
+  "1911",
+  "mbh",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Moïse BEN HAMOU, חייט (1911–1939).",
+   "en": "Occupation: Moïse BEN HAMOU, tailor (1911–1939).",
+   "fr": "Profession : Moïse BEN HAMOU, tailleur d’habits (1911–1939)."
+  },
+  {
+   "d": [
+    "d74"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN HAMOU"
    ]
   }
  ],
@@ -38093,6 +38637,28 @@ const EVENTS=[
  ],
  [
   1917,
+  "1917",
+  "nib",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Nessim BEN MOUHA, עובד חנות, מנהל חשבונות (לפי תיקו הצבאי, 1917–1944).",
+   "en": "Occupation: Nessim BEN MOUHA, shop employee, accountant (by his army file, 1917–1944).",
+   "fr": "Profession : Nessim BEN MOUHA, employé de commerce, comptable (d’après son dossier militaire, 1917–1944)."
+  },
+  {
+   "d": [
+    "d59"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1917,
   "20.08.1917",
   "nib",
   "sba",
@@ -38130,6 +38696,73 @@ const EVENTS=[
    "w": [],
    "b": [
     "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1918,
+  "1918",
+  "ra",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Raoul Messaoud BEN MOUHA, מכין תרופות בבית מרקחת (לפי תיקו הצבאי, 1918–1941).",
+   "en": "Occupation: Raoul Messaoud BEN MOUHA, pharmacy preparer (by his army file, 1918–1941).",
+   "fr": "Profession : Raoul Messaoud BEN MOUHA, préparateur en pharmacie (d’après son dossier militaire, 1918–1941)."
+  },
+  {
+   "d": [
+    "d58"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1918,
+  "1918",
+  "ism",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Isaac MEDIONI, אופה.",
+   "en": "Occupation: Isaac MEDIONI, a baker.",
+   "fr": "Profession : Isaac MEDIONI, boulanger."
+  },
+  {
+   "d": [
+    "d109"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1918,
+  "1918",
+  "jab",
+  null,
+  "work",
+  {
+   "he": "מקצוע: José Antonio BENYAYA, שומר שדות ב-Valmy.",
+   "en": "Occupation: José Antonio BENYAYA, a rural policeman at Valmy.",
+   "fr": "Profession : José Antonio BENYAYA, garde champêtre à Valmy."
+  },
+  {
+   "d": [
+    "d238"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
     "MEDIONI"
    ]
   }
@@ -38482,6 +39115,29 @@ const EVENTS=[
     "d57"
    ],
    "w": [],
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1920,
+  "1920",
+  "pm",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Messaoud MEDIONI, אופה, עוזר במכולת (לפי תיקו הצבאי, 1920–1944).",
+   "en": "Occupation: Messaoud MEDIONI, baker, grocer’s assistant (by his army file, 1920–1944).",
+   "fr": "Profession : Messaoud MEDIONI, boulanger, garçon épicier (d’après son dossier militaire, 1920–1944)."
+  },
+  {
+   "d": [
+    "d57"
+   ],
+   "w": [],
+   "a": 1,
    "b": [
     "MEDIONI",
     "COHEN"
@@ -39813,6 +40469,29 @@ const EVENTS=[
   {
    "d": [],
    "w": []
+  }
+ ],
+ [
+  1943,
+  "1943",
+  "es",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Esther MEDIONI, מוכרת.",
+   "en": "Occupation: Esther MEDIONI, saleswoman.",
+   "fr": "Profession : Esther MEDIONI, vendeuse."
+  },
+  {
+   "d": [
+    "d35"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "COHEN"
+   ]
   }
  ],
  [
