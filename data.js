@@ -230,7 +230,7 @@ const DOCS=[
   ],
   "conf": "documented",
   "transcript": {
-   "he": "בן חמו, לבית מדיוני (אסתר), ילידת 8 בינואר 1903 במיסרגין (אלג’יריה), נפטרה ב-2 בנובמבר 1943 באושוויץ (פולין), ולא ב-28 באוקטובר 1943 בדראנסי (Seine).",
+   "he": "בן חמו, לבית מדיוני (אסתר), ילידת 8 בינואר 1903 ב-Misserghin (אלג’יריה), נפטרה ב-2 בנובמבר 1943 באושוויץ (פולין), ולא ב-28 באוקטובר 1943 בדראנסי (Seine).",
    "en": "Ben Hamou, née Medioni (Esther), born 8 January 1903 at Misserghin (Algeria), died 2 November 1943 at Auschwitz (Poland), and not 28 October 1943 at Drancy (Seine).",
    "fr": "Ben Hamou, née Medioni (Esther) le 8 janvier 1903 à Misserghin (Algérie), décédée le 2 novembre 1943 à Auschwitz (Pologne), et non le 28 octobre 1943 à Drancy (Seine)."
   },
@@ -4264,7 +4264,7 @@ const DOCS=[
    "fr": "JewishGen, Rabbins d’Algérie, d’après Eliahu R. Marciano, Malkhei Yeshurun, Jérusalem 2000"
   },
   "title": {
-   "he": "מילון רבני אלג’יריה: הרב Yaakov Elmedioni, תלמסאן 1805 – אוראן 1867",
+   "he": "מילון רבני אלג’יריה: הרב Yaakov Elmedioni, Tlemcen 1805 – אוראן 1867",
    "en": "The dictionary of the rabbis of Algeria: Rabbi Yaakov Elmedioni, Tlemcen 1805 – Oran 1867",
    "fr": "Le dictionnaire des rabbins d’Algérie : le rabbin Yaakov Elmedioni, Tlemcen 1805 – Oran 1867"
   },
@@ -4275,7 +4275,7 @@ const DOCS=[
    "fr": "La ligne d’index : « page 38 · Elmedioni · Yaakov · Tlemcen, 1805 - Oran, 1867 ». Dans le même index, sous Medioni, ne figure que « Medini Shmuel b’Saadia, Mostaganem (v. 1360 – v. 1430) », et le nom Medioni renvoie à Elmedioni."
   },
   "note": {
-   "he": "זה ליד, לא קשר מוכח. הרב Yaakov Elmedioni נושא בדיוק את שם המשפחה בכתיב שבו נכתב Chaloum עצמו בתעודת 1867, הוא נולד בתלמסאן כמו Chaloum, והוא נפטר באוראן באותה שנה שבה נפטרה שם Zahra Sayag, אמם של Chaloum ו-Messaoud. גם הדור מתאים: 1805 נופל בין Messaoud, יליד 1804 בערך, לבין Chaloum, יליד 1817 בערך. אם הוא אח שלישי, תעודת הפטירה שלו באוראן ב-1867 תיתן את שמות ההורים. במפתח של ANOM אין פטירת Medioni באוראן ב-1867 בכלל, גם לא זו של Zahra, כך שצריך לקרוא את הפנקס עצמו. הדבר השני שהמילון מלמד: הרב Messaoch שלנו, Messaoud שנפטר ב-1851, אינו מופיע בו בין 850 רבני אלג’יריה. אפשר שהמילון חלקי, ואפשר שהוא נקרא רב בתעודה בלי שהיה רב קהילה. הספר עצמו, מלכי ישורון, יצא בירושלים ב-2000, ואפשר לקרוא בו את עמוד 38.",
+   "he": "זה ליד, לא קשר מוכח. הרב Yaakov Elmedioni נושא בדיוק את שם המשפחה בכתיב שבו נכתב Chaloum עצמו בתעודת 1867, הוא נולד ב-Tlemcen כמו Chaloum, והוא נפטר באוראן באותה שנה שבה נפטרה שם Zahra Sayag, אמם של Chaloum ו-Messaoud. גם הדור מתאים: 1805 נופל בין Messaoud, יליד 1804 בערך, לבין Chaloum, יליד 1817 בערך. אם הוא אח שלישי, תעודת הפטירה שלו באוראן ב-1867 תיתן את שמות ההורים. במפתח של ANOM אין פטירת Medioni באוראן ב-1867 בכלל, גם לא זו של Zahra, כך שצריך לקרוא את הפנקס עצמו. הדבר השני שהמילון מלמד: הרב Messaoch שלנו, Messaoud שנפטר ב-1851, אינו מופיע בו בין 850 רבני אלג’יריה. אפשר שהמילון חלקי, ואפשר שהוא נקרא רב בתעודה בלי שהיה רב קהילה. הספר עצמו, מלכי ישורון, יצא בירושלים ב-2000, ואפשר לקרוא בו את עמוד 38.",
    "en": "This is a lead, not a proven link. Rabbi Yaakov Elmedioni carries exactly the spelling of the surname under which Chaloum himself was written in the 1867 record; he was born at Tlemcen, as Chaloum was; and he died at Oran in the same year in which Zahra Sayag, the mother of Chaloum and Messaoud, died there. The generation fits too: 1805 falls between Messaoud, born about 1804, and Chaloum, born about 1817. If he is a third brother, his Oran death record of 1867 will give the parents’ names. ANOM’s index holds no Medioni death at Oran in 1867 at all, not even Zahra’s, so the register itself has to be read. The second thing the dictionary teaches: our Rabbi Messaoud, who died in 1851, is not among its 850 rabbis of Algeria. The dictionary may be incomplete, or he may have been called a rabbi in the record without leading a community. The book itself, Malkhei Yeshurun, was published at Jerusalem in 2000, and page 38 can be read in it.",
    "fr": "C’est une piste, non un lien prouvé. Le rabbin Yaakov Elmedioni porte exactement l’orthographe du nom sous laquelle Chaloum lui-même est inscrit dans l’acte de 1867 ; il est né à Tlemcen comme Chaloum ; et il est mort à Oran l’année même où y mourut Zahra Sayag, la mère de Chaloum et de Messaoud. La génération concorde aussi : 1805 se situe entre Messaoud, né vers 1804, et Chaloum, né vers 1817. S’il est un troisième frère, son acte de décès à Oran en 1867 donnera les noms des parents. L’index de l’ANOM ne contient aucun décès Medioni à Oran en 1867, pas même celui de Zahra : il faut donc lire le registre. Second enseignement du dictionnaire : notre rabbin Messaoud, mort en 1851, ne figure pas parmi ses 850 rabbins d’Algérie. Le dictionnaire peut être incomplet, ou il a pu être dit rabbin dans l’acte sans diriger de communauté. L’ouvrage lui-même, Malkhei Yeshurun, a paru à Jérusalem en 2000, et sa page 38 peut y être lue."
   }
@@ -4298,12 +4298,12 @@ const DOCS=[
    "fr": "Le cimetière israélite d’Oran figure au registre des sépultures"
   },
   "transcript": {
-   "he": "תחת Medioni רשומים 17 קברים: שישה עשר ב\"Cimetiere Israelite\" של אוראן ובבית הקברות Saint-Eugène, ואחד בתלמסאן, \"MEDIONI, Elgali, שמות נוספים BEN SUSSAN ו-DAHAN, נפטר ב-3 בנובמבר 1881, נולד 1828, בן 53\". תחת Bendahan שניים, שניהם באוראן: Albert, 1886–1907, ו-Moïse, 1881–1956. תחת Sayag, Abekacera, Sananes, Teboul, Azerad ו-Ben Mouha אין דבר.",
+   "he": "תחת Medioni רשומים 17 קברים: שישה עשר ב\"Cimetiere Israelite\" של אוראן ובבית הקברות Saint-Eugène, ואחד ב-Tlemcen, \"MEDIONI, Elgali, שמות נוספים BEN SUSSAN ו-DAHAN, נפטר ב-3 בנובמבר 1881, נולד 1828, בן 53\". תחת Bendahan שניים, שניהם באוראן: Albert, 1886–1907, ו-Moïse, 1881–1956. תחת Sayag, Abekacera, Sananes, Teboul, Azerad ו-Ben Mouha אין דבר.",
    "en": "Under Medioni there are 17 graves: sixteen in the Cimetiere Israelite of Oran and in the Saint-Eugène cemetery, and one at Tlemcen, \"MEDIONI, Elgali, other surnames BEN SUSSAN and DAHAN, died 3 November 1881, born 1828, aged 53\". Under Bendahan there are two, both at Oran: Albert, 1886–1907, and Moïse, 1881–1956. Under Sayag, Abekacera, Sananes, Teboul, Azerad and Ben Mouha there is nothing.",
    "fr": "Sous Medioni figurent 17 sépultures : seize au cimetière israélite d’Oran et à celui de Saint-Eugène, et une à Tlemcen, « MEDIONI, Elgali, autres noms BEN SUSSAN et DAHAN, décédé le 3 novembre 1881, né en 1828, âgé de 53 ans ». Sous Bendahan, deux, toutes deux à Oran : Albert, 1886–1907, et Moïse, 1881–1956. Sous Sayag, Abekacera, Sananes, Teboul, Azerad et Ben Mouha, rien."
   },
   "note": {
-   "he": "אף אחד מהקברים האלה אינו שלנו בוודאות, אבל הממצא עצמו חשוב: בית הקברות היהודי של אוראן, שבו נקברו Chaloum, Esther Sayac, Zahra ו-Messaoud, מאונדקס ונגיש. שני קברי Bendahan באוראן שייכים לדור של אביה של Alice Aziza ולדור שלפניו, ושווה לבדוק אותם. הקבר מתלמסאן מעניין מסיבה אחרת: Elgali הוא El Ghali, ובתלמסאן של אותן שנים כבר זיהינו בית אב של Ghali Medioni, ושמות המשפחה הנוספים Ben Sussan ו-Dahan קושרים גם את בית האב של Moïse Medioni שאשתו Johar bent Sussan. הרשומה הזאת היא תוצאת חיפוש ולא תעודה של אדם: היא מראה מה יש ומה אין במאגר על בית הקברות עצמו. זאת תוצאת חיפוש ברשם הקברים של JewishGen. מגיעים אליה בחיפוש שם המשפחה או שם בית הקברות.",
+   "he": "אף אחד מהקברים האלה אינו שלנו בוודאות, אבל הממצא עצמו חשוב: בית הקברות היהודי של אוראן, שבו נקברו Chaloum, Esther Sayac, Zahra ו-Messaoud, מאונדקס ונגיש. שני קברי Bendahan באוראן שייכים לדור של אביה של Alice Aziza ולדור שלפניו, ושווה לבדוק אותם. הקבר מ-Tlemcen מעניין מסיבה אחרת: Elgali הוא El Ghali, ובTlemcen של אותן שנים כבר זיהינו בית אב של Ghali Medioni, ושמות המשפחה הנוספים Ben Sussan ו-Dahan קושרים גם את בית האב של Moïse Medioni שאשתו Johar bent Sussan. הרשומה הזאת היא תוצאת חיפוש ולא תעודה של אדם: היא מראה מה יש ומה אין במאגר על בית הקברות עצמו. זאת תוצאת חיפוש ברשם הקברים של JewishGen. מגיעים אליה בחיפוש שם המשפחה או שם בית הקברות.",
    "en": "None of these graves is certainly ours, but the find itself matters: the Jewish cemetery of Oran, where Chaloum, Esther Sayac, Zahra and Messaoud were buried, is indexed and reachable. The two Bendahan graves at Oran belong to the generation of Alice Aziza’s father and the one before it, and are worth checking. The Tlemcen grave is interesting for another reason: Elgali is El Ghali, and in the Tlemcen of those years we have already identified a household of Ghali Medioni, while the other surnames Ben Sussan and Dahan also tie in the household of Moïse Medioni, whose wife was Johar bent Sussan. This entry is the result of a search and not a person’s record: it shows what the registry holds, and what it does not, about the cemetery itself. This is a search in JewishGen’s burial registry. It is reached by searching the surname or the cemetery’s name.",
    "fr": "Aucune de ces sépultures n’est certainement la nôtre, mais la trouvaille compte : le cimetière israélite d’Oran, où furent enterrés Chaloum, Esther Sayac, Zahra et Messaoud, est indexé et accessible. Les deux sépultures Bendahan d’Oran appartiennent à la génération du père d’Alice Aziza et à la précédente : elles méritent un examen. Celle de Tlemcen intéresse pour une autre raison : Elgali est El Ghali, et dans le Tlemcen de ces années nous avons déjà repéré un foyer de Ghali Medioni, tandis que les autres noms Ben Sussan et Dahan rattachent aussi le foyer de Moïse Medioni, dont l’épouse était Johar bent Sussan. Cette fiche est le résultat d’une recherche et non l’acte d’une personne : elle montre ce que le registre contient, et ce qu’il ne contient pas, sur le cimetière lui-même. Il s’agit d’une recherche dans le registre des sépultures de JewishGen. On y accède par le patronyme ou le nom du cimetière."
   }
@@ -4910,7 +4910,7 @@ const DOCS=[
   },
   "url": "https://deces.matchid.io/id/IOM8H7kGcl44",
   "transcript": {
-   "he": "המרשם רושם: Abekacera Esther, לידה: 07.02.1907, סידי בל עבאס. פטירה: 22.02.1993, Saint-Ouen-l’Aumône.",
+   "he": "המרשם רושם: Abekacera Esther, לידה: 07.02.1907, Sidi-Bel-Abbès. פטירה: 22.02.1993, Saint-Ouen-l’Aumône.",
    "en": "The file records: Abekacera Esther, born 07.02.1907, Sidi Bel Abbès; died 22.02.1993, Saint-Ouen-l’Aumône.",
    "fr": "Le fichier porte : Abekacera Esther, naissance 07.02.1907, Sidi Bel Abbès ; décès 22.02.1993, Saint-Ouen-l’Aumône."
   },
@@ -9376,7 +9376,7 @@ const PLACES=[
   "lat": 34.8828,
   "lng": -1.3167,
   "region": "na",
-  "alt": "תלמסאן"
+  "alt": "Tlemcen"
  },
  {
   "id": "mascara",
@@ -24689,7 +24689,7 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "בערך 1824, טלמסן. במעשה הנישואין שלו, בספטמבר 1852, הוא \"בן עשרים ושמונה בערך, יליד טלמסן\""
+     "בערך 1824, Tlemcen. במעשה הנישואין שלו, בספטמבר 1852, הוא \"בן עשרים ושמונה בערך, יליד Tlemcen\""
     ],
     [
      "עיסוק",
@@ -24778,7 +24778,7 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "חייט באוראן, יליד טלמסן בערך ב-1824. קרוב לוודאי בנו של הרב Messaoud מנישואין ראשונים, ואם כן אחיו למחצה של Samuel ואחיינו של Chaloum: הוא שהודיע על מות הרב ב-1851, בן עשרים ושש, וחתם על המעשה.",
+   "he": "חייט באוראן, יליד Tlemcen בערך ב-1824. קרוב לוודאי בנו של הרב Messaoud מנישואין ראשונים, ואם כן אחיו למחצה של Samuel ואחיינו של Chaloum: הוא שהודיע על מות הרב ב-1851, בן עשרים ושש, וחתם על המעשה.",
    "en": "A tailor at Oran, born at Tlemcen about 1824. Most likely a son of Messaoud the rabbi by a first marriage, and if so Samuel’s half-brother and Chaloum’s nephew: it was he who declared the rabbi’s death in 1851, at twenty-six, and signed the record.",
    "fr": "Tailleur à Oran, né à Tlemcen vers 1824. Très probablement fils de Messaoud le rabbin d’un premier lit, et donc demi-frère de Samuel et neveu de Chaloum : c’est lui qui déclare le décès du rabbin en 1851, à vingt-six ans, et qui signe l’acte."
   }
@@ -28934,7 +28934,7 @@ const MISSING={
   "ילדים נוספים של Ichoua Cohen ושל Farget Medioni. Rachel הבכורה (1905) ו-Jacob (1916) נמצאו הלילה; Esther (1910) ו-Elie (1911) עומדים עדיין על אילנות יוחסין בלבד, ותעודותיהם באוראן טרם נפתחו.",
   "עשרת המסמכים בתיק האיתור 959.088 בארכיוני Arolsen, שאפשר לבקש מהארכיון. אולי יעידו מי שאל על Esther בשנות השישים.",
   "מי ביקש מבית המשפט ב-1963 להכריז על פטירתה של Esther, והרישום שנעשה בעקבות זאת בפנקס של פריז 9 ב-8 במאי 1963. התיק של בית המשפט המחוזי של הסן והרישום עצמו עשויים לומר מי ביקש, וממילא אם Moïse היה אז בחיים.",
-  "מי היה Chaloum Benhamou, יליד תלמסאן ב-21 בספטמבר 1879, שנפטר ברובע האחד-עשר של פריז ב-18 באוקטובר 1958. מעשה 1739 נקרא: בנם של Salomon Benhamou ושל Semha Benichou, אלמן של Cécile Lévy, ומקום מגוריו תלמסאן. הוריו אינם הוריו של Moïse, ולכן הוא אינו אחיו ואינו נכנס לעץ. ייתכן שהוא בן משפחה רחוק יותר.",
+  "מי היה Chaloum Benhamou, יליד Tlemcen ב-21 בספטמבר 1879, שנפטר ברובע האחד-עשר של פריז ב-18 באוקטובר 1958. מעשה 1739 נקרא: בנם של Salomon Benhamou ושל Semha Benichou, אלמן של Cécile Lévy, ומקום מגוריו Tlemcen. הוריו אינם הוריו של Moïse, ולכן הוא אינו אחיו ואינו נכנס לעץ. ייתכן שהוא בן משפחה רחוק יותר.",
   "שני תיקים אישיים על שם Esther בארכיון הצבאי בקאן: AC 21 P 246160 ו-AC 21 P 423506. שניהם רשומים בקטלוג ואינם סרוקים, ויש לבקש אותם. הם יכולים להחזיק את תיק הגירוש, ואולי גם פרטים על בעלה.",
   "האם שמה של Esther חקוק על קיר השמות במוזיאון השואה בפריז. המשפחה מדברת על קיר המגורשים, ואפשר לבדוק זאת במאגר של המוזיאון.",
   "האם ה-Moise Benhamou שקבור בבניו, בחלקת Bikur Cholim de Montmartre, הוא Moïse Ben Hamou שלנו? משרד בית הקברות יכול לומר מי קבור בחלקה ומתי.",
