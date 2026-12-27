@@ -310,9 +310,9 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
  <div class="mbody" id="mbody"></div>
 </div>
 
-<script src="data.js?v=01c31d32a9"></script>
+<script src="data.js?v=4fbef8d078"></script>
 <script src="stories.js?v=690efc71fb"></script>
-<script src="read.js?v=c91df3e195"></script>
+<script src="read.js?v=4ed65a12b8"></script>
 <script src="map.js?v=1a5cb1863b"></script>
 <script>
 const $=id=>document.getElementById(id);
@@ -662,6 +662,7 @@ function openDoc(id,im,ln){
   '<div class="sheet">'+((d.people||[]).length?'<h3>'+esc(u('whoIn'))+'</h3><div class="bar" style="margin:4px 0 14px">'+d.people.map(i=>P[i]).filter(Boolean).map(p=>'<button class="btn" data-p="'+p.id+'">'+N(p.name)+ofh(p.id,1)+'</button>').join('')+'</div>':'')+
    '<p style="margin:0 0 8px;color:var(--ink2);font-size:14px">'+B(d.repo[L])+(d.act?'<br><bdi dir="ltr">n° '+esc(d.act)+' · '+esc(DT(d.date))+'</bdi>':'')+'<br><i class="dot c-'+d.conf+'"></i>'+esc(t(d.conf))+'</p>'+
    (d.url?'<a class="btn" style="text-decoration:none;color:inherit" href="'+d.url+'" target="_blank" rel="noopener">'+esc(t('openSource'))+'</a>':'')+
+   (d.how?'<p style="margin:'+(d.url?'10px':'0')+' 0 0;color:var(--ink2);font-size:14px">'+B(d.how[L])+'</p>':'')+
    (d.credit?'<p style="margin:10px 0 0;color:var(--ink2);font-size:12.5px">'+esc(d.credit[L]||d.credit).replace('CC BY-NC-SA 2.0','<a href="https://creativecommons.org/licenses/by-nc-sa/2.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-NC-SA 2.0</a>')+'</p>':'')+'</div>';
  const m=$('mbody');m.scrollTop=0;
  m.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{closeDoc();openPerson(b.dataset.p)});

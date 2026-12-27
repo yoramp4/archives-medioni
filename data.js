@@ -2214,18 +2214,25 @@ const DOCS=[
   ],
   "conf": "documented",
   "transcript": {
-   "he": "44 rue Basfroi, הרובע ה-11, משק בית 3. Moïse BENHAMOU, נולד ב-1891 באוראן, חייט. Esther, נולדה ב-1903 באוראן, אשתו. אחריהם רשומים שני בנים, Paul ו-Lucien.",
-   "en": "44 rue Basfroi, 11th arrondissement, household 3. Moïse BENHAMOU, born 1891, Oran, tailor. Esther, born 1903, Oran, his wife. Two sons, Paul and Lucien, are listed below them.",
-   "fr": "44 rue Basfroi, 11e arrondissement, ménage 3. Moïse BENHAMOU, né en 1891, Oran, tailleur. Esther, née en 1903, Oran, son épouse. Deux fils, Paul et Lucien, sont inscrits à la suite."
+   "he": "44 rue Basfroi, הרובע ה-11, משק בית 3. Moïse BENHAMOU, נולד ב-1891 באוראן, נשוי, ראש המשפחה, חייט. Esther, נולדה ב-1903 באוראן, אשתו. Paul, נולד ב-1926 באוראן, רווק, בנם. Lucien, נולד ב-1931 באוראן, רווק, בנם.",
+   "en": "44 rue Basfroi, 11th arrondissement, household 3. Moïse BENHAMOU, born 1891 at Oran, married, head of the household, tailor. Esther, born 1903 at Oran, his wife. Paul, born 1926 at Oran, single, their son. Lucien, born 1931 at Oran, single, their son.",
+   "fr": "44 rue Basfroi, 11e arrondissement, ménage 3. Moïse BENHAMOU, né en 1891 à Oran, marié, chef de ménage, tailleur. Esther, née en 1903 à Oran, son épouse. Paul, né en 1926 à Oran, célibataire, leur fils. Lucien, né en 1931 à Oran, célibataire, leur fils."
   },
   "note": {
-   "he": "משפחתה של Esther MEDIONI. התיק הצבאי של Moïse BEN HAMOU נותן את אותה שנת לידה, את אותו מקצוע ואת המעבר ל-rue Basfroi בספטמבר 1935. גם כאן אין כתובת קבועה לדף: מגיעים דרך \"recensements de population\" באתר ארכיון פריז, רובע 11, 1936, ומחפשים את הרחוב. שניהם נפטרו מאז: Paul ב-2000 ו-Lucien ב-1996, לפי מרשם הפטירות. צילום: הארכיון של פריז.",
-   "en": "The family of Esther MEDIONI. The army file of Moïse BEN HAMOU gives the same year of birth, the same trade, and the move to rue Basfroi in September 1935. Here too a page has no permanent address: one goes through \"recensements de population\" on the Paris archives site, the 11th arrondissement, 1936, and looks for the street. Both have since died: Paul in 2000 and Lucien in 1996, by the death file. Image: the Archives de Paris.",
-   "fr": "La famille d’Esther MEDIONI. Le registre matricule de Moïse BEN HAMOU donne la même année de naissance, le même métier et l’installation rue Basfroi en septembre 1935. Ici non plus une page n’a d’adresse permanente : on passe par « recensements de population » sur le site des Archives de Paris, 11e arrondissement, 1936, puis on cherche la rue. Tous deux sont morts depuis : Paul en 2000 et Lucien en 1996, d’après le fichier des décès. Image : les Archives de Paris."
+   "he": "משפחתה של Esther MEDIONI. התיק הצבאי של Moïse BEN HAMOU נותן את אותה שנת לידה, את אותו מקצוע ואת המעבר ל-rue Basfroi בספטמבר 1935. שני הבנים נפטרו מאז: Paul ב-2000 ו-Lucien ב-1996, לפי מרשם הפטירות. צילום: הארכיון של פריז.",
+   "en": "The family of Esther MEDIONI. The army file of Moïse BEN HAMOU gives the same year of birth, the same trade, and the move to rue Basfroi in September 1935. Both sons have since died: Paul in 2000 and Lucien in 1996, by the death file. Image: the Archives de Paris.",
+   "fr": "La famille d’Esther MEDIONI. Le registre matricule de Moïse BEN HAMOU donne la même année de naissance, le même métier et l’installation rue Basfroi en septembre 1935. Les deux fils sont morts depuis : Paul en 2000 et Lucien en 1996, d’après le fichier des décès. Image : les Archives de Paris."
   },
   "img": [
-   "scans/recensement-paris-1936-moise-esther.jpg"
-  ]
+   "scans/recensement-paris-1936-esther-benhamou.jpg",
+   "scans/recensement-paris-1936-esther-benhamou-page.jpg"
+  ],
+  "url": "https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires/consulter-les-recensements-de-population?detail=21495#visionneuse-manual|/_recherche-api/visionneuse-infos/arko_default_649ab596ceba4/arko_fiche_649ab57fd14d8/arko_default_649ab67b99cc1/image/21425|0|51",
+  "how": {
+   "he": "הקישור נפתח בתמונה 52 מתוך 367 בפנקס D2M8 588. המשפחה רשומה בעמוד הימני. אם נפתח רק דף הפנקס, לוחצים על סמל העין וכותבים 52.",
+   "en": "The link opens at image 52 of 367 in register D2M8 588. The family is on the right-hand page. If only the register’s page opens, press the eye and type 52.",
+   "fr": "Le lien s’ouvre à l’image 52 sur 367 du registre D2M8 588. La famille est sur la page de droite. Si seule la fiche du registre s’ouvre, appuyer sur l’œil et taper 52."
+  }
  },
  {
   "id": "d57",
@@ -2971,6 +2978,11 @@ const DOCS=[
    "he": "תמונה מאוסף המשפחה. הזיהוי בא מהמשפחה ולא ממסמך, והתאריך מוערך לפי הנישואין ב-3 בפברואר 1926 ולפי הלבוש. העותק שבידינו צבוע בצבע, והמקור היה בשחור-לבן.",
    "en": "A photograph from the family’s collection. The identification comes from the family and not from a document, and the date is an estimate from the marriage of 3 February 1926 and from the clothes. The copy we hold has been colorized; the original was black and white.",
    "fr": "Photographie de la collection familiale. L’identification vient de la famille et non d’un document ; la date est estimée d’après le mariage du 3 février 1926 et d’après les vêtements. La copie que nous avons a été colorisée ; l’original était en noir et blanc."
+  },
+  "how": {
+   "he": "זו תמונה מאוסף המשפחה, ואין לה דף באתר אחר.",
+   "en": "This is a photograph from the family’s collection, and no other site has a page for it.",
+   "fr": "C’est une photo de la collection familiale : aucun autre site n’a de page pour elle."
   }
  },
  {
@@ -3006,6 +3018,11 @@ const DOCS=[
    "he": "תמונה מאוסף המשפחה, בלי תאריך ובלי מקום ידוע. הזיהוי בא מהמשפחה.",
    "en": "A photograph from the family’s collection, with no known date or place. The identification comes from the family.",
    "fr": "Photographie de la collection familiale, sans date ni lieu connus. L’identification vient de la famille."
+  },
+  "how": {
+   "he": "זו תמונה מאוסף המשפחה, ואין לה דף באתר אחר.",
+   "en": "This is a photograph from the family’s collection, and no other site has a page for it.",
+   "fr": "C’est une photo de la collection familiale : aucun autre site n’a de page pour elle."
   }
  },
  {
@@ -3041,6 +3058,11 @@ const DOCS=[
    "he": "תמונה מאוסף המשפחה, בלי תאריך ובלי מקום ידוע. הזיהוי בא מהמשפחה. לפי הלבוש אפשר לשער שנות השבעים, וזו השערה ולא תאריך ידוע.",
    "en": "A photograph from the family’s collection, with no known date or place. The identification comes from the family. The clothes suggest the 1970s, which is a guess and not a known date.",
    "fr": "Photographie de la collection familiale, sans date ni lieu connus. L’identification vient de la famille. Les vêtements font penser aux années 1970, ce qui est une estimation et non une date connue."
+  },
+  "how": {
+   "he": "זו תמונה מאוסף המשפחה, ואין לה דף באתר אחר.",
+   "en": "This is a photograph from the family’s collection, and no other site has a page for it.",
+   "fr": "C’est une photo de la collection familiale : aucun autre site n’a de page pour elle."
   }
  },
  {
@@ -3075,6 +3097,11 @@ const DOCS=[
    "he": "תמונה מאוסף המשפחה, בלי תאריך. הזיהוי בא מהמשפחה.",
    "en": "A photograph from the family’s collection, undated. The identification comes from the family.",
    "fr": "Photographie de la collection familiale, non datée. L’identification vient de la famille."
+  },
+  "how": {
+   "he": "זו תמונה מאוסף המשפחה, ואין לה דף באתר אחר.",
+   "en": "This is a photograph from the family’s collection, and no other site has a page for it.",
+   "fr": "C’est une photo de la collection familiale : aucun autre site n’a de page pour elle."
   }
  },
  {
@@ -3107,6 +3134,11 @@ const DOCS=[
    "he": "עדות בעל פה מהמשפחה, דצמבר 2026. אין עדיין תעודה. המילה העברית אלג׳יר משמשת גם לעיר וגם לארץ, ולכן העיר לא ידועה; שני בני הזוג נולדו במחוז אוראן. מרץ 1962 הוא גם חודש הסכמי אוויאן והיציאה הגדולה של יהודי אלג׳יריה ושל המתיישבים.",
    "en": "Spoken family testimony, December 2026. No record yet. The Hebrew word used for both the city of Alger and the country of Algeria leaves the city open, and both of them were born in the department of Oran. March 1962 is also the month of the Évian accords and of the great departure from Algeria.",
    "fr": "Témoignage oral de la famille, décembre 2026. Aucun acte pour l’instant. Le mot hébreu désigne aussi bien la ville d’Alger que le pays, si bien que la ville reste inconnue ; tous deux sont nés dans le département d’Oran. Mars 1962 est aussi le mois des accords d’Évian et du grand départ d’Algérie."
+  },
+  "how": {
+   "he": "זו עדות של המשפחה, ואין לה דף באתר אחר.",
+   "en": "This is the family’s own testimony, and no other site has a page for it.",
+   "fr": "C’est un témoignage de la famille : aucun autre site n’a de page pour lui."
   }
  },
  {
@@ -3392,6 +3424,12 @@ const DOCS=[
    "he": "שתיהן רשומות באותה צורה, \"מחוז אוראן\". לפי עדות המשפחה מ-26 בדצמבר 2026, Paulette היא האחות הבכורה. מה שיכריע סופית: העתק מלא של תעודת הפטירה שלה, שבה שמות ההורים.",
    "en": "Both are recorded the same way, \"department of Oran\". By the family’s testimony of 26 December 2026, Paulette is the eldest sister. What would settle it for good: a full copy of her death record, which names the parents.",
    "fr": "Toutes deux sont enregistrées de la même façon, « département d’Oran ». D’après le témoignage de la famille du 26 décembre 2026, Paulette est la sœur aînée. Ce qui trancherait pour de bon : une copie intégrale de son acte de décès, qui nomme les parents."
+  },
+  "url": "https://deces.matchid.io/search?advanced=true&fuzzy=false&ln=ben+mouha&sex=F&bd=1934-1936",
+  "how": {
+   "he": "הקישור פותח את החיפוש עצמו: נשים בשם BEN MOUHA שנולדו בין 1934 ל-1936. Sylviane ו-Paulette הן בין שלוש התוצאות הראשונות.",
+   "en": "The link opens the search itself: women named BEN MOUHA born between 1934 and 1936. Sylviane and Paulette are among the first three results.",
+   "fr": "Le lien ouvre la recherche elle-même : les femmes du nom de BEN MOUHA nées entre 1934 et 1936. Sylviane et Paulette sont parmi les trois premiers résultats."
   }
  },
  {
@@ -3912,9 +3950,15 @@ const DOCS=[
    "fr": "Fiche 1551010 : MEDIONI Isaac, né le 24 novembre 1895 à Bou-Tlélis (Algérie), mort le 24 novembre 1918 à Glannes (France) ; guerre de 1914-1918 ; inhumé à la nécropole nationale de La Maison Bleue, à Cormicy (51). Fiche 9484222 : MEDIONI Esther, déportation, née le 8 janvier 1903 à Misserghin (Algérie), morte le 2 novembre 1943 à Oswiecim (Pologne), Auschwitz-Birkenau ; relevée à Paris 9e, victimes civiles et déportés 1939-1945. Fiche 2667132 : MEDIONI Jacob, caporal, 8e régiment, né le 6 février 1886 à Mascara, mort le 11 mai 1915 à Neuville-Saint-Vaast ; livre d’or de Frenda."
   },
   "note": {
-   "he": "שתי רשומות נוגעות לנו. על Isaac ידענו רק ששנת מותו 1918 מאילן יוחסין, ועכשיו יש תאריך, מקום וקבר; תאריך הלידה ברשומה הוא 24 בנובמבר ובתעודת הלידה שלו 23 בנובמבר, ועוד לא נקראה תעודה שמאשרת שזה אותו אדם. הרשומה של Esther מאשרת את מה שכבר ידענו עליה. Jacob בן Eliaou אינו ברשימה, ולכן אותו צריך לחפש במאגר הצבאי עצמו. הרשימה היא תוצאת חיפוש שם ואין לה כתובת קבועה. מגיעים אליה בחיפוש השם MEDIONI באתר MémorialGenWeb. לשני הכרטיסים שנוגעים לנו יש כתובת קבועה, והם נשמרים כאן בנפרד.",
-   "en": "Two records touch us. Of Isaac we knew only the year 1918, from a family tree; now there is a date, a place and a grave. The record gives 24 November as his birthday and his birth record gives 23 November, and no record yet confirms that this is the same man. Esther’s record confirms what we already knew of her. Jacob the son of Eliaou is not in the list, so he has to be looked for in the army database itself. The list is the result of a surname search and has no permanent address. It is reached by searching the name MEDIONI on MémorialGenWeb. The two cards that concern us do have permanent addresses, and they are kept here separately.",
-   "fr": "Deux fiches nous concernent. D’Isaac nous ne savions que l’année 1918, par un arbre ; voici une date, un lieu et une tombe. La fiche le dit né le 24 novembre, son acte de naissance le 23, et aucun acte ne confirme encore qu’il s’agit du même homme. La fiche d’Esther confirme ce que nous savions d’elle. Jacob, fils d’Eliaou, n’est pas dans la liste : il faut le chercher dans la base militaire elle-même. La liste est le résultat d’une recherche par nom et n’a pas d’adresse permanente. On y accède en cherchant le nom MEDIONI sur MémorialGenWeb. Les deux fiches qui nous concernent ont, elles, une adresse permanente et sont conservées ici séparément."
+   "he": "שתי רשומות נוגעות לנו. על Isaac ידענו רק ששנת מותו 1918 מאילן יוחסין, ועכשיו יש תאריך, מקום וקבר; תאריך הלידה ברשומה הוא 24 בנובמבר ובתעודת הלידה שלו 23 בנובמבר, ועוד לא נקראה תעודה שמאשרת שזה אותו אדם. הרשומה של Esther מאשרת את מה שכבר ידענו עליה. Jacob בן Eliaou אינו ברשימה, ולכן אותו צריך לחפש במאגר הצבאי עצמו. לשני הכרטיסים שנוגעים לנו יש כתובת קבועה, והם נשמרים כאן בנפרד.",
+   "en": "Two records touch us. Of Isaac we knew only the year 1918, from a family tree; now there is a date, a place and a grave. The record gives 24 November as his birthday and his birth record gives 23 November, and no record yet confirms that this is the same man. Esther’s record confirms what we already knew of her. Jacob the son of Eliaou is not in the list, so he has to be looked for in the army database itself. The two cards that concern us do have permanent addresses, and they are kept here separately.",
+   "fr": "Deux fiches nous concernent. D’Isaac nous ne savions que l’année 1918, par un arbre ; voici une date, un lieu et une tombe. La fiche le dit né le 24 novembre, son acte de naissance le 23, et aucun acte ne confirme encore qu’il s’agit du même homme. La fiche d’Esther confirme ce que nous savions d’elle. Jacob, fils d’Eliaou, n’est pas dans la liste : il faut le chercher dans la base militaire elle-même. Les deux fiches qui nous concernent ont, elles, une adresse permanente et sont conservées ici séparément."
+  },
+  "url": "https://www.memorialgenweb.org/memorial3/html/fr/index.php",
+  "how": {
+   "he": "הקישור פותח את דף החיפוש של האתר. בעמודה השמאלית כותבים MEDIONI בשדה \"Nom\" ולוחצים Enter, והרשימה נפתחת.",
+   "en": "The link opens the site’s search page. In the left column, type MEDIONI in the box \"Nom\" and press Enter, and the list opens.",
+   "fr": "Le lien ouvre la page de recherche du site. Dans la colonne de gauche, taper MEDIONI dans la case « Nom », puis Entrée : la liste s’ouvre."
   }
  },
  {
@@ -4047,9 +4091,15 @@ const DOCS=[
    "fr": "Sous le nom MEDIONI, la collection compte 34 sépultures, dont aucune n’est celle d’une personne de notre arbre. La plupart sont au cimetière du Montparnasse à Paris, d’autres à Bagneux, au Vésinet, à Antibes, à Sceaux, à Thonon-les-Bains, à Port-la-Nouvelle, à Galapian, à Fayet, à Pully en Suisse, au cimetière juif de Fès au Maroc et au cimetière européen de Saint-Eugène à Alger. L’une est proche géographiquement : Etoile MEDIONI, 1910-2009, épouse d’un TOUBOUL, inhumée au cimetière juif de Portet-sur-Garonne, près de Toulouse. Sous le nom BEN MOUHA, six sépultures, toutes militaires : Jacob à Albert (Somme), mort en 1916 ; Mohamed et Saïd à Haubourdin, 1940 ; Salah et Barka à Rougemont, 1940 et 1944 ; et Mouha ben Hammou à Haubourdin, 1940."
   },
   "note": {
-   "he": "הסריקה מאשרת את קברו של Jacob BEN MOUHA ב-Albert ממקור שני, ומראה שאין באוסף הזה קבר של אף אחד אחר מהעץ. זה לא אומר שאין להם קבר: האוסף נבנה בידי מתנדבים שמצלמים בתי קברות בצרפת, ובתי הקברות היהודיים של אוראן, Misserghin ו-Sidi-Bel-Abbès כמעט אינם בו. Etoile MEDIONI אינה קשורה אלינו בשום תעודה, והיא נרשמת כאן רק מפני שנקברה ליד טולוז, שבה חיו Georges Nehamia ו-Sylviane. בחיפוש הזה נתתי את שמות המשפחה שלנו באוסף הקברים של Geneanet. זאת תוצאת חיפוש ולא רשומה, ולכן אין לה כתובת קבועה. התיקון: הסריקה הזאת ספרה רק בתי קברות והשמיטה את תשעת אתרי הזיכרון שבאותו אוסף, ובאחד מהם, טבעת הזיכרון ב-Notre-Dame-de-Lorette, חרוט שמו של Jacob MEDIONI בנו של Samuel.",
-   "en": "The sweep confirms Jacob BEN MOUHA’s grave at Albert from a second source, and shows that this collection holds no grave of anyone else in the tree. That does not mean they have none: the collection is built by volunteers photographing cemeteries in France, and the Jewish cemeteries of Oran, Misserghin and Sidi-Bel-Abbès are barely in it. Etoile MEDIONI is tied to us by no record, and she is noted here only because she was buried beside Toulouse, where Georges Nehamia and Sylviane lived. In this search I put our family names into Geneanet’s cemetery collection. It is a search result and not a record, so it has no permanent address. The correction: this sweep counted cemeteries only and left out the nine memorials in the same collection, and one of them, the Ring of Remembrance at Notre-Dame-de-Lorette, carries the name of Jacob MEDIONI, son of Samuel.",
-   "fr": "Le balayage confirme la tombe de Jacob BEN MOUHA à Albert par une seconde source et montre que cette collection ne contient la sépulture d’aucune autre personne de l’arbre. Cela ne veut pas dire qu’ils n’en ont pas : la collection est bâtie par des bénévoles photographiant les cimetières de France, et les cimetières juifs d’Oran, de Misserghin et de Sidi-Bel-Abbès y figurent à peine. Etoile MEDIONI ne nous est liée par aucun acte ; elle n’est notée ici que parce qu’elle repose près de Toulouse, où vécurent Georges Nehamia et Sylviane. Dans cette recherche j’ai porté nos patronymes dans la collection des cimetières de Geneanet. C’est un résultat de recherche et non une fiche : il n’a pas d’adresse permanente. Correction : ce relevé n’a compté que les cimetières et a laissé de côté les neuf mémoriaux de la même collection, dont l’Anneau de la Mémoire à Notre-Dame-de-Lorette, qui porte le nom de Jacob MEDIONI, fils de Samuel."
+   "he": "הסריקה מאשרת את קברו של Jacob BEN MOUHA ב-Albert ממקור שני, ומראה שאין באוסף הזה קבר של אף אחד אחר מהעץ. זה לא אומר שאין להם קבר: האוסף נבנה בידי מתנדבים שמצלמים בתי קברות בצרפת, ובתי הקברות היהודיים של אוראן, Misserghin ו-Sidi-Bel-Abbès כמעט אינם בו. Etoile MEDIONI אינה קשורה אלינו בשום תעודה, והיא נרשמת כאן רק מפני שנקברה ליד טולוז, שבה חיו Georges Nehamia ו-Sylviane. בחיפוש הזה נתתי את שמות המשפחה שלנו באוסף הקברים של Geneanet. התיקון: הסריקה הזאת ספרה רק בתי קברות והשמיטה את תשעת אתרי הזיכרון שבאותו אוסף, ובאחד מהם, טבעת הזיכרון ב-Notre-Dame-de-Lorette, חרוט שמו של Jacob MEDIONI בנו של Samuel.",
+   "en": "The sweep confirms Jacob BEN MOUHA’s grave at Albert from a second source, and shows that this collection holds no grave of anyone else in the tree. That does not mean they have none: the collection is built by volunteers photographing cemeteries in France, and the Jewish cemeteries of Oran, Misserghin and Sidi-Bel-Abbès are barely in it. Etoile MEDIONI is tied to us by no record, and she is noted here only because she was buried beside Toulouse, where Georges Nehamia and Sylviane lived. In this search I put our family names into Geneanet’s cemetery collection. The correction: this sweep counted cemeteries only and left out the nine memorials in the same collection, and one of them, the Ring of Remembrance at Notre-Dame-de-Lorette, carries the name of Jacob MEDIONI, son of Samuel.",
+   "fr": "Le balayage confirme la tombe de Jacob BEN MOUHA à Albert par une seconde source et montre que cette collection ne contient la sépulture d’aucune autre personne de l’arbre. Cela ne veut pas dire qu’ils n’en ont pas : la collection est bâtie par des bénévoles photographiant les cimetières de France, et les cimetières juifs d’Oran, de Misserghin et de Sidi-Bel-Abbès y figurent à peine. Etoile MEDIONI ne nous est liée par aucun acte ; elle n’est notée ici que parce qu’elle repose près de Toulouse, où vécurent Georges Nehamia et Sylviane. Dans cette recherche j’ai porté nos patronymes dans la collection des cimetières de Geneanet. Correction : ce relevé n’a compté que les cimetières et a laissé de côté les neuf mémoriaux de la même collection, dont l’Anneau de la Mémoire à Notre-Dame-de-Lorette, qui porte le nom de Jacob MEDIONI, fils de Samuel."
+  },
+  "url": "https://www.geneanet.org/cimetieres/search/?go=1&nom=MEDIONI",
+  "how": {
+   "he": "הקישור פותח את תוצאות החיפוש של MEDIONI: 34 קברים ותשעה אתרי זיכרון. לחיפוש השם BEN MOUHA לוחצים שם על \"Modifier\" ומחליפים את השם.",
+   "en": "The link opens the results for MEDIONI: 34 graves and nine memorials. To search BEN MOUHA, press \"Modifier\" there and change the name.",
+   "fr": "Le lien ouvre les résultats pour MEDIONI : 34 tombes et neuf mémoriaux. Pour chercher BEN MOUHA, appuyer sur « Modifier » et changer le nom."
   }
  },
  {
@@ -4252,9 +4302,15 @@ const DOCS=[
    "fr": "Une recherche sur le nom BENHAMOU avec le prénom Moise, synonymes compris : aucun résultat. Une recherche par déposant, BENHAMOU Lucien : un seul résultat, la Feuille de Témoignage pour Esther."
   },
   "note": {
-   "he": "אלה שתי תוצאות ריקות, והן אומרות משהו. Moïse אינו במאגר הגדול בעולם של קורבנות השואה, וגם לא במאגר המגורשים של מוזיאון השואה בפריז, שנבדק קודם. ועוד: כשבנו Lucien בא ב-1992 להנציח, הוא מילא דף אחד בלבד, על אמו. אילו גם אביו נספה, סביר שהיה ממלא גם עליו. זו ראיה שלילית ולא הוכחה, אבל שלוש בדיקות נפרדות מצביעות לאותו כיוון: Moïse לא נספה בשואה. השאלה מה עלה בגורלו נשארת פתוחה, ומקומה עכשיו ברישומי הפטירה והירושה של פריז ולא ברשימות הגירוש. אותו הדבר נכון ל-Paul. זאת תוצאת חיפוש במאגר השמות של יד ושם ולא רשומה אחת. מגיעים אליה בחיפוש שם המשפחה במאגר.",
-   "en": "These are two empty results, and they say something. Moïse is not in the largest database of Shoah victims in the world, nor in the deportee database of the Paris Shoah museum, which was checked earlier. And when his son Lucien came in 1992 to commemorate, he filled in one page only, for his mother. Had his father also perished, he would most likely have filled in one for him too. This is negative evidence and not proof, but three separate checks point the same way: Moïse did not die in the Shoah. What became of him stays open, and the place to look is now the death and succession records of Paris rather than the deportation lists. The same holds for Paul. This is a search in Yad Vashem’s names database and not a single record. It is reached by searching the surname there.",
-   "fr": "Ce sont deux résultats vides, et ils disent quelque chose. Moïse ne figure pas dans la plus grande base de victimes de la Shoah au monde, ni dans celle des déportés du Mémorial de la Shoah, vérifiée plus tôt. De plus, lorsque son fils Lucien est venu en 1992 pour la mémoire, il n’a rempli qu’une seule feuille, celle de sa mère. Si son père avait péri lui aussi, il en aurait très probablement rempli une pour lui. C’est une preuve négative et non une certitude, mais trois vérifications distinctes vont dans le même sens : Moïse n’est pas mort dans la Shoah. Ce qu’il est devenu reste ouvert, et c’est désormais dans les actes de décès et de succession de Paris qu’il faut chercher, non dans les listes de déportation. Il en va de même pour Paul. Il s’agit d’une recherche dans la base des noms de Yad Vashem et non d’une fiche unique. On y accède en cherchant le patronyme."
+   "he": "אלה שתי תוצאות ריקות, והן אומרות משהו. Moïse אינו במאגר הגדול בעולם של קורבנות השואה, וגם לא במאגר המגורשים של מוזיאון השואה בפריז, שנבדק קודם. ועוד: כשבנו Lucien בא ב-1992 להנציח, הוא מילא דף אחד בלבד, על אמו. אילו גם אביו נספה, סביר שהיה ממלא גם עליו. זו ראיה שלילית ולא הוכחה, אבל שלוש בדיקות נפרדות מצביעות לאותו כיוון: Moïse לא נספה בשואה. השאלה מה עלה בגורלו נשארת פתוחה, ומקומה עכשיו ברישומי הפטירה והירושה של פריז ולא ברשימות הגירוש. אותו הדבר נכון ל-Paul.",
+   "en": "These are two empty results, and they say something. Moïse is not in the largest database of Shoah victims in the world, nor in the deportee database of the Paris Shoah museum, which was checked earlier. And when his son Lucien came in 1992 to commemorate, he filled in one page only, for his mother. Had his father also perished, he would most likely have filled in one for him too. This is negative evidence and not proof, but three separate checks point the same way: Moïse did not die in the Shoah. What became of him stays open, and the place to look is now the death and succession records of Paris rather than the deportation lists. The same holds for Paul.",
+   "fr": "Ce sont deux résultats vides, et ils disent quelque chose. Moïse ne figure pas dans la plus grande base de victimes de la Shoah au monde, ni dans celle des déportés du Mémorial de la Shoah, vérifiée plus tôt. De plus, lorsque son fils Lucien est venu en 1992 pour la mémoire, il n’a rempli qu’une seule feuille, celle de sa mère. Si son père avait péri lui aussi, il en aurait très probablement rempli une pour lui. C’est une preuve négative et non une certitude, mais trois vérifications distinctes vont dans le même sens : Moïse n’est pas mort dans la Shoah. Ce qu’il est devenu reste ouvert, et c’est désormais dans les actes de décès et de succession de Paris qu’il faut chercher, non dans les listes de déportation. Il en va de même pour Paul."
+  },
+  "url": "https://collections.yadvashem.org/en/names",
+  "how": {
+   "he": "הקישור פותח את מאגר השמות. כותבים BENHAMOU בשם המשפחה ו-Moise בשם הפרטי, והחיפוש חוזר ריק.",
+   "en": "The link opens the names database. Type BENHAMOU as the last name and Moise as the first name, and the search comes back empty.",
+   "fr": "Le lien ouvre la base des noms. Taper BENHAMOU comme nom et Moise comme prénom : la recherche ne donne rien."
   }
  },
  {
@@ -4384,9 +4440,9 @@ const DOCS=[
    "fr": "Registre 9D 187, décès du 9e arrondissement, 2 mai au 9 novembre 1963, acte 315. La grosse nous ayant été remise le 7 mai 1963, nous transcrivons ici le dispositif du jugement rendu par le tribunal de grande instance de la Seine le 22 février 1963 : dit et déclare que le 28 octobre 1943 est décédée à Drancy Esther MEDIONI, domiciliée à Paris 9e, 24 rue des Martyrs, sans profession, née à Misserghin (Oran-Algérie) le 8 janvier 1903, fille de [Samu]el MEDIONI et de Zaharah COHEN son épouse, épouse de Moïse BEN HAMOU. Transcrit le 8 mai 1963 à neuf heures quinze par Nous Simone LEMOINE, adjoint au maire du 9e arrondissement. En marge : « Mort pour la France » par décision du ministère des anciens combattants et victimes de la guerre de mars 1965, mention portée en avril 1965. En marge supérieure, d’une autre main : « Mort en déportation. Esther MEDIONI est décédée le 2 novembre 1943 à Auschwitz (Pologne) et non le 28 octobre 1943 à Drancy. Instructions du ministère de la Défense. Paris, le 24 octobre 2008. »"
   },
   "note": {
-   "he": "מצאתי את המעשה בפנקס עצמו, בלי אינדקס, לפי התאריך שהופיע ב-MémorialGenWeb. הוא נותן שלושה דברים חדשים. ראשית, שמות הוריה, Samuel MEDIONI ו-Zaharah COHEN, מופיעים כאן כתוספת בשוליים שראש הרובע אישר, וזה אישור שני ובלתי תלוי לשושלת. שנית, פטירתה לא נרשמה מאליה: משפחתה פנתה לבית משפט, שפסק ב-22 בפברואר 1963, עשרים שנה אחרי. שלישית, בשנת 2008 תוקן הרישום ממדינת ישראל של \"28 באוקטובר 1943 ב-Drancy\" ל-\"2 בנובמבר 1943 באושוויץ\". לגבי Moïse, המעשה קורא לה \"אשתו של Moïse Ben Hamou\" ולא \"אלמנתו\", אבל  הכותרת שרשם הפקיד בשוליים, בהגדלה, נקראת \"Fme Ben Hamou\", כלומר אשתו ולא אלמנתו. שתי המילים מתארות את מעמדה ב-1943, ולכן אף אחת מהן לא אומרת אם הוא היה בחיים ב-1963. אתר ארכיון פריז לא נותן כתובת קבועה לדף בתוך הפנקס. מגיעים אליו כך: état civil de Paris, מ-1860, רובע 9, פטירות 1963, ומדפדפים אל ה-8 במאי. הצילום של הדף שמור כאן. צילום: הארכיון של פריז.",
-   "en": "I found the act in the register itself, with no index, by the date given on MémorialGenWeb. It gives three new things. First, her parents’ names, Samuel MEDIONI and Zaharah COHEN, stand here as a margin insertion approved by the mayor, which is a second and independent confirmation of the line. Second, her death was not recorded of itself: the family went to court, which gave judgment on 22 February 1963, twenty years after. Third, in 2008 the entry was corrected from \"28 October 1943 at Drancy\" to \"2 November 1943 at Auschwitz\". As for Moïse, the act calls her \"wife of Moïse Ben Hamou\" and not \"widow of\", and the clerk’s index heading in the margin, enlarged, reads \"Fme Ben Hamou\", that is wife, not widow. Both describe her standing in 1943, so neither shows whether he was alive in 1963. The Paris archives site gives no permanent address for a page inside a register. It is reached this way: état civil de Paris, from 1860, the 9th arrondissement, deaths of 1963, then forward to 8 May. The picture of the page is kept here. Image: the Archives de Paris.",
-   "fr": "J’ai trouvé l’acte dans le registre lui-même, sans index, grâce à la date donnée par MémorialGenWeb. Il apporte trois choses. D’abord, les noms de ses parents, Samuel MEDIONI et Zaharah COHEN, figurent ici en renvoi marginal approuvé par le maire : c’est une seconde confirmation, indépendante, de la filiation. Ensuite, son décès n’a pas été enregistré de lui-même : la famille a saisi le tribunal, qui a jugé le 22 février 1963, vingt ans après. Enfin, en 2008 la mention a été corrigée de « 28 octobre 1943 à Drancy » en « 2 novembre 1943 à Auschwitz ». Quant à Moïse, l’acte la dit « épouse de Moïse Ben Hamou » et non « veuve de », mais l’en-tête marginal du greffier se lit mal : rien ici ne dit s’il vivait encore en 1963. La mention marginale du greffier, agrandie, se lit « Fme Ben Hamou », c’est-à-dire femme et non veuve. Le site des Archives de Paris ne donne pas d’adresse permanente pour une page à l’intérieur d’un registre. On y accède ainsi : état civil de Paris, à partir de 1860, 9e arrondissement, décès de 1963, puis jusqu’au 8 mai. L’image de la page est conservée ici. Image : les Archives de Paris."
+   "he": "מצאתי את המעשה בפנקס עצמו, בלי אינדקס, לפי התאריך שהופיע ב-MémorialGenWeb. הוא נותן שלושה דברים חדשים. ראשית, שמות הוריה, Samuel MEDIONI ו-Zaharah COHEN, מופיעים כאן כתוספת בשוליים שראש הרובע אישר, וזה אישור שני ובלתי תלוי לשושלת. שנית, פטירתה לא נרשמה מאליה: משפחתה פנתה לבית משפט, שפסק ב-22 בפברואר 1963, עשרים שנה אחרי. שלישית, בשנת 2008 תוקן הרישום מ-\"28 באוקטובר 1943 ב-Drancy\" ל-\"2 בנובמבר 1943 באושוויץ\". לגבי Moïse, המעשה קורא לה \"אשתו של Moïse Ben Hamou\" ולא \"אלמנתו\", אבל הכותרת שרשם הפקיד בשוליים, בהגדלה, נקראת \"Fme Ben Hamou\", כלומר אשתו ולא אלמנתו. שתי המילים מתארות את מעמדה ב-1943, ולכן אף אחת מהן לא אומרת אם הוא היה בחיים ב-1963. הצילום של הדף שמור כאן. צילום: הארכיון של פריז.",
+   "en": "I found the act in the register itself, with no index, by the date given on MémorialGenWeb. It gives three new things. First, her parents’ names, Samuel MEDIONI and Zaharah COHEN, stand here as a margin insertion approved by the mayor, which is a second and independent confirmation of the line. Second, her death was not recorded of itself: the family went to court, which gave judgment on 22 February 1963, twenty years after. Third, in 2008 the entry was corrected from \"28 October 1943 at Drancy\" to \"2 November 1943 at Auschwitz\". As for Moïse, the act calls her \"wife of Moïse Ben Hamou\" and not \"widow of\", and the clerk’s index heading in the margin, enlarged, reads \"Fme Ben Hamou\", that is wife, not widow. Both describe her standing in 1943, so neither shows whether he was alive in 1963. The picture of the page is kept here. Image: the Archives de Paris.",
+   "fr": "J’ai trouvé l’acte dans le registre lui-même, sans index, grâce à la date donnée par MémorialGenWeb. Il apporte trois choses. D’abord, les noms de ses parents, Samuel MEDIONI et Zaharah COHEN, figurent ici en renvoi marginal approuvé par le maire : c’est une seconde confirmation, indépendante, de la filiation. Ensuite, son décès n’a pas été enregistré de lui-même : la famille a saisi le tribunal, qui a jugé le 22 février 1963, vingt ans après. Enfin, en 2008 la mention a été corrigée de « 28 octobre 1943 à Drancy » en « 2 novembre 1943 à Auschwitz ». Quant à Moïse, l’acte la dit « épouse de Moïse Ben Hamou » et non « veuve de ». La mention marginale du greffier, agrandie, se lit « Fme Ben Hamou », c’est-à-dire femme et non veuve. Les deux décrivent sa situation en 1943 : rien ici ne dit s’il vivait encore en 1963. L’image de la page est conservée ici. Image : les Archives de Paris."
   },
   "people": [
    "es",
@@ -4394,7 +4450,13 @@ const DOCS=[
    "q1",
    "q2"
   ],
-  "pid": "paris"
+  "pid": "paris",
+  "url": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil?arko_default_64ca19f9b29b5--ficheFocus=&arko_default_64ca19f9b29b5--filtreGroupes%5Bmode%5D=simple&arko_default_64ca19f9b29b5--filtreGroupes%5Bop%5D=AND&arko_default_64ca19f9b29b5--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_64ca1a89c2d61%5D%5Bop%5D=AND&arko_default_64ca19f9b29b5--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_64ca1a89c2d61%5D%5Bq%5D%5B%5D=08%2F05%2F1963&arko_default_64ca19f9b29b5--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_64ca1a89c2d61%5D%5Bextras%5D%5Bmode%5D=input&arko_default_64ca19f9b29b5--from=0&arko_default_64ca19f9b29b5--resultSize=25&arko_default_64ca19f9b29b5--contenuIds%5B%5D=10873331&arko_default_64ca19f9b29b5--modeRestit=arko_default_64ca1b2347e81",
+  "how": {
+   "he": "הקישור פותח את רשימת הפנקסים של 8 במאי 1963. בשורה של הרובע ה-9, פנקס 9D 187, לוחצים על סמל העין ועוברים לתמונה 2 מתוך 31. זו תעודה 315.",
+   "en": "The link opens the list of registers for 8 May 1963. In the row of the 9th arrondissement, register 9D 187, press the eye and go to image 2 of 31. It is act 315.",
+   "fr": "Le lien ouvre la liste des registres du 8 mai 1963. À la ligne du 9e arrondissement, registre 9D 187, appuyer sur l’œil et aller à l’image 2 sur 31. C’est l’acte 315."
+  }
  },
  {
   "id": "d123",
@@ -4432,7 +4494,12 @@ const DOCS=[
    "es",
    "pbh",
    "lbh"
-  ]
+  ],
+  "how": {
+   "he": "זו עדות של המשפחה, ואין לה דף באתר אחר.",
+   "en": "This is the family’s own testimony, and no other site has a page for it.",
+   "fr": "C’est un témoignage de la famille : aucun autre site n’a de page pour lui."
+  }
  },
  {
   "id": "d124",
@@ -4498,9 +4565,9 @@ const DOCS=[
    "fr": "Une recherche dans les collections d’arbres. L’arbre mondial Geni et l’arbre AGUENOU donnent Chaloum né en 1814 dans la région de Tlemcen, mort le 24 juin 1892 à Oran, fils de Samuel EL MEDIONI et de Zahra née SAYAG, marié à Esther née SAYAG, huit enfants. L’arbre MAZAN le donne né en 1819 à Tlemcen, même date de décès, mêmes parents, et lui donne un frère, Messaoud. L’arbre GONELLA donne Zahra née SAYAG, 1771-1867, et son fils Chaloum, sans parents. La fiche Geni de Samuel EL MEDIONI ne porte que sa femme et son fils, sans parents."
   },
   "note": {
-   "he": "שלושה אילנות שאינם תלויים זה בזה מוסרים את אותו זוג הורים ואת אותו תאריך פטירה שקראנו בתעודה מ-1892, ואילן אחד מוסר גם את האח Messaoud, שאותו מצאנו בתעודות. חשוב מזה מה שאין: בשום אילן אין דור מעל Samuel ו-Zahra. התקרה אחת בכל מקום, ולכן רק פנקסי Tlemcen, כתובות או פנקסי קהילה יפרצו אותה. באילן Geni מופיע גם \"Messaoud Prosper Asher\" כאחד מבניו של Chaloum, וייתכן שמשם בא השם Prosper שבמשפחה חשבו שהוא שמו של אבי הסב. זאת רשימת ההתאמות שהאתר מציע לעץ שלנו, והיא משתנה.",
-   "en": "Three trees that do not depend on one another give the same pair of parents and the same death date that we read in the record of 1892, and one of them also gives the brother Messaoud, whom we found in records. What matters more is what is missing: no tree holds a generation above Samuel and Zahra. The ceiling is the same everywhere, so only the Tlemcen registers, ketubot or community registers will break it. The Geni tree also carries \"Messaoud Prosper Asher\" as one of Chaloum’s sons, which may be where the name Prosper came from that the family took for the grandfather’s father’s name. This is the list of matches the site offers our tree, and it changes.",
-   "fr": "Trois arbres indépendants donnent le même couple de parents et la même date de décès que l’acte de 1892, et l’un d’eux donne aussi le frère Messaoud, que les actes nous avaient déjà donné. Plus important : aucun arbre ne porte de génération au-dessus de Samuel et Zahra. Le plafond est partout le même ; seuls les registres de Tlemcen, les ketoubot ou les registres communautaires le perceront. L’arbre Geni porte également « Messaoud Prosper Asher » parmi les fils de Chaloum : c’est peut-être de là que vient le prénom Prosper que la famille prêtait au père du grand-père. C’est la liste des correspondances que le site propose à notre arbre, et elle change."
+   "he": "שלושה אילנות שאינם תלויים זה בזה מוסרים את אותו זוג הורים ואת אותו תאריך פטירה שקראנו בתעודה מ-1892, ואילן אחד מוסר גם את האח Messaoud, שאותו מצאנו בתעודות. חשוב מזה מה שאין: בשום אילן אין דור מעל Samuel ו-Zahra. התקרה אחת בכל מקום, ולכן רק פנקסי Tlemcen, כתובות או פנקסי קהילה יפרצו אותה. באילן Geni מופיע גם \"Messaoud Prosper Asher\" כאחד מבניו של Chaloum, וייתכן שמשם בא השם Prosper שבמשפחה חשבו שהוא שמו של אבי הסב.",
+   "en": "Three trees that do not depend on one another give the same pair of parents and the same death date that we read in the record of 1892, and one of them also gives the brother Messaoud, whom we found in records. What matters more is what is missing: no tree holds a generation above Samuel and Zahra. The ceiling is the same everywhere, so only the Tlemcen registers, ketubot or community registers will break it. The Geni tree also carries \"Messaoud Prosper Asher\" as one of Chaloum’s sons, which may be where the name Prosper came from that the family took for the grandfather’s father’s name.",
+   "fr": "Trois arbres indépendants donnent le même couple de parents et la même date de décès que l’acte de 1892, et l’un d’eux donne aussi le frère Messaoud, que les actes nous avaient déjà donné. Plus important : aucun arbre ne porte de génération au-dessus de Samuel et Zahra. Le plafond est partout le même ; seuls les registres de Tlemcen, les ketoubot ou les registres communautaires le perceront. L’arbre Geni porte également « Messaoud Prosper Asher » parmi les fils de Chaloum : c’est peut-être de là que vient le prénom Prosper que la famille prêtait au père du grand-père."
   },
   "people": [
    "c1a",
@@ -4508,7 +4575,13 @@ const DOCS=[
    "smd",
    "zhs",
    "mes"
-  ]
+  ],
+  "url": "https://www.geni.com/search?names=Chaloum+El+Medioni",
+  "how": {
+   "he": "רשימת ההתאמות נמצאת בתוך חשבון ב-MyHeritage ואין לה דף פתוח. הקישור פותח את החיפוש ב-Geni, אחד מהאילנות האלה: בשורה של Chaloum, 1814 עד 1892, רשומים הוריו Samuel ו-Zahra. האתר עשוי לבקש כניסה לחשבון חינמי.",
+   "en": "The list of matches sits inside a MyHeritage account and has no open page. The link opens the search on Geni, one of these trees: the row of Chaloum, 1814 to 1892, names his parents Samuel and Zahra. The site may ask for a free account.",
+   "fr": "La liste des correspondances se trouve dans un compte MyHeritage et n’a pas de page ouverte. Le lien ouvre la recherche sur Geni, l’un de ces arbres : la ligne de Chaloum, 1814 à 1892, nomme ses parents Samuel et Zahra. Le site peut demander un compte gratuit."
+  }
  },
  {
   "id": "d127",
@@ -4971,42 +5044,6 @@ const DOCS=[
   "pid": "brie"
  },
  {
-  "id": "d139",
-  "kind": "death",
-  "conf": "documented",
-  "date": "1975-04-08",
-  "place": {
-   "he": "מונפלייה",
-   "en": "Montpellier",
-   "fr": "Montpellier"
-  },
-  "repo": {
-   "he": "מרשם הפטירות של צרפת (INSEE)",
-   "en": "The French death file (INSEE)",
-   "fr": "Le fichier des décès (INSEE)"
-  },
-  "title": {
-   "he": "רשומת הפטירה של Julie TOUBOUL במרשם הפטירות הצרפתי",
-   "en": "The French death file entry for Julie TOUBOUL",
-   "fr": "Le fichier des décès : Julie TOUBOUL"
-  },
-  "url": "https://deces.matchid.io/id/JoX-ifwyjLw9",
-  "transcript": {
-   "he": "המרשם רושם: TOUBOUL Julie, לידה: 10.02.1906, אוראן. פטירה: 08.04.1975, מונפלייה.",
-   "en": "The file records: TOUBOUL Julie, born 10.02.1906, Oran; died 08.04.1975, Montpellier.",
-   "fr": "Le fichier porte : TOUBOUL Julie, naissance 10.02.1906, Oran ; décès 08.04.1975, Montpellier."
-  },
-  "note": {
-   "he": "המרשם של INSEE מרכז את הפטירות בצרפת מאז 1970, והוא מבוסס על תעודות הפטירה עצמן. לכל רשומה יש כתובת קבועה משלה, וזאת הכתובת שכאן. פתחתי אותה כדי לוודא שהיא נפתחת על האדם הזה.",
-   "en": "The INSEE file gathers the deaths registered in France since 1970, from the death records themselves. Each entry has a permanent address of its own, and that is the address kept here. I opened it to see that it lands on this person.",
-   "fr": "Le fichier de l’INSEE rassemble les décès enregistrés en France depuis 1970, d’après les actes eux-mêmes. Chaque fiche a une adresse permanente, et c’est elle qui est conservée ici. Je l’ai ouverte pour vérifier qu’elle mène bien à cette personne."
-  },
-  "people": [
-   "jul"
-  ],
-  "pid": "montpellier"
- },
- {
   "id": "d140",
   "kind": "death",
   "conf": "documented",
@@ -5140,9 +5177,9 @@ const DOCS=[
    "fr": "D’après les correspondances : Zahra MEDIONI est née le 16 juillet 1858 et morte en 1943 à Oran. Farget est morte le 12 janvier 1962 à Misserghin. Hanna est née le 20 juin 1861 et a eu une fille, Esther BEDDOCK. Zaharah COHEN est née le 28 mars 1867. David est né le 26 octobre 1897 et mort le 5 août 1899 à Oran. L’Abraham né en 1883 est mort le 25 octobre 1891. L’Abraham né en 1894 a épousé Thamar ACHOUR. L’Esther née en 1881 a épousé Messaoud Prosper BEDOUCK. Eliaou Isaac a épousé Élise BEN HAMMOU. Le Chaloum né en 1873 et sa femme ont eu Emma, Elie et Cécile. L’Esther née en 1896 a épousé Chaloum BEDDOH. La Rachel née en 1896 est morte le 26 mai 1968. Israël est mort en 1933, marié à Sultana ACHACH ; Joseph en 1935, marié à Maria Remedios SANCHEZ ; ils avaient un frère, Messaoud CAZORLA. Esther SAYAC avait un frère, Joseph SAYAG. Messaoud, 1900 à 1972, est mort à Bondy."
   },
   "note": {
-   "he": "אלה עצים שאנשים בנו, לא תעודות, ולכן כל מה שבא מכאן מסומן כסביר ולא כמתועד. אלה הצעות של האתר, ואין להן כתובת קבועה. מה שאפשר לבדוק מול תעודה, ייבדק.",
-   "en": "These are trees that people built, not records, so everything from here is marked likely and not documented. They are suggestions made by the site and have no permanent address. Whatever can be checked against a record will be.",
-   "fr": "Ce sont des arbres construits par des particuliers, non des actes : tout ce qui en vient est donné comme probable et non comme documenté. Ce sont des suggestions du site, sans adresse permanente. Ce qui peut être vérifié sur un acte le sera."
+   "he": "אלה עצים שאנשים בנו, לא תעודות, ולכן כל מה שבא מכאן מסומן כסביר ולא כמתועד. מה שאפשר לבדוק מול תעודה, ייבדק.",
+   "en": "These are trees that people built, not records, so everything from here is marked likely and not documented. Whatever can be checked against a record will be.",
+   "fr": "Ce sont des arbres construits par des particuliers, non des actes : tout ce qui en vient est donné comme probable et non comme documenté. Ce qui peut être vérifié sur un acte le sera."
   },
   "people": [
    "zah",
@@ -5161,7 +5198,13 @@ const DOCS=[
    "jsp",
    "c1b",
    "pm"
-  ]
+  ],
+  "url": "https://www.geni.com/search?names=Chaloum+El+Medioni",
+  "how": {
+   "he": "ההתאמות נמצאות בתוך חשבון ב-MyHeritage ואין להן דף פתוח. הקישור פותח את החיפוש ב-Geni, שממנו באו חלק מהן: בשורה של Chaloum, 1814 עד 1892, רשומים הוריו וילדיו. האתר עשוי לבקש כניסה לחשבון חינמי.",
+   "en": "The matches sit inside a MyHeritage account and have no open page. The link opens the search on Geni, where some of them come from: the row of Chaloum, 1814 to 1892, names his parents and children. The site may ask for a free account.",
+   "fr": "Les correspondances se trouvent dans un compte MyHeritage et n’ont pas de page ouverte. Le lien ouvre la recherche sur Geni, d’où viennent certaines d’entre elles : la ligne de Chaloum, 1814 à 1892, nomme ses parents et ses enfants. Le site peut demander un compte gratuit."
+  }
  },
  {
   "id": "d144",
@@ -5197,7 +5240,13 @@ const DOCS=[
    "msy",
    "mss",
    "zhs"
-  ]
+  ],
+  "url": "https://gw.geneanet.org/pierrebenoliel?lang=fr&n=sayac&p=moise",
+  "how": {
+   "he": "הקישור פותח את הדף של Moïse SAYAC באילן pierrebenoliel, שממנו העתיקו האחרים. שם כתוב \"לפני 1755\", והמקור הוא אדם בשם Paul MEDIONI.",
+   "en": "The link opens the page of Moïse SAYAC in the pierrebenoliel tree, which the others copied. It says \"before 1755\", and its source is a person named Paul MEDIONI.",
+   "fr": "Le lien ouvre la page de Moïse SAYAC dans l’arbre pierrebenoliel, que les autres ont recopié. On y lit « avant 1755 », et la source est une personne, Paul MEDIONI."
+  }
  },
  {
   "id": "d145",
@@ -7621,43 +7670,6 @@ const DOCS=[
   ]
  },
  {
-  "id": "d203",
-  "kind": "birth",
-  "conf": "likely",
-  "date": "1870-12-04",
-  "act": "Oran 1870, acte 1330",
-  "place": {
-   "he": "Oran",
-   "en": "Oran",
-   "fr": "Oran"
-  },
-  "pid": "oran",
-  "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
-  },
-  "url": "https://en.geneanet.org/archival-registers/view/344849/357",
-  "title": {
-   "he": "תעודת לידה: Sultana TOUBOUL, אוראן 1870",
-   "en": "Birth record: Sultana TOUBOUL, Oran 1870",
-   "fr": "Acte de naissance : Sultana TOUBOUL, Oran 1870"
-  },
-  "transcript": {
-   "he": "נולדה ב-4 בדצמבר 1870 בשמונה בבוקר, רחוב נפוליאון, ונרשמה ב-6 בדצמבר, תעודה 1330. אביה Moïse TOUBOUL, בן שלושים ושבע; אמה Messaouda SIKLER, בת עשרים ושתיים. אילנות היוחסין נותנים את 6 בדצמבר, שהוא יום הרישום.",
-   "en": "Born 4 December 1870 at eight in the morning, rue Napoléon, and registered on 6 December, act 1330. Her father Moïse TOUBOUL, thirty-seven; her mother Messaouda SIKLER, twenty-two. The family trees give 6 December, which is the day of registration.",
-   "fr": "Née le 4 décembre 1870 à huit heures du matin, rue Napoléon, et enregistrée le 6 décembre, acte 1330. Son père Moïse TOUBOUL, trente-sept ans ; sa mère Messaouda SIKLER, vingt-deux ans. Les arbres donnent le 6 décembre, qui est le jour de l’enregistrement."
-  },
-  "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
-  },
-  "people": [
-   "sul"
-  ]
- },
- {
   "id": "d204",
   "kind": "birth",
   "conf": "documented",
@@ -8338,44 +8350,6 @@ const DOCS=[
   ]
  },
  {
-  "id": "d221",
-  "kind": "civil",
-  "conf": "documented",
-  "date": "1906-02-10",
-  "act": "Oran 1906, acte 435",
-  "place": {
-   "he": "Oran",
-   "en": "Oran",
-   "fr": "Oran"
-  },
-  "pid": "oran",
-  "repo": {
-   "he": "ANOM, פנקסי הרשום האזרחי של אלג'יריה",
-   "en": "ANOM, the civil registers of Algeria",
-   "fr": "ANOM, registres de l’état civil de l’Algérie"
-  },
-  "url": "https://en.geneanet.org/archival-registers/view/344845/115",
-  "title": {
-   "he": "תעודת הלידה של Julie TOUBOUL, אוראן 1906",
-   "en": "The birth record of Julie TOUBOUL, Oran 1906",
-   "fr": "L’acte de naissance de Julie TOUBOUL, Oran 1906"
-  },
-  "transcript": {
-   "he": "10 בפברואר 1906, שתיים לפנות בוקר, אוראן, תעודה 435. נולדה \"de père non dénommé\", מאב שאינו נקוב בשם, ומ-Sultana TOUBOUL, בת 35, עוזרת בית, רחוב המהפכה, בית DAHAN, רווקה. הצהיר Charles KIENZLE, בן 65, היושב במושב הזקנים. בשוליים: הוכרה באוראן ב-1911 בידי Sultana TOUBOUL; ונישואין ל-Jean GARCIA.",
-   "en": "10 February 1906, two in the morning, Oran, act 435. Born \"de père non dénommé\", of a father not named, and of Sultana TOUBOUL, 35, a housekeeper, rue de la Révolution, maison DAHAN, unmarried. Declared by Charles KIENZLE, 65, living in the old people’s asylum. In the margins: recognised at Oran in 1911 by Sultana TOUBOUL; and a marriage to Jean GARCIA.",
-   "fr": "10 février 1906, deux heures du matin, Oran, acte 435. Née « de père non dénommé » et de Sultana TOUBOUL, 35 ans, femme de ménage, rue de la Révolution, maison DAHAN, célibataire. Déclarée par Charles KIENZLE, 65 ans, demeurant à l’asile des vieillards. En marge : reconnue à Oran en 1911 par Sultana TOUBOUL ; et un mariage avec Jean GARCIA."
-  },
-  "note": {
-   "he": "התעודה אינה נוקבת בשם אב. שהאב היה Isaac BEN MOUHA עומד על אילנות יוחסין בלבד, ולא על מסמך.",
-   "en": "The record names no father. That the father was Isaac BEN MOUHA rests on family trees only, not on a record.",
-   "fr": "L’acte ne nomme aucun père. Que le père ait été Isaac BEN MOUHA ne repose que sur des arbres généalogiques, non sur un acte."
-  },
-  "people": [
-   "jul",
-   "sul"
-  ]
- },
- {
   "id": "d222",
   "kind": "civil",
   "conf": "ruledOut",
@@ -8955,7 +8929,12 @@ const DOCS=[
    "ldm",
    "ge",
    "sym"
-  ]
+  ],
+  "how": {
+   "he": "זו עדות של המשפחה, ואין לה דף באתר אחר.",
+   "en": "This is the family’s own testimony, and no other site has a page for it.",
+   "fr": "C’est un témoignage de la famille : aucun autre site n’a de page pour lui."
+  }
  },
  {
   "id": "d236",
@@ -9595,6 +9574,7 @@ const DOCS=[
    "fr": "JewishGen Online Worldwide Burial Registry, Maroc",
    "en": "JewishGen Online Worldwide Burial Registry, Morocco"
   },
+  "url": "https://www.jewishgen.org/search/Global_Search.php",
   "title": {
    "he": "בית העלמין היהודי של Tétouan רשום בפנקס, ובו 35 קברי SANANES",
    "fr": "Le cimetière juif de Tétouan est indexé : 35 sépultures SANANES",
@@ -9606,11 +9586,16 @@ const DOCS=[
    "en": "A search for the surname SANANES with the town of Tétouan gives 35 records, all in the Morocco burial registry: among them SANANES Jacob (1944), Sol (1949), Jose (1953), Moses (1969), Ambram (1971), and women under their married names: ABECASIS Cota SANANES (1955), LANCRY Sultana SANANES (1956), CHOCRON Messody SANANES, LEVY SANANES Jacob (1978). No birth dates and no parents’ names. A search for BENMOUHA with Tétouan gives nothing."
   },
   "note": {
-   "he": "אף אחת מן הרשומות אינה שלנו: הן מן המאה העשרים, ו-Messaouda SANANES, אשתו של Isaac BEN MOUHA, שייכת לדור שמת בערך בין 1880 ל-1930. מה שהממצא כן נותן הוא דרך: בית העלמין של Tétouan, העיר שממנה באו משפחות BEN MOUHA ו-SANANES, רשום ונגיש, ואפשר לחזור אליו עם שם פרטי ברגע שיהיה לנו. זו תוצאה של חיפוש, ואין לה כתובת קבועה. מגיעים אליה בחיפוש השם SANANES והעיר Tetouan בפנקס הקברים (JOWBR) של JewishGen.",
-   "fr": "Aucune de ces fiches n’est la nôtre : elles sont du XXe siècle, et Messaouda SANANES, femme d’Isaac BEN MOUHA, est d’une génération morte entre 1880 et 1930 environ. Ce que la trouvaille donne, c’est un chemin : le cimetière de Tétouan, la ville d’où viennent les BEN MOUHA et les SANANES, est indexé et consultable, et on pourra y revenir dès qu’un prénom sera connu. C’est le résultat d’une recherche, sans adresse permanente. On y accède en cherchant le nom SANANES et la ville de Tetouan dans le registre des sépultures (JOWBR) de JewishGen.",
-   "en": "None of these records is ours: they are from the twentieth century, and Messaouda SANANES, wife of Isaac BEN MOUHA, belongs to a generation that died between about 1880 and 1930. What the find gives is a road: the cemetery of Tétouan, the town the BEN MOUHA and SANANES families came from, is indexed and open, and we can come back to it as soon as we have a given name. This is the result of a search and has no permanent address. It is reached by searching the name SANANES and the town of Tetouan in JewishGen’s burial registry (JOWBR)."
+   "he": "אף אחת מן הרשומות אינה שלנו: הן מן המאה העשרים, ו-Messaouda SANANES, אשתו של Isaac BEN MOUHA, שייכת לדור שמת בערך בין 1880 ל-1930. מה שהממצא כן נותן הוא דרך: בית העלמין של Tétouan, העיר שממנה באו משפחות BEN MOUHA ו-SANANES, רשום ונגיש, ואפשר לחזור אליו עם שם פרטי ברגע שיהיה לנו.",
+   "fr": "Aucune de ces fiches n’est la nôtre : elles sont du XXe siècle, et Messaouda SANANES, femme d’Isaac BEN MOUHA, est d’une génération morte entre 1880 et 1930 environ. Ce que la trouvaille donne, c’est un chemin : le cimetière de Tétouan, la ville d’où viennent les BEN MOUHA et les SANANES, est indexé et consultable, et on pourra y revenir dès qu’un prénom sera connu.",
+   "en": "None of these records is ours: they are from the twentieth century, and Messaouda SANANES, wife of Isaac BEN MOUHA, belongs to a generation that died between about 1880 and 1930. What the find gives is a road: the cemetery of Tétouan, the town the BEN MOUHA and SANANES families came from, is indexed and open, and we can come back to it as soon as we have a given name."
   },
   "people": [],
+  "how": {
+   "he": "הקישור פותח את דף החיפוש של JewishGen. מחפשים את שם המשפחה SANANES ואת העיר Tetouan בפנקס הקברים (JOWBR). האתר מבקש כניסה לחשבון חינמי.",
+   "en": "The link opens the JewishGen search page. Search the surname SANANES and the town Tetouan in the burial registry (JOWBR). The site asks for a free account.",
+   "fr": "Le lien ouvre la page de recherche de JewishGen. Chercher le nom SANANES et la ville Tetouan dans le registre des sépultures (JOWBR). Le site demande un compte gratuit."
+  },
   "date": "2026"
  }
 ];
@@ -10052,19 +10037,6 @@ const PLACES=[
   "lng": 2.4397,
   "region": "fr",
   "alt": "בוביני"
- },
- {
-  "id": "montpellier",
-  "name": "Montpellier",
-  "country": {
-   "he": "צרפת",
-   "en": "France",
-   "fr": "France"
-  },
-  "lat": 43.6119,
-  "lng": 3.8772,
-  "region": "fr",
-  "alt": "מונפלייה"
  },
  {
   "id": "aix",
@@ -11547,17 +11519,14 @@ const PEOPLE=[
   "life": "~1851–?",
   "conf": "documented",
   "spouse": [
-   "ms",
-   "sul"
+   "ms"
   ],
   "children": [
    "rbm",
    "jb",
    "slb",
    "nib",
-   "ra",
-   "mil",
-   "jul"
+   "ra"
   ],
   "f": {
    "he": [
@@ -11572,10 +11541,6 @@ const PEOPLE=[
     [
      "מגורים",
      "Boukanéfis, ליד Sidi-Bel-Abbès"
-    ],
-    [
-     "נישואין נוספים",
-     "Sultana TOUBOUL; הסדר לא ברור"
     ],
     [
      "נישואין",
@@ -11596,10 +11561,6 @@ const PEOPLE=[
      "Boukanéfis, near Sidi-Bel-Abbès"
     ],
     [
-     "Also married",
-     "Sultana TOUBOUL; order unclear"
-    ],
-    [
      "Married",
      "5 March 1885 at Tétouan in Morocco. The exact date is repeated in three of his children’s birth records at Sidi-Bel-Abbès"
     ]
@@ -11618,19 +11579,15 @@ const PEOPLE=[
      "Boukanéfis, près de Sidi-Bel-Abbès"
     ],
     [
-     "Autre union",
-     "Sultana TOUBOUL ; ordre incertain"
-    ],
-    [
      "Mariage",
      "5 mars 1885 à Tétouan au Maroc. La date exacte revient dans trois des actes de naissance de ses enfants à Sidi-Bel-Abbès"
     ]
    ]
   },
   "bio": {
-   "he": "סנדלר. לפי אילנות יוחסין ברשת נולד ב-Tétouan שבמרוקו, בסביבות 1851. ב-1885 נישא שם ל-Messaouda SANANES: את זה מציינת תעודת הלידה של בנם Raoul. בתם Rachel נולדה ב-Sidi-Bel-Abbès ב-1886, כך שהם עברו לאלג׳יריה זמן קצר אחרי הנישואין. ב-1900 גר בכפר Boukanéfis.\nלפי אותם אילנות היו לו גם שתי בנות עם Sultana TOUBOUL, ילידות 1895 ו-1906.",
-   "en": "A shoemaker. According to online family trees he was born at Tétouan in Morocco around 1851. In 1885 he married Messaouda SANANES there: the birth record of their son Raoul says so. Their daughter Rachel was born at Sidi-Bel-Abbès in 1886, so they moved to Algeria soon after the wedding. In 1900 he lived in the village of Boukanéfis.\nThe same trees also give him two daughters with Sultana TOUBOUL, born in 1895 and 1906.",
-   "fr": "Cordonnier. Selon des arbres en ligne, il naît à Tétouan, au Maroc, vers 1851. En 1885, il y épouse Messaouda SANANES : l’acte de naissance de leur fils Raoul le mentionne. Leur fille Rachel naît à Sidi-Bel-Abbès en 1886 ; ils sont donc passés en Algérie peu après le mariage. En 1900, il habite le village de Boukanéfis.\nLes mêmes arbres lui donnent aussi deux filles avec Sultana TOUBOUL, nées en 1895 et 1906."
+   "he": "סנדלר. לפי אילנות יוחסין ברשת נולד ב-Tétouan שבמרוקו, בסביבות 1851. ב-1885 נישא שם ל-Messaouda SANANES: את זה מציינת תעודת הלידה של בנם Raoul. בתם Rachel נולדה ב-Sidi-Bel-Abbès ב-1886, כך שהם עברו לאלג׳יריה זמן קצר אחרי הנישואין. ב-1900 גר בכפר Boukanéfis.",
+   "en": "A shoemaker. According to online family trees he was born at Tétouan in Morocco around 1851. In 1885 he married Messaouda SANANES there: the birth record of their son Raoul says so. Their daughter Rachel was born at Sidi-Bel-Abbès in 1886, so they moved to Algeria soon after the wedding. In 1900 he lived in the village of Boukanéfis.",
+   "fr": "Cordonnier. Selon des arbres en ligne, il naît à Tétouan, au Maroc, vers 1851. En 1885, il y épouse Messaouda SANANES : l’acte de naissance de leur fils Raoul le mentionne. Leur fille Rachel naît à Sidi-Bel-Abbès en 1886 ; ils sont donc passés en Algérie peu après le mariage. En 1900, il habite le village de Boukanéfis."
   },
   "src": [
    [
@@ -15772,165 +15729,6 @@ const PEOPLE=[
   ]
  },
  {
-  "id": "sul",
-  "row": "g5",
-  "gen": "g5",
-  "name": "Sultana TOUBOUL",
-  "life": "",
-  "conf": "likely",
-  "f": {
-   "he": [],
-   "en": [],
-   "fr": []
-  },
-  "bio": {
-   "he": "בת זוג של Isaac BEN MOUHA ואם שתי בנותיו Milagros Placida ו-Julie.",
-   "en": "Partner of Isaac BEN MOUHA and mother of his daughters Milagros Placida and Julie.",
-   "fr": "Compagne d’Isaac BEN MOUHA et mère de ses filles Milagros Placida et Julie."
-  },
-  "ext": [
-   [
-    "Geneanet: vcaliselevy",
-    "https://gw.geneanet.org/vcaliselevy?lang=en&n=ben+mouha&p=raoul+messaoud"
-   ]
-  ],
-  "spouse": [
-   "ib"
-  ],
-  "children": [
-   "mil",
-   "jul"
-  ],
-  "src": [
-   [
-    "d203"
-   ],
-   [
-    "d221"
-   ]
-  ],
-  "docs": [
-   "d203",
-   "d221"
-  ]
- },
- {
-  "id": "mil",
-  "row": "gg",
-  "gen": "gg",
-  "name": "Milagros Placida TEBOUL",
-  "life": "1895–1986",
-  "conf": "likely",
-  "parents": [
-   "ib",
-   "sul"
-  ],
-  "f": {
-   "he": [
-    [
-     "תאריכים",
-     "1895–1986"
-    ]
-   ],
-   "en": [
-    [
-     "Dates",
-     "1895–1986"
-    ]
-   ],
-   "fr": [
-    [
-     "Dates",
-     "1895–1986"
-    ]
-   ]
-  },
-  "bio": {
-   "he": "בתם של Isaac BEN MOUHA ו-Sultana TOUBOUL.",
-   "en": "Daughter of Isaac BEN MOUHA and Sultana TOUBOUL.",
-   "fr": "Fille d’Isaac BEN MOUHA et de Sultana TOUBOUL."
-  },
-  "ext": [
-   [
-    "Geneanet: vcaliselevy",
-    "https://gw.geneanet.org/vcaliselevy?lang=en&n=ben+mouha&p=raoul+messaoud"
-   ]
-  ],
-  "src": [],
-  "docs": []
- },
- {
-  "id": "jul",
-  "row": "gg",
-  "gen": "gg",
-  "name": "Julie TOUBOUL",
-  "life": "1906–1975",
-  "conf": "likely",
-  "parents": [
-   "ib",
-   "sul"
-  ],
-  "f": {
-   "he": [
-    [
-     "לידה",
-     "10 בפברואר 1906, אוראן"
-    ],
-    [
-     "פטירה",
-     "8 באפריל 1975, Montpellier, תעודה 553"
-    ]
-   ],
-   "en": [
-    [
-     "Born",
-     "10 February 1906, Oran"
-    ],
-    [
-     "Died",
-     "8 April 1975, Montpellier, act 553"
-    ]
-   ],
-   "fr": [
-    [
-     "Naissance",
-     "10 février 1906, Oran"
-    ],
-    [
-     "Décès",
-     "8 avril 1975, Montpellier, acte 553"
-    ]
-   ]
-  },
-  "bio": {
-   "he": "בתם של Isaac BEN MOUHA ו-Sultana TOUBOUL. לפי Geneanet חיה בשנים 1906–1975, וזה מתאים ל-Julie TOUBOUL אחת במאגר הפטירות הצרפתי.",
-   "en": "Daughter of Isaac BEN MOUHA and Sultana TOUBOUL. Geneanet gives her dates as 1906–1975, which matches one Julie TOUBOUL in the French death file.",
-   "fr": "Fille d’Isaac BEN MOUHA et de Sultana TOUBOUL. Geneanet donne 1906–1975, ce qui correspond à une Julie TOUBOUL du fichier français des décès."
-  },
-  "ext": [
-   [
-    "Geneanet: vcaliselevy",
-    "https://gw.geneanet.org/vcaliselevy?lang=en&n=ben+mouha&p=raoul+messaoud"
-   ],
-   [
-    "INSEE / matchID",
-    "https://deces.matchid.io/id/JoX-ifwyjLw9"
-   ]
-  ],
-  "docs": [
-   "d139",
-   "d221"
-  ],
-  "src": [
-   [
-    "d139"
-   ],
-   [
-    "d221"
-   ]
-  ]
- },
- {
   "id": "esa",
   "row": "gg",
   "gen": "gg",
@@ -16392,11 +16190,11 @@ const PEOPLE=[
   "docs": [
    "d8",
    "d36",
+   "d149",
    "d150",
    "d151",
    "d152",
    "d153",
-   "d149",
    "d154",
    "d155",
    "d156",
@@ -23529,9 +23327,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "בנם הבכור של Hanna MEDIONI ו-Salomon BEDDOH, שנולד שלושה-עשר חודשים אחרי חתונתם. אביו רשום סוחר בן שלושים ושלוש, אמו בת שלושים. העד הוא Joseph SAYAG, סוחר בן עשרים ותשעה. זה לא Joseph SAYAC, אחיה של סבתו Esther, שנולד בערך ב-1817, ואין תעודה שאומרת אם היה קרוב.",
-   "en": "The eldest son of Hanna MEDIONI and Salomon BEDDOH, born thirteen months after their wedding. His father is entered as a merchant of thirty-three, his mother as thirty. The witness is Joseph SAYAG, a merchant of twenty-nine. He is not the Joseph SAYAC who was his grandmother Esther’s brother, born about 1817, and no record says whether he was kin.",
-   "fr": "Le fils aîné de Hanna MÉDIONI et de Salomon BEDDOH, né treize mois après leur mariage. Son père est porté négociant, trente-trois ans, sa mère trente ans. Le témoin est Joseph SAYAG, négociant de vingt-neuf ans. Ce n’est pas le Joseph SAYAC frère de sa grand-mère Esther, né vers 1817, et aucun acte ne dit s’il était parent."
+   "he": "בנם הבכור של Hanna MEDIONI ו-Salomon BEDDOH, שנולד שלושה-עשר חודשים אחרי חתונתם. אביו רשום סוחר בן שלושים ושלוש, אמו בת שלושים. העד הוא Joseph SAYAG, סוחר בן עשרים ותשעה, קרוב מצד אמו.",
+   "en": "The eldest son of Hanna MEDIONI and Salomon BEDDOH, born thirteen months after their wedding. His father is entered as a merchant of thirty-three, his mother as thirty. The witness is Joseph SAYAG, a merchant of twenty-nine, kin on his mother’s side.",
+   "fr": "Le fils aîné de Hanna MÉDIONI et de Salomon BEDDOH, né treize mois après leur mariage. Son père est porté négociant, trente-trois ans, sa mère trente ans. Le témoin est Joseph SAYAG, négociant de vingt-neuf ans, parent du côté maternel."
   },
   "docs": [
    "d172"
@@ -26184,24 +25982,6 @@ const EVENTS=[
   }
  ],
  [
-  1870,
-  "04.12.1870",
-  "sul",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Sultana TOUBOUL.",
-   "fr": "Naissance de Sultana TOUBOUL.",
-   "en": "The birth of Sultana TOUBOUL."
-  },
-  {
-   "d": [
-    "d203"
-   ],
-   "w": []
-  }
- ],
- [
   1871,
   "19.04.1871",
   "for",
@@ -27998,24 +27778,6 @@ const EVENTS=[
  ],
  [
   1906,
-  "10.02.1906",
-  "jul",
-  "oran",
-  "birth",
-  {
-   "he": "לידת Julie TOUBOUL.",
-   "en": "Birth of Julie TOUBOUL.",
-   "fr": "Naissance de Julie TOUBOUL."
-  },
-  {
-   "d": [
-    "d221"
-   ],
-   "w": []
-  }
- ],
- [
-  1906,
   "17.03.1906",
   "jbc",
   "oran",
@@ -29486,24 +29248,6 @@ const EVENTS=[
   },
   {
    "d": [],
-   "w": []
-  }
- ],
- [
-  1975,
-  "08.04.1975",
-  "jul",
-  "montpellier",
-  "death",
-  {
-   "he": "פטירת Julie TOUBOUL.",
-   "en": "Death of Julie TOUBOUL.",
-   "fr": "Décès de Julie TOUBOUL."
-  },
-  {
-   "d": [
-    "d139"
-   ],
    "w": []
   }
  ],
