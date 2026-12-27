@@ -5405,14 +5405,14 @@ const DOCS=[
    "fr": "Acte de décès : Isaac COHEN, né à Jérusalem, Oran 1877"
   },
   "transcript": {
-   "he": "ב-14 בנובמבר 1877 נרשם באוראן, תעודה 1447, שאתמול, 13 בנובמבר, בארבע אחר הצהריים, נפטר בביתו ב-rue d’Austerlitz: Isaac COHEN, סוכן (\"commissionnaire\"), בן שישים, יליד ירושלים שבאסיה, בעלה של Anna TOUBOUL, בנם של Libe (לייב) COHEN ושל Sara COHEN המנוחים.",
-   "en": "Registered at Oran on 14 November 1877, act 1447: yesterday, 13 November, at four in the afternoon, there died at his home in rue d’Austerlitz Isaac COHEN, commission agent, sixty, born at Jerusalem (Asia), husband of Anna TOUBOUL, son of the late Libe (Leib) COHEN and the late Sara COHEN.",
+   "he": "ב-14 בנובמבר 1877 נרשם באוראן, תעודה 1447, שאתמול, 13 בנובמבר, בארבע אחר הצהריים, נפטר בביתו ב-rue d’Austerlitz: Isaac COHEN, \"commissionnaire\" (כנראה שליח), בן שישים, יליד ירושלים שבאסיה, בעלה של Anna TOUBOUL, בנם של Libe (לייב) COHEN ושל Sara COHEN המנוחים.",
+   "en": "Registered at Oran on 14 November 1877, act 1447: yesterday, 13 November, at four in the afternoon, there died at his home in rue d’Austerlitz Isaac COHEN, \"commissionnaire\" (probably a messenger or porter), sixty, born at Jerusalem (Asia), husband of Anna TOUBOUL, son of the late Libe (Leib) COHEN and the late Sara COHEN.",
    "fr": "Enregistré à Oran le 14 novembre 1877, acte 1447 : hier treize novembre, à quatre heures du soir, est décédé à son domicile rue d’Austerlitz Isaac COHEN, commissionnaire, âgé de soixante ans, né à Jérusalem (Asie), époux d’Anna TOUBOUL, fils de feu Libe COHEN et de feue Sara COHEN."
   },
   "note": {
-   "he": "זאת תעודת הפטירה של אביה של Zaharah. היא נותנת את אשתו בשמה, את גיל שישים (כלומר לידה בערך ב-1817) ואת עיר הולדתו: ירושלים.\nאת הפטירה הצהירו Eliaou KHALIFA, בן שישים ושניים, מרפד מזרנים, ו-Mardochée BOUNAN (קריאה משוערת), בן ארבעים, שניהם מוכרי דגים מאוראן. התצלום בא משרת התמונות של ANOM עצמו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "This is the death record of Zaharah’s father. It gives his wife by name, the age sixty (so born about 1817) and his birthplace: Jerusalem.\nThe death was declared by Eliaou KHALIFA, sixty-two, mattress-maker, and Mardochée BOUNAN (reading uncertain), forty, both fish sellers of Oran. The picture comes from ANOM’s own image server. Image: ANOM, the French overseas archives.",
-   "fr": "C’est l’acte de décès du père de Zaharah. Il nomme sa femme, donne l’âge de soixante ans (naissance vers 1817) et sa ville natale : Jérusalem.\nLe décès a été déclaré par Eliaou KHALIFA, soixante-deux ans, matelassier, et Mardochée BOUNAN (lecture incertaine), quarante ans, tous deux revendeurs de poissons à Oran. L’image vient du serveur d’images de l’ANOM. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "זאת תעודת הפטירה של אביה של Zaharah. היא נותנת את אשתו בשמה, את גיל שישים (כלומר לידה בערך ב-1817) ואת עיר הולדתו: ירושלים.\nהמילה \"commissionnaire\" ציינה אז גם שליח או סבל להשכרה וגם סוחר בעמלה. התעודות הקודמות קוראות לו סבל ופועל יומי, ולכן אנחנו קוראים כאן שליח. זו קריאה שלנו, והתעודה אינה מפרשת.\nאת הפטירה הצהירו Eliaou KHALIFA, בן שישים ושניים, מרפד מזרנים, ו-Mardochée BOUNAN (קריאה משוערת), בן ארבעים, מוכר דגים, שניהם מאוראן. התצלום בא משרת התמונות של ANOM עצמו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "This is the death record of Zaharah’s father. It gives his wife by name, the age sixty (so born about 1817) and his birthplace: Jerusalem.\nThe word \"commissionnaire\" then meant either a messenger or porter for hire, or a trader on commission. His earlier records call him a porter and a day labourer, so we take it as messenger. That is our reading; the act does not say more.\nThe death was declared by Eliaou KHALIFA, sixty-two, mattress-maker, and Mardochée BOUNAN (reading uncertain), forty, a fish seller, both of Oran. The picture comes from ANOM’s own image server. Image: ANOM, the French overseas archives.",
+   "fr": "C’est l’acte de décès du père de Zaharah. Il nomme sa femme, donne l’âge de soixante ans (naissance vers 1817) et sa ville natale : Jérusalem.\nLe mot « commissionnaire » désignait alors soit un coursier ou porteur à louer, soit un marchand à la commission. Les actes précédents le disent portefaix et journalier : nous comprenons donc coursier. C’est notre lecture, l’acte n’en dit pas plus.\nLe décès a été déclaré par Eliaou KHALIFA, soixante-deux ans, matelassier, et Mardochée BOUNAN (lecture incertaine), quarante ans, revendeur de poissons, tous deux d’Oran. L’image vient du serveur d’images de l’ANOM. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "ico",
@@ -18153,7 +18153,7 @@ const PEOPLE=[
     ],
     [
      "מקצוע",
-     "סבל, ולאחר מכן סוכן (1859–1877)"
+     "סבל (1859–1874), פועל יומי (1867), commissionnaire, כנראה שליח (1877)"
     ],
     [
      "פטירה",
@@ -18171,7 +18171,7 @@ const PEOPLE=[
     ],
     [
      "Occupation",
-     "porter, later commission agent (1859–1877)"
+     "porter (1859–1874), day labourer (1867), commissionnaire, probably a messenger or porter (1877)"
     ],
     [
      "Died",
@@ -18189,7 +18189,7 @@ const PEOPLE=[
     ],
     [
      "Profession",
-     "portefaix, puis commissionnaire (1859–1877)"
+     "portefaix (1859–1874), journalier (1867), commissionnaire, sans doute coursier ou porteur (1877)"
     ],
     [
      "Décès",
@@ -31975,12 +31975,14 @@ const EVENTS=[
   null,
   "work",
   {
-   "he": "מקצוע: Isaac COHEN, סבל, ולאחר מכן סוכן (1859–1877).",
-   "en": "Occupation: Isaac COHEN, porter, later commission agent (1859–1877).",
-   "fr": "Profession : Isaac COHEN, portefaix, puis commissionnaire (1859–1877)."
+   "he": "מקצוע: Isaac COHEN, סבל (1859–1874).",
+   "en": "Occupation: Isaac COHEN, porter (1859–1874).",
+   "fr": "Profession : Isaac COHEN, portefaix (1859–1874)."
   },
   {
-   "d": [],
+   "d": [
+    "d150"
+   ],
    "w": [],
    "a": 1,
    "b": [
@@ -32403,6 +32405,28 @@ const EVENTS=[
    "w": [],
    "b": [
     "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1867,
+  "1867",
+  "ico",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Isaac COHEN, פועל יומי.",
+   "en": "Occupation: Isaac COHEN, day labourer.",
+   "fr": "Profession : Isaac COHEN, journalier."
+  },
+  {
+   "d": [
+    "d151"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
    ]
   }
  ],
@@ -33063,6 +33087,28 @@ const EVENTS=[
    "a": 1,
    "b": [
     "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1877,
+  "1877",
+  "ico",
+  null,
+  "work",
+  {
+   "he": "מקצוע: Isaac COHEN, commissionnaire, כנראה שליח.",
+   "en": "Occupation: Isaac COHEN, commissionnaire, probably a messenger or porter.",
+   "fr": "Profession : Isaac COHEN, commissionnaire, sans doute coursier ou porteur."
+  },
+  {
+   "d": [
+    "d149"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
    ]
   }
  ],
@@ -41606,7 +41652,7 @@ const STORY={
    "הדור הרחוק ביותר שאפשר לנקוב בשמו הוא של [[smd|Samuel MEDIONI]] ו-[[zhs|Zahra SAYAG]], שחיו ב-Tlemcen בתחילת המאה התשע-עשרה. שני בניהם עברו לאוראן: [[mdr|Messaoud]], שהיה {{d100|רב בעיר}} ונפטר ב-1851 בן ארבעים ושבע, ו-[[c1a|Chaloum]], גנן, שחי עוד ארבעים שנה. {{d99|תעודת הנישואין של בנו של הרב}}, מ-1874, קוראת ל-Chaloum \"דודו של החתן מצד האב\", וזו הראיה הכתובה שהשניים היו אחים.",
    "Zahra SAYAG {{d90|נפטרה באוראן ב-1867}}, ובתעודה היא בת תשעים ושש, גיל שקשה להאמין לו, שכן בנה Chaloum נולד בערך ב-1824, ובתעודה הודיע עליה בנה Chaloum, שלא ידע לקרוא ולחתום. אשתו של Chaloum, [[c1b|Esther SAYAC]], הייתה בתם של [[nsy|Nathan SAYAC]] ו-[[hte|Hana TOUBOUL]]. {{d178|תעודת הפטירה של Hana}}, מאוקטובר 1858, מוסיפה דור שלם: הוריה [[mt8|Moïse TOUBOUL]] ו-[[fh8|Farhi TOUBOUL]], האנשים הרחוקים ביותר בעץ מצד זה. שזו אמה של Esther הוא הסביר ביותר: שני שמות ההורים זהים לאלה שבתעודת הפטירה של Esther, והיא גרה באותו רחוב שבו נולד נכדה.",
    "Samuel עצמו {{d230|מת ב-Misserghin ב-18 באפריל 1921}}, בכפר העתיק, בן שישים וחמש. אחיו Moïse וגיסו Ichoua COHEN באו להודיע על כך, והתעודה הזאת היא שמראה בבירור שהאופה Ichoua היה אחיה של Zaharah.",
-   "בצד השני של המשפחה הגיע [[ico|Isaac COHEN]] לאוראן מירושלים. {{d149|תעודת פטירתו}}, מנובמבר 1877, כותבת \"יליד ירושלים (אסיה)\", בן שישים, סבל ואיש שליחויות, בעלה של Anna TOUBOUL, בנם של Libe ושל Sara COHEN. באוראן היה אדם נוסף באותו שם, שנפטר ב-1879 ושתעודתו מכנה אותו רווק. ב-1884, כשנישא בנו Joseph, נשבעו החתן ואמו בפני ראש העיר שאותה תעודה קוראת לאביהם רווק בטעות, והגישו תרגום מושבע של תעודת הנישואין. שתי תעודות נישואין של הילדים, מ-1889 ומ-1901, כותבות 13 בנובמבר 1877, ושהתעודות התערבבו הוא מה שאנחנו מסיקים מכך. בתו [[q2|Zaharah]] נישאה ל-[[q1|Samuel MEDIONI]] ב-1893.",
+   "בצד השני של המשפחה הגיע [[ico|Isaac COHEN]] לאוראן מירושלים. {{d149|תעודת פטירתו}}, מנובמבר 1877, כותבת \"יליד ירושלים (אסיה)\", בן שישים, \"commissionnaire\", כנראה שליח, בעלה של Anna TOUBOUL, בנם של Libe ושל Sara COHEN. באוראן היה אדם נוסף באותו שם, שנפטר ב-1879 ושתעודתו מכנה אותו רווק. ב-1884, כשנישא בנו Joseph, נשבעו החתן ואמו בפני ראש העיר שאותה תעודה קוראת לאביהם רווק בטעות, והגישו תרגום מושבע של תעודת הנישואין. שתי תעודות נישואין של הילדים, מ-1889 ומ-1901, כותבות 13 בנובמבר 1877, ושהתעודות התערבבו הוא מה שאנחנו מסיקים מכך. בתו [[q2|Zaharah]] נישאה ל-[[q1|Samuel MEDIONI]] ב-1893.",
    "משפחת BEN MOUHA באה מ-Tétouan שבמרוקו. [[ib|Isaac BEN MOUHA]], סנדלר, נולד שם בערך ב-1851, וחי ב-Sidi-Bel-Abbès עם [[ms|Messaouda SANANES]]. שתיים מתעודות ילדיהם, {{d169|מ-1892}} ו{{d170|מ-1894}}, מראות שחבר אחד, David BENZIMRA, עמד לצידם בשתי הפעמים. אותו אדם עמד ב-1911 גם לצד [[nab|Nessim]], אביה של [[cl|Clothilde]], תשע-עשרה שנה לפני שהמשפחות התחתנו.",
    "המלחמה לקחה שלושה. [[jb|Jacob BEN MOUHA]], סמל בגדוד הזואבים התשיעי, {{d180|נהרג ב-Maricourt ב-1916}} בן עשרים וחמש; למחרת מצאו אותו וזיהו אותו מפתק שהיה מוצמד למעילו, קברו אותו שם, ואחר כך העבירו אותו ל-Albert. [[ja2|Jacob MEDIONI]] נהרג ב-1915, שלושה-עשר חודשים אחרי חתונתו, ו[[ism|Isaac MEDIONI]] {{d179|נהרג ב-1918}}, שבעה שבועות לפני סוף המלחמה, ונקבר ב-Cormicy בקבר 5530.",
    "[[ra|Raoul BEN MOUHA]] פתח חנות ב-Boukanéfis, ו{{d175|שני עיתוני המחוז}} בישרו באפריל 1930 על אירוסיו ל-Clothilde. שם הם קראו לו Raoul MOHA, בלי \"Ben\". {{d181|תעודת הלידה של Clothilde}} מראה שנולדה ב-8 בדצמבר 1908, ולא ב-10 בינואר כפי שנכתב באילנות יוחסין, ושהם נישאו ב-20 באוגוסט 1930. שם משפחתה נכתב בפנקסים בחמש צורות, ואחת מהן, {{d184|ABIHASSIRA}}, היא השם המלא.",
@@ -41623,7 +41669,7 @@ const STORY={
    "The furthest generation we can name is that of [[smd|Samuel MEDIONI]] and [[zhs|Zahra SAYAG]], who lived at Tlemcen in the early nineteenth century. Two of their sons moved to Oran: [[mdr|Messaoud]], {{d100|a rabbi in the town}}, who died in 1851 at forty-seven, and [[c1a|Chaloum]], a gardener, who lived forty years longer. {{d99|The marriage record of the rabbi’s son}}, in 1874, calls Chaloum \"the groom’s paternal uncle\", and that is the written proof that the two were brothers.",
    "Zahra SAYAG {{d90|died at Oran in 1867}}, and the record makes her ninety-six, an age hard to believe, since her son Chaloum was born about 1824, and the record was declared by her son Chaloum, who could not read or sign. Chaloum’s wife, [[c1b|Esther SAYAC]], was the daughter of [[nsy|Nathan SAYAC]] and [[hte|Hana TOUBOUL]]. {{d178|Hana’s death record}}, of October 1858, adds a whole generation: her parents [[mt8|Moïse TOUBOUL]] and [[fh8|Farhi TOUBOUL]], the furthest people in the tree on that side. That she is Esther’s mother is the most likely reading: the two parents’ names are those of Esther’s own death record, and she lived in the street where her grandson was born.",
    "Samuel himself {{d230|died at Misserghin on 18 April 1921}}, in the old village, aged sixty-five. His brother Moïse and his brother-in-law Ichoua COHEN came to report it, and it is that record which shows plainly that Ichoua the baker was Zaharah’s brother.",
-   "On the other side of the family, [[ico|Isaac COHEN]] came to Oran from Jerusalem. {{d149|His death record}}, of November 1877, writes \"born at Jerusalem (Asia)\", sixty years old, a porter and errand-man, husband of Anna TOUBOUL, son of Libe and Sara COHEN. There was a second man of the same name at Oran, who died in 1879 and whose record calls him unmarried. In 1884, when his son Joseph married, the groom and his mother swore before the mayor that the record calls their father unmarried by mistake, and handed in a sworn translation of the marriage record. Two marriage records of the children, of 1889 and 1901, write 13 November 1877, and that the two records were mixed up is what we infer from that. His daughter [[q2|Zaharah]] married [[q1|Samuel MEDIONI]] in 1893.",
+   "On the other side of the family, [[ico|Isaac COHEN]] came to Oran from Jerusalem. {{d149|His death record}}, of November 1877, writes \"born at Jerusalem (Asia)\", sixty years old, a \"commissionnaire\", probably a messenger or porter, husband of Anna TOUBOUL, son of Libe and Sara COHEN. There was a second man of the same name at Oran, who died in 1879 and whose record calls him unmarried. In 1884, when his son Joseph married, the groom and his mother swore before the mayor that the record calls their father unmarried by mistake, and handed in a sworn translation of the marriage record. Two marriage records of the children, of 1889 and 1901, write 13 November 1877, and that the two records were mixed up is what we infer from that. His daughter [[q2|Zaharah]] married [[q1|Samuel MEDIONI]] in 1893.",
    "The BEN MOUHA family came from Tétouan in Morocco. [[ib|Isaac BEN MOUHA]], a shoemaker, was born there about 1851 and lived at Sidi-Bel-Abbès with [[ms|Messaouda SANANES]]. Two records of their children, {{d169|of 1892}} and {{d170|of 1894}}, show that one friend, David BENZIMRA, stood beside them both times. The same man stood in 1911 beside [[nab|Nessim]], the father of [[cl|Clothilde]], nineteen years before the two families married.",
    "The war took three. [[jb|Jacob BEN MOUHA]], a sergeant of the 9th Zouaves, {{d180|was killed at Maricourt in 1916}} at twenty-five; the next day he was found and named from a card pinned to his greatcoat, buried there, and moved afterwards to Albert. [[ja2|Jacob MEDIONI]] was killed in 1915, thirteen months after his wedding, and [[ism|Isaac MEDIONI]] {{d179|was killed in 1918}}, seven weeks before the war ended, and lies at Cormicy in grave 5530.",
    "[[ra|Raoul BEN MOUHA]] kept a shop at Boukanéfis, and {{d175|the region’s two newspapers}} announced his engagement to Clothilde in April 1930. There they call him Raoul MOHA, without the \"Ben\". {{d181|Clothilde’s birth record}} shows that she was born on 8 December 1908, not 10 January as family trees had it, and that they married on 20 August 1930. Her surname is written in the registers in five ways, and one of them, {{d184|ABIHASSIRA}}, is the name in full.",
@@ -41640,7 +41686,7 @@ const STORY={
    "La génération la plus lointaine que l’on puisse nommer est celle de [[smd|Samuel MÉDIONI]] et de [[zhs|Zahra SAYAG]], qui vivaient à Tlemcen au début du XIXe siècle. Deux de leurs fils sont passés à Oran : [[mdr|Messaoud]], {{d100|rabbin de la ville}}, mort en 1851 à quarante-sept ans, et [[c1a|Chaloum]], jardinier, qui a vécu quarante ans de plus. {{d99|L’acte de mariage du fils du rabbin}}, en 1874, appelle Chaloum « l’oncle paternel du futur » : c’est la preuve écrite que les deux étaient frères.",
    "Zahra SAYAG {{d90|est morte à Oran en 1867}}, et l’acte lui donne quatre-vingt-seize ans, un âge difficile à croire, puisque son fils Chaloum est né vers 1824, et l’acte a été déclaré par son fils Chaloum, qui ne savait ni lire ni signer. L’épouse de Chaloum, [[c1b|Esther SAYAC]], était la fille de [[nsy|Nathan SAYAC]] et de [[hte|Hana TOUBOUL]]. {{d178|L’acte de décès de Hana}}, en octobre 1858, ajoute toute une génération : ses parents [[mt8|Moïse TOUBOUL]] et [[fh8|Farhi TOUBOUL]], les personnes les plus lointaines de l’arbre de ce côté. Qu’elle soit la mère d’Esther est la lecture la plus probable : les deux noms des parents sont ceux de l’acte de décès d’Esther, et elle habitait la rue où son petit-fils est né.",
    "Samuel lui-même {{d230|est mort à Misserghin le 18 avril 1921}}, au Vieux Village, à soixante-cinq ans. Son frère Moïse et son beau-frère Ichoua COHEN sont venus le déclarer, et c’est cet acte qui montre clairement qu’Ichoua le boulanger était le frère de Zaharah.",
-   "De l’autre côté de la famille, [[ico|Isaac COHEN]] est venu à Oran depuis Jérusalem. {{d149|Son acte de décès}}, en novembre 1877, écrit « né à Jérusalem (Asie) », soixante ans, portefaix et commissionnaire, époux d’Anna TOUBOUL, fils de Libe et de Sara COHEN. Il y avait à Oran un second homme du même nom, mort en 1879, dont l’acte le dit célibataire. En 1884, au mariage de son fils Joseph, le marié et sa mère ont juré devant le maire que cet acte dit leur père célibataire par erreur, et ont remis une traduction assermentée de l’acte de mariage. Deux actes de mariage des enfants, de 1889 et de 1901, écrivent le 13 novembre 1877, et que les deux actes aient été confondus est ce que nous en déduisons. Sa fille [[q2|Zaharah]] a épousé [[q1|Samuel MÉDIONI]] en 1893.",
+   "De l’autre côté de la famille, [[ico|Isaac COHEN]] est venu à Oran depuis Jérusalem. {{d149|Son acte de décès}}, en novembre 1877, écrit « né à Jérusalem (Asie) », soixante ans, « commissionnaire », sans doute coursier ou porteur, époux d’Anna TOUBOUL, fils de Libe et de Sara COHEN. Il y avait à Oran un second homme du même nom, mort en 1879, dont l’acte le dit célibataire. En 1884, au mariage de son fils Joseph, le marié et sa mère ont juré devant le maire que cet acte dit leur père célibataire par erreur, et ont remis une traduction assermentée de l’acte de mariage. Deux actes de mariage des enfants, de 1889 et de 1901, écrivent le 13 novembre 1877, et que les deux actes aient été confondus est ce que nous en déduisons. Sa fille [[q2|Zaharah]] a épousé [[q1|Samuel MÉDIONI]] en 1893.",
    "La famille BEN MOUHA venait de Tétouan, au Maroc. [[ib|Isaac BEN MOUHA]], cordonnier, y est né vers 1851 et vivait à Sidi-Bel-Abbès avec [[ms|Messaouda SANANES]]. Deux actes de leurs enfants, {{d169|en 1892}} et {{d170|en 1894}}, montrent qu’un ami, David BENZIMRA, se tenait à leurs côtés les deux fois. Le même homme était là en 1911 auprès de [[nab|Nessim]], le père de [[cl|Clothilde]], dix-neuf ans avant que les deux familles ne s’allient.",
    "La guerre en a pris trois. [[jb|Jacob BEN MOUHA]], sergent au 9e zouaves, {{d180|a été tué à Maricourt en 1916}}, à vingt-cinq ans ; le lendemain on l’a retrouvé et nommé grâce à une fiche épinglée à sa capote, on l’a enterré là, puis transféré à Albert. [[ja2|Jacob MÉDIONI]] a été tué en 1915, treize mois après son mariage, et [[ism|Isaac MÉDIONI]] {{d179|a été tué en 1918}}, sept semaines avant la fin de la guerre ; il repose à Cormicy, tombe 5530.",
    "[[ra|Raoul BEN MOUHA]] tenait un commerce à Boukanéfis, et {{d175|les deux journaux de la région}} ont annoncé ses fiançailles avec Clothilde en avril 1930. Ils l’appellent Raoul MOHA, sans le « Ben ». {{d181|L’acte de naissance de Clothilde}} montre qu’elle est née le 8 décembre 1908, et non le 10 janvier comme le disaient des arbres généalogiques, et qu’ils se sont mariés le 20 août 1930. Son nom est écrit de cinq façons dans les registres, et l’une d’elles, {{d184|ABIHASSIRA}}, est le nom entier.",
