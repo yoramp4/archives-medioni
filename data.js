@@ -12660,6 +12660,7 @@ const PEOPLE=[
      "en": "rue Mogador, Sidi-Bel-Abbès",
      "fr": "rue Mogador, Sidi-Bel-Abbès"
     },
+    "now": "rue de la Palestine",
     "at": "sba/rue Mogador",
     "k": "b"
    },
@@ -12869,6 +12870,7 @@ const PEOPLE=[
      "en": "rue Mogador, Sidi-Bel-Abbès",
      "fr": "rue Mogador, Sidi-Bel-Abbès"
     },
+    "now": "rue de la Palestine",
     "at": "sba/rue Mogador",
     "k": "b"
    },
@@ -28903,6 +28905,7 @@ const PEOPLE=[
      "en": "boulevard National, the Deros house, Oran",
      "fr": "boulevard National, maison Deros, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National"
    },
    {
@@ -28917,6 +28920,7 @@ const PEOPLE=[
      "en": "30 boulevard National, Oran",
      "fr": "30 boulevard National, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National 30"
    },
    {
@@ -28931,6 +28935,7 @@ const PEOPLE=[
      "en": "34 boulevard National, Oran",
      "fr": "34 boulevard National, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National 34"
    },
    {
@@ -28945,6 +28950,7 @@ const PEOPLE=[
      "en": "boulevard National, the Valero house, Oran",
      "fr": "boulevard National, maison Valero, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National"
    },
    {
@@ -28973,6 +28979,7 @@ const PEOPLE=[
      "en": "boulevard National, Oran",
      "fr": "boulevard National, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National"
    },
    {
@@ -29002,6 +29009,7 @@ const PEOPLE=[
      "en": "43 boulevard National, Oran",
      "fr": "43 boulevard National, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National 43"
    }
   ]
@@ -29134,6 +29142,7 @@ const PEOPLE=[
      "en": "boulevard National, the Deros house, Oran",
      "fr": "boulevard National, maison Deros, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National",
     "k": "h"
    },
@@ -29149,6 +29158,7 @@ const PEOPLE=[
      "en": "30 boulevard National, Oran",
      "fr": "30 boulevard National, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National 30",
     "k": "h"
    },
@@ -29164,6 +29174,7 @@ const PEOPLE=[
      "en": "34 boulevard National, Oran",
      "fr": "34 boulevard National, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National 34",
     "k": "h"
    },
@@ -29179,6 +29190,7 @@ const PEOPLE=[
      "en": "boulevard National, the Valero house, Oran",
      "fr": "boulevard National, maison Valero, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National",
     "k": "h"
    },
@@ -29209,6 +29221,7 @@ const PEOPLE=[
      "en": "boulevard National, Oran",
      "fr": "boulevard National, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National",
     "k": "h"
    },
@@ -29240,6 +29253,7 @@ const PEOPLE=[
      "en": "43 boulevard National, Oran",
      "fr": "43 boulevard National, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National 43",
     "k": "h"
    }
@@ -29407,6 +29421,7 @@ const PEOPLE=[
      "en": "boulevard National, the Deros house, Oran",
      "fr": "boulevard National, maison Deros, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National",
     "k": "h"
    }
@@ -29498,6 +29513,7 @@ const PEOPLE=[
      "en": "30 boulevard National, Oran",
      "fr": "30 boulevard National, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National 30",
     "k": "h"
    }
@@ -29589,6 +29605,7 @@ const PEOPLE=[
      "en": "34 boulevard National, Oran",
      "fr": "34 boulevard National, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National 34",
     "k": "h"
    }
@@ -29668,6 +29685,7 @@ const PEOPLE=[
      "en": "boulevard National, the Valero house, Oran",
      "fr": "boulevard National, maison Valero, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National",
     "k": "h"
    }
@@ -29838,6 +29856,7 @@ const PEOPLE=[
      "en": "boulevard National, Oran",
      "fr": "boulevard National, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National",
     "k": "h"
    }
@@ -29973,6 +29992,7 @@ const PEOPLE=[
      "en": "43 boulevard National, Oran",
      "fr": "43 boulevard National, Oran"
     },
+    "now": "boulevard Maata Mohamed El Habib",
     "at": "oran/boulevard National 43",
     "k": "h"
    }

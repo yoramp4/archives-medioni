@@ -152,6 +152,24 @@ dt{color:var(--ink2)} dd{margin:0}
 .x{position:absolute;inset-inline-end:12px;top:12px;width:32px;height:32px;border-radius:50%;
  background:#efe9dd;display:grid;place-items:center;font-size:17px;color:var(--ink2)}
 .yr{padding:3px 2px;margin:-3px 0;color:var(--accent);text-decoration:underline dotted;text-underline-offset:3px;font:inherit}
+.stv{direction:ltr;position:relative;height:min(58vh,460px);overflow:auto;border:1px solid var(--line);border-radius:12px;background:#efe9da;cursor:grab}
+.stv.drag{cursor:grabbing;user-select:none}
+.stp{position:relative}.stp img,.stp svg{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.stp polyline{fill:none;stroke:var(--red);stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.28;vector-effect:non-scaling-stroke}
+.stp polyline.on{opacity:.62}
+.stn{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;display:grid;place-items:center;background:none;border:0;padding:0;z-index:1}
+.stn b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font:600 14px/1 system-ui;border:2px solid #fffdf9;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.stn.area b{border-radius:7px;background:var(--gold)}
+.stn[aria-pressed=true]{z-index:3}.stn[aria-pressed=true] b{background:var(--red);transform:scale(1.22)}
+.stw{position:relative}.stz{position:absolute;top:8px;inset-inline-end:8px;display:flex;flex-direction:column;gap:6px;z-index:4}
+.stz button{width:44px;height:44px;border-radius:50%;background:var(--paper);border:1px solid var(--line);box-shadow:var(--sh);font-size:22px;line-height:1}
+.sth{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:12px 14px;margin:10px 0;font-size:15px;line-height:1.6}
+.sth h3{font-size:18px;margin:0 0 2px}.sth h4{font-size:15px;margin:12px 0 2px;color:var(--ink)}
+.sth .yl{margin:4px 0;display:flex;gap:10px;align-items:baseline}.sth .yl>.yr{flex:none}
+.sth .lk{display:inline-block;padding:3px 0}
+.stl{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 10px}
+.stl button{display:inline-flex;gap:7px;align-items:center;min-height:44px;padding:5px 12px;border:1px solid var(--line);border-radius:99px;background:var(--paper);font-size:14px}
+.stl button[aria-pressed=true]{border-color:var(--red);color:var(--red)}
 .res{margin:0 0 7px}.res small,.resn{display:block;color:var(--ink2);font-size:12.5px;line-height:1.45}
 .linkrow{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:10px;
  margin-bottom:7px;text-decoration:none;color:inherit;font-size:14px}
@@ -312,10 +330,11 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
  <div class="mbody" id="mbody"></div>
 </div>
 
-<script src="data.js?v=cd11fc3a6e"></script>
+<script src="data.js?v=d69478b644"></script>
 <script src="stories.js?v=690efc71fb"></script>
 <script src="read.js?v=efde4a4eba"></script>
 <script src="map.js?v=1a5cb1863b"></script>
+<script src="streets.js?v=8fae4315e5"></script>
 <script>
 const $=id=>document.getElementById(id);
 let L='fr';try{L=localStorage.getItem('ft_lang')||'fr'}catch(e){}
@@ -346,7 +365,13 @@ const U={
  find:{he:'שם, מקום או מילה מתוך התעודות',en:'A name, a place or a word from the records',fr:'Un nom, un lieu ou un mot des actes'},
  none:{he:'לא נמצא. כדאי לנסות את הכתיב הצרפתי, למשל MEDIONI.',en:'Nothing found. Try the French spelling, for example MEDIONI.',fr:'Aucun résultat. Essayez l’orthographe française, par exemple MEDIONI.'},
  res:{he:'מגורים',en:'Lived',fr:'Domicile'},resNow:{he:'היום',en:'today',fr:'aujourd’hui'},resH:{he:'כתובת המשפחה',en:'the family’s address',fr:'adresse de la famille'},resB:{he:'לפי מקום הלידה של ילד',en:'from where a child was born',fr:'d’après le lieu de naissance d’un enfant'},
- resT:{he:'נגיעה בשנה פותחת את התעודה.',en:'Tap a year to open the record.',fr:'Touchez une année pour ouvrir l’acte.'},resS:{he:'השמות של היום: רשימת הרחובות של אגודת Bel Horizon, אוראן',en:'Present names: the street index of the association Bel Horizon, Oran',fr:'Noms actuels : index des rues de l’association Bel Horizon, Oran'},
+ stT:{he:'מפת הרחובות',en:'Street map',fr:'Plan des rues'},stH:{he:'נגיעה במספר מראה מי גר ברחוב. גוררים כדי לזוז, ובפלוס מגדילים.',en:'Tap a number to see who lived in the street. Drag to move, plus to enlarge.',fr:'Touchez un numéro pour voir qui habitait la rue. Glissez pour vous déplacer, plus pour agrandir.'},
+ stA:{he:'המיקום משוער: הנקודה עומדת על הרחוב, לא על הבית עצמו.',en:'Approximate: the point stands on the street, not on the house itself.',fr:'Position approximative : le point est sur la rue, pas sur la maison elle-même.'},
+ stQ:{he:'המיקום משוער: ידוע רק הרובע.',en:'Approximate: only the quarter is known.',fr:'Position approximative : seul le quartier est connu.'},
+ stX:{he:'הבית מסומן במקומו, לפי מפה של היום.',en:'The house is marked where it stands, from a present-day map.',fr:'La maison est placée d’après un plan actuel.'},
+ stO:{he:'לא נמצאו על המפה',en:'Not found on the map',fr:'Introuvables sur le plan'},stN:{he:'בלי מספר בית',en:'No house number',fr:'Sans numéro'},stM:{he:'על המפה',en:'on the map',fr:'sur le plan'},
+ stS:{he:'מקור לשם או למקום',en:'Source for the name or the place',fr:'Source du nom ou du lieu'},zin:{he:'להגדיל',en:'Enlarge',fr:'Agrandir'},zout:{he:'להקטין',en:'Make smaller',fr:'Réduire'},
+ resT:{he:'נגיעה בשנה פותחת את התעודה.',en:'Tap a year to open the record.',fr:'Touchez une année pour ouvrir l’acte.'},resS:{he:'השמות של היום',en:'Present names',fr:'Noms actuels'},
  tap:{he:'נגיעה בכתב היד מציגה את הטקסט',en:'Tap the handwriting to read it',fr:'Touchez l’écriture pour la lire'},
  all:{he:'להציג את כל הטקסט',en:'Show all the text',fr:'Afficher tout le texte'},hide:{he:'להחזיר את כתב היד',en:'Show the handwriting',fr:'Revoir l’écriture'},
  says:{he:'מה כתוב כאן',en:'What it says',fr:'Ce que dit l’acte'},verb:{he:'שורה אחר שורה, בצרפתית',en:'Line by line, in French',fr:'Ligne à ligne'},
@@ -388,8 +413,8 @@ const N=s=>'<bdi>'+esc((typeof NTR!=='undefined'&&NTR[s]&&NTR[s][L])||s)+'</bdi>
 /* Two people with the same name, or nearly: say beside the name whose child each of them is,
    so that cousins do not look like one person entered twice. SX says who is a son and who a
    daughter, as the records do; anybody not listed gets wording that fits both. */
-const SX=(()=>{const o={};'q1 smd sm2 smm pm mes mdr s76 c1a chm ch2 ch3 mbh mbz nat nm1 ico iac ibc ee2 ee0 ee3 ab1 eli el2 jsp jo7 s91 jel ja1 ja2 joc jbc sc4 sbc moi elm mt8 lib bra ich jab'.split(' ').forEach(i=>o[i]='m');
- 'es esm ee1 s84 ann han zar zah s77 s79 s88 hto hte jos s93 anc abc rac rc5 mac mbc ftb fh8 c1b q2 erb zhs zbh zb2 rto for az gab nd2 sml mst sea sra far mse'.split(' ').forEach(i=>o[i]='f');return o})();
+const SX=(()=>{const o={};'q1 smd sm2 smm pm mes mdr s76 c1a chm ch2 ch3 mbh mbz nat nm1 ico iac ibc ee2 ee0 ee3 ab1 eli el2 jsp jo7 s91 jel ja1 ja2 joc jbc sc4 sbc moi elm mt8 lib bra ich jab aem jel jo9 mm6 mg0 jo0 ch9'.split(' ').forEach(i=>o[i]='m');
+ 'es esm ee1 s84 ann han zar zah s77 s79 s88 hto hte jos s93 anc abc rac rc5 mac mbc ftb fh8 c1b q2 erb zhs zbh zb2 rto for az gab nd2 sml mst sea sra far mse rgb ebo ra9 al8 gl1 dj2 re3 eh9'.split(' ').forEach(i=>o[i]='f');return o})();
 const givenOf=s=>{const w=s.split(' '),k=w.findIndex(x=>x.length>1&&x===x.toUpperCase()&&/[A-Z]/.test(x));return k>0?w.slice(0,k).join(' '):s};
 const sameKey=s=>{const z=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,''),g=givenOf(s);if(g===s)return '';
  return z(g).toLowerCase().replace(/h/g,'').replace(/(.)\1+/g,'$1').split(' ').sort().join(' ')+'|'+z(s.slice(g.length+1)).replace(/^(EL|BENLEB) /,'').toLowerCase().replace(/[kgq]/g,'c').replace(/[aeiouy\s-]/g,'').replace(/(.)\1+/g,'$1')};
@@ -619,6 +644,7 @@ function paintTabs(){
  $('dbody').innerHTML=h;
  [...$('dbody').querySelectorAll('[data-p]')].forEach(b=>b.onclick=()=>openPerson(b.dataset.p));
  [...$('dbody').querySelectorAll('[data-d]')].forEach(b=>b.onclick=()=>openDoc(b.dataset.d));
+ $('dbody').querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>openStreet(b.dataset.st));
  const rb=$('dbody').querySelector('[data-rel]');if(rb)rb.onclick=()=>openRel(rb.dataset.rel);
  const mb=$('dbody').querySelector('[data-route]');if(mb)mb.onclick=()=>{closePerson();WHO=mb.dataset.route;drawPlaces();go('places')};
  const sb=$('dbody').querySelector('[data-show]');if(sb)sb.onclick=()=>{const i=sb.dataset.show;closePerson();FOCUS=null;go('tree');drawTree();requestAnimationFrame(()=>focusOn(i))};
@@ -654,8 +680,8 @@ function find(){
  h.innerHTML=o||'<p class="empty">'+esc(u('none'))+'</p>';if(!n&&!pp.length&&!pls.length&&!ad.length)h.innerHTML='<p class="empty">'+esc(u('none'))+'</p>';wire(h);h.querySelectorAll('[data-place]').forEach(b=>b.onclick=()=>openPlace(b.dataset.place));
 }
 const resRows=p=>{const r=p.res||[];if(!r.length)return '';
- return '<dt>'+esc(u('res'))+'</dt><dd>'+r.map(e=>'<div class="res">'+e.s.map(([y,d])=>DC[d]?'<button class="yr" data-d="'+d+'">'+esc(y)+'</button>':esc(y)).join(', ')+(L==='fr'?' : ':': ')+B(e.a[L])+((e.now||e.k)?'<small>'+[e.now?esc(u('resNow'))+' <bdi dir="ltr">'+esc(e.now)+'</bdi>':'',e.k?esc(u(e.k==='h'?'resH':'resB')):''].filter(Boolean).join(' · ')+'</small>':'')+'</div>').join('')+
-  '<span class="resn">'+esc(u('resT'))+(r.some(e=>e.now)?' <a href="https://www.guideoran.com/index-des-rues-quartiers-oran/index%20oran.pdf" target="_blank" rel="noopener">'+esc(u('resS'))+'</a>':'')+'</span></dd>'};
+ return '<dt>'+esc(u('res'))+'</dt><dd>'+r.map(e=>'<div class="res">'+e.s.map(([y,d])=>DC[d]?'<button class="yr" data-d="'+d+'">'+esc(y)+'</button>':esc(y)).join(', ')+(L==='fr'?' : ':': ')+B(e.a[L])+((stOf(e.at)||{}).st?' <button class="yr" data-st="'+esc(e.at)+'">'+esc(u('stM'))+'</button>':'')+((e.now||e.k)?'<small>'+[e.now?esc(u('resNow'))+' <bdi dir="ltr">'+esc(e.now)+'</bdi>':'',e.k?esc(u(e.k==='h'?'resH':'resB')):''].filter(Boolean).join(' · ')+'</small>':'')+'</div>').join('')+
+  '<span class="resn">'+esc(u('resT'))+nowSrc(r)+'</span></dd>'};
 let DOC=null;
 const mark3=s=>esc(s).replace(/(\S+) ?\(\?\)/g,'<span class="unsure">$1 (?)</span>');
 function openDoc(id,im,ln){
@@ -733,6 +759,56 @@ function mapSVG(nodes,route){
  let rt='';if(route){const at=Object.fromEntries(Nn.map(q=>[q.p.id,q]));for(let i=1;i<route.length;i++){const a=at[route[i-1]],b=at[route[i]];if(a===b)continue;const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1;rt+='<path d="M'+a.x.toFixed(1)+' '+a.y.toFixed(1)+'Q'+((a.x+b.x)/2-dy*.12).toFixed(1)+' '+((a.y+b.y)/2+dx*.12).toFixed(1)+' '+b.x.toFixed(1)+' '+b.y.toFixed(1)+'" fill="none" stroke="#8d3b2f" stroke-width="2.4" stroke-dasharray="7 5"/>'}}
  return '<div class="map"><svg viewBox="0 0 '+W+' '+H+'" role="img"><path d="'+land+'" fill="#f7f2e7" stroke="#c9bfa9" stroke-width="1"/>'+rt+pins+'</svg></div>';
 }
+/* ---------------- street maps ---------------- */
+/* 'oran/rue Wagram 23' -> town, street, house number, and the street's place on the plan (none when it was not found) */
+const stOf=at=>{const m=/^(\w+)\/(.*?)(?: (\d+(?: bis)?))?$/.exec(at||''),T=m&&STREETS[m[1]];if(!T)return null;const k=(T.also||{})[m[2]]||m[2];return{town:m[1],name:m[2],no:m[3]||'',key:k,st:T.st[k]}};
+/* where the present names on a card come from */
+const srcLinks=v=>v.map(x=>'<a href="'+x.u+'" target="_blank" rel="noopener">'+esc(x.t[L])+'</a>').join(', ');
+const nowSrc=r=>{const v=new Map();for(const e of r)if(e.now){const o=stOf(e.at);if(o)for(const x of (o.st&&o.st.src)||STREETS[o.town].src)v.set(x.u,x)}return v.size?' '+esc(u('resS'))+(L==='fr'?' : ':': ')+srcLinks([...v.values()])+'.':''};
+/* town -> streets on the plan and streets not found; each street -> houses -> years with the record and the people */
+function stRows(town){
+ const on=new Map(),off=new Map();
+ for(const p of PEOPLE)for(const e of p.res||[]){const o=stOf(e.at);if(!o||o.town!==town)continue;
+  const M=o.st?on:off,k=o.st?o.key:o.name;if(!M.has(k))M.set(k,{key:k,st:o.st,now:'',who:new Set(),h:new Map()});
+  const s=M.get(k);if(e.now&&(o.name===k||(STREETS[town].also||{})[o.name]===k&&!(s.st&&s.st.a)))s.now=e.now;s.who.add(p.id);
+  const hk=o.name+'|'+o.no;if(!s.h.has(hk))s.h.set(hk,{name:o.name,no:o.no,now:e.now||'',y:new Map()});
+  for(const [y,d] of e.s){const Y=s.h.get(hk).y,yk=y+d;if(!Y.has(yk))Y.set(yk,{y,d,p:[]});Y.get(yk).p.push([p,e.k])}}
+ const sort=M=>[...M.values()].sort((a,b)=>b.who.size-a.who.size||a.key.localeCompare(b.key));
+ return{on:sort(on),off:sort(off)};
+}
+const stName=s=>s.st&&s.st.n?esc(s.st.n[L]):'<bdi dir="ltr">'+esc(s.key)+'</bdi>';
+const stHouses=s=>{const many=new Set([...s.h.values()].map(h=>h.name)).size>1||s.st&&s.st.a&&[...s.h.values()].some(h=>h.name!==s.key);
+ return[...s.h.values()].sort((a,b)=>a.name.localeCompare(b.name)||(parseInt(a.no)||0)-(parseInt(b.no)||0)).map(h=>
+  (many||h.no||s.h.size>1?'<h4>'+(many?'<bdi dir="ltr">'+esc((h.no?h.no+' ':'')+h.name)+'</bdi>'+(h.now?' <small style="font-weight:400;color:var(--ink2)">'+esc(u('resNow'))+' <bdi dir="ltr">'+esc(h.now)+'</bdi></small>':''):h.no?'<bdi dir="ltr">'+esc(h.no+' '+h.name)+'</bdi>':esc(u('stN')))+'</h4>':'')+
+  [...h.y.values()].sort((a,b)=>a.y.localeCompare(b.y)).map(y=>'<div class="yl">'+(DC[y.d]?'<button class="yr" data-d="'+y.d+'">'+esc(y.y)+'</button>':esc(y.y))+'<span>'+
+   ['','h','b'].map(k=>{const v=y.p.filter(x=>(x[1]||'')===k);return v.length?v.map(([p])=>'<span class="lk" role="button" tabindex="0" data-p="'+p.id+'">'+N(p.name)+'</span>'+ofh(p.id)).join(', ')+(k?' <small style="color:var(--ink2)">('+esc(u(k==='h'?'resH':'resB'))+')</small>':''):''}).filter(Boolean).join(' · ')+'</span></div>').join('')).join('')};
+function fillStreets(el,pick){
+ const town=el.dataset.town,T=STREETS[town],R=stRows(town);if(!R.on.length)return;
+ let z=0,cur=null;const mid=s=>{const p=s.st.p;return p[p.length>>1]};
+ el.innerHTML='<div class="sect" style="margin-top:0">'+esc(u('stT'))+'</div><p class="chk">'+esc(u('stH'))+'</p>'+
+  '<div class="stw"><div class="stv" tabindex="0" aria-label="'+esc(u('stT'))+'"><div class="stp"><img src="'+T.img+'" alt=""><svg viewBox="0 0 '+T.w+' '+T.h+'" preserveAspectRatio="none">'+R.on.map((s,i)=>s.st.p.length>1?'<polyline data-i="'+i+'" points="'+s.st.p.map(p=>p.join()).join(' ')+'"/>':'').join('')+'</svg>'+
+   R.on.map((s,i)=>'<button class="stn'+(s.st.a?' area':'')+'" data-i="'+i+'" style="left:'+(mid(s)[0]/T.w*100).toFixed(2)+'%;top:'+(mid(s)[1]/T.h*100).toFixed(2)+'%" aria-label="'+esc(s.st.n?s.st.n[L]:s.key)+'"><b>'+(i+1)+'</b></button>').join('')+'</div></div>'+
+   '<div class="stz"><button data-z="1.35" aria-label="'+esc(u('zin'))+'">+</button><button data-z="'+1/1.35+'" aria-label="'+esc(u('zout'))+'">−</button></div></div>'+
+  '<div class="sth"></div><div class="stl">'+R.on.map((s,i)=>'<button data-i="'+i+'"><b>'+(i+1)+'</b> '+stName(s)+'</button>').join('')+'</div>'+
+  (R.off.length?'<details class="sth"><summary style="cursor:pointer;min-height:32px">'+esc(u('stO'))+' ('+R.off.length+')</summary>'+R.off.map(s=>'<h3 style="margin-top:14px;font-size:16px"><bdi dir="ltr">'+esc(s.key)+'</bdi>'+(s.now?' <small style="font-weight:400;color:var(--ink2)">'+esc(u('resNow'))+' <bdi dir="ltr">'+esc(s.now)+'</bdi></small>':'')+'</h3>'+stHouses(s)).join('')+'</details>':'')+
+  '<p class="chk" style="font-size:12.5px"><a href="'+T.credit.u+'" target="_blank" rel="noopener">'+B(T.credit.t[L])+'</a></p>';
+ const v=el.querySelector('.stv'),pl=el.querySelector('.stp'),box=el.querySelector('.sth');
+ const size=(n,cx,cy)=>{const lo=Math.min(1,v.clientWidth/T.w);z=Math.max(lo,Math.min(2.4,n));pl.style.width=Math.round(T.w*z)+'px';pl.style.height=Math.round(T.h*z)+'px';v.scrollLeft=cx*z-v.clientWidth/2;v.scrollTop=cy*z-v.clientHeight/2};
+ const choose=(i,move)=>{cur=i;const s=R.on[i],m=mid(s);
+  el.querySelectorAll('.stn,.stl button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i));el.querySelectorAll('polyline').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));
+  const src=s.st.src||(s.now?T.src:[]);
+  box.innerHTML='<h3>'+(i+1)+'. '+stName(s)+'</h3>'+(s.now?'<div>'+esc(u('resNow'))+' <bdi dir="ltr">'+esc(s.now)+'</bdi></div>':'')+'<small style="color:var(--ink2)">'+esc(u(s.st.x?'stX':s.st.a?'stQ':'stA'))+(src.length?' '+esc(u('stS'))+(L==='fr'?' : ':': ')+srcLinks(src)+'.':'')+'</small>'+stHouses(s);wire(box);
+  if(move)size(Math.max(z,.8),m[0],m[1])};
+ el.querySelectorAll('.stn').forEach(b=>b.onclick=()=>choose(+b.dataset.i));
+ el.querySelectorAll('.stl button').forEach(b=>b.onclick=()=>{choose(+b.dataset.i,1);v.scrollIntoView({block:'nearest',behavior:'smooth'})});
+ el.querySelectorAll('.stz button').forEach(b=>b.onclick=()=>size(z*b.dataset.z,(v.scrollLeft+v.clientWidth/2)/z,(v.scrollTop+v.clientHeight/2)/z));
+ /* a mouse drags the plan; a finger scrolls it by itself */
+ let g=null;v.onpointerdown=e=>{if(e.pointerType==='mouse'&&!e.target.closest('.stn')){g=[e.clientX+v.scrollLeft,e.clientY+v.scrollTop];v.classList.add('drag');v.setPointerCapture(e.pointerId)}};
+ v.onpointermove=e=>{if(g){v.scrollLeft=g[0]-e.clientX;v.scrollTop=g[1]-e.clientY}};v.onpointerup=v.onpointercancel=()=>{g=null;v.classList.remove('drag')};
+ wire(el);z=.8;choose(Math.max(0,R.on.findIndex(s=>s.key===pick)),1);
+}
+/* the street map of one address, from a person's card */
+function openStreet(at){const o=stOf(at);if(!o||!o.st)return;closePerson();openPlace(o.town,o.key)}
 function drawPlaces(){
  const a=$('plArea'),who=PEOPLE.map(p=>[p,stopsOf(p.id)]).filter(([p,s])=>new Set(s.map(e=>e[3])).size>1).sort((x,y)=>x[0].name.localeCompare(y[0].name));
  let h='<div style="margin:12px 0"><label for="who" style="display:block;font-size:14px;color:var(--ink2);margin-bottom:4px">'+esc(u('route'))+'</label><select id="who"><option value="">'+esc(u('allPl'))+'</option>'+who.map(([p])=>'<option value="'+p.id+'"'+(p.id===WHO?' selected':'')+'>'+esc(p.name+(ofw(p.id)?', '+ofw(p.id):''))+(p.life?' ('+esc(p.life)+')':'')+'</option>').join('')+'</select></div>';
@@ -749,13 +825,16 @@ function drawPlaces(){
   const cnt=p=>EVENTS.filter(e=>e[3]===p.id).length,used=PLACES.filter(cnt);
   for(const rg of ['na','fr','pl','il']){const g=used.filter(p=>p.region===rg);if(!g.length)continue;
    h+='<div class="sect">'+esc(REG[rg][L])+'</div>'+(g.length>1?mapSVG(g.map(p=>({...p,label:cnt(p),r:12+Math.sqrt(cnt(p))*2.4}))):'')+
-    g.sort((x,y)=>cnt(y)-cnt(x)).map(p=>'<details class="tale" data-at="'+p.id+'"><summary style="padding:12px 16px"><h2 style="font-size:18px"><bdi>'+esc(p.name)+'</bdi></h2><span class="y">'+(cnt(p)>1?cnt(p)+' '+esc(u('events')):esc({he:'אירוע אחד',en:'1 event',fr:'1 événement'}[L]))+'</span></summary><div class="txt" style="font-size:16px">'+(p.now||p.note?'<p class="chk">'+(p.now?esc(u('today'))+' <bdi>'+esc(p.now)+'</bdi>. ':'')+(p.note?B(p.note[L]):'')+'</p>':'')+EVENTS.filter(e=>e[3]===p.id).map(evRow).join('')+'</div></details>').join('')}
+    g.sort((x,y)=>cnt(y)-cnt(x)).map(p=>'<details class="tale" data-at="'+p.id+'"><summary style="padding:12px 16px"><h2 style="font-size:18px"><bdi>'+esc(p.name)+'</bdi></h2><span class="y">'+(cnt(p)>1?cnt(p)+' '+esc(u('events')):esc({he:'אירוע אחד',en:'1 event',fr:'1 événement'}[L]))+'</span></summary><div class="txt" style="font-size:16px">'+(STREETS[p.id]?'<div class="stm" data-town="'+p.id+'"></div>':'')+(p.now||p.note?'<p class="chk">'+(p.now?esc(u('today'))+' <bdi>'+esc(p.now)+'</bdi>. ':'')+(p.note?B(p.note[L]):'')+'</p>':'')+EVENTS.filter(e=>e[3]===p.id).map(evRow).join('')+'</div></details>').join('')}
  }
- a.innerHTML=h;wire(a);$('who').onchange=e=>{WHO=e.target.value;drawPlaces()};
- a.querySelectorAll('.pin').forEach(g=>g.onclick=()=>{const d=a.querySelector('[data-at="'+g.dataset.pl+'"]');if(d){d.open=true;d.scrollIntoView({block:'center',behavior:'smooth'})}});
+ a.innerHTML=h;wire(a);
+ /* a street map is drawn when its town is opened, so its picture loads only then */
+ a.querySelectorAll('.stm').forEach(m=>{const d=m.closest('details');d.ontoggle=()=>{if(d.open&&!m.firstChild)fillStreets(m,d.dataset.pick)}});
+ $('who').onchange=e=>{WHO=e.target.value;drawPlaces()};
+ a.querySelectorAll('.pin').forEach(g=>g.onclick=()=>{const d=a.querySelector('[data-at="'+g.dataset.pl+'"]');if(d){d.open=true;d.scrollIntoView({block:d.querySelector('.stm')?'start':'center',behavior:'smooth'})}});
 }
 /* open one place on the map page */
-function openPlace(id){WHO='';drawPlaces();go('places');const d=$('plArea').querySelector('[data-at="'+id+'"]');if(d){d.open=true;requestAnimationFrame(()=>d.scrollIntoView({block:'center'}))}}
+function openPlace(id,pick){WHO='';drawPlaces();go('places');const d=$('plArea').querySelector('[data-at="'+id+'"]');if(d){if(pick)d.dataset.pick=pick;d.open=true;const m=d.querySelector('.stm');if(m&&!m.firstChild)fillStreets(m,pick);requestAnimationFrame(()=>d.scrollIntoView({block:m?'start':'center'}))}}
 /* date, what happened, and the record behind it */
 const evRow=e=>'<div style="margin:4px 0"><span class="d"><bdi dir="ltr">'+esc(e[1])+'</bdi></span> '+(e[6].d[0]?'<span class="lk rec" role="button" tabindex="0" data-d="'+e[6].d[0]+'">'+B(e[5][L])+'</span>':B(e[5][L]))+'</div>';
 
