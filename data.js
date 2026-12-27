@@ -3877,9 +3877,9 @@ const DOCS=[
   },
   "url": "https://gw.geneanet.org/pierrebenoliel?lang=en&n=el+medioni&p=chaloum",
   "transcript": {
-   "he": "האילן מוסר ש-Samuel Medioni, יליד 1850 באוראן, נשא תחילה את Semha Labouse ואחר כך, ב-1874, את Nedjma Ben Saïd. ילדיו לפי האילן: Messaouda 1871, Messaoud 1876, Zahra 1877–1878, Zaara 1879–1881, Esther 1884, Jacob 1886–1915, Zahra 1888–1893, Joseph 1891 ו-Joséphine 1893. בדף של Jacob נכתב שהיה רב\"ט ברגימנט הזואבים השני, שנהרג ב-11 במאי 1915 ב-Bois de la Folie, ושנישא ב-8 באפריל 1914 ב-Frendah ל-Farhi (Berthe) Teboul. בדף של Jacob בנו של Eliaou נכתב שנולד ב-20 ביוני 1889 ב-Misserghin, שהיה חייל בקבוצת התותחנים השנייה של אפריקה, ושנהרג ב-23 באפריל 1915 בתעלת האיזר בבלגיה. בין ילדיו של Eliaou מופיעים גם Carmel 1885 ו-Félicité, 23 בדצמבר 1892 ב-Misserghin, וכן Abraham 1883 שנפטר ב-1891 ו-Esther 1881 שנפטרה ב-1916. האילן מציין את המאגר הצבאי הצרפתי ואת Paul Medioni כמקורותיו.",
-   "en": "The tree says that Samuel Medioni, born 1850 at Oran, married first Semha Labouse and then, in 1874, Nedjma Ben Saïd. His children, per the tree: Messaouda 1871, Messaoud 1876, Zahra 1877–1878, Zaara 1879–1881, Esther 1884, Jacob 1886–1915, Zahra 1888–1893, Joseph 1891 and Joséphine 1893. Jacob’s page there says he was a corporal in the 2nd Zouaves, killed on 11 May 1915 at the Bois de la Folie, and married on 8 April 1914 at Frendah to Farhi (Berthe) Teboul. The page of Jacob the son of Eliaou says he was born on 20 June 1889 at Misserghin, was a soldier in the 2nd Groupe d’Artillerie d’Afrique, and was killed on 23 April 1915 at the Yser canal in Belgium. Among Eliaou’s children the tree also has Carmel 1885 and Félicité, 23 December 1892 at Misserghin, as well as Abraham 1883 who died in 1891 and Esther 1881 who died in 1916. The tree names the French army database and Paul Medioni as its sources.",
-   "fr": "L’arbre indique que Samuel Medioni, né en 1850 à Oran, épousa d’abord Semha Labouse puis, en 1874, Nedjma Ben Saïd. Ses enfants, selon l’arbre : Messaouda 1871, Messaoud 1876, Zahra 1877-1878, Zaara 1879-1881, Esther 1884, Jacob 1886-1915, Zahra 1888-1893, Joseph 1891 et Joséphine 1893. La fiche de Jacob le dit caporal au 2e zouaves, tué le 11 mai 1915 au bois de la Folie, et marié le 8 avril 1914 à Frendah à Farhi (Berthe) Teboul. La fiche de Jacob, fils d’Eliaou, le dit né le 20 juin 1889 à Misserghin, soldat au 2e groupe d’artillerie d’Afrique, tué le 23 avril 1915 au canal de l’Yser, en Belgique. Parmi les enfants d’Eliaou, l’arbre porte aussi Carmel 1885 et Félicité, 23 décembre 1892 à Misserghin, ainsi qu’Abraham 1883 mort en 1891 et Esther 1881 morte en 1916. L’arbre cite la base militaire française et Paul Medioni comme sources."
+   "he": "האילן מוסר ש-Samuel Medioni, יליד 1850 באוראן, נשא תחילה את Semha Labouse ואחר כך, ב-1874, את Nedjma Ben Saïd. ילדיו לפי האילן: Messaouda 1871, Messaoud 1876, Zahra 1877–1878, Zaara 1879–1881, Esther 1884, Jacob 1886–1915, Zahra 1888–1893, Joseph 1891 ו-Joséphine 1893. בדף של Jacob נכתב שהיה רב\"ט ברגימנט הזואבים השני, שנהרג ב-11 במאי 1915 ב-Bois de la Folie, ושנישא ב-8 באפריל 1914 ב-Frenda ל-Farhi (Berthe) Teboul. בדף של Jacob בנו של Eliaou נכתב שנולד ב-20 ביוני 1889 ב-Misserghin, שהיה חייל בקבוצת התותחנים השנייה של אפריקה, ושנהרג ב-23 באפריל 1915 בתעלת האיזר בבלגיה. בין ילדיו של Eliaou מופיעים גם Carmel 1885 ו-Félicité, 23 בדצמבר 1892 ב-Misserghin, וכן Abraham 1883 שנפטר ב-1891 ו-Esther 1881 שנפטרה ב-1916. האילן מציין את המאגר הצבאי הצרפתי ואת Paul Medioni כמקורותיו.",
+   "en": "The tree says that Samuel Medioni, born 1850 at Oran, married first Semha Labouse and then, in 1874, Nedjma Ben Saïd. His children, per the tree: Messaouda 1871, Messaoud 1876, Zahra 1877–1878, Zaara 1879–1881, Esther 1884, Jacob 1886–1915, Zahra 1888–1893, Joseph 1891 and Joséphine 1893. Jacob’s page there says he was a corporal in the 2nd Zouaves, killed on 11 May 1915 at the Bois de la Folie, and married on 8 April 1914 at Frenda to Farhi (Berthe) Teboul. The page of Jacob the son of Eliaou says he was born on 20 June 1889 at Misserghin, was a soldier in the 2nd Groupe d’Artillerie d’Afrique, and was killed on 23 April 1915 at the Yser canal in Belgium. Among Eliaou’s children the tree also has Carmel 1885 and Félicité, 23 December 1892 at Misserghin, as well as Abraham 1883 who died in 1891 and Esther 1881 who died in 1916. The tree names the French army database and Paul Medioni as its sources.",
+   "fr": "L’arbre indique que Samuel Medioni, né en 1850 à Oran, épousa d’abord Semha Labouse puis, en 1874, Nedjma Ben Saïd. Ses enfants, selon l’arbre : Messaouda 1871, Messaoud 1876, Zahra 1877-1878, Zaara 1879-1881, Esther 1884, Jacob 1886-1915, Zahra 1888-1893, Joseph 1891 et Joséphine 1893. La fiche de Jacob le dit caporal au 2e zouaves, tué le 11 mai 1915 au bois de la Folie, et marié le 8 avril 1914 à Frenda à Farhi (Berthe) Teboul. La fiche de Jacob, fils d’Eliaou, le dit né le 20 juin 1889 à Misserghin, soldat au 2e groupe d’artillerie d’Afrique, tué le 23 avril 1915 au canal de l’Yser, en Belgique. Parmi les enfants d’Eliaou, l’arbre porte aussi Carmel 1885 et Félicité, 23 décembre 1892 à Misserghin, ainsi qu’Abraham 1883 mort en 1891 et Esther 1881 morte en 1916. L’arbre cite la base militaire française et Paul Medioni comme sources."
   },
   "note": {
    "he": "האילן מוסר את ילדיו של Samuel ואת אשתו הראשונה, ועוד שני ילדים של Eliaou שלא היו אצלנו. זה אילן שמשתמש בנה, ולכן כל מה שנשען רק עליו מסומן כסביר. את תעודות הלידה של הילדים האלה עוד לא קראנו.",
@@ -5303,9 +5303,9 @@ const DOCS=[
    "fr": "Dans la liste des noms de la plaque : « Jacob Médioni, conjoint : TEBOUL Berthe ». Il s’agit de la plaque M23 de l’Anneau de la Mémoire, mémorial international de Notre-Dame-de-Lorette, Ablain-Saint-Nazaire, Pas-de-Calais, à 50.3998, 2.7201."
   },
   "note": {
-   "he": "טבעת הזיכרון נושאת את שמות כל ההרוגים של מלחמת העולם הראשונה באזור הזה, מכל הצדדים, זה לצד זה. Jacob נהרג ב-11 במאי 1915 ביער La Folie שליד Neuville-Saint-Vaast, כמה קילומטרים משם. הרשומה גם מאשרת ש-Farhi Teboul היא Berthe: אותו שם בעברית ובצרפתית.",
-   "en": "The Ring of Remembrance carries the names of everyone killed in this area in the First World War, from every side, one beside the other. Jacob was killed on 11 May 1915 in the Bois de la Folie near Neuville-Saint-Vaast, a few kilometres away. The record also confirms that Farhi Teboul is Berthe: the same name in Hebrew and in French.",
-   "fr": "L’Anneau de la Mémoire porte les noms de tous les morts de la Première Guerre mondiale de ce secteur, de tous les camps, côte à côte. Jacob a été tué le 11 mai 1915 au bois de la Folie, près de Neuville-Saint-Vaast, à quelques kilomètres de là. La fiche confirme aussi que Farhi Teboul est Berthe : le même nom en hébreu et en français."
+   "he": "ברשימת השמות של לוח ההנצחה כתוב \"Jacob Médioni, בן זוג: TEBOUL Berthe\". הלוח עומד בטבעת הזיכרון שבאנדרטת נוטר-דאם-דה-לורט באבלן-סן-נזר, שבה חרוטים שמות כל הנופלים בצפון צרפת במלחמת העולם הראשונה. ברשימה 1,052 שמות, ושלו הוא היחיד במשפחה.",
+   "en": "The plaque’s list of names reads “Jacob Médioni, spouse: TEBOUL Berthe”. The plaque stands in the Ring of Remembrance at the Notre-Dame-de-Lorette memorial in Ablain-Saint-Nazaire, where the names of all who fell in northern France in the First World War are engraved. The list holds 1,052 names, and his is the only one of the family.",
+   "fr": "La liste des noms de la plaque porte « Jacob Médioni, conjoint : TEBOUL Berthe ». La plaque se trouve dans l’Anneau de la Mémoire du mémorial de Notre-Dame-de-Lorette, à Ablain-Saint-Nazaire, où sont gravés les noms de tous ceux qui sont tombés dans le nord de la France pendant la Première Guerre mondiale. La liste compte 1 052 noms, et le sien est le seul de la famille."
   },
   "people": [
    "ja2",
@@ -6212,9 +6212,9 @@ const DOCS=[
    "fr": "Acte de naissance : Hanna Medioni, Oran 1861"
   },
   "transcript": {
-   "he": "נולדה ב-20 ביוני 1861 בחמש אחר הצהריים, אוראן, rue d’Austerlitz; נרשמה ב-22 ביוני, תעודה 655. האב Schaloum El Medioni, בן שלושים ושבע, גנן; האם Esther Sayac, בת שלושים. עד: \"Jacob Sayac, אחיה של היולדת, בן שלושים ושלוש, פועל יומי\", מ-rue Wagram.",
-   "en": "Born 20 June 1861 at five in the afternoon, Oran, rue d’Austerlitz; registered 22 June, act 655. Father Schaloum El Medioni, thirty-seven, gardener; mother Esther Sayac, thirty. Witness: \"Jacob Sayac, brother of the mother, thirty-three, day labourer\", of rue Wagram.",
-   "fr": "Née le 20 juin 1861 à cinq heures du soir, Oran, rue d’Austerlitz ; enregistrée le 22 juin, acte 655. Père Schaloum El Medioni, trente-sept ans, jardinier ; mère Esther Sayac, trente ans. Témoin : « Jacob Sayac, frère de l’accouchée, trente-trois ans, journalier », rue Wagram."
+   "he": "נולדה ב-20 ביוני 1861 בחמש אחר הצהריים, אוראן, rue d’Austerlitz; נרשמה ב-22 ביוני, תעודה 655. האב Schaloum El Medioni, בן שלושים ושבע, גנן; האם Esther Sayac, בת שלושים. עד: \"Jacob Sayac, אחיה של היולדת, בן שלושים ושלוש, פועל יומי\", מ-rue de Wagram.",
+   "en": "Born 20 June 1861 at five in the afternoon, Oran, rue d’Austerlitz; registered 22 June, act 655. Father Schaloum El Medioni, thirty-seven, gardener; mother Esther Sayac, thirty. Witness: \"Jacob Sayac, brother of the mother, thirty-three, day labourer\", of rue de Wagram.",
+   "fr": "Née le 20 juin 1861 à cinq heures du soir, Oran, rue d’Austerlitz ; enregistrée le 22 juin, acte 655. Père Schaloum El Medioni, trente-sept ans, jardinier ; mère Esther Sayac, trente ans. Témoin : « Jacob Sayac, frère de l’accouchée, trente-trois ans, journalier », rue de Wagram."
   },
   "note": {
    "he": "התעודה עושה שני דברים: היא נותנת ל-Hanna את תעודת הלידה שלה, והיא מוכיחה בכתב שהיה ל-Esther Sayac אח בשם Jacob, יליד 1828 בערך. עד עכשיו הוא עמד רק על אילן היוחסין של David Gordon. האב כתוב כאן \"El Medioni\", בשנת 1861. במעשה: ב-22 ביוני 1861 הופיע Schaloum El Medioni, בן 37, גנן, מגורים באוראן ברחוב Austerlitz, והצהיר על לידת בת ב-20 ביוני בביתו, ממנו ומאשתו Esther Sayac, בת 30. הבת נקראה Hanna. העדים: Jacob Sayac, אחיה של היולדת, בן 33, פועל, רחוב Wagram, ו-Joseph Roffé, בן 22, חנווני, רחוב Napoléon. שם המשפחה נכתב כאן El Medioni. צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -6447,25 +6447,34 @@ const DOCS=[
    "fr": "Mascara"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S107, תמונה 0259",
+   "en": "ANOM, reel 03S107, image 0259",
+   "fr": "ANOM, bobine 03S107, vue 0259"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341673/12",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/2e39931f1ace1bd8bc1a441f9eb57e73",
+  "img": [
+   "scans/mascara-1891-62-joseph-medioni-acte.jpg",
+   "scans/mascara-1891-62-joseph-medioni-page.jpg"
+  ],
+  "credit": {
+   "he": "צילום: ANOM, הארכיון הלאומי של צרפת שמעבר לים.",
+   "en": "Image: ANOM, the French National Overseas Archives.",
+   "fr": "Image : ANOM, Archives nationales d’outre-mer."
+  },
   "title": {
    "he": "תעודת לידה: Joseph Medioni, Mascara 1891",
    "en": "Birth record: Joseph Medioni, Mascara 1891",
    "fr": "Acte de naissance : Joseph Medioni, Mascara 1891"
   },
   "transcript": {
-   "he": "נולד ב-15 במרץ 1891 ונרשם למחרת בשמונה בבוקר, Mascara, rue de Frenda, \"בית Salah\", תעודה 62. בנם החוקי של Samuel Medioni, בן ארבעים ואחת, ושל Nedjma Ben Saïd, בת שלושים ושמונה. עד: Makhlouf Marciano, בעל בית קפה, בן ארבעים ואחת.",
-   "en": "Born 15 March 1891 and registered the next day at eight in the morning, Mascara, rue de Frenda, \"maison Salah\", act 62. Legitimate son of Samuel Medioni, forty-one, and Nedjma Ben Saïd, thirty-eight. Witness: Makhlouf Marciano, coffee-house keeper, forty-one.",
-   "fr": "Né le 15 mars 1891 et enregistré le lendemain à huit heures du matin, Mascara, rue de Frenda, « maison Salah », acte 62. Fils légitime de Samuel Medioni, quarante et un ans, et de Nedjma Ben Saïd, trente-huit ans. Témoin : Makhlouf Marciano, cafetier, quarante et un ans."
+   "he": "נולד ב-15 במרץ 1891 ונרשם למחרת בעשר בבוקר, Mascara, rue de Frenda, \"בית Salah\", תעודה 62. בנם החוקי של Samuel Medioni, בן ארבעים ואחת, ושל Nedjma Ben Saïd, בת שלושים ושמונה. עד: Makhlouf Marciano, יצרן סיגרים, בן ארבעים ואחת.",
+   "en": "Born 15 March 1891 and registered the next day at ten in the morning, Mascara, rue de Frenda, \"maison Salah\", act 62. Legitimate son of Samuel Medioni, forty-one, and Nedjma Ben Saïd, thirty-eight. Witness: Makhlouf Marciano, cigar maker, forty-one.",
+   "fr": "Né le 15 mars 1891 et enregistré le lendemain à dix heures du matin, Mascara, rue de Frenda, « maison Salah », acte 62. Fils légitime de Samuel Medioni, quarante et un ans, et de Nedjma Ben Saïd, trente-huit ans. Témoin : Makhlouf Marciano, cigarier, quarante et un ans."
   },
   "note": {
-   "he": "מעלה אותו מ\"סביר\" למתועד, ונותן את כתובת המשפחה ב-Mascara. מקצועו של האב כתוב \"fripier\" או \"bourrelier\", וטעון קריאה נוספת.",
-   "en": "Raises him from likely to documented, and gives the family’s address at Mascara. The father’s trade is written \"fripier\" or \"bourrelier\", and needs a second reading.",
-   "fr": "Le fait passer de probable à documenté, et donne l’adresse de la famille à Mascara. Le métier du père est écrit « fripier » ou « bourrelier », à relire."
+   "he": "Joseph נולד ב-15 במרץ 1891 בשלוש לפנות בוקר, ב-rue de Frenda, בית Salah, Mascara, והלידה נרשמה למחרת. האב Samuel Medioni בן 41, האם Nedjma Ben Saïd בת 38. על התמונה מן הארכיון כתוב \"fripier\", סוחר בגדים משומשים, כמו בשאר תעודות המשפחה, ולא \"bourrelier\". העדים: Scipion Razeau, סוחר, בן 33, ו-Makhlouf Marciano, יצרן סיגרים, בן 41. על התעודה חתמו האב, שני העדים וסגן ראש העיר, Émile Ruet. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Joseph was born on 15 March 1891 at three in the morning, in the rue de Frenda, maison Salah, Mascara, and the birth was registered the next day. The father, Samuel Medioni, was 41 and the mother, Nedjma ben Saïd, 38. On the archive’s own image the father’s trade reads “fripier”, a dealer in second-hand clothes, as in the family’s other acts, and not “bourrelier”. The witnesses were Scipion Razeau, a merchant, 33, and Makhlouf Marciano, a cigar maker, 41. The father, both witnesses and the deputy mayor, Émile Ruet, signed. Image: ANOM, the French overseas archives.",
+   "fr": "Joseph est né le 15 mars 1891 à trois heures du matin, rue de Frenda, maison Salah, à Mascara ; la naissance a été déclarée le lendemain. Le père, Samuel Médioni, a 41 ans, la mère, Nedjma ben Saïd, 38 ans. Sur l’image de l’archive la profession du père se lit « fripier », comme dans les autres actes de la famille, et non « bourrelier ». Témoins : Scipion Razeau, commerçant, 33 ans, et Makhlouf Marciano, cigarier, 41 ans. Ont signé le père, les deux témoins et l’adjoint au maire, Émile Ruet. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s91",
@@ -6812,11 +6821,16 @@ const DOCS=[
    "fr": "Sidi-Bel-Abbès"
   },
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 02S340, תמונה 0567",
+   "en": "ANOM, reel 02S340, image 0567",
+   "fr": "ANOM, bobine 02S340, vue 0567"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/351114/230",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/7aab99a7c4290a5708f57f9e3932c78a",
+  "img": [
+   "scans/sba-1886-782-messaouda-abecassera-acte.jpg",
+   "scans/sba-1886-782-messaouda-abecassera-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Sidi-Bel-Abbès 1886, acte 782",
   "title": {
    "he": "תעודת לידה: Messaouda Abecassera, Sidi-Bel-Abbès 1886",
    "en": "Birth record: Messaouda Abecassera, Sidi-Bel-Abbès 1886",
@@ -6828,9 +6842,9 @@ const DOCS=[
    "fr": "Née le 11 décembre 1886 à trois heures du matin, rue Gambetta, acte 782. Son père Abraham Abecassera, négociant, quarante ans ; sa mère Esther Amar, vingt-huit ans ; « mariés à Razauech, Maroc, en 1881 ». La nationalité est portée « israélite marocaine »."
   },
   "note": {
-   "he": "זו התעודה שמאחורי הדור שמעל Nessim. \"Razauech\" הוא כתיב הפקיד; תעודות אחרות של אותו זוג כותבות Marrakech במילים מלאות, ולכן זה אותו מקום. המשפחה הגיעה ממרוקו וחיה ב-Sidi-Bel-Abbès מ-1886.",
-   "en": "This is the record behind the generation above Nessim. \"Razauech\" is the clerk’s spelling; other records of the same couple write Marrakech out in full, so it is the same place. The family came from Morocco and was living at Sidi-Bel-Abbès from 1886.",
-   "fr": "C’est l’acte qui porte la génération au-dessus de Nessim. « Razauech » est l’orthographe du clerc ; d’autres actes du même couple écrivent Marrakech en toutes lettres : c’est donc le même lieu. La famille venait du Maroc et vivait à Sidi-Bel-Abbès dès 1886."
+   "he": "זו התעודה שמאחורי הדור שמעל Nessim. \"Razauech\" הוא כתיב הפקיד; תעודות אחרות של אותו זוג כותבות Marrakech במילים מלאות, ולכן זה אותו מקום. המשפחה הגיעה ממרוקו וחיה ב-Sidi-Bel-Abbès מ-1886. בתעודה: הלידה ברחוב Gambetta; האב בן ארבעים, סוחר, האם בת עשרים ושמונה. העדים: Joseph Sarfati, פועל יום, בן שישים וחמש, ו-Samuel ben Malka, סוחר, בן חמישים. בשוליים נרשמה המשפחה \"israélite Maroc\". צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "This is the record behind the generation above Nessim. \"Razauech\" is the clerk’s spelling; other records of the same couple write Marrakech out in full, so it is the same place. The family came from Morocco and was living at Sidi-Bel-Abbès from 1886. In the act: the birth was in the rue Gambetta; the father forty, a merchant, the mother twenty-eight. The witnesses: Joseph Sarfati, day labourer, sixty-five, and Samuel ben Malka, merchant, fifty. The margin notes the family as \"israélite Maroc\". Image: ANOM, the French overseas archives.",
+   "fr": "C’est l’acte qui porte la génération au-dessus de Nessim. « Razauech » est l’orthographe du clerc ; d’autres actes du même couple écrivent Marrakech en toutes lettres : c’est donc le même lieu. La famille venait du Maroc et vivait à Sidi-Bel-Abbès dès 1886. Dans l’acte : la naissance eut lieu rue Gambetta ; le père âgé de quarante ans, commerçant, la mère de vingt-huit. Les témoins : Joseph Sarfati, journalier, soixante-cinq ans, et Samuel ben Malka, commerçant, cinquante ans. La marge note la famille comme « israélite Maroc ». Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "aab",
@@ -6889,11 +6903,16 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S104, תמונה 0603",
+   "en": "ANOM, reel 03S104, image 0603",
+   "fr": "ANOM, bobine 03S104, vue 0603"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341712/27",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/2466c09fc3b5bd0d20c123baaffd6fba",
+  "img": [
+   "scans/mascara-1871-92-messaouda-medioni-acte.jpg",
+   "scans/mascara-1871-92-messaouda-medioni-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Mascara 1871, acte 92",
   "title": {
    "he": "תעודת לידה: Messaouda Medioni, Mascara 1871, acte 92",
    "en": "Birth record: Messaouda Medioni, Mascara 1871, acte 92",
@@ -6905,9 +6924,9 @@ const DOCS=[
    "fr": "Née le 14 mai 1871 à sept heures du matin, place de l’Argoub, acte 92. Sa mère est Semha bent Labouse, dix-sept ans, la première femme de Samuel."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "בתעודה עצמה: Samuel Medioni, סוחר בגדים משומשים, בן עשרים, ו-Semha bent Labousse, בת שבע עשרה, גרים יחד ב-place de l’Argoub. עדים: Berouk Isaoui, בעל נכסים, בן חמישים ושבע, ו-Salomon Gabizon, מתווך, בן ארבעים וארבע. בתחתית התעודה חתימות בעברית. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "In the act itself: Samuel Medioni, dealer in second-hand clothes, twenty, and Semha bent Labousse, seventeen, living together at the place de l’Argoub. Witnesses: Berouk Isaoui, property owner, fifty-seven, and Salomon Gabizon, broker, forty-four. There are Hebrew signatures at the foot. Image: ANOM, the French overseas archives.",
+   "fr": "Dans l’acte même : Samuel Medioni, fripier, âgé de vingt ans, et Semha bent Labousse, âgée de dix-sept ans, demeurant ensemble place de l’Argoub. Témoins : Berouk Isaoui, propriétaire, cinquante-sept ans, et Salomon Gabizon, courtier, quarante-quatre ans. Des signatures en hébreu figurent au bas de l’acte. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s71",
@@ -6927,11 +6946,16 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S105, תמונה 0327",
+   "en": "ANOM, reel 03S105, image 0327",
+   "fr": "ANOM, bobine 03S105, vue 0327"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341709/5",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b36a5f57fa09e3fd2782cdbfabf380bd",
+  "img": [
+   "scans/mascara-1876-16-messaoud-medioni-acte.jpg",
+   "scans/mascara-1876-16-messaoud-medioni-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Mascara 1876, acte 16",
   "title": {
    "he": "תעודת לידה: Messaoud Medioni, Mascara 1876, acte 16",
    "en": "Birth record: Messaoud Medioni, Mascara 1876, acte 16",
@@ -6943,9 +6967,9 @@ const DOCS=[
    "fr": "Né le 16 janvier 1876 à sept heures et demie du matin, quartier de l’Argoub, acte 16 ; sa mère Nedjma bent Ben Saïd. En marge : décédé à Frenda le 5 juillet 1959."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "בתעודה: האב בן עשרים וחמש, האם בת עשרים ושלוש, ברובע l’Argoub. עדים: Juda Ben Soussan, בן שלושים ושמונה, ו-Moïse Amoyel, רצען, בן שלושים ושלוש. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "In the act: the father twenty-five, the mother twenty-three, in the Argoub quarter. Witnesses: Juda Ben Soussan, thirty-eight, and Moïse Amoyel, saddler, thirty-three. Image: ANOM, the French overseas archives.",
+   "fr": "Dans l’acte : le père âgé de vingt-cinq ans, la mère de vingt-trois, au quartier de l’Argoub. Témoins : Juda Ben Soussan, trente-huit ans, et Moïse Amoyel, sellier, trente-trois ans. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s76",
@@ -6966,11 +6990,16 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S105, תמונה 0459",
+   "en": "ANOM, reel 03S105, image 0459",
+   "fr": "ANOM, bobine 03S105, vue 0459"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341675/53",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/4892c1ee5b67c071d6067e20bdebcf1a",
+  "img": [
+   "scans/mascara-1877-192-zahra-medioni-acte.jpg",
+   "scans/mascara-1877-192-zahra-medioni-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Mascara 1877, acte 192",
   "title": {
    "he": "תעודת לידה: Zahra Medioni, Mascara 1877, acte 192",
    "en": "Birth record: Zahra Medioni, Mascara 1877, acte 192",
@@ -6982,9 +7011,9 @@ const DOCS=[
    "fr": "Née le 5 août 1877 à six heures du soir, acte 192."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "בתעודה: האב בן עשרים ושבע, האם בת עשרים וחמש. עדים: Mardochée Marciano, סוחר בגדים משומשים, בן חמישים וחמש, ו-Chaloume Bettan, פחח. שלוש חתימות בעברית בתחתית העמוד. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "In the act: the father twenty-seven, the mother twenty-five. Witnesses: Mardochée Marciano, dealer in second-hand clothes, fifty-five, and Chaloume Bettan, tinsmith. Three Hebrew signatures stand at the foot of the page. Image: ANOM, the French overseas archives.",
+   "fr": "Dans l’acte : le père âgé de vingt-sept ans, la mère de vingt-cinq. Témoins : Mardochée Marciano, fripier, cinquante-cinq ans, et Chaloume Bettan, ferblantier. Trois signatures en hébreu figurent au bas de la page. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s77",
@@ -7005,11 +7034,16 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S118, תמונה 0502",
+   "en": "ANOM, reel 03S118, image 0502",
+   "fr": "ANOM, bobine 03S118, vue 0502"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341553/20",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/ac8b8ac3b09491feaf298738ed407ee9",
+  "img": [
+   "scans/mascara-1878-70-zahra-medioni-deces-acte.jpg",
+   "scans/mascara-1878-70-zahra-medioni-deces-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Mascara 1878, acte 70",
   "title": {
    "he": "תעודת פטירה: Zahra Medioni, Mascara 1878, acte 70",
    "en": "Death record: Zahra Medioni, Mascara 1878, acte 70",
@@ -7021,9 +7055,9 @@ const DOCS=[
    "fr": "Décédée le 24 février 1878 à six heures du soir, à cinq mois, acte 70."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "את הפטירה הצהירו Jacob Saya, שומר בית הקברות היהודי, בן ארבעים ותשע, ו-Daoud Ben Guigui, סוחר מסרקות, בן שלושים ושלוש, ידידי המשפחה. האב בן עשרים ושמונה, האם בת עשרים וחמש. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The death was declared by Jacob Saya, keeper of the Jewish cemetery, forty-nine, and Daoud Ben Guigui, card merchant, thirty-three, friends of the family. The father was twenty-eight, the mother twenty-five. Image: ANOM, the French overseas archives.",
+   "fr": "Le décès a été déclaré par Jacob Saya, gardien du cimetière israélite, quarante-neuf ans, et Daoud Ben Guigui, marchand de cardes, trente-trois ans, amis de la famille. Le père avait vingt-huit ans, la mère vingt-cinq. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s77",
@@ -7044,11 +7078,16 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S105, תמונה 0615",
+   "en": "ANOM, reel 03S105, image 0615",
+   "fr": "ANOM, bobine 03S105, vue 0615"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341704/57",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/6c90dd8a6a5e111cd77010785c3a1799",
+  "img": [
+   "scans/mascara-1879-183-zaara-medioni-acte.jpg",
+   "scans/mascara-1879-183-zaara-medioni-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Mascara 1879, acte 183",
   "title": {
    "he": "תעודת לידה: Zaara Medioni, Mascara 1879, acte 183",
    "en": "Birth record: Zaara Medioni, Mascara 1879, acte 183",
@@ -7060,9 +7099,9 @@ const DOCS=[
    "fr": "Née le 3 août 1879 à sept heures du matin, acte 183."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "בתעודה: האב בן עשרים ותשע, האם בת עשרים ושבע. עדים: Abraham Karanty, פחח, בן עשרים ושבע, ו-Moïse Ben Hayoune, סוחר, בן עשרים ושלוש, ושניהם חתמו, אחד מהם גם בעברית. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "In the act: the father twenty-nine, the mother twenty-seven. Witnesses: Abraham Karanty, tinsmith, twenty-seven, and Moïse Ben Hayoune, merchant, twenty-three, both of whom signed, one of them in Hebrew as well. Image: ANOM, the French overseas archives.",
+   "fr": "Dans l’acte : le père âgé de vingt-neuf ans, la mère de vingt-sept. Témoins : Abraham Karanty, ferblantier, vingt-sept ans, et Moïse Ben Hayoune, commerçant, vingt-trois ans, qui ont tous deux signé, l’un aussi en hébreu. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s79",
@@ -7083,11 +7122,17 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S119, תמונה 0236",
+   "en": "ANOM, reel 03S119, image 0236",
+   "fr": "ANOM, bobine 03S119, vue 0236"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341567/60",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/c97bf3bca461759d400151d3ec781453",
+  "img": [
+   "scans/mascara-1881-413-zahra-el-medioni-deces-acte.jpg",
+   "scans/mascara-1881-413-zahra-el-medioni-deces-acte-2.jpg",
+   "scans/mascara-1881-413-zahra-el-medioni-deces-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Mascara 1881, acte 413",
   "title": {
    "he": "תעודת פטירה: Zaara Medioni, Mascara 1881, acte 413",
    "en": "Death record: Zaara Medioni, Mascara 1881, acte 413",
@@ -7099,9 +7144,9 @@ const DOCS=[
    "fr": "Décédée le 19 octobre 1881 à une heure de l’après-midi, acte 413, sous le nom « Zahra El Medioni »."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "האקט נפתח בתחתית העמוד הימני ונגמר בראש העמוד שאחריו (תמונה 0237), ולכן שני חיתוכים. האב נקרא בו Samuel El Medioni, בן שלושים וארבע, האם בת עשרים ושמונה. את הפטירה הצהירו Jacob Saya, קברן, בן חמישים ושתיים, ו-David Ben Guigui, סורק צמר, בן שלושים ושש, שאינם קרובי המשפחה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The act begins at the foot of the right-hand page and ends at the top of the next image (0237), hence the two crops. The father is written Samuel El Medioni, thirty-four, the mother twenty-eight. The death was declared by Jacob Saya, gravedigger, fifty-two, and David Ben Guigui, wool carder, thirty-six, neither a relative. Image: ANOM, the French overseas archives.",
+   "fr": "L’acte commence au bas de la page de droite et s’achève en haut de la vue suivante (0237), d’où les deux découpes. Le père y est écrit Samuel El Medioni, trente-quatre ans, la mère vingt-huit. Le décès a été déclaré par Jacob Saya, fossoyeur, cinquante-deux ans, et David Ben Guigui, cardeur, trente-six ans, ni l’un ni l’autre parent de l’enfant. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s79",
@@ -7122,11 +7167,20 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S106, תמונה 0376",
+   "en": "ANOM, reel 03S106, image 0376",
+   "fr": "ANOM, bobine 03S106, vue 0376"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341679/77",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F03S106%2FDAFANCAOM02_ALGEC03S106_0376.jpg/full/2171,/0/default.jpg",
+  "img": [
+   "scans/mascara-1884-290-esther-medioni-acte.jpg",
+   "scans/mascara-1884-290-esther-medioni-page.jpg"
+  ],
+  "credit": {
+   "he": "צילום: ANOM, הארכיון הלאומי של צרפת שמעבר לים.",
+   "en": "Image: ANOM, the French National Overseas Archives.",
+   "fr": "Image : ANOM, Archives nationales d’outre-mer."
+  },
   "title": {
    "he": "תעודת לידה: Esther Medioni, Mascara 1884, acte 290",
    "en": "Birth record: Esther Medioni, Mascara 1884, acte 290",
@@ -7138,9 +7192,9 @@ const DOCS=[
    "fr": "Née le 10 décembre 1884 à neuf heures et demie du matin, acte 290."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "Esther נולדה ב-10 בדצמבר 1884 בתשע וחצי בבוקר, בבית המשפחה ברובע l’Argoub, בית Salah, Mascara, והלידה נרשמה ב-12 בדצמבר. האב Samuel Medioni, סוחר בגדים משומשים, בן 34; האם Nedjma Ben Saïd, בת 32. העדים: Michel Marmoiton, שליח של רשות המס, בן 47, ו-Joseph Ben Amour, פקיד, בן 22. התעודה אינה מופיעה באינדקס השמות של ANOM, ומצאנו אותה בדפדוף בסליל. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Esther was born on 10 December 1884 at half past nine in the morning, at the family’s home in the Argoub quarter, maison Salah, Mascara, and the birth was registered on the 12th. The father, Samuel Medioni, dealer in second-hand clothes, was 34; the mother, Nedjma ben Saïd, 32. The witnesses were Michel Marmoiton, 47, and Joseph Ben Amour, a clerk, 22. The act is not in ANOM’s name index; we found it by paging through the reel. Image: ANOM, the French overseas archives.",
+   "fr": "Esther est née le 10 décembre 1884 à neuf heures et demie du matin, dans l’habitation de ses parents au quartier de l’Argoub, maison Salah, à Mascara ; la naissance a été déclarée le 12. Le père, Samuel Médioni, fripier, a 34 ans ; la mère, Nedjma ben Saïd, 32 ans. Témoins : Michel Marmoiton, porteur de contraintes, 47 ans, et Joseph Ben Amour, employé, 22 ans. L’acte ne figure pas dans l’index nominatif de l’ANOM ; nous l’avons trouvé en feuilletant la bobine. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s84",
@@ -7161,11 +7215,20 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S119, תמונה 0497",
+   "en": "ANOM, reel 03S119, image 0497",
+   "fr": "ANOM, bobine 03S119, vue 0497"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341583/98",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F03S119%2FDAFANCAOM02_ALGEC03S119_0497.jpg/full/2171,/0/default.jpg",
+  "img": [
+   "scans/mascara-1884-564-esther-medioni-deces-acte.jpg",
+   "scans/mascara-1884-564-esther-medioni-deces-page.jpg"
+  ],
+  "credit": {
+   "he": "צילום: ANOM, הארכיון הלאומי של צרפת שמעבר לים.",
+   "en": "Image: ANOM, the French National Overseas Archives.",
+   "fr": "Image : ANOM, Archives nationales d’outre-mer."
+  },
   "title": {
    "he": "תעודת פטירה: Esther Medioni, Mascara 1884, acte 564",
    "en": "Death record: Esther Medioni, Mascara 1884, acte 564",
@@ -7177,9 +7240,9 @@ const DOCS=[
    "fr": "Décédée le 17 décembre 1884 à cinq heures du soir, sept jours après sa naissance, acte 564."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "Esther מתה ב-17 בדצמבר 1884 בחמש אחר הצהריים, בבית המשפחה ב-Mascara, והפטירה נרשמה למחרת. בתעודה כתוב שהיתה בת חמישה ימים, ולפי תעודת הלידה היתה בת שבעה. המצהירים: Jacob Saya, קברן, בן 58, ו-David Ben Guigui, סורק צמר, בן 40, שניהם אינם קרובי המשפחה, ושניהם אמרו שאינם יודעים לחתום. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Esther died on 17 December 1884 at five in the afternoon, at the family’s home in Mascara, and the death was registered the next day. The act calls her five days old; by her birth act she was seven. The declarants were Jacob Saya, a gravedigger, 58, and David Ben Guigui, a wool carder, 40, neither of them a relative, and both said they could not sign. Image: ANOM, the French overseas archives.",
+   "fr": "Esther est morte le 17 décembre 1884 à cinq heures du soir, dans l’habitation de ses parents à Mascara ; le décès a été déclaré le lendemain. L’acte la dit âgée de cinq jours ; d’après son acte de naissance elle en avait sept. Déclarants : Jacob Saya, fossoyeur, 58 ans, et David Ben Guigui, cardeur, 40 ans, tous deux non parents, qui ont dit ne savoir signer. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s84",
@@ -7200,11 +7263,16 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S106, תמונה 0477",
+   "en": "ANOM, reel 03S106, image 0477",
+   "fr": "ANOM, bobine 03S106, vue 0477"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341711/14",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/b8b444b92f2fe8076df138cff8bd3ed6",
+  "img": [
+   "scans/mascara-1886-48-jacob-medioni-acte.jpg",
+   "scans/mascara-1886-48-jacob-medioni-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Mascara 1886, acte 48",
   "title": {
    "he": "תעודת לידה: Jacob Medioni, Mascara 1886, acte 48",
    "en": "Birth record: Jacob Medioni, Mascara 1886, acte 48",
@@ -7216,9 +7284,9 @@ const DOCS=[
    "fr": "Né le 6 février 1886 à dix heures du matin, rue Masséna, acte 48. En marge : marié à Frenda le 8 avril 1914 à Farhi Teboul."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "בתעודה: הלידה ב-rue Masséna, בבית האע’א; האב בן שלושים ושש, האם בת שלושים וארבע. עדים: Simon Kalfon, סוחר בגדים משומשים, בן עשרים ושש, ו-Baptiste Fromont, שוער העירייה, בן שלושים. בשוליים: \"Marié à Frenda (Oran) le huit avril mil neuf cent quatorze avec Farhi Teboul\", נרשם ב-Mascara ב-15 באפריל 1914. בתחתית התעודה חתימה בעברית. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "In the act: the birth was in the rue Masséna, in the Agha’s house; the father thirty-six, the mother thirty-four. Witnesses: Simon Kalfon, dealer in second-hand clothes, twenty-six, and Baptiste Fromont, caretaker of the town hall, thirty. In the margin: \"Marié à Frenda (Oran) le huit avril mil neuf cent quatorze avec Farhi Teboul\", entered at Mascara on 15 April 1914. There is a Hebrew signature at the foot of the act. Image: ANOM, the French overseas archives.",
+   "fr": "Dans l’acte : la naissance eut lieu rue Masséna, maison de l’Agha ; le père âgé de trente-six ans, la mère de trente-quatre. Témoins : Simon Kalfon, fripier, vingt-six ans, et Baptiste Fromont, concierge de la mairie, trente ans. En marge : « Marié à Frenda (Oran) le huit avril mil neuf cent quatorze avec Farhi Teboul », mention portée à Mascara le 15 avril 1914. Une signature en hébreu figure au bas de l’acte. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "ja2",
@@ -7239,11 +7307,16 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S107, תמונה 0024",
+   "en": "ANOM, reel 03S107, image 0024",
+   "fr": "ANOM, bobine 03S107, vue 0024"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341684/8",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/352cee0ad0fb2ba32713b00957b4c64b",
+  "img": [
+   "scans/mascara-1888-35-zahra-el-medioni-acte.jpg",
+   "scans/mascara-1888-35-zahra-el-medioni-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Mascara 1888, acte 35",
   "title": {
    "he": "תעודת לידה: Zahra Medioni, Mascara 1888, acte 35",
    "en": "Birth record: Zahra Medioni, Mascara 1888, acte 35",
@@ -7255,9 +7328,9 @@ const DOCS=[
    "fr": "Née le 4 février 1888 à une heure de l’après-midi, rue d’Austerlitz, acte 35."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "האקט נכתב על שם El Médioni, גם בשוליים וגם בגוף הכתוב, ומוסיף את הכתובת: rue d’Austerlitz, בית האע’א, ברובע l’Argoub. האב בן שלושים ושבע, האם בת שלושים ושש. העדים אינם מן הקהילה: Louis Badin, חקלאי, בן חמישים, ו-Baptiste Fromont, שוער העירייה. מתחת לאקט חתם האב בעצמו, באותיות לטיניות, \"Medioni\", בלי ה-El. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The act is made out to El Médioni, both in the margin and in the body, and adds the address: rue d’Austerlitz, the Agha’s house, in the Argoub quarter. The father was thirty-seven, the mother thirty-six. The witnesses are not from the community: Louis Badin, farmer, fifty, and Baptiste Fromont, caretaker of the town hall. Below the act the father signed himself, in Latin letters, \"Medioni\", without the El. Image: ANOM, the French overseas archives.",
+   "fr": "L’acte est dressé au nom d’El Médioni, en marge comme dans le corps du texte, et donne l’adresse : rue d’Austerlitz, maison de l’Agha, au quartier de l’Argoub. Le père avait trente-sept ans, la mère trente-six. Les témoins ne sont pas de la communauté : Louis Badin, cultivateur, cinquante ans, et Baptiste Fromont, concierge de la mairie. Au bas de l’acte, le père a signé lui-même, en lettres latines, « Medioni », sans le El. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s88",
@@ -7278,11 +7351,16 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S120, תמונה 0231",
+   "en": "ANOM, reel 03S120, image 0231",
+   "fr": "ANOM, bobine 03S120, vue 0231"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341562/27",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/59cfb8af8fabaa4a2121db57cc793423",
+  "img": [
+   "scans/mascara-1893-256-zahra-medioni-deces-acte.jpg",
+   "scans/mascara-1893-256-zahra-medioni-deces-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Mascara 1893, acte 256",
   "title": {
    "he": "תעודת פטירה: Zahra Medioni, Mascara 1893, acte 256",
    "en": "Death record: Zahra Medioni, Mascara 1893, acte 256",
@@ -7294,9 +7372,9 @@ const DOCS=[
    "fr": "Décédée le 24 décembre 1893, à cinq ans, acte 256."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "בתעודה: Samuel Médioni, בן ארבעים ושתיים, ו-Nedjma Bensaïd. את הפטירה הצהירו Chaloum Bettan, פחח, בן ארבעים ושש, ו-David Benguigui, סורק צמר, בן חמישים ושלוש, שאינם קרובי המשפחה. רק הראשון חתם. בתחתית התעודה חתימה בעברית. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "In the act: Samuel Médioni, forty-two, and Nedjma Bensaïd. The death was declared by Chaloum Bettan, tinsmith, forty-six, and David Benguigui, wool carder, fifty-three, neither a relative. Only the first signed. There is a Hebrew signature at the foot of the act. Image: ANOM, the French overseas archives.",
+   "fr": "Dans l’acte : Samuel Médioni, quarante-deux ans, et Nedjma Bensaïd. Le décès a été déclaré par Chaloum Bettan, ferblantier, quarante-six ans, et David Benguigui, cardeur, cinquante-trois ans, ni l’un ni l’autre parent. Seul le premier a signé. Une signature en hébreu figure au bas de l’acte. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s88",
@@ -7317,11 +7395,20 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S107, תמונה 0371",
+   "en": "ANOM, reel 03S107, image 0371",
+   "fr": "ANOM, bobine 03S107, vue 0371"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341699/12",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/844b825486d7e78c026a279e677480aa",
+  "img": [
+   "scans/mascara-1893-77-josephine-medioni-acte.jpg",
+   "scans/mascara-1893-77-josephine-medioni-page.jpg"
+  ],
+  "credit": {
+   "he": "צילום: ANOM, הארכיון הלאומי של צרפת שמעבר לים.",
+   "en": "Image: ANOM, the French National Overseas Archives.",
+   "fr": "Image : ANOM, Archives nationales d’outre-mer."
+  },
   "title": {
    "he": "תעודת לידה: Joséphine Medioni, Mascara 1893, acte 77",
    "en": "Birth record: Joséphine Medioni, Mascara 1893, acte 77",
@@ -7333,9 +7420,9 @@ const DOCS=[
    "fr": "Née le 27 mars 1893 à deux heures du matin, rue de Frenda, « maison Salah », acte 77."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "Joséphine נולדה ב-27 במרץ 1893 בשתיים לפנות בוקר, ב-rue de Frenda, בית Salah, Mascara, והלידה נרשמה ב-29 בו. האב Samuel Medioni, סוחר בגדים משומשים, בן 43; האם Nedjma Ben Saïd, בת 40. העדים: Salomon Boasis, רוכל, בן 46, ו-Judah Tobelem, יצרן סיגרים, בן 27. בתחתית התעודה חתם האב, ולידו חתימה באותיות עבריות. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Joséphine was born on 27 March 1893 at two in the morning, in the rue de Frenda, maison Salah, Mascara, and the birth was registered on the 29th. The father, Samuel Medioni, dealer in second-hand clothes, was 43; the mother, Nedjma ben Saïd, 40. The witnesses were Salomon Boasis, a pedlar, 46, and Judah Tobelem, a cigar maker, 27. The father signed at the foot of the act, and beside his name there is a signature in Hebrew letters. Image: ANOM, the French overseas archives.",
+   "fr": "Joséphine est née le 27 mars 1893 à deux heures du matin, rue de Frenda, maison Salah, à Mascara ; la naissance a été déclarée le 29. Le père, Samuel Médioni, fripier, a 43 ans ; la mère, Nedjma ben Saïd, 40 ans. Témoins : Salomon Boasis, colporteur, 46 ans, et Judah Tobelem, cigarier, 27 ans. Le père a signé au bas de l’acte, et à côté de sa signature figure une signature en caractères hébreux. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s93",
@@ -7356,25 +7443,34 @@ const DOCS=[
   },
   "pid": "mascara",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 03S120, תמונה 0230",
+   "en": "ANOM, reel 03S120, image 0230",
+   "fr": "ANOM, bobine 03S120, vue 0230"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/341562/26",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/90563d02b010a74b53da330d886203f0",
+  "img": [
+   "scans/mascara-1893-250-josephine-medioni-deces-acte.jpg",
+   "scans/mascara-1893-250-josephine-medioni-deces-page.jpg"
+  ],
+  "credit": {
+   "he": "צילום: ANOM, הארכיון הלאומי של צרפת שמעבר לים.",
+   "en": "Image: ANOM, the French National Overseas Archives.",
+   "fr": "Image : ANOM, Archives nationales d’outre-mer."
+  },
   "title": {
    "he": "תעודת פטירה: Joséphine Medioni, Mascara 1893, acte 250",
    "en": "Death record: Joséphine Medioni, Mascara 1893, acte 250",
    "fr": "Acte de décès : Joséphine Médioni, Mascara 1893, acte 250"
   },
   "transcript": {
-   "he": "נפטרה ב-16 בדצמבר 1893 (היום טעון קריאה נוספת), תעודה 250. שתי אחיות אבדו בתשעה ימים.",
-   "en": "Died 16 December 1893 (the day needs a second reading), act 250. Two sisters were lost in nine days.",
-   "fr": "Décédée le 16 décembre 1893 (le jour est à relire), acte 250. Deux sœurs perdues en neuf jours."
+   "he": "נפטרה ב-16 בדצמבר 1893, תעודה 250. שתי אחיות אבדו בתשעה ימים.",
+   "en": "Died 16 December 1893, act 250. Two sisters were lost in nine days.",
+   "fr": "Décédée le 16 décembre 1893, acte 250. Deux sœurs perdues en neuf jours."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "Joséphine מתה ב-16 בדצמבר 1893 בארבע לפנות בוקר, בבית המשפחה ב-Mascara, בגיל כמעט תשעה חודשים; בתעודה נכתב שבעה. התאריך מתאשר מסדר התעודות בפנקס: תעודה 248 נרשמה ב-15 בדצמבר ותעודה 249 ב-16 בו. המצהירים: Chaloum Bettan, פחח, בן 47, ו-David Ben Guigui, סורק צמר, שהיה עד גם בפטירת Esther ב-1884. רק הראשון חתם. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "Joséphine died on 16 December 1893 at four in the morning, at the family’s home in Mascara, not quite nine months old; the record says seven. The date is borne out by the order of the register: act 248 was drawn up on 15 December and act 249 on the 16th. The declarants were Chaloum Bettan, a tinsmith, 47, and David Ben Guigui, a wool carder, who had also been a witness at Esther’s death in 1884. Only the first signed. Image: ANOM, the French overseas archives.",
+   "fr": "Joséphine est morte le 16 décembre 1893 à quatre heures du matin, dans l’habitation de ses parents à Mascara, à près de neuf mois ; l’acte dit sept. La date est confirmée par la suite du registre : l’acte 248 est du 15 décembre et l’acte 249 du 16. Déclarants : Chaloum Bettan, ferblantier, 47 ans, et David Ben Guigui, cardeur, déjà témoin au décès d’Esther en 1884. Seul le premier a signé. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "s93",
@@ -7703,11 +7799,16 @@ const DOCS=[
   },
   "pid": "sba",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 01S259, תמונה 0555",
+   "en": "ANOM, reel 01S259, image 0555",
+   "fr": "ANOM, bobine 01S259, vue 0555"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/351128/23",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/76052a7fbcede7473150e27c8515bf86",
+  "img": [
+   "scans/sba-1889-71-alia-abecassera-acte.jpg",
+   "scans/sba-1889-71-alia-abecassera-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Sidi-Bel-Abbès 1889, acte 71",
   "title": {
    "he": "תעודת לידה: Alia Abecassera, Sidi-Bel-Abbès 1889",
    "en": "Birth record: Alia Abecassera, Sidi-Bel-Abbès 1889",
@@ -7719,9 +7820,9 @@ const DOCS=[
    "fr": "Née le 28 janvier 1889 à cinq heures du soir, faubourg Bugeaud, acte 71. Le père journalier de quarante-deux ans, la mère de trente ans, « mariés à Marakeche, Maroc, en 1881 ». En marge : décédée là-bas le 1er septembre 1890."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "האקט כותב את עיר הנישואין \"Marakéche, Maroc\", ב-1881. האב בן ארבעים ושתיים, פועל יום, האם בת שלושים. העדים: Joseph Amar, בן ארבעים ושתיים, ו-Joseph Hazan, בן שלושים וחמש, שניהם סנדלרים. השם הראשון הוא שם משפחתה של האם, ויכול להיות קרוב שלה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The act writes the town of the marriage as \"Marakéche, Maroc\", in 1881. The father was forty-two, a day labourer, the mother thirty. The witnesses: Joseph Amar, forty-two, and Joseph Hazan, thirty-five, both shoemakers. The first bears the mother’s own surname and may be a relative of hers. Image: ANOM, the French overseas archives.",
+   "fr": "L’acte écrit la ville du mariage « Marakéche, Maroc », en 1881. Le père avait quarante-deux ans, journalier, la mère trente. Les témoins : Joseph Amar, quarante-deux ans, et Joseph Hazan, trente-cinq ans, tous deux cordonniers. Le premier porte le nom de famille de la mère et pourrait être un de ses parents. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "al9",
@@ -7742,11 +7843,16 @@ const DOCS=[
   },
   "pid": "sba",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 02S252, תמונה 0623",
+   "en": "ANOM, reel 02S252, image 0623",
+   "fr": "ANOM, bobine 02S252, vue 0623"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/351170/25",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/5733da4b1e9e72858b186da5fb3f4147",
+  "img": [
+   "scans/sba-1891-88-moise-abecassera-acte.jpg",
+   "scans/sba-1891-88-moise-abecassera-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Sidi-Bel-Abbès 1891, acte 88",
   "title": {
    "he": "תעודת לידה: Moïse Abecassera, Sidi-Bel-Abbès 1891",
    "en": "Birth record: Moïse Abecassera, Sidi-Bel-Abbès 1891",
@@ -7758,9 +7864,9 @@ const DOCS=[
    "fr": "Né le 27 janvier 1891 à huit heures du matin, faubourg Bugeaud, acte 88. Le père colporteur de quarante-quatre ans, la mère de trente-deux ans. En marge : décédé à Fès, au Maroc, le 6 décembre 1945."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "בתעודה: האב בן ארבעים וארבע, רוכל, האם בת שלושים ושתיים, והנישואין ב-Marrakech, מרוקו, ב-1881. העדים: Moïse Kalfon, פועל יום, בן שישים וארבע, ו-Jacob Ben Hamou, סנדלר, בן ארבעים וארבע. בשוליים: נפטר בפאס שבמרוקו ב-6 בדצמבר 1945. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "In the act: the father forty-four, a pedlar, the mother thirty-two, and the marriage at Marrakech, Morocco, in 1881. The witnesses: Moïse Kalfon, day labourer, sixty-four, and Jacob Ben Hamou, shoemaker, forty-four. In the margin: he died at Fès in Morocco on 6 December 1945. Image: ANOM, the French overseas archives.",
+   "fr": "Dans l’acte : le père âgé de quarante-quatre ans, colporteur, la mère de trente-deux, et le mariage à Marrakech, Maroc, en 1881. Les témoins : Moïse Kalfon, journalier, soixante-quatre ans, et Jacob Ben Hamou, cordonnier, quarante-quatre ans. En marge : décédé à Fès, au Maroc, le 6 décembre 1945. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "mo9",
@@ -7781,11 +7887,16 @@ const DOCS=[
   },
   "pid": "sba",
   "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
+   "he": "ANOM, סליל 02S254, תמונה 0503",
+   "en": "ANOM, reel 02S254, image 0503",
+   "fr": "ANOM, bobine 02S254, vue 0503"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/351125/265",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/22fd5aff6e7d86daa5ab1da5efbe7ac9",
+  "img": [
+   "scans/sba-1893-983-aicha-abecassera-acte.jpg",
+   "scans/sba-1893-983-aicha-abecassera-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Sidi-Bel-Abbès 1893, acte 983",
   "title": {
    "he": "תעודת לידה: Aicha Abecassera, Sidi-Bel-Abbès 1893",
    "en": "Birth record: Aicha Abecassera, Sidi-Bel-Abbès 1893",
@@ -7797,9 +7908,9 @@ const DOCS=[
    "fr": "Née le 20 décembre 1893 à sept heures du soir, faubourg Bugeaud, acte 983. Le père colporteur de quarante-sept ans, la mère de trente-cinq ans, « mariés à Marrakech, Maroc, en 1881 ». En marge : décédée en février 1921."
   },
   "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "בתעודה: האב בן ארבעים ושבע, רוכל, האם בת שלושים וחמש, והנישואין ב-Marrakech, מרוקו, ב-1881, כתוב במילים מלאות. שני העדים סבלים. בשוליים: נפטרה ב-12 בפברואר 1921, תעודה 158. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "In the act: the father forty-seven, a pedlar, the mother thirty-five, and the marriage at Marrakech, Morocco, in 1881, written out in full. Both witnesses were porters. In the margin: she died on 12 February 1921, act 158. Image: ANOM, the French overseas archives.",
+   "fr": "Dans l’acte : le père âgé de quarante-sept ans, colporteur, la mère de trente-cinq, et le mariage à Marrakech, Maroc, en 1881, écrit en toutes lettres. Les deux témoins étaient portefaix. En marge : décédée le 12 février 1921, acte 158. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "ai9",
@@ -23031,7 +23142,7 @@ const PEOPLE=[
    "he": [
     [
      "הערה",
-     "אחיה של Esther Sayac. בתעודת הלידה של אחייניתו Hanna, מיוני 1861, הוא רשום כעד: \"Jacob Sayac, אחי היולדת, בן שלושים ושלוש, פועל יומי\", מרחוב Wagram"
+     "אחיה של Esther Sayac. בתעודת הלידה של אחייניתו Hanna, מיוני 1861, הוא רשום כעד: \"Jacob Sayac, אחי היולדת, בן שלושים ושלוש, פועל יומי\", מ-rue de Wagram"
     ]
    ],
    "en": [
@@ -25414,7 +25525,9 @@ const PEOPLE=[
    "jbc",
    "mse"
   ],
-  "spouse": [],
+  "spouse": [
+   "jbr"
+  ],
   "f": {
    "he": [
     [
@@ -25424,6 +25537,10 @@ const PEOPLE=[
     [
      "פטירה",
      "26 בנובמבר 1953, פריז, הרובע ה-18, לפי רישום בשולי תעודת הלידה"
+    ],
+    [
+     "נישואין",
+     "6 באפריל 1921, אוראן, עם Jacques Benaroer"
     ]
    ],
    "en": [
@@ -25434,6 +25551,10 @@ const PEOPLE=[
     [
      "Died",
      "26 November 1953, Paris, 18th arrondissement, from a mention in the margin of her birth record"
+    ],
+    [
+     "Married",
+     "6 April 1921, Oran, to Jacques Benaroer"
     ]
    ],
    "fr": [
@@ -25444,6 +25565,10 @@ const PEOPLE=[
     [
      "Décès",
      "26 novembre 1953, Paris 18e, d’après une mention en marge de son acte de naissance"
+    ],
+    [
+     "Mariage",
+     "6 avril 1921, Oran, avec Jacques Benaroer"
     ]
    ]
   },
@@ -25502,6 +25627,50 @@ const PEOPLE=[
   "docs": [
    "d246"
   ]
+ },
+ {
+  "id": "jbr",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Jacques Benaroer",
+  "life": "",
+  "conf": "likely",
+  "src": [
+   [
+    "d245"
+   ]
+  ],
+  "ext": [],
+  "parents": [],
+  "spouse": [
+   "abc"
+  ],
+  "f": {
+   "he": [
+    [
+     "נישואין",
+     "6 באפריל 1921, אוראן, עם Anna Benleb Cohen"
+    ]
+   ],
+   "en": [
+    [
+     "Married",
+     "6 April 1921, Oran, to Anna Benleb Cohen"
+    ]
+   ],
+   "fr": [
+    [
+     "Mariage",
+     "6 avril 1921, Oran, avec Anna Benleb Cohen"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בעלה של Anna, לפי רישום בשולי תעודת הלידה שלה. שם המשפחה כתוב שם בכתב יד מהיר וקשה לקריאה, ו-Benaroer היא הקריאה שלנו; ייתכן גם Benarroch. לא מצאנו עליו עוד דבר.",
+   "en": "Anna’s husband, from a mention in the margin of her birth record. The surname there is written in a hurried hand and is hard to read; Benaroer is our reading, and Benarroch is possible too. We have found nothing more about him.",
+   "fr": "Le mari d’Anna, d’après une mention en marge de son acte de naissance. Le nom de famille y est écrit d’une main rapide et se lit mal ; Benaroer est notre lecture, et Benarroch reste possible. Nous n’avons rien trouvé de plus sur lui."
+  },
+  "docs": []
  }
 ];
 const EVENTS=[
