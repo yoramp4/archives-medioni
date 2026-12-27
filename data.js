@@ -172,43 +172,6 @@ const DOCS=[
   ]
  },
  {
-  "id": "d2",
-  "title": {
-   "he": "תעודת לידה — EL MEDIONI Messaoud Georges, אוראן",
-   "en": "Birth record — EL MEDIONI Messaoud Georges, Oran",
-   "fr": "Acte de naissance — EL MEDIONI Messaoud Georges, Oran"
-  },
-  "date": "1900-04-18",
-  "act": "970",
-  "place": "oran",
-  "repo": {
-   "he": "ארכיון צרפת שמעבר לים (ANOM)",
-   "en": "National Overseas Archives (ANOM)",
-   "fr": "Archives nationales d’outre-mer (ANOM)"
-  },
-  "ark": "ark:/61561/1d3cbf6f0dd9103835eec5548ef6e9f6",
-  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/1d3cbf6f0dd9103835eec5548ef6e9f6",
-  "people": [
-   "pm"
-  ],
-  "conf": "ruledOut",
-  "transcript": {
-   "he": "קריאה חלקית, לא תמלול מלא. רישום 970. 18 באפריל 1900. Abraham EL MEDIONI, בן 43, פקיד מסחר, boulevard Charlemagne, אוראן, הצהיר על בן שנולד כנראה ב-16 באפריל בשעה אחת בצהריים, מנישואיו ל-Esther BEN OLLIEL, בת 29. השמות: Messaoud, Georges. עדים: Amram AKRICHE (קריאה משוערת), בן 34, סוחר, ו-Jacob DARMON, סוכן מסחרי.",
-   "en": "Partial reading, not a full transcription. Act 970. 18 April 1900. Abraham EL MEDIONI, 43, commercial employee, boulevard Charlemagne, Oran, declared a son born probably on 16 April at one in the afternoon of his marriage to Esther BEN OLLIEL, 29. Names: Messaoud, Georges. Witnesses: Amram AKRICHE (tentative reading), 34, merchant, and Jacob DARMON, commercial representative.",
-   "fr": "Lecture partielle, non une transcription intégrale. Acte 970. 18 avril 1900. Abraham EL MEDIONI, 43 ans, employé de commerce, boulevard Charlemagne, Oran, déclare un fils né probablement le 16 avril à une heure du soir de son union avec Esther BEN OLLIEL, 29 ans. Prénoms : Messaoud, Georges. Témoins : Amram AKRICHE (lecture incertaine), 34 ans, commerçant, et Jacob DARMON, représentant de commerce."
-  },
-  "note": {
-   "he": "אדם אחר: אותה שנה ושם דומה, אבל נולד באוראן להורים אחרים, Abraham EL MEDIONI ו-Esther BEN OLLIEL. הרשומה הזאת אינה שלו: ההורים בה אחרים. היא נשמרת כאן מפני שהיא עלתה בחיפוש אחר השם Georges ונבדקה ונפסלה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "Another man: the same year and a similar name, but born at Oran to other parents, Abraham EL MEDIONI and Esther BEN OLLIEL. This record is not his: the parents in it are other people. It is kept here because it came up in the search for the name Georges, and was checked and set aside. Image: ANOM, the French overseas archives.",
-   "fr": "Un autre homme : même année et nom proche, mais né à Oran d’autres parents, Abraham EL MEDIONI et Esther BEN OLLIEL. Cet acte n’est pas le sien : les parents y sont d’autres personnes. Il est conservé ici parce qu’il est apparu dans la recherche du prénom Georges, et qu’il a été vérifié puis écarté. Image : ANOM, Archives nationales d’outre-mer."
-  },
-  "img": [
-   "scans/anom-d2-acte.jpg",
-   "scans/anom-d2-page.jpg"
-  ],
-  "notFor": "pm"
- },
- {
   "id": "d3",
   "title": {
    "he": "צו רשמי — הוספת הכיתוב \"מת בגירוש\" לתעודת הפטירה של Esther BEN HAMOU לבית MEDIONI",
@@ -460,9 +423,9 @@ const DOCS=[
    "fr": "Lecture partielle. MEDIONI Moïse, commerçant, né à Misserghin le 8 février 1865, fils de feu Chaloum et de feue SAYAC Esther, et MEDIONI Fortunée, née à Misserghin le 19 avril 1871, fille de MEDIONI Eliaou et de Rachel TOUBOUL. Est joint un décret du président de la République autorisant le mariage de Moïse avec sa nièce. Les époux reconnaissent leurs enfants : Esther et Rachel, nées le 12 mars 1896, et Joséphine, née le 20 juin 1898. L’officier avait d’abord écrit Moïse par erreur ; il l’a rayé et corrigé en marge : Joséphine."
   },
   "note": {
-   "he": "תאריך הצו נכתב \"9 במרץ 1876\", כנראה טעות סופר במקום 1896. גם גיל הכלה בתעודה אינו מתאים לתאריך הלידה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "The decree is dated “9 March 1876”, probably a clerical slip for 1896. The bride’s stated age also does not match her birth date. Image: ANOM, the French overseas archives.",
-   "fr": "Le décret est daté du « 9 mars 1876 », sans doute une erreur pour 1896. L’âge indiqué pour l’épouse ne correspond pas non plus à sa date de naissance. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "תאריך הצו נכתב \"9 במרץ 1876\", כנראה טעות סופר במקום 1896. גם גיל הכלה בתעודה אינו מתאים לתאריך הלידה. צילום: ANOM, ארכיון צרפת שמעבר לים. החתן חתם \"Meyer Médioni\", גם מתחת לתעודה וגם בשוליים, ולא Moïse. העדים: Belvir (?) Victor, בן 28, סוחר; Soriano Antonio, בן 46; Bénard Ernest, בן 28, פועל יומי; Torrès Vincent, בן 27, חקלאי. הורי הכלה אמרו שאינם יודעים לחתום.",
+   "en": "The decree is dated “9 March 1876”, probably a clerical slip for 1896. The bride’s stated age also does not match her birth date. Image: ANOM, the French overseas archives. The groom signed \"Meyer Médioni\", under the act and in the margin, not Moïse. The witnesses: Belvir (?) Victor, 28, merchant; Soriano Antonio, 46; Bénard Ernest, 28, day labourer; Torrès Vincent, 27, farmer. The bride’s parents said they could not sign.",
+   "fr": "Le décret est daté du « 9 mars 1876 », sans doute une erreur pour 1896. L’âge indiqué pour l’épouse ne correspond pas non plus à sa date de naissance. Image : ANOM, Archives nationales d’outre-mer. Le marié a signé « Meyer Médioni », sous l’acte et en marge, et non Moïse. Les témoins : Belvir (?) Victor, 28 ans, commerçant ; Soriano Antonio, 46 ans ; Bénard Ernest, 28 ans, journalier ; Torrès Vincent, 27 ans, cultivateur. Les parents de la mariée ont dit ne savoir signer."
   }
  },
  {
@@ -507,12 +470,12 @@ const DOCS=[
  {
   "id": "d11",
   "title": {
-   "he": "תעודת פטירה: Messaouda SANANES, זיהוי לא ודאי",
-   "en": "Death record: Messaouda SANANES, uncertain match",
-   "fr": "Acte de décès : Messaouda SANANES, identité incertaine"
+   "he": "תעודת פטירה: Messaouda SANANES אחרת, Sidi-Bel-Abbès 1904, תעודה 513",
+   "fr": "Acte de décès : une autre Messaouda SANANES, Sidi-Bel-Abbès 1904, acte 513",
+   "en": "Death act: another Messaouda SANANES, Sidi-Bel-Abbès 1904, act 513"
   },
   "date": "1904-08-20",
-  "act": "513",
+  "act": "Sidi-Bel-Abbès 1904, acte 513",
   "place": "sba",
   "repo": {
    "he": "ארכיון צרפת שמעבר לים (ANOM)",
@@ -524,20 +487,20 @@ const DOCS=[
   "people": [
    "ms"
   ],
-  "conf": "uncertain",
+  "conf": "ruledOut",
   "img": [
    "scans/anom-d11-acte.jpg",
    "scans/anom-d11-page.jpg"
   ],
   "transcript": {
-   "he": "קריאה חלקית. SANANES Messaouda, בת 38, ללא עיסוק, ילידת Sidi-Bel-Abbès, נפטרה בבית החולים הצבאי ב-19 באוגוסט 1904. בתם של Moïse ו-BENOIEL Mériem המנוחים.",
-   "en": "Partial reading. SANANES Messaouda, 38, no occupation, born at Sidi-Bel-Abbès, died at the military hospital on 19 August 1904. Daughter of the late Moïse and BENOIEL Mériem.",
-   "fr": "Lecture partielle. SANANES Messaouda, 38 ans, sans profession, née à Sidi-Bel-Abbès, décédée à l’hôpital militaire le 19 août 1904. Fille de feu Moïse et de feue BENOIEL Mériem."
+   "he": "תעודה 513. SANANES Messaouda, בת שלושים ושמונה, ללא מקצוע, ילידת Sidi-Bel-Abbès, נפטרה בבית החולים הצבאי ב-19 באוגוסט 1904; בתם של Moïse המנוח ושל Meriem BENOIEL המנוחה. קריאה חלקית.",
+   "fr": "Acte 513. SANANES Messaouda, trente-huit ans, sans profession, née à Sidi-Bel-Abbès, décédée à l’hôpital militaire le 19 août 1904 ; fille de feu Moïse et de feue Meriem BENOIEL. Lecture partielle.",
+   "en": "Act 513. SANANES Messaouda, thirty-eight, of no trade, born at Sidi-Bel-Abbès, died in the military hospital on 19 August 1904; daughter of the late Moïse and the late Meriem BENOIEL. A partial reading."
   },
   "note": {
-   "he": "אין שם בעל, ולכן אי אפשר לקבוע שזו אשתו של Isaac BEN MOUHA. התיק הצבאי של Raoul, סביב 1920, רושם את שני הוריו כגרים ב-Boukanéfis, ולכן זו כנראה אישה אחרת. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "Aucun mari n’est nommé : on ne peut confirmer qu’il s’agit de l’épouse d’Isaac BEN MOUHA. Le registre matricule de Raoul, vers 1920, porte ses deux parents comme domiciliés à Boukanéfis, de sorte qu’il s’agit sans doute d’une autre femme. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "No husband is named, so this cannot be confirmed as the wife of Isaac BEN MOUHA. Raoul’s army register, about 1920, records both his parents as living at Boukanéfis, so this is probably another woman. Image: ANOM, the French overseas archives."
+   "he": "זו אינה Messaouda שלנו. אין בתעודה שם של בעל; היא נולדה ב-Sidi-Bel-Abbès, ושלושה עצים אומרים ששלנו נולדה ב-Tétouan. בתיק הצבאי של Raoul, בערך ב-1920, שני הוריו רשומים כגרים ב-Boukanéfis, כלומר אמו הייתה אז בחיים. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Ce n’est pas notre Messaouda. L’acte ne nomme aucun mari ; elle est née à Sidi-Bel-Abbès, alors que trois arbres donnent Tétouan pour la nôtre. Le registre matricule de Raoul, vers 1920, porte ses deux parents comme domiciliés à Boukanéfis : sa mère était donc vivante. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "This is not our Messaouda. The act names no husband; she was born at Sidi-Bel-Abbès, while three trees give Tétouan for ours. Raoul’s army file, about 1920, has both his parents living at Boukanéfis, so his mother was alive then. Image: ANOM, the French overseas archives."
   }
  },
  {
@@ -1114,45 +1077,6 @@ const DOCS=[
    "he": "Joseph נשא את שם משפחתה של האם. ייתכן שהיה קרובה, אך התעודה אינה אומרת זאת. צילום: ANOM, ארכיון צרפת שמעבר לים.",
    "en": "Joseph bore the mother’s surname. He may have been her relative, but the record does not say so. Image: ANOM, the French overseas archives.",
    "fr": "Joseph porte le nom de la mère. Il était peut-être son parent, mais l’acte ne le dit pas. Image : ANOM, Archives nationales d’outre-mer."
-  }
- },
- {
-  "id": "d27",
-  "title": {
-   "he": "תעודת פטירה: Isaac Eliaou MEDIONI",
-   "en": "Death record: Isaac Eliaou MEDIONI",
-   "fr": "Acte de décès : Isaac Eliaou MEDIONI"
-  },
-  "date": "1877-09-08",
-  "act": "1074",
-  "place": "oran",
-  "repo": {
-   "he": "ארכיון צרפת שמעבר לים (ANOM)",
-   "en": "National Overseas Archives (ANOM)",
-   "fr": "Archives nationales d’outre-mer (ANOM)"
-  },
-  "ark": "ark:/61561/52419674f9a16e3beb8a6a41aa676718",
-  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/52419674f9a16e3beb8a6a41aa676718",
-  "people": [
-   "ee0",
-   "elm",
-   "rto",
-   "c1a"
-  ],
-  "conf": "documented",
-  "img": [
-   "scans/anom-d27-acte.jpg",
-   "scans/anom-d27-page.jpg"
-  ],
-  "transcript": {
-   "he": "קריאה חלקית. Yamin BENITAH, רוכל, ו-Chaloum MEDIONI, בן 61, פועל יומי, \"סבו של המנוח\", הצהירו ש-Isaac Eliaou, בן 20 חודשים, יליד Misserghin, בנם של Eliaou MEDIONI ו-Rachel TOUBOUL, מת ב-8 בספטמבר 1877 בחמש בבוקר ב-rue d’Austerlitz, אוראן.",
-   "en": "Partial reading. Yamin BENITAH, pedlar, and Chaloum MEDIONI, 61, day labourer, “grandfather of the deceased”, declared that Isaac Eliaou, 20 months, born at Misserghin, son of Eliaou MEDIONI and Rachel TOUBOUL, died on 8 September 1877 at five in the morning, rue d’Austerlitz, Oran.",
-   "fr": "Lecture partielle. Yamin BENITAH, colporteur, et Chaloum MEDIONI, 61 ans, journalier, « grand-père du défunt », déclarent qu’Isaac Eliaou, 20 mois, né à Misserghin, fils d’Eliaou MEDIONI et de Rachel TOUBOUL, est décédé le 8 septembre 1877 à cinq heures du matin, rue d’Austerlitz à Oran."
-  },
-  "note": {
-   "he": "צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "Image: ANOM, the French overseas archives.",
-   "fr": "Image : ANOM, Archives nationales d’outre-mer."
   }
  },
  {
@@ -3249,7 +3173,12 @@ const DOCS=[
   "img": [
    "scans/anom-d87-acte.jpg",
    "scans/anom-d87-page.jpg"
-  ]
+  ],
+  "how": {
+   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 00S213, תצלום 0563.",
+   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 00S213, vue 0563.",
+   "en": "ANOM's name index has no record page for this act; the picture comes from reel 00S213, image 0563."
+  }
  },
  {
   "id": "d88",
@@ -3319,7 +3248,12 @@ const DOCS=[
    "scans/anom-d89-acte.jpg",
    "scans/anom-d89-page.jpg"
   ],
-  "act": "1168"
+  "act": "1168",
+  "how": {
+   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 00S213, תצלום 0164.",
+   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 00S213, vue 0164.",
+   "en": "ANOM's name index has no record page for this act; the picture comes from reel 00S213, image 0164."
+  }
  },
  {
   "id": "d90",
@@ -3348,7 +3282,7 @@ const DOCS=[
    "en": "Death record: Zahra SAYAC, Oran 1867, act 184",
    "fr": "Acte de décès : Zahra SAYAC, Oran 1867, acte 184"
   },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S219%2FDAFANCAOM02_ALGEC00S219_0524.jpg/full/2171,/0/default.jpg",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/a6e66dda37e810f5ad3a740f55027bb5",
   "transcript": {
    "he": "ב-9 במרץ 1867 התייצבו Chaloum EL MÉDIONI, בן 50, גנן, בנה של הנפטרת, ו-Salomon WEISMAN, בן 41, שמש, שאינו קרוב משפחה, שניהם מאוראן. הם הודיעו שאתמול בשש בערב נפטרה Zahra SAYAC, בלי מקצוע, בת 96, בתם של המנוח Moise SAYAC ושל המנוחה Messaouda, אלמנתו של Samuel MEDIONI, בביתה שברחוב Friedland באוראן. התעודה הוקראה למודיעים בצרפתית ובערבית בידי המתורגמן José SALAS, והם אמרו שאינם יודעים לקרוא ולחתום.",
    "en": "On 9 March 1867 Chaloum EL MÉDIONI, 50, gardener, son of the deceased, and Salomon WEISMAN, 41, chaouch, not related, both of Oran, appeared. They declared that yesterday at six in the evening Zahra SAYAC, of no occupation, aged 96, daughter of the late Moise SAYAC and of the late Messaouda, widow of Samuel MEDIONI, died at her home in rue Friedland, Oran. The record was read to the declarants in French and in Arabic by the interpreter José SALAS, and they said they could not read or sign.",
@@ -3397,7 +3331,12 @@ const DOCS=[
    "en": "This is the birth record of Messaoud, whom we knew only from his death record of 1900, which gives his age as 33 and Oran as his birthplace. He now has an exact date and an address. It also gives ages: Chaloum 49, so a birth about 1818, and Esther 36, so about 1831. He is not his brother Moise, who was born on 8 February 1865 at Misserghin. Image: ANOM, the French overseas archives.",
    "fr": "C’est l’acte de naissance de Messaoud, connu jusqu’ici par son seul acte de décès de 1900, qui lui donne 33 ans et Oran pour lieu de naissance. Il a désormais une date exacte et une adresse. Il donne aussi des âges : Chaloum 49 ans, soit une naissance vers 1818, et Esther 36 ans, soit vers 1831. Ce n’est pas son frère Moise, né le 8 février 1865 à Misserghin. Image : ANOM, Archives nationales d’outre-mer."
   },
-  "act": "1038"
+  "act": "1038",
+  "how": {
+   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 00S115, תצלום 0666.",
+   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 00S115, vue 0666.",
+   "en": "ANOM's name index has no record page for this act; the picture comes from reel 00S115, image 0666."
+  }
  },
  {
   "id": "d92",
@@ -3434,44 +3373,6 @@ const DOCS=[
    "en": "The link opens the search itself: women named BEN MOUHA born between 1934 and 1936. Sylviane and Paulette are among the first three results.",
    "fr": "Le lien ouvre la recherche elle-même : les femmes du nom de BEN MOUHA nées entre 1934 et 1936. Sylviane et Paulette sont parmi les trois premiers résultats."
   }
- },
- {
-  "id": "d93",
-  "date": "1877-12-25",
-  "kind": "death",
-  "conf": "documented",
-  "place": "oran",
-  "people": [
-   "jo7",
-   "elm",
-   "rto"
-  ],
-  "repo": {
-   "he": "ANOM, פנקסי אוראן",
-   "en": "ANOM, the Oran registers",
-   "fr": "ANOM, registres d’Oran"
-  },
-  "title": {
-   "he": "תעודת פטירה: Joseph MEDIONI, תינוק, אוראן 1877, מעשה 1686",
-   "en": "Death record: Joseph MEDIONI, an infant, Oran 1877, act 1686",
-   "fr": "Acte de décès : Joseph MEDIONI, nourrisson, Oran 1877, acte 1686"
-  },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S156%2FDAFANCAOM02_ALGEC00S156_0089.jpg/full/2171,/0/default.jpg",
-  "transcript": {
-   "he": "ב-25 בדצמבר 1877 בעשר ורבע בבוקר התייצבו Elisaou HALIFA, בן 62, רפד, ו-Makhlouf DAHAN, בן 55, בגדים, שניהם מאוראן, והודיעו שאתמול, 24 בדצמבר, בצהריים, נפטר Joseph MÉDIONI, בן שלושה ימים, יליד Misserghin שבמחוז אוראן, בנם של Eliaou MÉDIONI, גנן, ושל Rachel TOUBOUL, באוראן, ברחוב Wagram, בבית דודתו. המודיעים אמרו שאינם יודעים לחתום.",
-   "en": "On 25 December 1877 at a quarter past ten in the morning, Elisaou HALIFA, 62, upholsterer, and Makhlouf DAHAN, 55, fripier, both of Oran, appeared and declared that yesterday, 24 December, at noon, Joseph MÉDIONI, three days old, born at Misserghin in the department of Oran, son of Eliaou MÉDIONI, gardener, and of Rachel TOUBOUL, died at Oran, in rue Wagram, at his aunt’s house. The declarants said they could not sign.",
-   "fr": "Le 25 décembre 1877 à dix heures et quart du matin ont comparu Elisaou HALIFA, 62 ans, matelassier, et Makhlouf DAHAN, 55 ans, fripier, tous deux d’Oran, lesquels ont déclaré qu’hier 24 décembre, à midi, Joseph MÉDIONI, âgé de trois jours, né à Misserghin, département d’Oran, fils d’Eliaou MÉDIONI, jardinier, et de Rachel TOUBOUL, est décédé à Oran, rue Wagram, chez sa tante. Les déclarants ont dit ne savoir signer."
-  },
-  "note": {
-   "he": "בן נוסף של Eliaou ו-Rachel TOUBOUL, שלא ידענו עליו. הוא נולד ב-Misserghin בערך ב-21 בדצמבר 1877 ונפטר באוראן שלושה ימים אחר כך. התעודה אינה במפתח של ANOM תחת שמו, וקראתי את הפנקס לפי התאריך. התעודה אומרת שהתינוק נפטר בבית דודתו ברחוב Wagram, כך שהכתובת היא שלה ולא של הוריו, והיא אינה נקובה בשם. המשפחה עברה אפוא בין Misserghin לאוראן באותן שנים. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "Another son of Eliaou and Rachel TOUBOUL, unknown to us until now. He was born at Misserghin about 21 December 1877 and died at Oran three days later. The record is not in ANOM’s index under his name; it was read in the register by date. The act says the child died at his aunt’s house in rue Wagram, so the address is hers and not his parents’, and she is not named in it. The family did move between Misserghin and Oran in those years. Image: ANOM, the French overseas archives.",
-   "fr": "Un autre fils d’Eliaou et de Rachel TOUBOUL, inconnu jusqu’ici. Né à Misserghin vers le 21 décembre 1877, il meurt à Oran trois jours plus tard. L’acte n’est pas indexé à l’ANOM sous son nom ; il a été lu dans le registre par la date. L’acte dit que l’enfant est mort chez sa tante, rue Wagram : l’adresse est la sienne et non celle des parents, et elle n’y est pas nommée. La famille passait donc de Misserghin à Oran dans ces années. Image : ANOM, Archives nationales d’outre-mer."
-  },
-  "img": [
-   "scans/anom-d93-acte.jpg",
-   "scans/anom-d93-page.jpg"
-  ],
-  "act": "1686"
  },
  {
   "id": "d94",
@@ -3666,7 +3567,7 @@ const DOCS=[
    "en": "Marriage record: Samuel MEDIONI and Nedjma BEN SAÏD, Oran 1874, act 228",
    "fr": "Acte de mariage : Samuel MEDIONI et Nedjma BEN SAÏD, Oran 1874, acte 228"
   },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F000936%2FDAFANCAOM02_ALGEC000936_0234.jpg/full/2171,/0/default.jpg",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/0bc72be26e973ee8781ab5dff55a1b3b",
   "transcript": {
    "he": "ב-2 בספטמבר 1874 בשלוש וחצי אחר הצהריים, בעיריית אוראן. החתן: Samuel MEDIONI, סוחר, הגר ב-Mascara שבמחוז אוראן, יליד אוראן ב-18 באפריל 1850, מעשה 349, בנם החוקי של Messaoud MEDIONI, שנפטר באוראן ב-1 ביוני 1851, מעשה 395, ושל Zahra YAHIJAH, בלי מקצוע, הגרה ב-Mascara, שנכחה ונתנה את הסכמתה לנישואי בנה. הכלה: Nedjma bent Jacob BEN SAÏD, בלי מקצוע, ילידת אוראן ב-13 באוגוסט 1850, מעשה 630, בתם של Jacob BEN SAÏD, שנפטר באוראן ב-25 באפריל 1858, מעשה 367, ושל Zahra COHEN, שנפטרה באוראן ב-16 בדצמבר 1858, מעשה 1089. הוצגה תעודת פרסום מראש העיר של Mascara. הזוג הצהיר שאינם קרובים בדרגה אסורה, שלא נישאו קודם, ושערכו חוזה נישואין אצל הנוטריון MOUTADIER באוראן ב-2 בספטמבר. ואז בא התיקון: \"בטעות נכתב בתעודת הפטירה של אבי החתן שהיה בעלה של Zahra Darmon, במקום Zahra Yahyah\", ולכן הוצגה תעודה מהפרקליט שהתירה לפקיד להשיא אותם למרות הפגם. העדים: Moïse BEN SAÏD, סוחר בן 34, אחי הכלה; Nathan DJIAN, מורה בן 60; Simon LEBBAN, סוחר ירקות בן 50; ו-Chaloum MEDIONI, גנן בן 55, דודו של החתן מצד האב. כולם מאוראן. התעודה הוקראה והוסברה בערבית על ידי Jacob MOUTY, מתורגמן. החתימות: בעברית, ולצידן Samuel MEDIONI, Moïse BEN SAÏD ו-Nathan de Aaron DJIAN.",
    "en": "On 2 September 1874 at half past three in the afternoon, at the Oran town hall. The groom: Samuel MEDIONI, merchant, living at Mascara in the department of Oran, born at Oran on 18 April 1850, act 349, the legitimate son of Messaoud MEDIONI, who died at Oran on 1 June 1851, act 395, and of Zahra YAHIJAH, without profession, living at Mascara, present and consenting to her son’s marriage. The bride: Nedjma bent Jacob BEN SAÏD, without profession, born at Oran on 13 August 1850, act 630, daughter of Jacob BEN SAÏD, who died at Oran on 25 April 1858, act 367, and of Zahra COHEN, who died at Oran on 16 December 1858, act 1089. A certificate of publication from the mayor of Mascara was produced. The couple declared that they were not related within a forbidden degree, had never been married, and had made a marriage contract before Maître MOUTADIER, notary at Oran, on 2 September. Then comes the correction: “it is by mistake that the death record of the groom’s father says he was the husband of Zahra Darmon instead of Zahra Yahyah”, and a certificate from the public prosecutor was produced allowing the registrar to proceed in spite of the flaw. The witnesses: Moïse BEN SAÏD, merchant, 34, the bride’s brother; Nathan DJIAN, schoolmaster, 60; Simon LEBBAN, greengrocer, 50; and Chaloum MEDIONI, gardener, 55, the groom’s paternal uncle. All lived at Oran. The act was read and explained in Arabic by Jacob MOUTY, interpreter. Signatures: in Hebrew, beside them Samuel MEDIONI, Moïse BEN SAÏD and Nathan de Aaron DJIAN.",
@@ -3705,7 +3606,7 @@ const DOCS=[
    "en": "Death record: Messaoud MEDIONI, a rabbi, Oran 1851, act 395",
    "fr": "Acte de décès : Messaoud MEDIONI, rabbin, Oran 1851, acte 395"
   },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S227%2FDAFANCAOM02_ALGEC00S227_0260.jpg/full/2171,/0/default.jpg",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/e769c2190fc6bd7b95012781063a4de6",
   "transcript": {
    "he": "ב-2 ביוני 1851 בשבע בבוקר התייצבו Joseph MEDIONI, בן 26, בעל נכסים, הגר באוראן ברחוב וינה 8, ו-Joseph SAÏAG, בן 32, סוחר עורות, הגר באוראן ברחוב Zurich 9, והודיעו ש-Messaoud MEDIONI, רב, בן ארבעים ושבע, יליד אוראן, בעלה של Zahra bent Haroun הגרה עמו ברחוב Zurich, נפטר אתמול, 1 ביוני, באחת עשרה בבוקר, בבית המשפחה.",
    "en": "On 2 June 1851 at seven in the morning, Joseph MEDIONI, 26, a man of property, living at Oran, 8 rue de Vienne, and Joseph SAÏAG, 32, a skins merchant, living at Oran, 9 rue de Zurich, appeared and declared that Messaoud MEDIONI, a rabbi, aged forty-seven, born at Oran, husband of Zahra bent Haroun, living with him in rue de Zurich, died yesterday, 1 June, at eleven in the morning, at the family home.",
@@ -3747,7 +3648,7 @@ const DOCS=[
    "en": "Death record: Zara MEDIONI, aged three, Oran 1851, act 1217",
    "fr": "Acte de décès : Zara MEDIONI, trois ans, Oran 1851, acte 1217"
   },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S227%2FDAFANCAOM02_ALGEC00S227_0467.jpg/full/2171,/0/default.jpg",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/e6987ea528d4affd79fc26d94818999a",
   "transcript": {
    "he": "ב-25 באוגוסט 1851 בשמונה וחצי בבוקר התייצבו Joseph SAÏA, בן 32, סוחר תבואה, הגר באוראן ברחוב Zurich, ו-Eliaou CHEKLER, רפד, הגר באוראן ברחוב Florus, והודיעו ש-Zara MEDIONI, בת שלוש, ילידת אוראן, בתם של Chaloum ושל אשתו Esther SAYA, הגרים יחד באוראן ברחוב Zurich, נפטרה אתמול, 24 באוגוסט, בשתיים אחר הצהריים, בבית הוריה. המודיעים אמרו שאינם יודעים לחתום.",
    "en": "On 25 August 1851 at half past eight in the morning, Joseph SAÏA, 32, a grain merchant living at Oran in rue de Zurich, and Eliaou CHEKLER, an upholsterer living at Oran in rue de Florus, appeared and declared that Zara MEDIONI, aged three, born at Oran, daughter of Chaloum and of his wife Esther SAYA, living together at Oran in rue de Zurich, died yesterday, 24 August, at two in the afternoon, at her parents’ home. The declarants said they could not sign.",
@@ -3785,7 +3686,7 @@ const DOCS=[
    "en": "Death record: Nathan MEDIONI, aged one, Oran 1854, act 1160",
    "fr": "Acte de décès : Nathan MEDIONI, un an, Oran 1854, acte 1160"
   },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S226%2FDAFANCAOM02_ALGEC00S226_0639.jpg/full/2171,/0/default.jpg",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/e811b13f2199141e2782aab6f620814a",
   "transcript": {
    "he": "ב-14 בדצמבר 1854 בשמונה בבוקר התייצבו Chaloum MEDIONI, בן עשרים ותשע, סוחר בגדים משומשים, הגר ברחוב Austerlitz, ו-Samuel BEN ATTAR, בן עשרים ותשע, סבל, הגר ברחוב Vienne, שניהם מאוראן, והודיעו ש-Nathan ben MEDIONI, בן שנה, יליד אוראן, בנו של המודיע הראשון ושל Esther ESSAÏAG, נפטר אתמול, 13 בדצמבר, בארבע אחר הצהריים, בבית הוריו ברחוב Austerlitz.",
    "en": "On 14 December 1854 at eight in the morning, Chaloum MEDIONI, aged twenty-nine, a dealer in second-hand clothes living in rue d’Austerlitz, and Samuel BEN ATTAR, aged twenty-nine, a porter living in rue de Vienne, both of Oran, appeared and declared that Nathan ben MEDIONI, aged one, born at Oran, son of the first declarant and of Esther ESSAÏAG, died yesterday, 13 December, at four in the afternoon, at his parents’ home in rue d’Austerlitz.",
@@ -3793,7 +3694,7 @@ const DOCS=[
   },
   "note": {
    "he": "גם Nathan היה בעץ בלי תאריכים. הוא נולד ב-22 בדצמבר 1853 ונפטר בן שנה, ואביו עצמו הודיע על הפטירה. התעודה נותנת ל-Chaloum גיל 29 בדצמבר 1854, כלומר לידה בערך ב-1825, ומקצוע: סוחר בבגדים משומשים. המשפחה עברה בינתיים מרחוב Zurich לרחוב Austerlitz. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "Nathan too was in the tree with no dates. He was born on 22 December 1853 and died at one year old, and his father himself reported the death. The record gives Chaloum’s age as 29 in December 1854, so a birth about 1825, and his trade as a dealer in second-hand clothes. The family had moved meanwhile from rue de Zurich to rue d’Austerlitz. Image: ANOM, the French overseas archives.",
+   "en": "Nathan too was in the tree with no dates. He was born on 22 December 1853 and died at one year old, and his father himself reported the death. The record gives Chaloum’s age as 29 in December 1854, so a birth about 1825, and his trade as a second-hand clothes dealer. The family had moved meanwhile from rue de Zurich to rue d’Austerlitz. Image: ANOM, the French overseas archives.",
    "fr": "Nathan aussi figurait sans dates. Né le 22 décembre 1853, mort à un an, et c’est son père qui déclare le décès. L’acte donne à Chaloum 29 ans en décembre 1854, soit une naissance vers 1825, et le métier de fripier. La famille avait quitté la rue de Zurich pour la rue d’Austerlitz. Image : ANOM, Archives nationales d’outre-mer."
   },
   "act": "1160"
@@ -4056,7 +3957,7 @@ const DOCS=[
    "en": "Death transcription: Isaac MEDIONI, Misserghin 1919, act 149",
    "fr": "Transcription de décès : Isaac MEDIONI, Misserghin 1919, acte 149"
   },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F01S275_B%2FDAFANCAOM02_ALGEC01S275_0628.jpg/full/2171,/0/default.jpg",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/97e976222883ea085d40f391c1cd48c8",
   "transcript": {
    "he": "ב-31 בדצמבר 1919 בתשע בבוקר, אנחנו BECKER Nicolas, ראש המועצה וקצין מרשם האוכלוסין של Misserghin שבמחוז אוראן, העתקנו תעודת פטירה שזה תוכנה: \"בשנת 1918, ב-28 בספטמבר, ב-Arcis-le-Ponsart שבמחוז Marne. תעודת פטירה של Medioni Isaac, זואב מדרגה שנייה בפלוגת המקלעים של הגדוד הראשון, נולד ב-Bou-Tlélis, נפטר ב-Glennes (Marne) ב-24 בספטמבר 1918, נהרג בקרב, בנם של Samuel ושל Zarha Cohen, הגר ב-Misserghin שבמחוז אוראן. נערכה בידינו, Mermet Cachon Auguste, סגן וקצין תשלומים, קצין מרשם האוכלוסין, על פי הצהרתם של Hubert, קצין מועמד בפלוגת המקלעים הראשונה, ושל Attiche, זואב מדרגה שנייה באותה פלוגה, עדים שחתמו עמנו אחרי הקריאה.\" בשוליים: \"השולח: הרגימנט השלישי של הזואבים המהלכים, תעודת פטירה. מספר 149.\"",
    "en": "On 31 December 1919 at nine in the morning, we BECKER Nicolas, mayor and registrar of Misserghin in the department of Oran, transcribed a death record of which this is the text: “In the year 1918, on 28 September, at Arcis-le-Ponsart in the Marne. Death record of Medioni Isaac, a zouave of the second class in the machine-gun company of the first battalion, born at Bou-Tlélis, died at Glennes (Marne) on 24 September 1918, killed by the enemy, son of Samuel and of Zarha Cohen, living at Misserghin in the department of Oran. Drawn up by us, Mermet Cachon Auguste, lieutenant and paymaster, registrar, on the declaration of Hubert, officer cadet in the first machine-gun company, and of Attiche, a zouave of the second class in the same company, witnesses who signed with us after it was read.” In the margin: “Sender: the 3rd marching regiment of zouaves, death record. Number 149.”",
@@ -4067,7 +3968,12 @@ const DOCS=[
    "en": "This is the document that settles what did not fit. The casualty record says he died on 24 November 1918, thirteen days after the armistice, and adds “killed in action” — and the two do not go together. The register itself says **24 September 1918**, when the fighting was still going on. The difference is in the month, and the register outweighs the record. His age fits too: he fell at twenty-two, not twenty-three. The act also gives his unit, the 3rd marching regiment of zouaves, and the names of the two men of his company who declared his death. The Misserghin registers of those years are not indexed by name at ANOM, so we read the pages by date. One detail stays open: the place of death is written Glennes in the act, with (Marne) after it, but Glennes is a commune of the Aisne. It is close both to Arcis-le-Ponsart, where the act was drawn up, and to Cormicy, where he is buried, so the name looks right and the department looks like the clerk’s slip. The MémorialGenWeb record read the name as Glannes, which is indeed a commune of the Marne but far from there. Image: ANOM, the French overseas archives.",
    "fr": "C’est le document qui règle ce qui ne collait pas. La fiche de mort pour la France le dit mort le 24 novembre 1918, treize jours après l’armistice, et ajoute « tué à l’ennemi » : les deux ne s’accordent pas. Le registre lui-même porte le **24 septembre 1918**, quand les combats duraient encore. L’écart porte sur le mois, et le registre l’emporte sur la fiche. Son âge concorde aussi : il est tombé à vingt-deux ans, non à vingt-trois. L’acte donne encore son unité, le 3e régiment de zouaves de marche, et les noms des deux hommes de sa compagnie qui ont déclaré sa mort. Les registres de Misserghin de ces années ne sont pas indexés par nom à l’ANOM : nous avons lu les pages à la date. Un point reste ouvert : le lieu du décès est écrit Glennes dans l’acte, suivi de (Marne), or Glennes est une commune de l’Aisne. Elle est proche à la fois d’Arcis-le-Ponsart, où l’acte fut dressé, et de Cormicy, où il repose : le nom paraît juste et le département être une inadvertance de l’officier. La fiche MémorialGenWeb a lu Glannes, commune de la Marne en effet, mais bien éloignée. Image : ANOM, Archives nationales d’outre-mer."
   },
-  "act": "149"
+  "act": "149",
+  "how": {
+   "he": "העמוד הוא של פנקס הפטירות של Misserghin לשנת 1919 (תצלומים 0604 עד 0630); התעודה נמצאת בתצלום 0628.",
+   "fr": "La page est celle du registre des décès de Misserghin pour 1919 (vues 0604 à 0630) ; l'acte est à la vue 0628.",
+   "en": "The page is that of the Misserghin death register for 1919 (images 0604 to 0630); the act is at image 0628."
+  }
  },
  {
   "id": "d112",
@@ -5350,7 +5256,7 @@ const DOCS=[
    "en": "ANOM, reel 00S255, image 469",
    "fr": "ANOM, bobine 00S255, vue 469"
   },
-  "url": "https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S255%2FDAFANCAOM02_ALGEC00S255_0469.jpg/full/2171,/0/default.jpg",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/bb5dafac83a0b4b98fa7812cc10ed93e",
   "img": [
    "scans/anom-d148-acte.jpg",
    "scans/anom-d148-page.jpg"
@@ -5857,7 +5763,12 @@ const DOCS=[
    "elm",
    "rto"
   ],
-  "pid": "misserghin"
+  "pid": "misserghin",
+  "how": {
+   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 00S256, תצלום 0055.",
+   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 00S256, vue 0055.",
+   "en": "ANOM's name index has no record page for this act; the picture comes from reel 00S256, image 0055."
+  }
  },
  {
   "id": "d160",
@@ -5947,7 +5858,12 @@ const DOCS=[
    "moi",
    "for"
   ],
-  "pid": "misserghin"
+  "pid": "misserghin",
+  "how": {
+   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 00S256, תצלום 0205.",
+   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 00S256, vue 0205.",
+   "en": "ANOM's name index has no record page for this act; the picture comes from reel 00S256, image 0205."
+  }
  },
  {
   "id": "d162",
@@ -6222,7 +6138,12 @@ const DOCS=[
    "elm",
    "rto"
   ],
-  "pid": "oran"
+  "pid": "oran",
+  "how": {
+   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 00S199, תצלום 0216.",
+   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 00S199, vue 0216.",
+   "en": "ANOM's name index has no record page for this act; the picture comes from reel 00S199, image 0216."
+  }
  },
  {
   "id": "d168",
@@ -7232,7 +7153,12 @@ const DOCS=[
    "s84",
    "sm2",
    "nd2"
-  ]
+  ],
+  "how": {
+   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 03S106, תצלום 0376.",
+   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 03S106, vue 0376.",
+   "en": "ANOM's name index has no record page for this act; the picture comes from reel 03S106, image 0376."
+  }
  },
  {
   "id": "d192",
@@ -7276,7 +7202,12 @@ const DOCS=[
    "s84",
    "sm2",
    "nd2"
-  ]
+  ],
+  "how": {
+   "he": "במפתח השמות של ANOM אין עמוד רשומה לתעודה הזאת; התצלום הוא מסליל 03S119, תצלום 0497.",
+   "fr": "L'index nominatif de l'ANOM ne donne pas de notice pour cet acte ; l'image provient de la bobine 03S119, vue 0497.",
+   "en": "ANOM's name index has no record page for this act; the picture comes from reel 03S119, image 0497."
+  }
  },
  {
   "id": "d193",
@@ -8017,41 +7948,6 @@ const DOCS=[
    "nab",
    "ysc"
   ]
- },
- {
-  "id": "d212",
-  "kind": "death",
-  "conf": "ruledOut",
-  "date": "1904-08-19",
-  "act": "Sidi-Bel-Abbès 1904, acte 513",
-  "place": {
-   "he": "Sidi-Bel-Abbès",
-   "en": "Sidi-Bel-Abbès",
-   "fr": "Sidi-Bel-Abbès"
-  },
-  "pid": "sba",
-  "repo": {
-   "he": "ANOM, דרך Geneanet",
-   "en": "ANOM, via Geneanet",
-   "fr": "ANOM, via Geneanet"
-  },
-  "url": "https://en.geneanet.org/archival-registers/view/351007/131",
-  "title": {
-   "he": "תעודת פטירה: Messaouda SANANES אחרת, Sidi-Bel-Abbès 1904",
-   "en": "Death record: another Messaouda SANANES, Sidi-Bel-Abbès 1904",
-   "fr": "Acte de décès : une autre Messaouda SANANES, Sidi-Bel-Abbès 1904"
-  },
-  "transcript": {
-   "he": "נפטרה ב-19 באוגוסט 1904, בת שלושים ושמונה, ילידת Sidi-Bel-Abbès, בתם של המנוח Moise SANANES ושל המנוחה Meriem BENOIEL, תעודה 513. זו אינה Messaouda שלנו: שלנו נולדה לפי שלושה אילנות ב-Tétouan, והגיל אינו מתאים.",
-   "en": "Died 19 August 1904, thirty-eight years old, born at Sidi-Bel-Abbès, daughter of the late Moise SANANES and the late Meriem BENOIEL, act 513. This is not our Messaouda: ours was born at Tétouan by three family trees, and the age does not fit.",
-   "fr": "Décédée le 19 août 1904, trente-huit ans, née à Sidi-Bel-Abbès, fille de feu Moise SANANES et de feue Meriem BENOIEL, acte 513. Ce n’est pas notre Messaouda : la nôtre est née à Tétouan d’après trois arbres, et l’âge ne convient pas."
-  },
-  "note": {
-   "he": "",
-   "en": "",
-   "fr": ""
-  },
-  "people": []
  },
  {
   "id": "d213",
@@ -9622,7 +9518,7 @@ const DOCS=[
  },
  {
   "id": "d255",
-  "kind": "act",
+  "kind": "death",
   "conf": "documented",
   "date": "1877-12-25",
   "act": "Oran 1877, acte 1686",
@@ -9649,9 +9545,9 @@ const DOCS=[
    "en": "Act 1686. On 25 December 1877 at a quarter past ten in the morning, before Charles Louis Nazaire Champenois, deputy mayor of the town of Oran, appeared Eliaou HALIFA, aged sixty-two, mattress maker, and Makhlouf DAHAN, aged fifty-five, dealer in second-hand clothes, both living at Oran, who declared that yesterday, 24 December, at midday, Joseph MÉDIONI, aged three days, born at Misserghin in the department of Oran, son of Eliaou MÉDIONI, gardener, and of Rachel TOUBOUL, died at Oran, rue Wagram, at his aunt’s house. The parties said they could not sign; the mayor signed alone."
   },
   "note": {
-   "he": "זו התעודה שממנה נעשתה ההעתקה בפנקס של Misserghin ב-1878, והיא אומרת אותו דבר: הפטירה ב-24 בדצמבר בצהריים, ב-Oran, ברחוב Wagram, בבית הדודה. מה שחדש הוא שמות שני העדים, Eliaou HALIFA ו-Makhlouf DAHAN. השם DAHAN חוזר גם בצד של הסבתא (BENDAHAN), ורחוב Wagram חוזר בתעודות אחרות של המשפחה, ושניהם כיוונים לבדיקה. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "C’est l’acte dont la transcription a été portée au registre de Misserghin en 1878, et il dit la même chose : la mort le 24 décembre à midi, à Oran, rue Wagram, chez la tante. Ce qu’il ajoute, ce sont les noms des deux témoins, Eliaou HALIFA et Makhlouf DAHAN. Le nom Dahan revient du côté de la grand-mère (BENDAHAN), et la rue Wagram revient dans d’autres actes de la famille : deux pistes à vérifier. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "This is the act from which the transcription was entered in the Misserghin register in 1878, and it says the same: the death on 24 December at midday, at Oran, rue Wagram, at the aunt’s house. What it adds are the names of the two witnesses, Eliaou HALIFA and Makhlouf DAHAN. The name Dahan comes back on the grandmother’s side (BENDAHAN), and rue Wagram comes back in other acts of the family: two leads to check. Image: ANOM, the French overseas archives."
+   "he": "זו התעודה שממנה נעשתה ההעתקה בפנקס של Misserghin ב-1878, והיא אומרת אותו דבר: הפטירה ב-24 בדצמבר בצהריים, ב-Oran, ברחוב Wagram, בבית הדודה. מה שחדש הוא שמות שני העדים, Eliaou HALIFA ו-Makhlouf DAHAN. השם DAHAN חוזר גם בצד של הסבתא (BENDAHAN), ורחוב Wagram חוזר בתעודות אחרות של המשפחה, ושניהם כיוונים לבדיקה. צילום: ANOM, ארכיון צרפת שמעבר לים. התעודה נקראה בפנקס לפי התאריך, מפני שהיא אינה באינדקס של ANOM תחת שמו. הילד מת בבית הדודה ברחוב Wagram: הכתובת היא שלה ולא של ההורים, והיא עצמה אינה נקובה בשם. המשפחה עברה באותן שנים מ-Misserghin לאוראן.",
+   "fr": "C’est l’acte dont la transcription a été portée au registre de Misserghin en 1878, et il dit la même chose : la mort le 24 décembre à midi, à Oran, rue Wagram, chez la tante. Ce qu’il ajoute, ce sont les noms des deux témoins, Eliaou HALIFA et Makhlouf DAHAN. Le nom Dahan revient du côté de la grand-mère (BENDAHAN), et la rue Wagram revient dans d’autres actes de la famille : deux pistes à vérifier. Image : ANOM, Archives nationales d’outre-mer. L’acte a été lu dans le registre par la date, car il n’est pas indexé à l’ANOM sous son nom. L’enfant est mort chez sa tante, rue Wagram : l’adresse est la sienne et non celle des parents, et elle n’y est pas nommée. La famille passait de Misserghin à Oran dans ces années.",
+   "en": "This is the act from which the transcription was entered in the Misserghin register in 1878, and it says the same: the death on 24 December at midday, at Oran, rue Wagram, at the aunt’s house. What it adds are the names of the two witnesses, Eliaou HALIFA and Makhlouf DAHAN. The name Dahan comes back on the grandmother’s side (BENDAHAN), and rue Wagram comes back in other acts of the family: two leads to check. Image: ANOM, the French overseas archives. The act was read in the register by its date, since it is not in ANOM’s index under his name. The child died at his aunt’s, rue Wagram: the address is hers and not his parents’, and she is not named there. In those years the family was moving from Misserghin to Oran."
   },
   "people": [
    "jo7",
@@ -9661,7 +9557,7 @@ const DOCS=[
  },
  {
   "id": "d256",
-  "kind": "act",
+  "kind": "death",
   "conf": "documented",
   "date": "1877-09-08",
   "act": "Oran 1877, acte 1074",
@@ -9898,14 +9794,15 @@ const DOCS=[
  },
  {
   "id": "d262",
-  "kind": "acte",
+  "kind": "birth",
   "date": "1900-04-18",
   "act": "970",
   "conf": "documented",
   "people": [
    "mg0",
    "aem",
-   "ebo"
+   "ebo",
+   "pm"
   ],
   "place": "oran",
   "repo": {
@@ -9929,9 +9826,9 @@ const DOCS=[
    "en": "On 18 April 1900, at ten in the morning, before Émile SARTIN, deputy mayor of Oran, appeared Abraham EL MÉDIONI, forty-three, born at Oran, a commercial employee, living at Oran, 2 boulevard Charlemagne, who presented a boy born on 16 April at one in the afternoon of his lawful union with Esther BEN OLLIEL, twenty-nine, named Messaoud, Georges. Witnesses: Amram AKRICHE, thirty-four, a merchant, and Jacob DARMON, forty-one, a commercial agent, both of Oran."
   },
   "note": {
-   "he": "האקט כותב את הלידה ב-16 באפריל וההצהרה ב-18 בו; האילן של Jean CARCASSONNE אומר 16 באפריל. כאן השם Messaoud Georges עומד בתעודה רשמית, כפי שהיה בשמו של סבו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "L’acte porte « le seize avril courant » : naissance le 16 avril, déclaration le 18, ce qui s’accorde avec l’arbre de Jean CARCASSONNE. Ici le prénom Messaoud Georges figure dans un acte officiel. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The act reads \"le seize avril courant\": born on 16 April, declared on the 18th, which agrees with Jean CARCASSONNE’s tree. Here the name Messaoud Georges stands in an official record. Image: ANOM, the French overseas archives."
+   "he": "האקט כותב את הלידה ב-16 באפריל וההצהרה ב-18 בו; האילן של Jean CARCASSONNE אומר 16 באפריל. כאן השם Messaoud Georges עומד בתעודה רשמית, כפי שהיה בשמו של סבו. זה אדם אחר מ-Messaoud MEDIONI שנולד ב-Misserghin באותה שנה: ההורים בתעודה אחרים. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte porte « le seize avril courant » : naissance le 16 avril, déclaration le 18, ce qui s’accorde avec l’arbre de Jean CARCASSONNE. Ici le prénom Messaoud Georges figure dans un acte officiel. Ce n’est pas Messaoud MEDIONI, né à Misserghin la même année : les parents de l’acte sont d’autres personnes. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act reads \"le seize avril courant\": born on 16 April, declared on the 18th, which agrees with Jean CARCASSONNE’s tree. Here the name Messaoud Georges stands in an official record. This is not the Messaoud MEDIONI born at Misserghin in the same year: the parents in the act are other people. Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1900, acte 970 (bobine 00S101, vue 0567)."
  },
@@ -10423,14 +10320,14 @@ const DOCS=[
    "en": "Birth act: Nathan MEDIONI, Oran 1853, act 968"
   },
   "transcript": {
-   "he": "תעודה 968. שנת 1853, ב-24 בדצמבר באחת אחר הצהריים, לפני Gustave Alfred CARITÉ, סגן ראש העיר הראשון של אוראן, בנוכחות Moïse Valensin, המתורגמן של העירייה, התייצב Salomon MEDIONI, בן עשרים ושמונה, סוחר בגדים משומשים, תושב אוראן, הגר ברחוב Zurich. הוא הצהיר שב-22 בדצמבר, בחמש בבוקר, נולד בביתו בן זכר, שלו ולאשתו Esther SAIAG, בת עשרים וחמש, ללא מקצוע, הגרה עמו, ונתן לילד את השם NATHAN. העדים: Eliaou ben Ichoua, בן עשרים ושמונה, סוחר בגדים משומשים, מרחוב Milan, ו-Sadiah ARBIA, בן עשרים ותשע, פועל יומי, מרחוב Napoléon. הנוכחים אמרו שאינם יודעים לכתוב.",
-   "fr": "Acte 968. L’an mil huit cent cinquante-trois, le vingt-quatre décembre à une heure de l’après-midi, devant nous Gustave Alfred CARITÉ, premier adjoint au maire de la ville d’Oran, remplissant les fonctions d’officier de l’état civil, assisté du sieur Moïse Valensin, interprète attaché à la mairie, est comparu le nommé Salomon MEDIONI, âgé de vingt-huit ans, marchand fripier, domicilié à Oran, y demeurant rue de Zurich, lequel nous a déclaré que le vingt-deux décembre courant, à cinq heures du matin, il est né dans son habitation un enfant du sexe masculin, qu’il nous présente, de lui déclarant et de dame Esther SAIAG, âgée de vingt-cinq ans, sans profession, son épouse, demeurant avec lui, et il donne à l’enfant le prénom de NATHAN. Déclaration faite en présence des sieurs Eliaou ben Ichoua, âgé de vingt-huit ans, fripier, demeurant rue de Milan, et Sadiah ARBIA, âgé de vingt-neuf ans, journalier, demeurant rue Napoléon. Les comparants ont dit ne savoir écrire.",
-   "en": "Act 968. In the year 1853, on 24 December at one in the afternoon, before Gustave Alfred CARITÉ, first deputy mayor of Oran, acting as registrar, assisted by Moïse Valensin, the town hall’s interpreter, appeared Salomon MEDIONI, twenty-eight, dealer in second-hand clothes, living at Oran in rue de Zurich, who declared that on 22 December, at five in the morning, a male child was born in his house, of himself and of his wife Esther SAIAG, twenty-five, of no trade, living with him, and he gives the child the first name NATHAN. Declared in the presence of Eliaou ben Ichoua, twenty-eight, second-hand clothes dealer, of rue de Milan, and Sadiah ARBIA, twenty-nine, day labourer, of rue Napoléon. Those who appeared said they could not write."
+   "he": "תעודה 968. שנת 1853, ב-24 בדצמבר באחת אחר הצהריים, לפני Gustave Alfred CARITÉ, סגן ראש העיר הראשון של אוראן, הממלא את תפקיד פקיד מרשם האוכלוסין של הקהילה, בנוכחות Moïse Valensin, המתורגמן של העירייה, התייצב Salomon MEDIONI, בן עשרים ושמונה, סוחר בגדים משומשים, תושב אוראן, הגר ברחוב Zurich. הוא הצהיר שב-22 בדצמבר, בחמש בבוקר, נולד בביתו בן זכר, שהוא מציג לפנינו, שלו ושל אשתו Esther SAIAG, בת עשרים וחמש, ללא מקצוע, הגרה עמו, ונתן לילד את השם NATHAN. ההצהרה נעשתה בנוכחות Eliaou ben Ichoua, בן עשרים ושמונה, סוחר בגדים משומשים, מרחוב Milan, ו-Sadiah ARBOA, בן עשרים ותשע, פועל יומי, מרחוב Napoléon, שניהם תושבי העיר. לאחר שהוקראה התעודה בצרפתית על ידינו ובערבית על ידי המתורגמן, אמרו המתייצבים שאינם יודעים לכתוב, ואנחנו, פקיד מרשם האוכלוסין, חתמנו עם המתורגמן.",
+   "fr": "Acte 968. L’an mil huit cent cinquante-trois, le vingt-quatre décembre à une heure de l’après-midi, devant nous Gustave Alfred CARITÉ, premier adjoint au maire de la ville d’Oran, délégué pour remplir les fonctions d’officier de l’état-civil de cette commune, assisté du sieur Moïse Valensin, interprète attaché à la mairie, est comparu le nommé Salomon MEDIONI, âgé de vingt-huit ans, marchand fripier, domicilié à Oran, y demeurant rue de Zurich, lequel nous a déclaré que le vingt-deux décembre courant, à cinq heures du matin, il est né dans son habitation un enfant du sexe masculin qu’il nous présente, de lui déclarant et de dame Esther SAIAG, âgée de vingt-cinq ans, sans profession, son épouse, demeurant avec lui, et il donne à l’enfant le prénom de NATHAN. Déclaration faite en présence des sieurs Eliaou ben Ichoua, âgé de vingt-huit ans, fripier, demeurant rue de Milan, et Sadiah ARBOA, âgé de vingt-neuf ans, journalier, demeurant rue Napoléon, tous les deux domiciliés en cette ville ; et après lecture faite en français par nous et en arabe par l’interprète, les comparants ont dit ne savoir écrire. Nous, officier de l’état-civil, avons signé avec l’interprète.",
+   "en": "Act 968. In the year 1853, on 24 December at one in the afternoon, before Gustave Alfred CARITÉ, first deputy mayor of Oran, delegated to act as registrar of this commune, assisted by Moïse Valensin, the town hall’s interpreter, appeared Salomon MEDIONI, twenty-eight, dealer in second-hand clothes, living at Oran in rue de Zurich, who declared that on 22 December, at five in the morning, a male child was born in his house, which he presents to us, of himself and of his wife Esther SAIAG, twenty-five, of no trade, living with him, and he gives the child the first name NATHAN. Declared in the presence of Eliaou ben Ichoua, twenty-eight, second-hand clothes dealer, of rue de Milan, and Sadiah ARBOA, twenty-nine, day labourer, of rue Napoléon, both living in this town; and after the act was read in French by us and in Arabic by the interpreter, those who appeared said they could not write. We, the registrar, signed with the interpreter."
   },
   "note": {
-   "he": "האב נקרא כאן Salomon, הצורה הצרפתית של Chaloum. המקצוע ושם האישה זהים לאלה שבתעודת הפטירה של אותו ילד, שנה לאחר מכן, ושם האב נקרא Chaloum. גם הגיל מתאים: בן עשרים ושמונה כאן, ועשרים ותשע שנה אחר כך. בין 1853 ל-1854 עברה המשפחה מרחוב Zurich לרחוב Austerlitz. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "Le père est appelé ici Salomon, la forme française de Chaloum. Le métier et le nom de sa femme sont ceux de l’acte de décès du même enfant, un an plus tard, où le père est Chaloum. Son âge s’accorde aussi : vingt-huit ans ici, vingt-neuf un an après. Entre 1853 et 1854 la famille a quitté la rue de Zurich pour la rue d’Austerlitz. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The father is called Salomon here, the French form of Chaloum. The trade and the wife’s name are those of the same child’s death act a year later, where the father is Chaloum. His age fits too: twenty-eight here, twenty-nine a year later. Between 1853 and 1854 the family moved from rue de Zurich to rue d’Austerlitz. Image: ANOM, the French overseas archives."
+   "he": "האב נקרא כאן Salomon, הצורה הצרפתית של Chaloum, ובתעודת הפטירה של אותו ילד שנה לאחר מכן הוא Chaloum, עם אותו מקצוע ואותה אישה. גילו כאן עשרים ושמונה, ובתעודת הלידה של Samuel בשנת 1855 שלושים ואחת. שם העד השני נקרא גם ARBIA. בין 1853 ל-1854 עברה המשפחה מרחוב Zurich לרחוב Austerlitz. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Le père est appelé ici Salomon, la forme française de Chaloum ; l’acte de décès du même enfant, un an plus tard, l’appelle Chaloum, avec le même métier et la même épouse. Il a vingt-huit ans ici et trente et un dans l’acte de naissance de Samuel, en 1855. Le nom du second témoin se lit aussi ARBIA. Entre 1853 et 1854 la famille a quitté la rue de Zurich pour la rue d’Austerlitz. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The father is called Salomon here, the French form of Chaloum; the same child’s death act a year later calls him Chaloum, with the same trade and the same wife. He is twenty-eight here and thirty-one in Samuel’s birth act of 1855. The second witness’s name also reads ARBIA. Between 1853 and 1854 the family moved from rue de Zurich to rue d’Austerlitz. Image: ANOM, the French overseas archives."
   },
   "people": [
    "nat",
@@ -10562,6 +10459,50 @@ const DOCS=[
   },
   "people": [
    "pm"
+  ]
+ },
+ {
+  "id": "d282",
+  "kind": "tree",
+  "conf": "reported",
+  "date": "",
+  "act": "",
+  "place": {
+   "he": "Oran",
+   "fr": "Oran",
+   "en": "Oran"
+  },
+  "repo": {
+   "he": "Geneanet",
+   "fr": "Geneanet",
+   "en": "Geneanet"
+  },
+  "url": "https://gw.geneanet.org/adolphetordjman?lang=en&n=cohen&p=zahara",
+  "how": {
+   "he": "עמוד פתוח ב-Geneanet; קרדיט לבעל העץ",
+   "fr": "Page ouverte sur Geneanet ; crédit au propriétaire de l’arbre",
+   "en": "An open page on Geneanet; credit to the tree’s owner"
+  },
+  "title": {
+   "he": "עץ המשפחה של Adolphe Tordjman: משפחת Isaac COHEN מאוראן",
+   "fr": "Arbre d’Adolphe Tordjman : la famille d’Isaac COHEN d’Oran",
+   "en": "Adolphe Tordjman’s tree: the family of Isaac COHEN of Oran"
+  },
+  "transcript": {
+   "he": "",
+   "fr": "",
+   "en": ""
+  },
+  "note": {
+   "he": "העץ מחזיק את המשפחה בכוחות עצמו: Isaac COHEN 1817–1877 ו-Hanna TOUBOUL ילידת 1842, ילדיהם Zahara (28 במרס 1867), Ichoua (1872), Samuel (1874) ו-Maklouf (26 באפריל 1877). כל תאריך שאפשר לבדוק מול תעודה נכון: יום לידתה של Zaharah, נישואיה ל-Samuel MEDIONI ב-22 במרס 1893 וארבעת ילדיהם. בהערות בעל העץ כתוב שיש בידיו צילומים של תעודת הלידה ושל תעודת הנישואין. ממנו באים שני דברים שאין לנו בתעודה: Maklouf ושנת פטירתה של Zaharah, 1936.",
+   "fr": "L’arbre tient cette famille par lui-même : Isaac COHEN 1817-1877 et Hanna TOUBOUL, née en 1842, avec Zahara (28 mars 1867), Ichoua (1872), Samuel (1874) et Maklouf (26 avril 1877). Chaque date vérifiable sur un acte est juste : le jour de naissance de Zaharah, son mariage avec Samuel MEDIONI le 22 mars 1893 et leurs quatre enfants. Les notes du propriétaire mentionnent des images de l’acte de naissance et de l’acte de mariage. Deux choses nous viennent de lui sans acte : Maklouf et l’année de la mort de Zaharah, 1936.",
+   "en": "The tree holds this family on its own: Isaac COHEN 1817-1877 and Hanna TOUBOUL, born 1842, with Zahara (28 March 1867), Ichoua (1872), Samuel (1874) and Maklouf (26 April 1877). Every date that can be checked against an act is right: Zaharah’s birthday, her marriage to Samuel MEDIONI on 22 March 1893 and their four children. The owner’s notes mention pictures of the birth act and of the marriage act. Two things come to us from him with no act: Maklouf, and the year Zaharah died, 1936."
+  },
+  "people": [
+   "mkc",
+   "q2",
+   "ico",
+   "hto"
   ]
  }
 ];
@@ -11405,7 +11346,7 @@ const PEOPLE=[
   "row": "g5",
   "gen": "g5",
   "name": "Zaharah COHEN",
-  "life": "1867–?",
+  "life": "1867–1936",
   "conf": "documented",
   "spouse": [
    "q1"
@@ -11425,6 +11366,10 @@ const PEOPLE=[
     [
      "לידה",
      "28 במרץ 1867, אוראן"
+    ],
+    [
+     "פטירה",
+     "1936, בגיל שישים ותשע; לפי עץ המשפחה של Adolphe Tordjman ב-Geneanet, בלי תעודה. רישומי אוראן המקוונים אינם מגיעים לשנה הזאת"
     ]
    ],
    "en": [
@@ -11435,6 +11380,10 @@ const PEOPLE=[
     [
      "Born",
      "28 March 1867, Oran"
+    ],
+    [
+     "Death",
+     "1936, at sixty-nine; from Adolphe Tordjman’s tree on Geneanet, with no act. The Oran registers online do not reach that year"
     ]
    ],
    "fr": [
@@ -11445,6 +11394,10 @@ const PEOPLE=[
     [
      "Naissance",
      "28 mars 1867, Oran"
+    ],
+    [
+     "Décès",
+     "1936, à soixante-neuf ans ; d’après l’arbre d’Adolphe Tordjman sur Geneanet, sans acte. Les registres d’Oran en ligne ne vont pas jusque-là"
     ]
    ]
   },
@@ -11474,6 +11427,9 @@ const PEOPLE=[
    ],
    [
     "d151"
+   ],
+   [
+    "d282"
    ],
    [
     "d109"
@@ -11513,7 +11469,8 @@ const PEOPLE=[
    "d122",
    "d143",
    "d151",
-   "d230"
+   "d230",
+   "d282"
   ],
   "res": [
    {
@@ -11629,7 +11586,7 @@ const PEOPLE=[
     "d26"
    ],
    [
-    "d27"
+    "d256"
    ],
    [
     "d28"
@@ -11644,7 +11601,7 @@ const PEOPLE=[
     "d36"
    ],
    [
-    "d93"
+    "d255"
    ],
    [
     "d107"
@@ -11690,12 +11647,6 @@ const PEOPLE=[
    ],
    [
     "d233"
-   ],
-   [
-    "d256"
-   ],
-   [
-    "d255"
    ]
   ],
   "parents": [
@@ -11718,12 +11669,12 @@ const PEOPLE=[
    "d21",
    "d22",
    "d26",
-   "d27",
+   "d256",
    "d28",
    "d29",
    "d30",
    "d36",
-   "d93",
+   "d255",
    "d107",
    "d72",
    "d73",
@@ -11739,9 +11690,7 @@ const PEOPLE=[
    "d219",
    "d231",
    "d232",
-   "d233",
-   "d256",
-   "d255"
+   "d233"
   ],
   "res": [
    {
@@ -12048,7 +11997,7 @@ const PEOPLE=[
     "d121"
    ],
    [
-    "d2"
+    "d262"
    ],
    [
     "d143"
@@ -12075,7 +12024,7 @@ const PEOPLE=[
    "d78",
    "d116",
    "d121",
-   "d2",
+   "d262",
    "d143",
    "d235",
    "d236",
@@ -12521,7 +12470,7 @@ const PEOPLE=[
     "d26"
    ],
    [
-    "d27"
+    "d256"
    ],
    [
     "d87"
@@ -12581,9 +12530,6 @@ const PEOPLE=[
     "d230"
    ],
    [
-    "d256"
-   ],
-   [
     "d276"
    ]
   ],
@@ -12598,7 +12544,7 @@ const PEOPLE=[
    "d16",
    "d17",
    "d26",
-   "d27",
+   "d256",
    "d87",
    "d89",
    "d90",
@@ -12618,7 +12564,6 @@ const PEOPLE=[
    "d213",
    "d214",
    "d230",
-   "d256",
    "d276"
   ],
   "parents": [
@@ -13288,9 +13233,6 @@ const PEOPLE=[
     "d95"
    ],
    [
-    "d212"
-   ],
-   [
     "d169"
    ],
    [
@@ -13312,8 +13254,7 @@ const PEOPLE=[
    "d34",
    "d95",
    "d169",
-   "d170",
-   "d212"
+   "d170"
   ],
   "res": [
    {
@@ -16640,6 +16581,10 @@ const PEOPLE=[
     [
      "אזכור",
      "הודיע על פטירת אמו ב-1891, בן 25, פועל יומי באוראן"
+    ],
+    [
+     "חתם",
+     "חתם \"Meyer Médioni\" בתעודת הנישואין שלו ב-1898, ולא Moïse"
     ]
    ],
    "en": [
@@ -16658,6 +16603,10 @@ const PEOPLE=[
     [
      "Mentioned",
      "declared his mother’s death in 1891, aged 25, a day labourer at Oran"
+    ],
+    [
+     "He signed",
+     "\"Meyer Médioni\" on his marriage act of 1898, not Moïse"
     ]
    ],
    "fr": [
@@ -16676,6 +16625,10 @@ const PEOPLE=[
     [
      "Mention",
      "a déclaré le décès de sa mère en 1891, 25 ans, journalier à Oran"
+    ],
+    [
+     "Il a signé",
+     "« Meyer Médioni » sur son acte de mariage en 1898, et non Moïse"
     ]
    ]
   },
@@ -18404,6 +18357,9 @@ const PEOPLE=[
     "d223"
    ],
    [
+    "d282"
+   ],
+   [
     "d13"
    ]
   ],
@@ -18490,6 +18446,7 @@ const PEOPLE=[
    "d157",
    "d158",
    "d223",
+   "d282",
    "d13"
   ],
   "parents": [
@@ -18623,6 +18580,9 @@ const PEOPLE=[
    ],
    [
     "d223"
+   ],
+   [
+    "d282"
    ]
   ],
   "ext": [],
@@ -18695,7 +18655,8 @@ const PEOPLE=[
    "d156",
    "d157",
    "d158",
-   "d223"
+   "d223",
+   "d282"
   ],
   "res": [
    {
@@ -18816,7 +18777,7 @@ const PEOPLE=[
     "d22"
    ],
    [
-    "d27"
+    "d256"
    ],
    [
     "d28"
@@ -18831,7 +18792,7 @@ const PEOPLE=[
     "d36"
    ],
    [
-    "d93"
+    "d255"
    ],
    [
     "d233"
@@ -18868,12 +18829,6 @@ const PEOPLE=[
    ],
    [
     "d232"
-   ],
-   [
-    "d256"
-   ],
-   [
-    "d255"
    ]
   ],
   "ext": [],
@@ -18926,12 +18881,12 @@ const PEOPLE=[
    "d20",
    "d21",
    "d22",
-   "d27",
+   "d256",
    "d28",
    "d29",
    "d30",
    "d36",
-   "d93",
+   "d255",
    "d114",
    "d148",
    "d159",
@@ -18943,9 +18898,7 @@ const PEOPLE=[
    "d219",
    "d231",
    "d232",
-   "d233",
-   "d256",
-   "d255"
+   "d233"
   ],
   "res": [
    {
@@ -19902,13 +19855,10 @@ const PEOPLE=[
   "conf": "documented",
   "src": [
    [
-    "d27"
+    "d256"
    ],
    [
     "d163"
-   ],
-   [
-    "d256"
    ]
   ],
   "ext": [],
@@ -19966,9 +19916,8 @@ const PEOPLE=[
    "fr": "Fils d’Eliaou et de Rachel. Il meurt à Oran à 20 mois ; son grand-père Chaloum déclare le décès. Dix ans plus tard, un autre frère reçoit les deux mêmes prénoms, Eliaou Isaac."
   },
   "docs": [
-   "d27",
-   "d163",
-   "d256"
+   "d256",
+   "d163"
   ]
  },
  {
@@ -22323,23 +22272,19 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d93",
+   "d255",
    "d148",
-   "d162",
-   "d255"
+   "d162"
   ],
   "src": [
    [
-    "d93"
+    "d255"
    ],
    [
     "d148"
    ],
    [
     "d162"
-   ],
-   [
-    "d255"
    ]
   ],
   "ext": [],
@@ -31396,6 +31341,126 @@ const PEOPLE=[
     "at": "oran/rue Napoléon"
    }
   ]
+ },
+ {
+  "id": "mkc",
+  "row": "g4",
+  "gen": "g4",
+  "name": "Maklouf COHEN",
+  "life": "1877–?",
+  "conf": "likely",
+  "parents": [
+   "ico",
+   "hto"
+  ],
+  "docs": [
+   "d282"
+  ],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "26 באפריל 1877, אוראן; לפי עץ המשפחה של Adolphe Tordjman ב-Geneanet, בלי תעודה בידינו"
+    ],
+    [
+     "בעץ",
+     "אח צעיר של Zaharah, שנולד בשנה שבה נפטר אביהם Isaac"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "26 avril 1877, Oran ; d’après l’arbre d’Adolphe Tordjman sur Geneanet, sans acte entre nos mains"
+    ],
+    [
+     "Dans l’arbre",
+     "frère cadet de Zaharah, né l’année de la mort de leur père Isaac"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "26 April 1877, Oran; from Adolphe Tordjman’s tree on Geneanet, with no act in our hands"
+    ],
+    [
+     "In the tree",
+     "a younger brother of Zaharah, born the year their father Isaac died"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "אחיה הצעיר של Zaharah. התאריך המדויק בא מעץ של חוקר אחר, שכתב שיש בידיו צילום של תעודת הלידה, ואנחנו עוד לא מצאנו אותה: אין אותה באינדקס של ANOM ואין אותה באינדקס של Geneanet.",
+   "fr": "Le frère cadet de Zaharah. La date précise vient de l’arbre d’un autre chercheur, qui note détenir une image de l’acte de naissance ; nous ne l’avons pas encore trouvée, ni dans l’index de l’ANOM ni dans celui de Geneanet.",
+   "en": "Zaharah’s younger brother. The exact date comes from another researcher’s tree, whose note says he holds a picture of the birth act; we have not found it yet, neither in ANOM’s index nor in Geneanet’s."
+  },
+  "src": [
+   [
+    "d282"
+   ]
+  ]
+ },
+ {
+  "id": "ir9",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Isaac René EL MEDIONI",
+  "life": "1905–1912",
+  "conf": "likely",
+  "parents": [
+   "aem",
+   "ebo"
+  ],
+  "docs": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "1905, אוראן; לפי שני עצים ב-Geneanet, בלי תעודה בידינו"
+    ],
+    [
+     "פטירה",
+     "1912, באותם עצים"
+    ],
+    [
+     "בעץ",
+     "הצעיר בילדי Abraham ו-Esther, אחרי Rahmona Éliane ילידת 1903"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1905, Oran ; d’après deux arbres sur Geneanet, sans acte entre nos mains"
+    ],
+    [
+     "Décès",
+     "1912, dans les mêmes arbres"
+    ],
+    [
+     "Dans l’arbre",
+     "le dernier des enfants d’Abraham et d’Esther, après Rahmona Éliane, née en 1903"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1905, Oran; from two trees on Geneanet, with no act in our hands"
+    ],
+    [
+     "Death",
+     "1912, in the same trees"
+    ],
+    [
+     "In the tree",
+     "the youngest of Abraham and Esther’s children, after Rahmona Éliane, born 1903"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "חי שבע שנים. אין עדיין תעודה: האינדקס של ANOM אינו מגיע ללידות אוראן של 1905.",
+   "fr": "Il a vécu sept ans. Pas encore d’acte : l’index de l’ANOM ne va pas jusqu’aux naissances d’Oran de 1905.",
+   "en": "He lived seven years. No act yet: ANOM’s index does not reach the Oran births of 1905."
+  },
+  "src": []
  }
 ];
 const EVENTS=[
@@ -33379,7 +33444,7 @@ const EVENTS=[
   },
   {
    "d": [
-    "d93"
+    "d255"
    ],
    "w": [],
    "a": 1,
@@ -33509,6 +33574,29 @@ const EVENTS=[
  ],
  [
   1877,
+  "26.04.1877",
+  "mkc",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Maklouf COHEN: 26 באפריל 1877, אוראן; לפי עץ המשפחה של Adolphe Tordjman ב-Geneanet, בלי תעודה בידינו.",
+   "en": "Birth of Maklouf COHEN: 26 April 1877, Oran; from Adolphe Tordjman’s tree on Geneanet, with no act in our hands.",
+   "fr": "Naissance de Maklouf COHEN : 26 avril 1877, Oran ; d’après l’arbre d’Adolphe Tordjman sur Geneanet, sans acte entre nos mains."
+  },
+  {
+   "d": [
+    "d282"
+   ],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1877,
   "05.08.1877",
   "s77",
   "mascara",
@@ -33541,7 +33629,6 @@ const EVENTS=[
   },
   {
    "d": [
-    "d27",
     "d256"
    ],
    "w": [],
@@ -33646,7 +33733,6 @@ const EVENTS=[
   },
   {
    "d": [
-    "d93",
     "d255"
    ],
    "w": [],
@@ -37522,6 +37608,27 @@ const EVENTS=[
  ],
  [
   1905,
+  "1905",
+  "ir9",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Isaac René EL MEDIONI: 1905, אוראן; לפי שני עצים ב-Geneanet, בלי תעודה בידינו.",
+   "en": "Birth of Isaac René EL MEDIONI: 1905, Oran; from two trees on Geneanet, with no act in our hands.",
+   "fr": "Naissance d’Isaac René EL MEDIONI : 1905, Oran ; d’après deux arbres sur Geneanet, sans acte entre nos mains."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1905,
   "08.05.1905",
   "rc5",
   "misserghin",
@@ -38414,6 +38521,27 @@ const EVENTS=[
    "w": [],
    "b": [
     "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1912,
+  "1912",
+  "ir9",
+  null,
+  "death",
+  {
+   "he": "פטירת Isaac René EL MEDIONI: 1912, באותם עצים.",
+   "en": "Death of Isaac René EL MEDIONI: 1912, in the same trees.",
+   "fr": "Décès d’Isaac René EL MEDIONI : 1912, dans les mêmes arbres."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
     "MEDIONI"
    ]
   }
@@ -40691,6 +40819,27 @@ const EVENTS=[
     "MEDIONI",
     "COHEN",
     "BEN HAMOU"
+   ]
+  }
+ ],
+ [
+  1936,
+  "1936",
+  "q2",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Zaharah COHEN: 1936, בגיל שישים ותשע; לפי עץ המשפחה של Adolphe Tordjman ב-Geneanet, בלי תעודה. רישומי אוראן המקוונים אינם מגיעים לשנה הזאת.",
+   "en": "Death of Zaharah COHEN: 1936, at sixty-nine; from Adolphe Tordjman’s tree on Geneanet, with no act. The Oran registers online do not reach that year.",
+   "fr": "Décès de Zaharah COHEN : 1936, à soixante-neuf ans ; d’après l’arbre d’Adolphe Tordjman sur Geneanet, sans acte. Les registres d’Oran en ligne ne vont pas jusque-là."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "COHEN"
    ]
   }
  ],

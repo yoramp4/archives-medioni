@@ -335,7 +335,7 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
  <div class="mbody" id="mbody"></div>
 </div>
 
-<script src="data.js?v=503fc3c7c2"></script>
+<script src="data.js?v=6ea8dbfb1a"></script>
 <script src="stories.js?v=690efc71fb"></script>
 <script src="read.js?v=efde4a4eba"></script>
 <script src="map.js?v=1a5cb1863b"></script>
@@ -422,7 +422,7 @@ const N=s=>'<bdi>'+esc((typeof NTR!=='undefined'&&NTR[s]&&NTR[s][L])||s)+'</bdi>
 /* Two people with the same name, or nearly: say beside the name whose child each of them is,
    so that cousins do not look like one person entered twice. SX says who is a son and who a
    daughter, as the records do; anybody not listed gets wording that fits both. */
-const SX=(()=>{const o={};'q1 smd sm2 smm pm mes mdr s76 c1a chm ch2 ch3 mbh mbz nat nm1 ico iac ibc ee2 ee0 ee3 ab1 eli el2 jsp jo7 s91 jel ja1 ja2 joc jbc sc4 sbc moi elm mt8 lib bra ich jab aem jel jo9 mm6 mg0 jo0 ch9'.split(' ').forEach(i=>o[i]='m');
+const SX=(()=>{const o={};'q1 smd sm2 smm pm mes mdr s76 c1a chm ch2 ch3 mbh mbz nat nm1 ico iac ibc ee2 ee0 ee3 ab1 eli el2 jsp jo7 s91 jel ja1 ja2 joc jbc sc4 sbc moi elm mt8 lib bra ich jab aem jel jo9 mm6 mg0 jo0 ch9 mkc ir9'.split(' ').forEach(i=>o[i]='m');
  'es esm ram ee1 s84 ann han zar zah s77 s79 s88 hto hte jos s93 anc abc rac rc5 mac mbc ftb fh8 c1b q2 erb zhs zbh zb2 rto for az gab nd2 sml mst sea sra far mse rgb ebo ra9 al8 gl1 dj2 re3 eh9 ra1 rn1'.split(' ').forEach(i=>o[i]='f');return o})();
 const givenOf=s=>{const w=s.split(' '),k=w.findIndex(x=>x.length>1&&x===x.toUpperCase()&&/[A-Z]/.test(x));return k>0?w.slice(0,k).join(' '):s};
 const sameKey=s=>{const z=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,''),g=givenOf(s);if(g===s)return '';
@@ -449,10 +449,10 @@ const KEY=['ge','sy'],GROW=5;
 const G=(kids,direct,up)=>({kids,direct,up});
 /* a couple's two units meet in the middle: the left partner is last in its row, the right partner first */
 const TREE=G([],null,[
-  G(['jo0','ra1','aba','rn1','ra9','gl1','dj2','jo9','mm6','al8','mg0','re3','nm1','rc5','jc6','cec','el2','chc','afb','mac','jsl','lec','elc','esc','rac','ysl','joc','ehz','iac','anc','ibc','sbc','abc','jbr','mbc','pbh','lbh','emm','jla','jo8','fxb','jqm','ldm','sym','ge'],'ge',[
+  G(['jo0','ra1','aba','rn1','ra9','gl1','dj2','jo9','mm6','al8','mg0','re3','ir9','nm1','rc5','jc6','cec','el2','chc','afb','mac','jsl','lec','elc','esc','rac','ysl','joc','ehz','iac','anc','ibc','sbc','abc','jbr','mbc','pbh','lbh','emm','jla','jo8','fxb','jqm','ldm','sym','ge'],'ge',[
    G(['jue','ch9','eh9','aem','ebo','s71','s76','s77','s79','s84','ja2','ftb','s88','s91','s93','jsp','mrs','isr','sac','rem','mam','eli','ch2','jos','ram','esm','chb','for','mst','ch3','ee0','jo7','far','ee1','mpb','ab1','e85','ee2','ebh','ja1','e92','ee3','tac','ee4','sal','sdl','isl','chl','dvl','jdm','smh','ann','stn','jab','mbh','ebd','bd1','fa2','mb9','mr9','rm8','mcz','es','ism','chm','pm'],'pm',[
     G(['sml','sm2','nd2','jel','rgb','nat','zar','mkl','zah','sbd','han','gab','mes','moi','rto','elm','erb','q1'],'q1',[G(['jsy','jcs','mdr','zbh','zb2','c1a','c1b'],null,[G(['smd','zhs'],null,[G(['msy','mss'],null)]),G(['nsy','hte'],null,[G(['mt8','fh8'],null)])]),G(['slr','hdm'],null)]),
-    G(['q2','ich','jbc','mse','mc3','sc4','mc2'],'q2',[G(['ico'],'ico',[G(['lib'],'lib'),G(['sra'],'sra')]),G(['hto'],'hto')]),
+    G(['q2','ich','jbc','mse','mc3','sc4','mc2','mkc'],'q2',[G(['ico'],'ico',[G(['lib'],'lib'),G(['sra'],'sra')]),G(['hto'],'hto')]),
     G(['bra','sea','fea'],'bra',[G(['mkh','msi'],null),G(['moa','aya'],null,[G(['yfa','fbs'],null)])]),
     G(['mbz','msz'],null)]),
    G(['bdz','az'],'az',[G(['ndh'],'ndh'),G(['dbl','caz'],'caz',[G(['jbl','aib'],null)])])]),
@@ -693,6 +693,13 @@ const resRows=p=>{const r=p.res||[];if(!r.length)return '';
   '<span class="resn">'+esc(u('resT'))+nowSrc(r)+'</span></dd>'};
 let DOC=null;
 const mark3=s=>esc(s).replace(/(\S+) ?\(\?\)/g,'<span class="unsure">$1 (?)</span>');
+/* the button says where it leads: the record's own page, only its picture, or a page of the site */
+const SITES=[['anom.culture','ANOM'],['geneanet','Geneanet'],['matchid','matchID'],['memoiredeshommes','Mémoire des hommes'],['memorialgenweb','MémorialGenWeb'],['gallica','Gallica'],['jewishgen','JewishGen'],['yadvashem','Yad Vashem'],['arolsen','Arolsen Archives'],['geni.com','Geni'],['archives.paris','Archives de Paris'],['servicehistorique','Service historique de la Défense'],['legifrance','Légifrance'],['memorialdelashoah','Mémorial de la Shoah'],['jewishvirtuallibrary','Jewish Virtual Library'],['jtsa','Jewish Theological Seminary']];
+function linkText(u){
+ const h=u.replace(/^https?:\/\/(www\.)?/,'').split('/')[0],s='<bdi>'+esc((SITES.find(x=>h.includes(x[0]))||[0,h])[1])+'</bdi>';
+ const k=/\/iiif\/|\.jpe?g/.test(u)?1:/anom.*ark:|(archival-registers|cercles|releves-collaboratifs|cimetieres)\/view|matchid|memoiredeshommes.*detail=|memorialgenweb|arolsen/.test(u)?0:2;
+ return ({he:['פתיחת דף הרשומה באתר ','פתיחת הצילום באתר ','פתיחת הדף באתר '],en:['Open the record’s page on ','Open the picture on ','Open the page on '],fr:['Ouvrir la notice sur ','Ouvrir l’image sur ','Ouvrir la page sur ']})[L][k]+s;
+}
 function openDoc(id,im,ln){
  const d=DC[id];DOC=id;
  $('mtitle').innerHTML=B(d.title[L]);
@@ -704,7 +711,7 @@ function openDoc(id,im,ln){
    (read?'<details class="more"><summary>'+esc(u('verb'))+'</summary><p class="chk">'+esc(u('twice'))+'</p>'+im0.map((s,i)=>READ[s]?'<div class="verb" data-of="'+i+'">'+READ[s].map((l,k)=>'<button data-l="'+k+'">'+mark3(l[4])+'</button>').join('')+'</div>':'').join('<hr style="border:0;border-top:1px solid var(--line);margin:12px 0">')+'</details>':'')+'</div>'+
   '<div class="sheet">'+((d.people||[]).length?'<h3>'+esc(u('whoIn'))+'</h3><div class="bar" style="margin:4px 0 14px">'+d.people.map(i=>P[i]).filter(Boolean).map(p=>'<button class="btn" data-p="'+p.id+'">'+N(p.name)+ofh(p.id,1)+'</button>').join('')+'</div>':'')+
    '<p style="margin:0 0 8px;color:var(--ink2);font-size:14px">'+B(d.repo[L])+(d.act?'<br><bdi dir="ltr">n° '+esc(d.act)+' · '+esc(DT(d.date))+'</bdi>':'')+'<br><i class="dot c-'+d.conf+'"></i>'+esc(t(d.conf))+'</p>'+
-   (d.url?'<a class="btn" style="text-decoration:none;color:inherit" href="'+d.url+'" target="_blank" rel="noopener">'+esc(t('openSource'))+'</a>':'')+
+   (d.url?'<a class="btn" style="text-decoration:none;color:inherit" href="'+d.url+'" target="_blank" rel="noopener">'+linkText(d.url)+'</a>':'')+
    (d.how?'<p style="margin:'+(d.url?'10px':'0')+' 0 0;color:var(--ink2);font-size:14px">'+B(d.how[L])+'</p>':'')+
    (d.credit?'<p style="margin:10px 0 0;color:var(--ink2);font-size:12.5px">'+esc(d.credit[L]||d.credit).replace('CC BY-NC-SA 2.0','<a href="https://creativecommons.org/licenses/by-nc-sa/2.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-NC-SA 2.0</a>')+'</p>':'')+'</div>';
  const m=$('mbody');m.scrollTop=0;
