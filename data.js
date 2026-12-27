@@ -1297,14 +1297,14 @@ const DOCS=[
    "scans/anom-d33-page.jpg"
   ],
   "transcript": {
-   "he": "קריאה חלקית. Rachel, נולדה ב-Sidi-Bel-Abbès, rue Mogador, ב-2 בדצמבר 1886 ל-Isaac BEN MOUHA, בן 35, סנדלר, ול-Messaouda SANANES, בת 20.",
-   "en": "Partial reading. Rachel, born at Sidi-Bel-Abbès, rue Mogador, on 2 December 1886 to Isaac BEN MOUHA, 35, shoemaker, and Messaouda SANANES, 20.",
-   "fr": "Lecture partielle. Rachel, née à Sidi-Bel-Abbès, rue Mogador, le 2 décembre 1886 d’Isaac BEN MOUHA, 35 ans, cordonnier, et de Messaouda SANANES, 20 ans."
+   "fr": "Du troisième jour du mois de Décembre de l’an mil huit cent quatre-vingt-six, à deux heures du soir, acte de naissance dûment constatée de BEN MOUHA Rachel, née à Sidi-Bel-Abbès, rue Mogador, hier deux Décembre à cinq heures du soir, fille légitime de Isaac BEN MOUHA, cordonnier, âgé de trente cinq ans, et de Messaouda SANANES, âgée de vingt ans, sans profession, tous deux domiciliés à Sidi-bel-Abbès et mariés à Tetuan (Maroc) en mil huit cent quatre vingt cinq. Il a été vérifié que l’enfant à nous présenté est du sexe féminin. Sur la déclaration faite à nous par le père sus nommé, en présence des sieurs David BENZIMRA, cordonnier, âgé de quarante ans, et Jacob Siboni, mercier, âgé de vingt un ans, tous deux domiciliés à Sidi-bel-Abbès. Nous Charles Baque, officier d’académie, premier adjoint délégué par le Maire pour remplir les fonctions d’officier public de l’État-Civil dans la commune de Sidi-bel-Abbès, avons dressé le présent acte en double et après lecture faite l’avons signé avec les témoins, le déclarant ayant dit ne savoir. Signé d’une signature en caractères hébreux et de « Siboni Jacob ».",
+   "en": "On the third day of December of the year one thousand eight hundred and eighty-six, at two in the afternoon, birth act duly recorded of BEN MOUHA Rachel, born at Sidi-Bel-Abbès, rue Mogador, yesterday the second of December at five in the afternoon, legitimate daughter of Isaac BEN MOUHA, shoemaker, thirty-five years old, and of Messaouda SANANES, twenty years old, without profession, both living at Sidi-bel-Abbès and married at Tetuan (Morocco) in eighteen hundred and eighty-five. It was verified that the child presented to us is female. On the declaration made to us by the father named above, in the presence of David BENZIMRA, shoemaker, forty years old, and Jacob Siboni, haberdasher, twenty-one years old, both living at Sidi-bel-Abbès. We, Charles Baque, officier d’académie, first deputy delegated by the Mayor to act as registrar of the commune of Sidi-bel-Abbès, have drawn up the present act in duplicate and, after it was read out, have signed it with the witnesses, the declarant having said that he could not sign. Signed with a signature in Hebrew letters and “Siboni Jacob”.",
+   "he": "ביום השלישי בחודש דצמבר של שנת אלף שמונה מאות שמונים ושש, בשעה שתיים אחר הצהריים, תעודת לידה שנרשמה כדין של BEN MOUHA Rachel, שנולדה ב-Sidi-Bel-Abbès, rue Mogador, אתמול השני בדצמבר בשעה חמש אחר הצהריים, בתם החוקית של Isaac BEN MOUHA, סנדלר, בן שלושים וחמש, ושל Messaouda SANANES, בת עשרים, ללא מקצוע, שניהם מתגוררים ב-Sidi-bel-Abbès ונישאו ב-Tetuan (מרוקו) בשנת אלף שמונה מאות שמונים וחמש. נבדק שהילדה שהוצגה בפנינו היא ממין נקבה. על פי הצהרת האב הנזכר, בנוכחות David BENZIMRA, סנדלר, בן ארבעים, ו-Jacob Siboni, סדקית, בן עשרים ואחת, שניהם מתגוררים ב-Sidi-bel-Abbès. אנו, Charles Baque, officier d’académie, סגן ראשון שהוסמך על ידי ראש העיר למלא את תפקיד פקיד מרשם האוכלוסין בעיר Sidi-bel-Abbès, ערכנו תעודה זו בשני עותקים, ולאחר שהוקראה חתמנו עליה עם העדים, בעוד המצהיר אמר שאינו יודע לחתום. חתום בחתימה באותיות עבריות ובחתימת ‏«Siboni Jacob»."
   },
   "note": {
-   "he": "צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "Image: ANOM, the French overseas archives.",
-   "fr": "Image : ANOM, Archives nationales d’outre-mer."
+   "fr": "L’acte donne la date exacte du mariage des parents, à Tetuan en 1885, et leurs âges : le père trente-cinq ans, soit né vers 1851, la mère vingt ans, soit née vers 1866. Le père n’a pas signé ; la signature en caractères hébreux est la sienne ou celle du premier témoin. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act gives the parents’ marriage at Tetuan in 1885 and their ages: the father thirty-five, so born about 1851, the mother twenty, so born about 1866. The father did not sign; the signature in Hebrew letters is his own or the first witness’s. Image: ANOM, the French overseas archives.",
+   "he": "התעודה נותנת את נישואי ההורים ב-Tetuan בשנת 1885 ואת גילם: האב בן שלושים וחמש, כלומר יליד 1851 בערך, והאם בת עשרים, כלומר ילידת 1866 בערך. האב לא חתם; החתימה באותיות עבריות היא שלו או של העד הראשון. צילום: ANOM, ארכיון צרפת שמעבר לים."
   }
  },
  {
@@ -2060,14 +2060,14 @@ const DOCS=[
   ],
   "conf": "documented",
   "transcript": {
-   "he": "Sadia נולד ב-11 במרץ 1880, Isaac ב-14 במרץ 1885 ו-Chaloum ב-19 בדצמבר 1887, כולם ב-Misserghin, בניהם של Maklouf LASRY ו-Zahra MEDIONI. בשולי התעודה של Isaac: נפטר באוראן ב-19 במאי 1952.",
-   "en": "Sadia, born 11 March 1880, Isaac, born 14 March 1885, and Chaloum, born 19 December 1887, all at Misserghin, sons of Maklouf LASRY and Zahra MEDIONI. Margin of Isaac’s record: died at Oran on 19 May 1952.",
-   "fr": "Sadia, né le 11 mars 1880, Isaac, né le 14 mars 1885, et Chaloum, né le 19 décembre 1887, tous à Misserghin, fils de Maklouf LASRY et de Zahra MEDIONI. En marge de l’acte d’Isaac : décédé à Oran le 19 mai 1952."
+   "fr": "Sadia, né le 11 mars 1880, Isaac, né le 14 mars 1885, et Chaloum, né le 19 décembre 1887, tous à Misserghin, fils de Maklouf LASRY et de Zahra MEDIONI. En marge de l’acte d’Isaac : décédé à Oran le 19 mai 1952. Acte 64, celui de Chaloum, lu en entier : « L’an mil huit cent quatre vingt sept et le dix neuf décembre à deux heures du soir. Par devant nous Thomann Georges, maire et officier de l’État civil de la commune de Misserghin, arrondissement et département d’Oran (Algérie), a comparu Lasry Maklouf, journalier, âgé de trente quatre ans, domicilié à Misserghin, lequel nous a présenté un enfant du sexe masculin qu’il nous a déclaré être né aujourd’hui à dix heures du matin, de lui déclarant et de Médioni Zorah, sans profession, son épouse domiciliée avec lui, et a déclaré vouloir donner à cet enfant le prénom de Chaloum. Ces présentation et déclaration ont été faites en présence de Vielle François, employé, âgé de cinquante quatre ans, Rival Lucien, employé, âgé de quarante ans, les deux domiciliés à Misserghin. Et nous avons dressé le présent acte que nous avons signé avec les deux témoins, le déclarant ayant certifié ne le savoir, de ce requis après lecture faite. » Signé : L. Rival, VIELLE François, le maire THOMANN.",
+   "en": "Sadia, born 11 March 1880, Isaac, born 14 March 1885, and Chaloum, born 19 December 1887, all at Misserghin, sons of Maklouf LASRY and Zahra MEDIONI. In the margin of Isaac’s act: died at Oran on 19 May 1952. Act 64, Chaloum’s, read in full: “In the year eighteen hundred and eighty-seven, on the nineteenth of December at two in the afternoon, before us Thomann Georges, mayor and registrar of the commune of Misserghin, district and department of Oran (Algeria), appeared Lasry Maklouf, day labourer, thirty-four years old, living at Misserghin, who presented to us a male child whom he declared to have been born today at ten in the morning, of himself the declarant and of Médioni Zorah, without profession, his wife living with him, and declared that he wished to give this child the first name Chaloum. This presentation and declaration were made in the presence of Vielle François, employee, fifty-four years old, and Rival Lucien, employee, forty years old, both living at Misserghin. And we have drawn up the present act, which we have signed with the two witnesses, the declarant having certified that he could not, after it was read out.” Signed: L. Rival, VIELLE François, the mayor THOMANN.",
+   "he": "Sadia, יליד 11 במרץ 1880, Isaac, יליד 14 במרץ 1885, ו-Chaloum, יליד 19 בדצמבר 1887, כולם ב-Misserghin, בניהם של Maklouf LASRY ושל Zahra MEDIONI. בשולי תעודתו של Isaac: נפטר ב-Oran ב-19 במאי 1952. תעודה 64, של Chaloum, נקראה במלואה: «בשנת אלף שמונה מאות שמונים ושבע, בתשעה עשר בדצמבר בשעה שתיים אחר הצהריים, בפנינו Thomann Georges, ראש העיר ופקיד מרשם האוכלוסין של Misserghin, נפת ומחוז Oran (אלג’יריה), הופיע Lasry Maklouf, פועל יומי, בן שלושים וארבע, מתגורר ב-Misserghin, והציג בפנינו ילד ממין זכר שהצהיר כי נולד היום בשעה עשר בבוקר, לו המצהיר ול-Médioni Zorah, ללא מקצוע, אשתו המתגוררת עמו, והצהיר כי ברצונו לקרוא לילד בשם Chaloum. ההצגה וההצהרה נעשו בנוכחות Vielle François, פקיד, בן חמישים וארבע, ו-Rival Lucien, פקיד, בן ארבעים, שניהם מתגוררים ב-Misserghin. וערכנו תעודה זו, שעליה חתמנו עם שני העדים, לאחר שהמצהיר אישר שאינו יודע לחתום, והכול לאחר הקראה.» חתומים: L. Rival, ‏VIELLE François, ראש העיר THOMANN."
   },
   "note": {
-   "he": "צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "Image: ANOM, the French overseas archives.",
-   "fr": "Image : ANOM, Archives nationales d’outre-mer."
+   "fr": "Image : ANOM, Archives nationales d’outre-mer, bobine 00S255, image 0633 pour l’acte 64. L’index des noms d’ANOM donne à cet acte sa propre page, ce qui a permis de le relire en entier : le père y est journalier et âgé de trente-quatre ans, soit né vers 1853, et le clerc écrit la mère « Médioni Zorah ».",
+   "en": "Image: ANOM, National Overseas Archives, reel 00S255, image 0633 for act 64. ANOM’s name index gives this act a page of its own, which is how it was read again in full: the father is a day labourer of thirty-four, so born about 1853, and the clerk writes the mother as “Médioni Zorah”.",
+   "he": "התמונה: ANOM, הארכיון הלאומי של צרפת שמעבר לים, סליל 00S255, תמונה 0633 לתעודה 64. באינדקס השמות של ANOM יש לתעודה זו דף משלה, ודרכו נקראה שוב במלואה: האב רשום בה כפועל יומי בן שלושים וארבע, כלומר יליד 1853 בערך, והפקיד כותב את האם «Médioni Zorah». צילום: ANOM, ארכיון צרפת שמעבר לים."
   },
   "img": [
    "scans/anom-d54-acte.jpg",
@@ -3053,14 +3053,14 @@ const DOCS=[
   ],
   "conf": "likely",
   "transcript": {
-   "he": "Nehamia Georges MEDIONI ו-Sylviane BEN MOUHA נישאו באלג׳יריה, והעיר עוד לא ידועה. ב-1962 עברו לצרפת: היא בחודש מרץ, והוא הצטרף בחודש יולי.",
-   "en": "Nehamia Georges MEDIONI and Sylviane BEN MOUHA married in Algeria; the city is not yet known. In 1962 they moved to France: she in March, and he joined in July.",
-   "fr": "Nehamia Georges MEDIONI et Sylviane BEN MOUHA se sont mariés en Algérie ; la ville n’est pas encore connue. En 1962, ils sont partis pour la France : elle en mars, et lui les a rejoints en juillet."
+   "he": "Nehamia Georges MEDIONI ו-Sylviane BEN MOUHA נישאו באלג׳יריה. ב-1962 עברו לצרפת: היא בחודש מרץ, והוא הצטרף בחודש יולי.",
+   "en": "Nehamia Georges MEDIONI and Sylviane BEN MOUHA married in Algeria. In 1962 they moved to France: she in March, and he joined in July.",
+   "fr": "Nehamia Georges MEDIONI et Sylviane BEN MOUHA se sont mariés en Algérie. En 1962, ils sont partis pour la France : elle en mars, et lui les a rejoints en juillet."
   },
   "note": {
-   "he": "עדות בעל פה מהמשפחה, דצמבר 2026. אין עדיין תעודה. המילה העברית אלג׳יר משמשת גם לעיר וגם לארץ, ולכן העיר לא ידועה; שני בני הזוג נולדו במחוז אוראן. מרץ 1962 הוא גם חודש הסכמי אוויאן והיציאה הגדולה של יהודי אלג׳יריה ושל המתיישבים.",
-   "en": "Spoken family testimony, December 2026. No record yet. The Hebrew word used for both the city of Alger and the country of Algeria leaves the city open, and both of them were born in the department of Oran. March 1962 is also the month of the Évian accords and of the great departure from Algeria.",
-   "fr": "Témoignage oral de la famille, décembre 2026. Aucun acte pour l’instant. Le mot hébreu désigne aussi bien la ville d’Alger que le pays, si bien que la ville reste inconnue ; tous deux sont nés dans le département d’Oran. Mars 1962 est aussi le mois des accords d’Évian et du grand départ d’Algérie."
+   "he": "עדות בעל פה מהמשפחה, דצמבר 2026. המשפחה לא זכרה באיזו עיר נישאו. תמצית הנישואין, שנמצאה אחר כך, אומרת Oran, 18 במרס 1957. מרץ 1962 הוא גם חודש הסכמי אוויאן והיציאה הגדולה של יהודי אלג׳יריה ושל המתיישבים.",
+   "en": "Spoken family testimony, December 2026. The family did not remember the city. The marriage extract, found since, says Oran, 18 March 1957. March 1962 is also the month of the Évian accords and of the great departure from Algeria.",
+   "fr": "Témoignage oral de la famille, décembre 2026. La famille ne se souvenait pas de la ville. L’extrait de l’acte de mariage, retrouvé depuis, dit Oran, 18 mars 1957. Mars 1962 est aussi le mois des accords d’Évian et du grand départ d’Algérie."
   },
   "how": {
    "he": "זו עדות של המשפחה, ואין לה דף באתר אחר.",
@@ -3499,9 +3499,9 @@ const DOCS=[
   },
   "url": "https://gw.geneanet.org/smesguich?lang=fr&n=sonigo&p=jean",
   "transcript": {
-   "he": "בשני אילנות נפרדים, של Sam MESGUICH ושל Barbara PROSE, רשומה Simone BEN MOHA כאשתו של Jean SONIGO, בנם של Armand SONIGO, יליד 1907, ושל Nadine Fortunée OUKRATE, ילידת 1911. אין בשני האילנות תאריכים ל-Simone ואין לה הורים.",
-   "en": "In two separate trees, Sam MESGUICH’s and Barbara PROSE’s, Simone BEN MOHA is given as the wife of Jean SONIGO, son of Armand SONIGO, born 1907, and Nadine Fortunée OUKRATE, born 1911. Neither tree gives Simone any dates or parents.",
-   "fr": "Dans deux arbres distincts, celui de Sam MESGUICH et celui de Barbara PROSE, Simone BEN MOHA est l’épouse de Jean SONIGO, fils d’Armand SONIGO, né en 1907, et de Nadine Fortunée OUKRATE, née en 1911. Aucun des deux arbres ne lui donne de dates ni de parents."
+   "he": "אין בשני האילנות תאריכים ל-Simone ואין לה הורים.",
+   "en": "Neither tree gives Simone any dates or parents.",
+   "fr": "Aucun des deux arbres ne lui donne de dates ni de parents."
   },
   "note": {
    "he": "עץ הצאצאים של Raoul מראה בת ששמה מוסתר, נשואה ל-Jean SONIGO. הצירוף הזה נדיר, ולכן סביר ש-Simone היא אותה בת, כלומר אחותה של Sylviane. אין לכך עדיין תעודה: בשני האילנות אין ל-Simone הורים ואין תאריכים, ולכן זו עדיין השערה.",
@@ -3819,9 +3819,9 @@ const DOCS=[
   },
   "url": "https://gw.geneanet.org/pierrebenoliel?lang=en&n=el+medioni&p=chaloum",
   "transcript": {
-   "he": "האילן מוסר ש-Samuel MEDIONI, יליד 1850 באוראן, נשא תחילה את Semha LABOUSE ואחר כך, ב-1874, את Nedjma BEN SAÏD. ילדיו לפי האילן: Messaouda 1871, Messaoud 1876, Zahra 1877–1878, Zaara 1879–1881, Esther 1884, Jacob 1886–1915, Zahra 1888–1893, Joseph 1891 ו-Joséphine 1893. בדף של Jacob נכתב שהיה רב\"ט ברגימנט הזואבים השני, שנהרג ב-11 במאי 1915 ב-Bois de la Folie, ושנישא ב-8 באפריל 1914 ב-Frenda ל-Farhi (Berthe) TEBOUL. בדף של Jacob בנו של Eliaou נכתב שנולד ב-20 ביוני 1889 ב-Misserghin, שהיה חייל בקבוצת התותחנים השנייה של אפריקה, ושנהרג ב-23 באפריל 1915 בתעלת האיזר בבלגיה. בין ילדיו של Eliaou מופיעים גם Carmel 1885 ו-Félicité, 23 בדצמבר 1892 ב-Misserghin, וכן Abraham 1883 שנפטר ב-1891 ו-Esther 1881 שנפטרה ב-1916. האילן מציין את המאגר הצבאי הצרפתי ואת Paul MEDIONI כמקורותיו.",
-   "en": "The tree says that Samuel MEDIONI, born 1850 at Oran, married first Semha LABOUSE and then, in 1874, Nedjma BEN SAÏD. His children, per the tree: Messaouda 1871, Messaoud 1876, Zahra 1877–1878, Zaara 1879–1881, Esther 1884, Jacob 1886–1915, Zahra 1888–1893, Joseph 1891 and Joséphine 1893. Jacob’s page there says he was a corporal in the 2nd Zouaves, killed on 11 May 1915 at the Bois de la Folie, and married on 8 April 1914 at Frenda to Farhi (Berthe) TEBOUL. The page of Jacob the son of Eliaou says he was born on 20 June 1889 at Misserghin, was a soldier in the 2nd Groupe d’Artillerie d’Afrique, and was killed on 23 April 1915 at the Yser canal in Belgium. Among Eliaou’s children the tree also has Carmel 1885 and Félicité, 23 December 1892 at Misserghin, as well as Abraham 1883 who died in 1891 and Esther 1881 who died in 1916. The tree names the French army database and Paul MEDIONI as its sources.",
-   "fr": "L’arbre indique que Samuel MEDIONI, né en 1850 à Oran, épousa d’abord Semha LABOUSE puis, en 1874, Nedjma BEN SAÏD. Ses enfants, selon l’arbre : Messaouda 1871, Messaoud 1876, Zahra 1877-1878, Zaara 1879-1881, Esther 1884, Jacob 1886-1915, Zahra 1888-1893, Joseph 1891 et Joséphine 1893. La fiche de Jacob le dit caporal au 2e zouaves, tué le 11 mai 1915 au bois de la Folie, et marié le 8 avril 1914 à Frenda à Farhi (Berthe) TEBOUL. La fiche de Jacob, fils d’Eliaou, le dit né le 20 juin 1889 à Misserghin, soldat au 2e groupe d’artillerie d’Afrique, tué le 23 avril 1915 au canal de l’Yser, en Belgique. Parmi les enfants d’Eliaou, l’arbre porte aussi Carmel 1885 et Félicité, 23 décembre 1892 à Misserghin, ainsi qu’Abraham 1883 mort en 1891 et Esther 1881 morte en 1916. L’arbre cite la base militaire française et Paul MEDIONI comme sources."
+   "he": "האילן מוסר ש-Samuel MEDIONI, יליד 1850 באוראן, נשא תחילה את Semha LABOUSE ואחר כך, ב-1874, את Nedjma BEN SAÏD. ילדיו לפי האילן: Messaouda 1871, Messaoud 1876, Zahra 1877–1878, Zaara 1879–1881, Esther 1884, Jacob 1886–1915, Zahra 1888–1893, Joseph 1891 ו-Joséphine 1893. בדף של Jacob נכתב שהיה רב\"ט ברגימנט הזואבים השני, שנהרג ב-11 במאי 1915 ב-Bois de la Folie, ושנישא ב-8 באפריל 1914 ב-Frenda ל-Farhi (Berthe) TEBOUL. בדף של Jacob בנו של Eliaou נכתב שנולד ב-20 ביוני 1889 ב-Misserghin, שהיה חייל בקבוצת התותחנים השנייה של אפריקה, ושנהרג ב-23 באפריל 1915 בתעלת האיזר בבלגיה. בין ילדיו של Eliaou מופיעים גם Carmel 1885 ו-Félicité, 23 בדצמבר 1892 ב-Misserghin, וכן Abraham 1883 שנפטר ב-1891 ו-Esther 1881 שנפטרה ב-1916. האילן מציין את המאגר הצבאי הצרפתי ואחד מבני המשפחה כמקורותיו.",
+   "en": "The tree says that Samuel MEDIONI, born 1850 at Oran, married first Semha LABOUSE and then, in 1874, Nedjma BEN SAÏD. His children, per the tree: Messaouda 1871, Messaoud 1876, Zahra 1877–1878, Zaara 1879–1881, Esther 1884, Jacob 1886–1915, Zahra 1888–1893, Joseph 1891 and Joséphine 1893. Jacob’s page there says he was a corporal in the 2nd Zouaves, killed on 11 May 1915 at the Bois de la Folie, and married on 8 April 1914 at Frenda to Farhi (Berthe) TEBOUL. The page of Jacob the son of Eliaou says he was born on 20 June 1889 at Misserghin, was a soldier in the 2nd Groupe d’Artillerie d’Afrique, and was killed on 23 April 1915 at the Yser canal in Belgium. Among Eliaou’s children the tree also has Carmel 1885 and Félicité, 23 December 1892 at Misserghin, as well as Abraham 1883 who died in 1891 and Esther 1881 who died in 1916. The tree names the French army database and a relative as its sources.",
+   "fr": "L’arbre indique que Samuel MEDIONI, né en 1850 à Oran, épousa d’abord Semha LABOUSE puis, en 1874, Nedjma BEN SAÏD. Ses enfants, selon l’arbre : Messaouda 1871, Messaoud 1876, Zahra 1877-1878, Zaara 1879-1881, Esther 1884, Jacob 1886-1915, Zahra 1888-1893, Joseph 1891 et Joséphine 1893. La fiche de Jacob le dit caporal au 2e zouaves, tué le 11 mai 1915 au bois de la Folie, et marié le 8 avril 1914 à Frenda à Farhi (Berthe) TEBOUL. La fiche de Jacob, fils d’Eliaou, le dit né le 20 juin 1889 à Misserghin, soldat au 2e groupe d’artillerie d’Afrique, tué le 23 avril 1915 au canal de l’Yser, en Belgique. Parmi les enfants d’Eliaou, l’arbre porte aussi Carmel 1885 et Félicité, 23 décembre 1892 à Misserghin, ainsi qu’Abraham 1883 mort en 1891 et Esther 1881 morte en 1916. L’arbre cite la base militaire française et un parent comme sources."
   },
   "note": {
    "he": "האילן מוסר את ילדיו של Samuel ואת אשתו הראשונה, ועוד שני ילדים של Eliaou שלא היו אצלנו. זה אילן שמשתמש בנה, ולכן כל מה שנשען רק עליו מסומן כסביר. את תעודות הלידה של הילדים האלה עוד לא קראנו.",
@@ -4385,9 +4385,9 @@ const DOCS=[
    "fr": "Témoignage familial sur le frère et les sœurs de Sylviane et sur les fils d’Esther"
   },
   "transcript": {
-   "he": "לפי עדות המשפחה, אחיה ואחיותיה של Sylviane הם Paulette הבכורה, Simone ו-Jean-Pierre. במשפחה ידעו גם שאישה ממשפחת MEDIONI, מהצד של Nehamia Georges, גורשה לאושוויץ, ושהיו לה שני בנים, Lucien ו-Paul, ושניהם נישאו.",
-   "en": "By the family’s testimony, Sylviane’s brother and sisters are Paulette the eldest, Simone and Jean-Pierre. The family also knew that a MEDIONI woman, on Nehamia Georges’s side, had been deported to Auschwitz, and that she had two sons, Lucien and Paul, who both married.",
-   "fr": "D’après le témoignage de la famille, le frère et les sœurs de Sylviane sont Paulette l’aînée, Simone et Jean-Pierre. La famille savait aussi qu’une MEDIONI, du côté de Nehamia Georges, avait été déportée à Auschwitz, et qu’elle avait deux fils, Lucien et Paul, tous deux mariés."
+   "he": "במשפחה ידעו גם שאישה ממשפחת MEDIONI, מהצד של Nehamia Georges, גורשה לאושוויץ, ושהיו לה שני בנים, Lucien ו-Paul, ושניהם נישאו.",
+   "en": "The family also knew that a MEDIONI woman, on Nehamia Georges’s side, had been deported to Auschwitz, and that she had two sons, Lucien and Paul, who both married.",
+   "fr": "La famille savait aussi qu’une MEDIONI, du côté de Nehamia Georges, avait été déportée à Auschwitz, et qu’elle avait deux fils, Lucien et Paul, tous deux mariés."
   },
   "note": {
    "he": "עדות בעל פה מהמשפחה, 26 בדצמבר 2026, ולא תעודה. שמה של האישה שגורשה לא נאמר, אבל שמות הבנים ושיירת הגירוש מתאימים ל-Esther MEDIONI.",
@@ -5136,9 +5136,9 @@ const DOCS=[
    "fr": "D’où vient la date « avant 1755 » pour Moise SAYAC"
   },
   "transcript": {
-   "he": "בעץ של pierrebenoliel: Moïse SAYAC, נולד לפני 1755, נשוי ל-Messaouda SAYAG ילידת 1756 לערך, ובתם Zahra, 1771 עד 1867. ההורים שלו אינם רשומים, והמקור הרשום לתאריך הוא אדם בשם Paul MEDIONI. בעץ של Norbert BENAICHE אותם פרטים, והמקור לתאריך הלידה רשום \"האילן של pierrebenoliel\", ותאריך הפטירה \"נפטר לפני בתו Zahra\". גם שם אין לו הורים. בעץ של David GORDON ובעץ של dbeddok אותה שורה, בלי הורים. בעץ של BENAICHE נקראת Zahra בשם Sarah (Zahra), ובשני עצים ניתן ל-Messaouda שם המשפחה SAYAG.",
-   "en": "In the pierrebenoliel tree: Moïse SAYAC, born before 1755, married to Messaouda SAYAG, born about 1756, and their daughter Zahra, 1771 to 1867. He has no parents there, and the source given for the date is a person named Paul MEDIONI. Norbert BENAICHE’s tree carries the same, and gives as its source for the birth “the pierrebenoliel tree”, and for the death “died before his daughter Zahra”. He has no parents there either. David GORDON’s tree and the dbeddok tree carry the same line, with no parents. BENAICHE’s tree calls Zahra “Sarah (Zahra)”, and two trees give Messaouda the surname SAYAG.",
-   "fr": "Dans l’arbre de pierrebenoliel : Moïse SAYAC, né avant 1755, marié à Messaouda SAYAG, née vers 1756, et leur fille Zahra, 1771 à 1867. Il n’y a pas de parents, et la source indiquée pour la date est une personne nommée Paul MEDIONI. L’arbre de Norbert BENAICHE porte les mêmes éléments et donne pour source de la naissance « l’arbre de pierrebenoliel », et pour le décès « mort avant sa fille Zahra ». Là non plus, pas de parents. L’arbre de David GORDON et celui de dbeddok portent la même ligne, sans parents. L’arbre de BENAICHE l’appelle « Sarah (Zahra) », et deux arbres donnent à Messaouda le nom de SAYAG."
+   "he": "בעץ של pierrebenoliel: Moïse SAYAC, נולד לפני 1755, נשוי ל-Messaouda SAYAG ילידת 1756 לערך, ובתם Zahra, 1771 עד 1867. ההורים שלו אינם רשומים, והמקור הרשום לתאריך הוא אחד מבני המשפחה. בעץ של Norbert BENAICHE אותם פרטים, והמקור לתאריך הלידה רשום \"האילן של pierrebenoliel\", ותאריך הפטירה \"נפטר לפני בתו Zahra\". גם שם אין לו הורים. בעץ של David GORDON ובעץ של dbeddok אותה שורה, בלי הורים. בעץ של BENAICHE נקראת Zahra בשם Sarah (Zahra), ובשני עצים ניתן ל-Messaouda שם המשפחה SAYAG.",
+   "en": "In the pierrebenoliel tree: Moïse SAYAC, born before 1755, married to Messaouda SAYAG, born about 1756, and their daughter Zahra, 1771 to 1867. He has no parents there, and the source given for the date is a relative. Norbert BENAICHE’s tree carries the same, and gives as its source for the birth “the pierrebenoliel tree”, and for the death “died before his daughter Zahra”. He has no parents there either. David GORDON’s tree and the dbeddok tree carry the same line, with no parents. BENAICHE’s tree calls Zahra “Sarah (Zahra)”, and two trees give Messaouda the surname SAYAG.",
+   "fr": "Dans l’arbre de pierrebenoliel : Moïse SAYAC, né avant 1755, marié à Messaouda SAYAG, née vers 1756, et leur fille Zahra, 1771 à 1867. Il n’y a pas de parents, et la source indiquée pour la date est un membre de la famille. L’arbre de Norbert BENAICHE porte les mêmes éléments et donne pour source de la naissance « l’arbre de pierrebenoliel », et pour le décès « mort avant sa fille Zahra ». Là non plus, pas de parents. L’arbre de David GORDON et celui de dbeddok portent la même ligne, sans parents. L’arbre de BENAICHE l’appelle « Sarah (Zahra) », et deux arbres donnent à Messaouda le nom de SAYAG."
   },
   "note": {
    "he": "זה סוגר שאלה: ארבעת העצים אינם ארבעה מקורות אלא אחד, כי כל אחד העתיק מקודמו, והשורה הראשונה נשענת על אדם ולא על תעודה. התאריך עצמו נגזר מגיל 96 שרשום בתעודת הפטירה, ואותו גיל נראה מוקדם מדי. אף עץ שנמצא עד כה אינו נותן ל-Moise SAYAC הורים.",
@@ -5152,9 +5152,9 @@ const DOCS=[
   ],
   "url": "https://gw.geneanet.org/pierrebenoliel?lang=fr&n=sayac&p=moise",
   "how": {
-   "he": "הקישור פותח את הדף של Moïse SAYAC באילן pierrebenoliel, שממנו העתיקו האחרים. שם כתוב \"לפני 1755\", והמקור הוא אדם בשם Paul MEDIONI.",
-   "en": "The link opens the page of Moïse SAYAC in the pierrebenoliel tree, which the others copied. It says \"before 1755\", and its source is a person named Paul MEDIONI.",
-   "fr": "Le lien ouvre la page de Moïse SAYAC dans l’arbre pierrebenoliel, que les autres ont recopié. On y lit « avant 1755 », et la source est une personne, Paul MEDIONI."
+   "he": "הקישור פותח את הדף של Moïse SAYAC באילן pierrebenoliel, שממנו העתיקו האחרים. שם כתוב \"לפני 1755\", והמקור הוא אחד מבני המשפחה.",
+   "en": "The link opens the page of Moïse SAYAC in the pierrebenoliel tree, which the others copied. It says \"before 1755\", and its source is a relative.",
+   "fr": "Le lien ouvre la page de Moïse SAYAC dans l’arbre pierrebenoliel, que les autres ont recopié. On y lit « avant 1755 », et la source est un membre de la famille."
   }
  },
  {
@@ -5191,15 +5191,17 @@ const DOCS=[
    "fr": "Le 14 février 1877, à deux heures du soir, devant le maire de Misserghin, arrondissement d’Oran, ont comparu Maklouf LASRY, journalier domicilié dans la présente commune, âgé de vingt-trois ans environ, né à Kelaia, Guelman (Maroc) dans le courant de l’année 1854, fils de défunts Sadia LASRY et Sultana Bent Mouchi COHEN, tous deux décédés audit Kelaia, le père il y a seize ans et la mère il y a vingt ans environ, ainsi que le constatent deux actes de notoriété homologués par le tribunal de première instance d’Oran, dressés pour suppléer aux actes de naissance et de décès que le futur n’a pu produire ; et Zahra Bent EL MEDIONI, sans profession, fille légitime et mineure de Chaloum EL MEDIONI, jardinier, et d’Esther SAYAC, ménagère, les trois domiciliés dans la présente commune, née à Oran le seize juillet mil huit cent cinquante-huit, âgée de dix-neuf ans, assistée de son père et de sa mère. Les quatre témoins étaient des voisins de la commune et non des parents."
   },
   "note": {
-   "he": "האקט הזה מאשר מה שעד עכשיו נשען רק על עץ באינטרנט: Zahra, בתם של Chaloum ו-Esther, נולדה באוראן ב-16 ביולי 1858. הוא גם מראה שהמשפחה גרה ב-Misserghin כבר ב-1877, שנתיים לפני שנולד שם Eliaou, ו-Chaloum היה גנן גם אז. שני שטרי הידיעה של החתן נמצאים בבית המשפט באוראן, וזה מקור נוסף לחפש. סיום המעשה, בראש העמוד הימני, מונה ארבעה עדים שאינם קרובי משפחה: Louis JULIA, בעל נכס, בן 47, Louis DELEAU, נפח, בן 36, ועוד שניים, וכותב ששלושת העדים האחרונים חתמו עם ראש העיר, ואילו בני הזוג, הורי הכלה והעד הראשון הצהירו שאינם יודעים לחתום. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "This act proves what until now rested on a tree alone: Zahra, daughter of Chaloum and Esther, was born at Oran on 16 July 1858. It also shows the family living at Misserghin as early as 1877, and Chaloum a gardener then too. The groom’s two acts of notoriety lie with the court at Oran, which is one more source to look for. The closing, at the head of the right-hand page, names four witnesses, none of them kin: Louis JULIA, landowner, 47, Louis DELEAU, smith, 36, and two more, and says that the last three signed with the mayor, while the couple, the bride’s parents and the first witness declared they could not write. Image: ANOM, the French overseas archives.",
-   "fr": "Cet acte prouve ce qui ne reposait jusqu’ici que sur un arbre : Zahra, fille de Chaloum et d’Esther, est née à Oran le 16 juillet 1858. Il montre aussi la famille installée à Misserghin dès 1877, et Chaloum déjà jardinier. Les deux actes de notoriété du marié sont au tribunal d’Oran : une source de plus à chercher. La fin de l’acte, en haut de la page de droite, nomme quatre témoins, aucun parent : Louis JULIA, propriétaire, 47 ans, Louis DELEAU, forgeron, 36 ans, et deux autres, et dit que les trois derniers témoins ont signé avec le maire, tandis que les époux, les père et mère de l’épouse et le premier témoin ont déclaré ne savoir signer. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "האקט הזה מאשר מה שעד עכשיו נשען רק על עץ באינטרנט: Zahra, בתם של Chaloum ו-Esther, נולדה באוראן ב-16 ביולי 1858. הוא גם מראה שהמשפחה גרה ב-Misserghin כבר ב-1877, שנתיים לפני שנולד שם Eliaou, ו-Chaloum היה גנן גם אז. שני שטרי הידיעה של החתן נמצאים בבית המשפט באוראן, וזה מקור נוסף לחפש. סיום המעשה, בראש העמוד הימני, מונה ארבעה עדים שאינם קרובי משפחה: Louis JULIA, בעל נכס, בן 47, Louis DELEAU, נפח, בן 36, ועוד שניים, וכותב ששלושת העדים האחרונים חתמו עם ראש העיר, ואילו בני הזוג, הורי הכלה והעד הראשון הצהירו שאינם יודעים לחתום. צילום: ANOM, ארכיון צרפת שמעבר לים. שני העדים ששמם לא פוענח בקריאה שלנו הם, לפי העץ של pierrebenoliel, ‏Gaëtano Carillo ו-Guier Fénollare, ויש לאמת זאת בתמונה.",
+   "en": "This act proves what until now rested on a tree alone: Zahra, daughter of Chaloum and Esther, was born at Oran on 16 July 1858. It also shows the family living at Misserghin as early as 1877, and Chaloum a gardener then too. The groom’s two acts of notoriety lie with the court at Oran, which is one more source to look for. The closing, at the head of the right-hand page, names four witnesses, none of them kin: Louis JULIA, landowner, 47, Louis DELEAU, smith, 36, and two more, and says that the last three signed with the mayor, while the couple, the bride’s parents and the first witness declared they could not write. Image: ANOM, the French overseas archives. The two witnesses our reading left unnamed are, by the tree of pierrebenoliel, Gaëtano Carillo and Guier Fénollare, to be checked on the picture.",
+   "fr": "Cet acte prouve ce qui ne reposait jusqu’ici que sur un arbre : Zahra, fille de Chaloum et d’Esther, est née à Oran le 16 juillet 1858. Il montre aussi la famille installée à Misserghin dès 1877, et Chaloum déjà jardinier. Les deux actes de notoriété du marié sont au tribunal d’Oran : une source de plus à chercher. La fin de l’acte, en haut de la page de droite, nomme quatre témoins, aucun parent : Louis JULIA, propriétaire, 47 ans, Louis DELEAU, forgeron, 36 ans, et deux autres, et dit que les trois derniers témoins ont signé avec le maire, tandis que les époux, les père et mère de l’épouse et le premier témoin ont déclaré ne savoir signer. Image : ANOM, Archives nationales d’outre-mer. Les deux témoins que notre lecture n’avait pas nommés sont, d’après l’arbre de pierrebenoliel, Gaëtano Carillo et Guier Fénollare, à vérifier sur l’image."
   },
   "people": [
    "zah",
    "mkl",
    "c1a",
-   "c1b"
+   "c1b",
+   "sdy",
+   "suc"
   ],
   "pid": "misserghin"
  },
@@ -7561,7 +7563,7 @@ const DOCS=[
    "en": "ANOM, via Geneanet",
    "fr": "ANOM, via Geneanet"
   },
-  "url": "https://en.geneanet.org/archival-registers/view/327382/9",
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/60e17c2b2ebf4cde2f457f0004c95eb3",
   "title": {
    "he": "תעודת לידה: Moïse BEDDOK, Bou-Tlélis 1903",
    "en": "Birth record: Moïse BEDDOK, Bou-Tlélis 1903",
@@ -7581,7 +7583,14 @@ const DOCS=[
    "mb9",
    "sbd",
    "han"
-  ]
+  ],
+  "geneanet": "https://en.geneanet.org/archival-registers/view/327382/9",
+  "ark": "ark:/61561/60e17c2b2ebf4cde2f457f0004c95eb3",
+  "how": {
+   "fr": "La page d’ANOM ouvre le registre des naissances de Bou-Tlélis pour 1903 (bobine 03S024) ; notre acte y porte le numéro 43. Le lien Geneanet, conservé à côté, s’ouvre directement sur l’acte.",
+   "en": "The ANOM page opens the 1903 birth register of Bou-Tlélis (reel 03S024); our act is no. 43 in it. The Geneanet link, kept beside it, opens straight at the act.",
+   "he": "דף ANOM פותח את פנקס הלידות של Bou-Tlélis לשנת 1903 (סליל 03S024); התעודה שלנו היא מספר 43 בו. קישור Geneanet, שנשמר לצידו, נפתח ישירות על התעודה."
+  }
  },
  {
   "id": "d202",
@@ -8814,11 +8823,7 @@ const DOCS=[
   "conf": "reported",
   "date": "2026",
   "act": "",
-  "place": {
-   "he": "—",
-   "en": "—",
-   "fr": "—"
-  },
+  "place": "",
   "repo": {
    "he": "עדות משפחה",
    "en": "Family testimony",
@@ -10580,6 +10585,90 @@ const DOCS=[
    "fr": "L’acte donne au père quarante-trois ans en avril 1850, soit une naissance vers 1807, là où son acte de décès de 1851 lui en donne quarante-sept, soit vers 1804. Les deux le disent natif d’Oran. Ici il est « maître d’école », un an avant d’être dit « rabbin », et l’un des témoins est lui aussi maître d’école. Le nom de ce témoin, HABITHBOL, est sans doute ABITBOL. Image : ANOM, Archives nationales d’outre-mer.",
    "en": "The act gives the father forty-three in April 1850, so a birth about 1807, where his death act of 1851 gives forty-seven, about 1804. Both call him born at Oran. Here he is a \"maître d’école\", a schoolmaster, a year before the death act calls him a rabbi, and one of the witnesses is a schoolmaster too. That witness’s name, HABITHBOL, is probably ABITBOL. Image: ANOM, the French overseas archives."
   }
+ },
+ {
+  "id": "d285",
+  "kind": "marriage",
+  "conf": "documented",
+  "date": "1957-03-18",
+  "act": "342",
+  "place": "oran",
+  "repo": {
+   "fr": "Collection familiale (livret de famille)",
+   "en": "Family collection (livret de famille)",
+   "he": "אוסף משפחתי (ספר המשפחה)"
+  },
+  "url": "",
+  "img": [
+   "photos/mariage-oran-1957-acte-342.jpg"
+  ],
+  "how": {
+   "fr": "Page du livret de famille conservé dans la famille, photographiée en décembre 2026",
+   "en": "A page of the livret de famille kept in the family, photographed in December 2026",
+   "he": "דף מתוך ספר המשפחה השמור במשפחה, צולם בדצמבר 2026"
+  },
+  "people": [
+   "ge",
+   "sy",
+   "pm",
+   "az",
+   "ra",
+   "cl"
+  ],
+  "title": {
+   "fr": "Extrait de l’acte de mariage nº 342, Oran, 18 mars 1957",
+   "en": "Extract of marriage act no. 342, Oran, 18 March 1957",
+   "he": "תמצית תעודת הנישואין מס׳ 342, ‏Oran, ‏18 במרס 1957"
+  },
+  "transcript": {
+   "fr": "Extrait de l’acte de mariage nº 342. Célébré à Oran (Algérie) le 18 mars 1957 à 16 heures. Époux : MEDIONI, Nehamia Georges, né à Oran (Algérie) le 28 décembre 193[1 ou 2], fils de Messaoud MEDIONI et d’Alice Aziza BENDAHAN. Épouse : BEN MOUHA, Sylviane, née à Oran (Algérie) le 27 novembre 1936, fille de Messaoud BEN MOUHA et de Clotilde ABEKACERA. Les futurs conjoints ont déclaré qu’il n’a pas été fait de contrat de mariage. Acte dressé le 18 mars 1957 à Oran.",
+   "en": "Extract of marriage act no. 342. Celebrated at Oran (Algeria) on 18 March 1957 at 4 pm. Husband: MEDIONI, Nehamia Georges, born at Oran (Algeria) on 28 December 193[1 or 2], son of Messaoud MEDIONI and Alice Aziza BENDAHAN. Wife: BEN MOUHA, Sylviane, born at Oran (Algeria) on 27 November 1936, daughter of Messaoud BEN MOUHA and Clotilde ABEKACERA. The couple declared that no marriage contract had been drawn up. The act was drawn up at Oran on 18 March 1957.",
+   "he": "תמצית תעודת הנישואין מס׳ 342. נערכו ב-Oran שבאלג׳יריה ב-18 במרס 1957 בארבע אחר הצהריים. החתן: MEDIONI, ‏Nehamia Georges, נולד ב-Oran ב-28 בדצמבר 193[1 או 2], בנם של Messaoud MEDIONI ושל Alice Aziza BENDAHAN. הכלה: BEN MOUHA, ‏Sylviane, נולדה ב-Oran ב-27 בנובמבר 1936, בתם של Messaoud BEN MOUHA ושל Clotilde ABEKACERA. בני הזוג הצהירו שלא נערך הסכם ממון. התעודה נרשמה ב-Oran ב-18 במרס 1957."
+  },
+  "note": {
+   "fr": "La famille se souvenait d’un mariage en Algérie, sans savoir dans quelle ville ; l’extrait dit Oran, et donne l’heure, le numéro de l’acte et l’absence de contrat. Le dernier chiffre de l’année de naissance du marié est repassé à la plume et se lit 1931 ou 1932 ; l’acte de décès de 2025 porte 1931, que nous gardons. L’acte écrit le père de la mariée « Messaoud Ben Mouha » : c’est son prénom d’état civil, celui que la famille appelait Raoul.",
+   "en": "The family remembered a marriage in Algeria, but not the city; the extract says Oran, and gives the hour, the act number and that there was no contract. The last digit of the groom’s birth year is written over and reads 1931 or 1932; the death act of 2025 has 1931, which we keep. The act writes the bride’s father “Messaoud Ben Mouha”: that is his civil first name, the man the family called Raoul.",
+   "he": "במשפחה זכרו נישואין באלג׳יריה, אבל לא באיזו עיר; התמצית אומרת Oran, ונותנת את השעה, את מספר התעודה ואת היעדרו של הסכם ממון. הספרה האחרונה בשנת הלידה של החתן נכתבה מחדש על גבי קודמתה ונקראת 1931 או 1932; תעודת הפטירה מ-2025 אומרת 1931, וכך אנו משאירים. התעודה כותבת את שם אביה של הכלה «Messaoud Ben Mouha»: זה שמו במרשם, האיש שבמשפחה קראו לו Raoul."
+  }
+ },
+ {
+  "id": "d287",
+  "kind": "photo",
+  "conf": "likely",
+  "date": "vers 1960",
+  "place": "",
+  "repo": {
+   "fr": "Collection familiale",
+   "en": "Family collection",
+   "he": "אוסף משפחתי"
+  },
+  "url": "",
+  "img": [
+   "photos/messaoud-portrait-recadre.jpg"
+  ],
+  "how": {
+   "fr": "Photographie encadrée conservée dans la famille, avec ses papiers, photographiée en décembre 2026",
+   "en": "A framed photograph kept in the family beside his papers, photographed in December 2026",
+   "he": "תצלום ממוסגר השמור במשפחה לצד מסמכיו, צולם בדצמבר 2026"
+  },
+  "people": [
+   "pm"
+  ],
+  "title": {
+   "fr": "Portrait encadré de Messaoud MEDIONI",
+   "en": "Framed portrait of Messaoud MEDIONI",
+   "he": "תצלום דיוקן ממוסגר של Messaoud MEDIONI"
+  },
+  "transcript": {
+   "fr": "Portrait en noir et blanc d’un homme âgé, en costume sombre, chemise blanche et cravate, les cheveux dégarnis, le visage de face.",
+   "en": "A black and white portrait of an older man in a dark suit, white shirt and tie, balding, facing the camera.",
+   "he": "תצלום דיוקן בשחור-לבן של איש מבוגר בחליפה כהה, חולצה לבנה ועניבה, שׂערו דליל, פניו אל המצלמה."
+  },
+  "note": {
+   "fr": "Le portrait est encadré avec l’attestation des sapeurs-pompiers de 1956 et la médaille de 1945, qui sont à lui. La famille dit que c’est bien lui. La comparaison avec la photographie de mariage de 1926 ne tranche pas : quarante ans séparent les deux images, et rien n’y contredit l’identification.",
+   "en": "The portrait is framed together with the firemen’s attestation of 1956 and the medal of 1945, which are his. The family says it is him. Comparing it with the wedding photograph of 1926 settles nothing either way: forty years lie between the two pictures, and nothing in them contradicts the identification.",
+   "he": "התצלום ממוסגר יחד עם אישור מכבי האש מ-1956 ועם העיטור מ-1945, ששניהם שלו. במשפחה אומרים שזה הוא. ההשוואה לתצלום החתונה מ-1926 אינה מכריעה: ארבעים שנה מפרידות בין שתי התמונות, ואין בהן דבר הסותר את הזיהוי."
+  }
  }
 ];
 const PLACES=[
@@ -12092,6 +12181,12 @@ const PEOPLE=[
    ],
    [
     "d281"
+   ],
+   [
+    "d285"
+   ],
+   [
+    "d287"
    ]
   ],
   "docs": [
@@ -12106,7 +12201,9 @@ const PEOPLE=[
    "d236",
    "d279",
    "d280",
-   "d281"
+   "d281",
+   "d285",
+   "d287"
   ],
   "ext": [
    [
@@ -12321,6 +12418,9 @@ const PEOPLE=[
    ],
    [
     "d236"
+   ],
+   [
+    "d285"
    ]
   ],
   "ext": [
@@ -12336,7 +12436,8 @@ const PEOPLE=[
    "d121",
    "d1",
    "d235",
-   "d236"
+   "d236",
+   "d285"
   ],
   "photo": "photos/alice-aziza-portrait.jpg",
   "burial": {
@@ -13709,16 +13810,16 @@ const PEOPLE=[
      "Sidi-Bel-Abbès, פברואר 1957"
     ],
     [
-     "ילדים",
-     "ארבעה: Paulette 1934, Simone, Sylviane 1936 ו-Jean-Pierre Isaac 1938, לפי עדות המשפחה. תיקו הצבאי מנה ארבעה בינואר 1941"
-    ],
-    [
      "צאצאים",
      "אילן יוחסין מראה ארבעה מילדיו, בלי Sylviane: Jean Pierre Isaac, בת שנשאה אדם בשם ISRAEL, בת שנשאה את Jean SONIGO, וילד רביעי שנפטר ושמו מוסתר, שאולי הוא Sylviane עצמה"
     ],
     [
      "השם MOHA",
      "שני העיתונים ב-1930 קוראים לו Raoul MOHA, בלי \"Ben\", והוא \"הסוחר הנחמד מ-Boukanefis\""
+    ],
+    [
+     "שמו הפרטי במרשם",
+     "Messaoud. תמצית הנישואין של בתו מ-1957 קוראת לו «Messaoud Ben Mouha»; במשפחה אמרו Raoul"
     ]
    ],
    "en": [
@@ -13753,6 +13854,10 @@ const PEOPLE=[
     [
      "The name MOHA",
      "Both newspapers of 1930 call him Raoul MOHA, without the \"Ben\", and \"the likeable shopkeeper of Boukanefis\""
+    ],
+    [
+     "His civil first name",
+     "Messaoud. His daughter’s marriage extract of 1957 calls him “Messaoud Ben Mouha”; the family said Raoul"
     ]
    ],
    "fr": [
@@ -13787,6 +13892,10 @@ const PEOPLE=[
     [
      "Le nom MOHA",
      "Les deux journaux de 1930 l’appellent Raoul MOHA, sans le « Ben », et « le sympathique commerçant de Boukanefis »"
+    ],
+    [
+     "Son prénom d’état civil",
+     "Messaoud. L’extrait de mariage de sa fille, en 1957, l’appelle « Messaoud Ben Mouha » ; la famille disait Raoul"
     ]
    ]
   },
@@ -13826,6 +13935,9 @@ const PEOPLE=[
    ],
    [
     "d181"
+   ],
+   [
+    "d285"
    ]
   ],
   "ext": [
@@ -13848,7 +13960,8 @@ const PEOPLE=[
    "d123",
    "d175",
    "d176",
-   "d181"
+   "d181",
+   "d285"
   ],
   "res": [
    {
@@ -13983,7 +14096,8 @@ const PEOPLE=[
    "d10",
    "d175",
    "d176",
-   "d181"
+   "d181",
+   "d285"
   ],
   "src": [
    [
@@ -14003,6 +14117,9 @@ const PEOPLE=[
    ],
    [
     "d10"
+   ],
+   [
+    "d285"
    ]
   ],
   "res": [
@@ -14043,11 +14160,11 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "28 בדצמבר 1931, מחוז אוראן"
+     "28 בדצמבר 1931, אוראן"
     ],
     [
      "נישואין",
-     "באלג׳יריה, לפי עדות המשפחה; העיר לא ידועה"
+     "18 במרס 1957 בארבע אחר הצהריים, ‏Oran, תעודה מס׳ 342, ללא הסכם ממון"
     ],
     [
      "מעבר לצרפת",
@@ -14064,16 +14181,16 @@ const PEOPLE=[
     [
      "קבורה",
      "טולוז"
+    ],
+    [
+     "תאריך הלידה שלו",
+     "ב-28 בדצמבר; השנה נכתבה מחדש על גבי קודמתה בספר המשפחה ונקראת 1931 או 1932, ותעודת הפטירה מ-2025 אומרת 1931"
     ]
    ],
    "en": [
     [
      "Born",
-     "28 December 1931, department of Oran"
-    ],
-    [
-     "Married",
-     "In Algeria, according to the family; the city is not known"
+     "28 December 1931, Oran"
     ],
     [
      "Move to France",
@@ -14090,16 +14207,24 @@ const PEOPLE=[
     [
      "Buried",
      "Toulouse"
+    ],
+    [
+     "Married",
+     "18 March 1957 at four in the afternoon, Oran, act no. 342, with no marriage contract"
+    ],
+    [
+     "His date of birth",
+     "The 28th of December; the year is written over in the livret de famille and reads 1931 or 1932, and the death act of 2025 has 1931"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "28 décembre 1931, département d’Oran"
+     "28 décembre 1931, Oran"
     ],
     [
      "Mariage",
-     "En Algérie, selon la famille ; ville inconnue"
+     "18 mars 1957 à seize heures, Oran, acte nº 342, sans contrat de mariage"
     ],
     [
      "Départ pour la France",
@@ -14116,13 +14241,17 @@ const PEOPLE=[
     [
      "Inhumation",
      "Toulouse"
+    ],
+    [
+     "Sa date de naissance",
+     "Le 28 décembre ; l’année est repassée à la plume dans le livret de famille et se lit 1931 ou 1932, et l’acte de décès de 2025 porte 1931"
     ]
    ]
   },
   "bio": {
-   "he": "נולד במחוז אוראן ב-28 בדצמבר 1931, כמעט שש שנים אחרי נישואי הוריו. היה בן שמונה כשמשטר וישי ביטל את צו כרמיה מ-1870 באוקטובר 1940 ושלל מיהודי אלג׳יריה את האזרחות הצרפתית. היא הושבה באוקטובר 1943.\nנישא ל-Sylviane BEN MOUHA. לפי עדות המשפחה נישאו באלג׳יריה, במקום שעוד לא ידוע, ובשנת 1962 עברו לצרפת: Sylviane במרץ, והוא הצטרף ביולי. הם הגיעו לטולוז וגרו בה עד סוף חייהם. נפטר בטולוז ב-4 ביולי 2025 ונקבר בה.",
-   "en": "Born in the department of Oran on 28 December 1931, almost six years after his parents’ marriage. He was eight when the Vichy regime abolished the Crémieux decree of 1870 in October 1940, stripping the Jews of Algeria of French citizenship. It was restored in October 1943.\nHe married Sylviane BEN MOUHA. According to the family they married in Algeria, in a place not yet known, and in 1962 they moved to France: Sylviane in March, and he joined in July. They came to Toulouse and lived there for the rest of their lives. He died at Toulouse on 4 July 2025 and is buried there.",
-   "fr": "Né dans le département d’Oran le 28 décembre 1931, près de six ans après le mariage de ses parents. Il a huit ans quand Vichy abroge le décret Crémieux de 1870, en octobre 1940, privant les Juifs d’Algérie de la citoyenneté française. Elle est rétablie en octobre 1943.\nIl épouse Sylviane BEN MOUHA. Selon la famille, ils se sont mariés en Algérie, en un lieu encore inconnu, et sont partis pour la France en 1962 : Sylviane en mars, et lui les a rejoints en juillet. Ils sont arrivés à Toulouse, où ils ont vécu jusqu’à la fin de leur vie. Il meurt à Toulouse le 4 juillet 2025 et y est inhumé."
+   "he": "נולד באוראן ב-28 בדצמבר 1931, כמעט שש שנים אחרי נישואי הוריו. היה בן שמונה כשמשטר וישי ביטל את צו כרמיה מ-1870 באוקטובר 1940 ושלל מיהודי אלג׳יריה את האזרחות הצרפתית. היא הושבה באוקטובר 1943.\nנישא ל-Sylviane BEN MOUHA. הם נישאו באוראן ב-18 במרס 1957, ובשנת 1962 עברו לצרפת: Sylviane במרץ, והוא הצטרף ביולי. הם הגיעו לטולוז וגרו בה עד סוף חייהם. נפטר בטולוז ב-4 ביולי 2025 ונקבר בה.",
+   "en": "Born at Oran on 28 December 1931, almost six years after his parents’ marriage. He was eight when the Vichy regime abolished the Crémieux decree of 1870 in October 1940, stripping the Jews of Algeria of French citizenship. It was restored in October 1943.\nHe married Sylviane BEN MOUHA. They married at Oran on 18 March 1957, and in 1962 they moved to France: Sylviane in March, and he joined in July. They came to Toulouse and lived there for the rest of their lives. He died at Toulouse on 4 July 2025 and is buried there.",
+   "fr": "Né à Oran le 28 décembre 1931, près de six ans après le mariage de ses parents. Il a huit ans quand Vichy abroge le décret Crémieux de 1870, en octobre 1940, privant les Juifs d’Algérie de la citoyenneté française. Elle est rétablie en octobre 1943.\nIl épouse Sylviane BEN MOUHA. Ils se sont mariés à Oran le 18 mars 1957, et sont partis pour la France en 1962 : Sylviane en mars, et lui les a rejoints en juillet. Ils sont arrivés à Toulouse, où ils ont vécu jusqu’à la fin de leur vie. Il meurt à Toulouse le 4 juillet 2025 et y est inhumé."
   },
   "src": [
    [
@@ -14142,6 +14271,9 @@ const PEOPLE=[
    ],
    [
     "d131"
+   ],
+   [
+    "d285"
    ]
   ],
   "ext": [
@@ -14156,7 +14288,8 @@ const PEOPLE=[
    "d82",
    "d79",
    "d131",
-   "d235"
+   "d235",
+   "d285"
   ],
   "photo": "photos/georges-nehamia-portrait.jpg",
   "res": [
@@ -14197,11 +14330,11 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "27 בנובמבר 1936, מחוז אוראן"
+     "27 בנובמבר 1936, ‏Oran"
     ],
     [
      "נישואין",
-     "באלג׳יריה, לפי עדות המשפחה; העיר לא ידועה"
+     "18 במרס 1957 בארבע אחר הצהריים, ‏Oran, תעודה מס׳ 342, ללא הסכם ממון"
     ],
     [
      "מעבר לצרפת",
@@ -14222,20 +14355,12 @@ const PEOPLE=[
     [
      "קבורה",
      "טולוז"
-    ],
-    [
-     "אחים ואחיות",
-     "Paulette הבכורה, Simone, ו-Jean-Pierre Isaac, לפי עדות המשפחה"
     ]
    ],
    "en": [
     [
      "Born",
-     "27 November 1936, department of Oran"
-    ],
-    [
-     "Married",
-     "In Algeria, according to the family; the city is not known"
+     "27 November 1936, Oran"
     ],
     [
      "Move to France",
@@ -14260,16 +14385,20 @@ const PEOPLE=[
     [
      "Brothers and sisters",
      "Paulette the eldest, Simone, and Jean Pierre Isaac, according to the family"
+    ],
+    [
+     "Married",
+     "18 March 1957 at four in the afternoon, Oran, act no. 342, with no marriage contract"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "27 novembre 1936, département d’Oran"
+     "27 novembre 1936, Oran"
     ],
     [
      "Mariage",
-     "En Algérie, selon la famille ; ville inconnue"
+     "18 mars 1957 à seize heures, Oran, acte nº 342, sans contrat de mariage"
     ],
     [
      "Départ pour la France",
@@ -14298,9 +14427,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "נולדה במחוז אוראן ב-27 בנובמבר 1936, בתם של Raoul BEN MOUHA ו-Clothilde ABEKACERA. במשפחה נקראה ביה. הייתה בת שלוש כשנשללה אזרחותם של יהודי אלג׳יריה, ובת שש כשהושבה. אביה נפטר כשהייתה בת עשרים.\nנישאה ל-Georges MEDIONI. לפי עדות המשפחה נישאו באלג׳יריה, במקום שעוד לא ידוע, והיא עברה לצרפת במרץ 1962; בעלה הצטרף ביולי. הם הגיעו לטולוז וגרו בה עד סוף חייהם. נפטרה ב-Saint-Orens-de-Gameville ב-22 באוקטובר 2025, שלושה חודשים וחצי אחרי בעלה, ונקברה בטולוז.",
-   "en": "Born in the department of Oran on 27 November 1936, daughter of Raoul BEN MOUHA and Clothilde ABEKACERA. The family called her Biya. She was three when the Jews of Algeria lost their citizenship and six when it was restored. Her father died when she was twenty.\nShe married Georges MEDIONI. According to the family they married in Algeria, in a place not yet known, and she moved to France in March 1962; her husband joined in July. They came to Toulouse and lived there for the rest of their lives. She died at Saint-Orens-de-Gameville on 22 October 2025, three and a half months after her husband, and is buried at Toulouse.",
-   "fr": "Née dans le département d’Oran le 27 novembre 1936, fille de Raoul BEN MOUHA et de Clothilde ABEKACERA. La famille l’appelait Biya. Elle a trois ans quand les Juifs d’Algérie perdent la citoyenneté, six quand elle est rétablie. Son père meurt quand elle a vingt ans.\nElle épouse Georges MEDIONI. Selon la famille, ils se sont mariés en Algérie, en un lieu encore inconnu, et elle est partie pour la France en mars 1962 ; son mari l’a rejointe en juillet. Ils sont arrivés à Toulouse, où ils ont vécu jusqu’à la fin de leur vie. Elle meurt à Saint-Orens-de-Gameville le 22 octobre 2025, trois mois et demi après son mari, et est inhumée à Toulouse."
+   "he": "נולדה באוראן ב-27 בנובמבר 1936, בתם של Raoul BEN MOUHA ו-Clothilde ABEKACERA. במשפחה נקראה ביה. הייתה בת שלוש כשנשללה אזרחותם של יהודי אלג׳יריה, ובת שש כשהושבה. אביה נפטר כשהייתה בת עשרים.\nנישאה ל-Georges MEDIONI. הם נישאו באוראן ב-18 במרס 1957, והיא עברה לצרפת במרץ 1962; בעלה הצטרף ביולי. הם הגיעו לטולוז וגרו בה עד סוף חייהם. נפטרה ב-Saint-Orens-de-Gameville ב-22 באוקטובר 2025, שלושה חודשים וחצי אחרי בעלה, ונקברה בטולוז.",
+   "en": "Born at Oran on 27 November 1936, daughter of Raoul BEN MOUHA and Clothilde ABEKACERA. The family called her Biya. She was three when the Jews of Algeria lost their citizenship and six when it was restored. Her father died when she was twenty.\nShe married Georges MEDIONI. They married at Oran on 18 March 1957, and she moved to France in March 1962; her husband joined in July. They came to Toulouse and lived there for the rest of their lives. She died at Saint-Orens-de-Gameville on 22 October 2025, three and a half months after her husband, and is buried at Toulouse.",
+   "fr": "Née à Oran le 27 novembre 1936, fille de Raoul BEN MOUHA et de Clothilde ABEKACERA. La famille l’appelait Biya. Elle a trois ans quand les Juifs d’Algérie perdent la citoyenneté, six quand elle est rétablie. Son père meurt quand elle a vingt ans.\nElle épouse Georges MEDIONI. Ils se sont mariés à Oran le 18 mars 1957, et elle est partie pour la France en mars 1962 ; son mari l’a rejointe en juillet. Ils sont arrivés à Toulouse, où ils ont vécu jusqu’à la fin de leur vie. Elle meurt à Saint-Orens-de-Gameville le 22 octobre 2025, trois mois et demi après son mari, et est inhumée à Toulouse."
   },
   "src": [
    [
@@ -14320,6 +14449,9 @@ const PEOPLE=[
    ],
    [
     "d132"
+   ],
+   [
+    "d285"
    ]
   ],
   "ext": [
@@ -14334,7 +14466,8 @@ const PEOPLE=[
    "d79",
    "d92",
    "d123",
-   "d132"
+   "d132",
+   "d285"
   ],
   "photo": "photos/sylviane-portrait.jpg",
   "res": [
@@ -17069,6 +17202,10 @@ const PEOPLE=[
     [
      "שנת הפטירה",
      "הנתונים שלנו נותנים 1943, ועץ של Adolphe TORDJMAN נותן 1907. אף אחת מהשתיים אינה מתועדת בתעודה, וצריך למצוא את תעודת הפטירה"
+    ],
+    [
+     "בתעודה מ-1887",
+     "הפקיד כותב את שמה «Médioni Zorah», ללא מקצוע, מתגוררת עם בעלה"
     ]
    ],
    "en": [
@@ -17091,6 +17228,10 @@ const PEOPLE=[
     [
      "The year of death",
      "our data gives 1943 and Adolphe TORDJMAN’s tree 1907. Neither rests on an act; the death record is still to be found"
+    ],
+    [
+     "In the 1887 act",
+     "The clerk writes her name “Médioni Zorah”, without profession, living with her husband"
     ]
    ],
    "fr": [
@@ -17113,6 +17254,10 @@ const PEOPLE=[
     [
      "L’année du décès",
      "nos données donnent 1943 et l’arbre d’Adolphe TORDJMAN 1907. Aucune des deux ne repose sur un acte ; l’acte de décès reste à trouver"
+    ],
+    [
+     "Dans l’acte de 1887",
+     "Le clerc écrit son nom « Médioni Zorah », sans profession, domiciliée avec son mari"
     ]
    ]
   },
@@ -17212,6 +17357,14 @@ const PEOPLE=[
     [
      "פטירה",
      "1942, לפי עץ של Adolphe TORDJMAN בלבד"
+    ],
+    [
+     "בתעודה מ-1887",
+     "בלידת Chaloum: פועל יומי, בן שלושים וארבע, מתגורר ב-Misserghin, ומכאן שנולד בסביבות 1853"
+    ],
+    [
+     "הוריו",
+     "Sadia LASRY ו-Sultana Bent Mouchi COHEN, שניהם נפטרו ב-Kelaïa Guelman לפני נישואיו, כדברי תעודת הנישואין שלו מ-1877"
     ]
    ],
    "en": [
@@ -17234,6 +17387,14 @@ const PEOPLE=[
     [
      "Death",
      "1942, by Adolphe TORDJMAN’s tree alone"
+    ],
+    [
+     "In the 1887 act",
+     "At Chaloum’s birth, day labourer, thirty-four, living at Misserghin, which puts his own birth about 1853"
+    ],
+    [
+     "His parents",
+     "Sadia LASRY and Sultana Bent Mouchi COHEN, both dead at Kelaïa Guelman before his marriage, as his marriage act of 1877 says"
     ]
    ],
    "fr": [
@@ -17256,6 +17417,14 @@ const PEOPLE=[
     [
      "Décès",
      "1942, d’après le seul arbre d’Adolphe TORDJMAN"
+    ],
+    [
+     "Dans l’acte de 1887",
+     "À la naissance de Chaloum, journalier, trente-quatre ans, domicilié à Misserghin, ce qui le fait naître vers 1853"
+    ],
+    [
+     "Ses parents",
+     "Sadia LASRY et Sultana Bent Mouchi COHEN, tous deux morts à Kelaïa Guelman avant son mariage, comme le dit son acte de mariage de 1877"
     ]
    ]
   },
@@ -17284,6 +17453,10 @@ const PEOPLE=[
    [
     "d17"
    ]
+  ],
+  "parents": [
+   "sdy",
+   "suc"
   ],
   "res": [
    {
@@ -17493,7 +17666,7 @@ const PEOPLE=[
   "conf": "documented",
   "id": "chl",
   "name": "Chaloum LASRY",
-  "life": "1887–?",
+  "life": "1887–1916",
   "parents": [
    "mkl",
    "zah"
@@ -17506,7 +17679,7 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "19 בדצמבר 1887, Misserghin"
+     "19 בדצמבר 1887 בשעה עשר בבוקר, Misserghin, תעודה 64"
     ],
     [
      "עיסוק",
@@ -17514,13 +17687,17 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "1916, לפי עץ של Adolphe TORDJMAN בלבד; בן עשרים ותשע, בשנות המלחמה, ולכן כדאי לחפש אותו ברשומות הנופלים"
+     "1916, Oran, בגיל עשרים ותשע. אחד עשר עצים מוסרים שנפטר ב-Oran ולא בחזית, ולכן הכיוון של נופלי המלחמה נחלש; התעודה טרם נמצאה"
+    ],
+    [
+     "נישואין",
+     "בסביבות 1907, עם Pierrette Félicité Léonie TERRIER (1883-1972), לפי העצים"
     ]
    ],
    "en": [
     [
      "Born",
-     "19 December 1887, Misserghin"
+     "19 December 1887 at ten in the morning, Misserghin, act 64"
     ],
     [
      "Occupation",
@@ -17528,13 +17705,17 @@ const PEOPLE=[
     ],
     [
      "Death",
-     "1916, by Adolphe TORDJMAN’s tree alone; at twenty-nine, in the war years, so he is worth looking for among the war dead"
+     "1916, Oran, aged twenty-nine. Eleven trees give his death at Oran and not at the front, so the trail of the war dead grows weaker; the act is still to be found"
+    ],
+    [
+     "Marriage",
+     "About 1907, to Pierrette Félicité Léonie TERRIER (1883-1972), by the trees"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "19 décembre 1887, Misserghin"
+     "19 décembre 1887 à dix heures du matin, Misserghin, acte 64"
     ],
     [
      "Profession",
@@ -17542,7 +17723,11 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "1916, d’après le seul arbre d’Adolphe TORDJMAN ; à vingt-neuf ans, en pleine guerre, ce qui invite à le chercher parmi les morts pour la France"
+     "1916, Oran, à vingt-neuf ans. Onze arbres le donnent mort à Oran et non au front, si bien que la piste des morts pour la France s’éloigne ; l’acte reste à trouver"
+    ],
+    [
+     "Mariage",
+     "Vers 1907, avec Pierrette Félicité Léonie TERRIER (1883-1972), d’après les arbres"
     ]
    ]
   },
@@ -17560,6 +17745,13 @@ const PEOPLE=[
     "d60",
     ""
    ]
+  ],
+  "spouse": [
+   "ptr"
+  ],
+  "children": [
+   "jl8",
+   "jj8"
   ]
  },
  {
@@ -19266,7 +19458,7 @@ const PEOPLE=[
    "d161"
   ],
   "spouse": [
-   "chb"
+   "cb9"
   ]
  },
  {
@@ -22189,7 +22381,7 @@ const PEOPLE=[
     ],
     [
      "לידה, מתוך עצי משפחה",
-     "ארבעה עצים כותבים \"לפני 1755\", אבל כולם העתיקו זה מזה, והראשון נשען על אדם בשם Paul MEDIONI ולא על תעודה"
+     "ארבעה עצים כותבים \"לפני 1755\", אבל כולם העתיקו זה מזה, והראשון נשען על אחד מבני המשפחה ולא על תעודה"
     ]
    ],
    "en": [
@@ -22203,7 +22395,7 @@ const PEOPLE=[
     ],
     [
      "Birth, from family trees",
-     "Four trees write “before 1755”, but each copied the one before it, and the first rests on a person named Paul MEDIONI and not on a record"
+     "Four trees write “before 1755”, but each copied the one before it, and the first rests on a relative and not on a record"
     ]
    ],
    "fr": [
@@ -22217,7 +22409,7 @@ const PEOPLE=[
     ],
     [
      "Naissance, d’après des arbres",
-     "Quatre arbres portent « avant 1755 », mais chacun a copié le précédent, et le premier repose sur une personne nommée Paul MEDIONI et non sur un acte"
+     "Quatre arbres portent « avant 1755 », mais chacun a copié le précédent, et le premier repose sur un membre de la famille et non sur un acte"
     ]
    ]
   },
@@ -25595,50 +25787,6 @@ const PEOPLE=[
   "docs": []
  },
  {
-  "id": "chb",
-  "row": "gg",
-  "gen": "gg",
-  "name": "Chaloum BEDDOH",
-  "life": "",
-  "conf": "likely",
-  "src": [
-   [
-    "d143"
-   ]
-  ],
-  "ext": [],
-  "parents": [],
-  "spouse": [
-   "esm"
-  ],
-  "f": {
-   "he": [
-    [
-     "נישואין",
-     "בעלה של Esther MEDIONI, ילידת 1896"
-    ]
-   ],
-   "en": [
-    [
-     "Married",
-     "Husband of Esther MEDIONI, born 1896"
-    ]
-   ],
-   "fr": [
-    [
-     "Mariage",
-     "Époux d’Esther MEDIONI, née en 1896"
-    ]
-   ]
-  },
-  "bio": {
-   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
-   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
-   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
-  },
-  "docs": []
- },
- {
   "id": "emm",
   "row": "gp",
   "gen": "gp",
@@ -28208,6 +28356,7 @@ const PEOPLE=[
    "d236",
    "d235"
   ],
+  "children": [],
   "res": [
    {
     "s": [
@@ -28248,6 +28397,10 @@ const PEOPLE=[
     [
      "פטירה",
      "27 בינואר 2023, Le Port-Marly"
+    ],
+    [
+     "נישואיה",
+     "Émile BENTATA, שנפטר בערך ב-1961 ב-Oran, לפי רשימה של המשפחה; אחר כך נישאה שנית"
     ]
    ],
    "en": [
@@ -28258,6 +28411,10 @@ const PEOPLE=[
     [
      "Death",
      "27 January 2023, Le Port-Marly"
+    ],
+    [
+     "Her marriages",
+     "Émile BENTATA, dead about 1961 at Oran, by a family list; she married again"
     ]
    ],
    "fr": [
@@ -28268,6 +28425,10 @@ const PEOPLE=[
     [
      "Décès",
      "27 janvier 2023, Le Port-Marly"
+    ],
+    [
+     "Ses mariages",
+     "Émile BENTATA, mort vers 1961 à Oran, d’après une liste de la famille ; elle s’est remariée"
     ]
    ]
   },
@@ -28324,18 +28485,30 @@ const PEOPLE=[
     [
      "מן הרשימה",
      "הילדה הרביעית; מתה בגיל שלוש"
+    ],
+    [
+     "שנותיה",
+     "נולדה בערך ב-1935 ב-Oran ונפטרה בערך ב-1937, לפי רשימה של המשפחה; במשפחה זוכרים ילדה שמתה בגיל שלוש"
     ]
    ],
    "en": [
     [
      "From the list",
      "The fourth child; died at the age of three"
+    ],
+    [
+     "Her years",
+     "Born about 1935 at Oran, dead about 1937, by a family list; the family remembers a child who died at three"
     ]
    ],
    "fr": [
     [
      "De la liste",
      "La quatrième enfant ; morte à trois ans"
+    ],
+    [
+     "Ses années",
+     "Née vers 1935 à Oran, morte vers 1937, d’après une liste de la famille ; la famille se souvient d’une enfant morte à trois ans"
     ]
    ]
   },
@@ -31968,7 +32141,9 @@ const PEOPLE=[
    "han",
    "sbd"
   ],
-  "spouse": [],
+  "spouse": [
+   "esm"
+  ],
   "children": [],
   "docs": [],
   "src": [],
@@ -31981,7 +32156,7 @@ const PEOPLE=[
     ],
     [
      "נישואין",
-     "1920, עם Esther MEDIONI"
+     "1920, עם Esther MEDIONI, ילידת 1896 ב-Misserghin"
     ],
     [
      "פטירה",
@@ -31989,7 +32164,7 @@ const PEOPLE=[
     ],
     [
      "מניין זה",
-     "עצים של dgordon ושל giraudetfort; התעודות עוד לא נקראו"
+     "העצים של dgordon ושל giraudetfort; התעודות טרם נקראו. בעלה של Esther MEDIONI ובנם של Salomon ו-Hanna היו שתי רשומות: אותה אישה, ילידת אותה שנה, מאחדת אותן, וזה סביר אך לא מוכח."
     ]
    ],
    "fr": [
@@ -31999,7 +32174,7 @@ const PEOPLE=[
     ],
     [
      "Mariage",
-     "1920, avec Esther MEDIONI"
+     "1920, avec Esther MEDIONI, née en 1896 à Misserghin"
     ],
     [
      "Décès",
@@ -32007,7 +32182,7 @@ const PEOPLE=[
     ],
     [
      "D’où cela vient",
-     "les arbres de dgordon et de giraudetfort ; les actes n’ont pas encore été lus"
+     "Les arbres de dgordon et de giraudetfort ; les actes n’ont pas encore été lus. Le mari d’Esther MEDIONI et le fils de Salomon et Hanna étaient deux fiches : la même épouse, née la même année, les réunit, ce qui reste probable et non prouvé."
     ]
    ],
    "en": [
@@ -32017,7 +32192,7 @@ const PEOPLE=[
     ],
     [
      "Marriage",
-     "1920, to Esther MEDIONI"
+     "1920, to Esther MEDIONI, born 1896 at Misserghin"
     ],
     [
      "Death",
@@ -32025,7 +32200,7 @@ const PEOPLE=[
     ],
     [
      "Where this comes from",
-     "the trees of dgordon and giraudetfort; the acts have not been read yet"
+     "The trees of dgordon and of giraudetfort; the acts have not been read yet. The husband of Esther MEDIONI and the son of Salomon and Hanna stood as two people: the same wife, born in the same year, joins them, which is likely and not proven."
     ]
    ]
   },
@@ -32055,11 +32230,11 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1898, Bou-Tlélis"
+     "9 במרץ 1898, Bou-Tlélis"
     ],
     [
      "פטירה",
-     "1924, אוראן, בן עשרים ושש"
+     "4 בנובמבר 1924, Oran, בגיל עשרים ושש"
     ],
     [
      "מניין זה",
@@ -32069,11 +32244,11 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "1898, Bou-Tlélis"
+     "9 mars 1898, Bou-Tlélis"
     ],
     [
      "Décès",
-     "1924, Oran, à vingt-six ans"
+     "4 novembre 1924, Oran, à vingt-six ans"
     ],
     [
      "D’où cela vient",
@@ -32083,11 +32258,11 @@ const PEOPLE=[
    "en": [
     [
      "Birth",
-     "1898, Bou-Tlélis"
+     "9 March 1898, Bou-Tlélis"
     ],
     [
      "Death",
-     "1924, Oran, at twenty-six"
+     "4 November 1924, Oran, aged twenty-six"
     ],
     [
      "Where this comes from",
@@ -32121,11 +32296,11 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1901, Bou-Tlélis"
+     "3 בנובמבר 1901, Bou-Tlélis"
     ],
     [
      "נישואין",
-     "1928, עם Abraham BEDDOK"
+     "29 באוגוסט 1928, Oran, עם Abraham BEDDOK, יליד 1898"
     ],
     [
      "מניין זה",
@@ -32135,11 +32310,11 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "1901, Bou-Tlélis"
+     "3 novembre 1901, Bou-Tlélis"
     ],
     [
      "Mariage",
-     "1928, avec Abraham BEDDOK"
+     "29 août 1928, Oran, avec Abraham BEDDOK, né en 1898"
     ],
     [
      "D’où cela vient",
@@ -32149,11 +32324,11 @@ const PEOPLE=[
    "en": [
     [
      "Birth",
-     "1901, Bou-Tlélis"
+     "3 November 1901, Bou-Tlélis"
     ],
     [
      "Marriage",
-     "1928, to Abraham BEDDOK"
+     "29 August 1928, Oran, to Abraham BEDDOK, born 1898"
     ],
     [
      "Where this comes from",
@@ -32904,6 +33079,504 @@ const PEOPLE=[
    "fr": "Épouse de Raymond EL MEDIONI.",
    "en": "The wife of Raymond EL MEDIONI."
   }
+ },
+ {
+  "id": "ptr",
+  "name": "Pierrette Félicité Léonie TERRIER",
+  "life": "1883–1972",
+  "gen": "gg",
+  "row": "gg",
+  "conf": "reported",
+  "parents": [],
+  "spouse": [
+   "chl"
+  ],
+  "children": [
+   "jl8",
+   "jj8"
+  ],
+  "bio": {
+   "fr": "Femme de Chaloum LASRY, le fils aîné de Zahra MEDIONI. Les arbres la font naître en 1883 et mourir en 1972, et elle a eu deux enfants de lui, Jacques et Julie Joffrette, avant de se remarier.",
+   "en": "The wife of Chaloum LASRY, eldest son of Zahra MEDIONI. The trees have her born in 1883 and dead in 1972; she had two children by him, Jacques and Julie Joffrette, and married again afterwards.",
+   "he": "אשתו של Chaloum LASRY, בנה הבכור של Zahra MEDIONI. בעצים היא נולדה ב-1883 ונפטרה ב-1972, ונולדו לה ממנו שני ילדים, Jacques ו-Julie Joffrette, ואחר כך נישאה שנית."
+  },
+  "f": {
+   "fr": [
+    [
+     "Mariage",
+     "Vers 1907, avec Chaloum LASRY, mort en 1916"
+    ],
+    [
+     "D’où cela vient",
+     "Onze arbres sur Geneanet, dont ceux de pierrebenoliel, de vtaisne et de stefterrier1973 ; aucun acte lu"
+    ]
+   ],
+   "en": [
+    [
+     "Marriage",
+     "About 1907, to Chaloum LASRY, who died in 1916"
+    ],
+    [
+     "Where this comes from",
+     "Eleven trees on Geneanet, among them those of pierrebenoliel, vtaisne and stefterrier1973; no act read"
+    ]
+   ],
+   "he": [
+    [
+     "נישואין",
+     "בסביבות 1907, עם Chaloum LASRY, שנפטר ב-1916"
+    ],
+    [
+     "מניין זה",
+     "אחד עשר עצים ב-Geneanet, ובהם של pierrebenoliel, של vtaisne ושל stefterrier1973; לא נקראה תעודה"
+    ]
+   ]
+  },
+  "src": [],
+  "docs": []
+ },
+ {
+  "id": "jl8",
+  "name": "Jacques LASRY",
+  "life": "1908–1975",
+  "gen": "gp",
+  "row": "gp",
+  "conf": "reported",
+  "parents": [
+   "chl",
+   "ptr"
+  ],
+  "spouse": [
+   "hak"
+  ],
+  "children": [],
+  "bio": {
+   "fr": "Fils de Chaloum LASRY et de Pierrette TERRIER, né en 1908. Les arbres le disent carrossier et le font mourir en 1975.",
+   "en": "The son of Chaloum LASRY and Pierrette TERRIER, born in 1908. The trees call him a coachbuilder and have him dying in 1975.",
+   "he": "בנם של Chaloum LASRY ושל Pierrette TERRIER, נולד ב-1908. בעצים הוא בונה מרכבים, ונפטר ב-1975."
+  },
+  "f": {
+   "fr": [
+    [
+     "Naissance",
+     "14 mars 1908, Sidi-Chami"
+    ],
+    [
+     "Profession",
+     "Carrossier"
+    ],
+    [
+     "Mariage",
+     "5 avril 1933, Oran, avec Henriette AKRICHE"
+    ],
+    [
+     "Décès",
+     "23 septembre 1975, Saint-Denis, à soixante-sept ans"
+    ],
+    [
+     "D’où cela vient",
+     "Les arbres de pierrebenoliel, de mdforib et de vtaisne ; aucun acte lu"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "14 March 1908, Sidi-Chami"
+    ],
+    [
+     "Occupation",
+     "Coachbuilder"
+    ],
+    [
+     "Marriage",
+     "5 April 1933, Oran, to Henriette AKRICHE"
+    ],
+    [
+     "Death",
+     "23 September 1975, Saint-Denis, aged sixty-seven"
+    ],
+    [
+     "Where this comes from",
+     "The trees of pierrebenoliel, mdforib and vtaisne; no act read"
+    ]
+   ],
+   "he": [
+    [
+     "לידה",
+     "14 במרץ 1908, Sidi-Chami"
+    ],
+    [
+     "מקצוע",
+     "בונה מרכבים"
+    ],
+    [
+     "נישואין",
+     "5 באפריל 1933, Oran, עם Henriette AKRICHE"
+    ],
+    [
+     "פטירה",
+     "23 בספטמבר 1975, Saint-Denis, בגיל שישים ושבע"
+    ],
+    [
+     "מניין זה",
+     "העצים של pierrebenoliel, של mdforib ושל vtaisne; לא נקראה תעודה"
+    ]
+   ]
+  },
+  "src": [],
+  "docs": []
+ },
+ {
+  "id": "jj8",
+  "name": "Julie Joffrette LASRY",
+  "life": "1915–1978",
+  "gen": "gp",
+  "row": "gp",
+  "conf": "reported",
+  "parents": [
+   "chl",
+   "ptr"
+  ],
+  "spouse": [],
+  "children": [],
+  "bio": {
+   "fr": "Fille de Chaloum LASRY et de Pierrette TERRIER, née en 1915, morte en 1978 d’après les arbres.",
+   "en": "The daughter of Chaloum LASRY and Pierrette TERRIER, born in 1915 and dead in 1978 by the trees.",
+   "he": "בתם של Chaloum LASRY ושל Pierrette TERRIER, נולדה ב-1915 ונפטרה ב-1978 לפי העצים."
+  },
+  "f": {
+   "fr": [
+    [
+     "Naissance",
+     "1915, du vivant de son père, mort l’année suivante"
+    ],
+    [
+     "Décès",
+     "1978"
+    ],
+    [
+     "D’où cela vient",
+     "Les mêmes arbres ; aucun acte lu"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "1915, in her father’s lifetime; he died the next year"
+    ],
+    [
+     "Death",
+     "1978"
+    ],
+    [
+     "Where this comes from",
+     "The same trees; no act read"
+    ]
+   ],
+   "he": [
+    [
+     "לידה",
+     "1915, בחיי אביה, שנפטר בשנה שלאחר מכן"
+    ],
+    [
+     "פטירה",
+     "1978"
+    ],
+    [
+     "מניין זה",
+     "אותם עצים; לא נקראה תעודה"
+    ]
+   ]
+  },
+  "src": [],
+  "docs": []
+ },
+ {
+  "id": "hak",
+  "name": "Henriette AKRICHE",
+  "life": "1909–1988",
+  "gen": "gp",
+  "row": "gp",
+  "conf": "reported",
+  "parents": [],
+  "spouse": [
+   "jl8"
+  ],
+  "children": [],
+  "bio": {
+   "fr": "Femme de Jacques LASRY, née en 1909 et morte en 1988 d’après les arbres.",
+   "en": "The wife of Jacques LASRY, born in 1909 and dead in 1988 by the trees.",
+   "he": "אשתו של Jacques LASRY, נולדה ב-1909 ונפטרה ב-1988 לפי העצים."
+  },
+  "f": {
+   "fr": [
+    [
+     "Mariage",
+     "5 avril 1933, Oran, avec Jacques LASRY"
+    ],
+    [
+     "D’où cela vient",
+     "L’arbre de pierrebenoliel ; aucun acte lu"
+    ]
+   ],
+   "en": [
+    [
+     "Marriage",
+     "5 April 1933, Oran, to Jacques LASRY"
+    ],
+    [
+     "Where this comes from",
+     "The tree of pierrebenoliel; no act read"
+    ]
+   ],
+   "he": [
+    [
+     "נישואין",
+     "5 באפריל 1933, Oran, עם Jacques LASRY"
+    ],
+    [
+     "מניין זה",
+     "העץ של pierrebenoliel; לא נקראה תעודה"
+    ]
+   ]
+  },
+  "src": [],
+  "docs": []
+ },
+ {
+  "id": "sdy",
+  "name": "Sadia LASRY",
+  "life": "~1830–~1861",
+  "gen": "g6",
+  "row": "g6",
+  "conf": "documented",
+  "parents": [],
+  "spouse": [
+   "suc"
+  ],
+  "children": [
+   "mkl",
+   "sid"
+  ],
+  "docs": [
+   "d145"
+  ],
+  "bio": {
+   "fr": "Père de Maklouf LASRY. Il vivait à Kelaïa Guelman, au Maroc, et il était mort depuis seize ans quand son fils s’est marié à Misserghin en 1877 ; son décès et celui de sa femme ont été établis devant le tribunal d’Oran par deux actes de notoriété.",
+   "en": "The father of Maklouf LASRY. He lived at Kelaïa Guelman in Morocco and had been dead sixteen years when his son married at Misserghin in 1877; his death and his wife’s were established before the court of Oran by two acts of notoriety.",
+   "he": "אביו של Maklouf LASRY. הוא חי ב-Kelaïa Guelman שבמרוקו, ובעת נישואי בנו ב-Misserghin ב-1877 כבר נפטר שש עשרה שנה קודם לכן; פטירתו ופטירת אשתו הוכחו בבית המשפט ב-Oran בשני תצהירי ידיעה."
+  },
+  "f": {
+   "fr": [
+    [
+     "Décès",
+     "Vers 1861, à Kelaïa Guelman, au Maroc : « il y a seize ans », dit l’acte de mariage de son fils en 1877"
+    ],
+    [
+     "Famille",
+     "Père de Maklouf LASRY, qui épousa Zahra MEDIONI en 1877"
+    ],
+    [
+     "Son nom dans l’acte",
+     "Le clerc de 1877 écrit « Sadie Lasry » ; les arbres écrivent Sadia"
+    ],
+    [
+     "D’où cela vient",
+     "L’acte de mariage de 1877 le nomme, « fils de défunts Sadia Lasry et Sultana Bent Mouchi Cohen », et renvoie à deux actes de notoriété homologués par le tribunal d’Oran. L’arbre de pierrebenoliel le fait naître en 1830 et mourir en 1865 ; l’acte, lui, place sa mort vers 1861"
+    ]
+   ],
+   "en": [
+    [
+     "Death",
+     "About 1861, at Kelaïa Guelman in Morocco: “sixteen years ago”, says his son’s marriage act of 1877"
+    ],
+    [
+     "Family",
+     "Father of Maklouf LASRY, who married Zahra MEDIONI in 1877"
+    ],
+    [
+     "His name in the act",
+     "The clerk of 1877 writes “Sadie Lasry”; the trees write Sadia"
+    ],
+    [
+     "Where this comes from",
+     "The marriage act of 1877 names him, “son of the late Sadia Lasry and Sultana Bent Mouchi Cohen”, and points to two acts of notoriety approved by the court of Oran. The tree of pierrebenoliel has him born in 1830 and dead in 1865; the act puts his death about 1861"
+    ]
+   ],
+   "he": [
+    [
+     "פטירה",
+     "בסביבות 1861, ב-Kelaïa Guelman שבמרוקו: «לפני שש עשרה שנה», אומרת תעודת הנישואין של בנו מ-1877"
+    ],
+    [
+     "משפחה",
+     "אביו של Maklouf LASRY, שנשא את Zahra MEDIONI ב-1877"
+    ],
+    [
+     "שמו בתעודה",
+     "הפקיד ב-1877 כותב «Sadie Lasry»; בעצים כותבים Sadia"
+    ],
+    [
+     "מניין זה",
+     "תעודת הנישואין מ-1877 מזכירה אותו, «בנם של המנוחים Sadia Lasry ו-Sultana Bent Mouchi Cohen», ומפנה לשני תצהירי ידיעה שאושרו בבית המשפט ב-Oran. בעץ של pierrebenoliel הוא נולד ב-1830 ונפטר ב-1865; התעודה מציבה את פטירתו בסביבות 1861"
+    ]
+   ]
+  },
+  "src": [
+   [
+    "d145"
+   ]
+  ]
+ },
+ {
+  "id": "suc",
+  "name": "Sultana COHEN",
+  "life": "?–~1857",
+  "gen": "g6",
+  "row": "g6",
+  "conf": "documented",
+  "parents": [],
+  "spouse": [
+   "sdy"
+  ],
+  "children": [
+   "mkl",
+   "sid"
+  ],
+  "docs": [
+   "d145"
+  ],
+  "bio": {
+   "fr": "Mère de Maklouf LASRY, fille de Mouchi COHEN. L’acte de mariage de son fils, en 1877, l’appelle « Sultana Bent Mouchi Cohen » et la dit morte à Kelaïa Guelman une vingtaine d’années plus tôt.",
+   "en": "The mother of Maklouf LASRY, daughter of Mouchi COHEN. Her son’s marriage act of 1877 calls her “Sultana Bent Mouchi Cohen” and says she died at Kelaïa Guelman about twenty years earlier.",
+   "he": "אמו של Maklouf LASRY, בתו של Mouchi COHEN. תעודת הנישואין של בנה מ-1877 קוראת לה «Sultana Bent Mouchi Cohen» ואומרת שנפטרה ב-Kelaïa Guelman כעשרים שנה קודם לכן."
+  },
+  "f": {
+   "fr": [
+    [
+     "Famille",
+     "Mère de Maklouf LASRY"
+    ],
+    [
+     "Décès",
+     "Vers 1857, à Kelaïa Guelman, au Maroc : « il y a vingt ans environ », dit l’acte de 1877"
+    ],
+    [
+     "Son père",
+     "L’acte l’appelle « Sultana Bent Mouchi Cohen » : fille de Mouchi (Moïse) COHEN"
+    ],
+    [
+     "D’où cela vient",
+     "L’acte de mariage de son fils, Misserghin, 14 février 1877"
+    ]
+   ],
+   "en": [
+    [
+     "Family",
+     "Mother of Maklouf LASRY"
+    ],
+    [
+     "Death",
+     "About 1857, at Kelaïa Guelman in Morocco: “about twenty years ago”, says the act of 1877"
+    ],
+    [
+     "Her father",
+     "The act calls her “Sultana Bent Mouchi Cohen”: daughter of Mouchi (Moses) COHEN"
+    ],
+    [
+     "Where this comes from",
+     "Her son’s marriage act, Misserghin, 14 February 1877"
+    ]
+   ],
+   "he": [
+    [
+     "משפחה",
+     "אמו של Maklouf LASRY"
+    ],
+    [
+     "פטירה",
+     "בסביבות 1857, ב-Kelaïa Guelman שבמרוקו: «לפני כעשרים שנה», אומרת התעודה מ-1877"
+    ],
+    [
+     "אביה",
+     "התעודה קוראת לה «Sultana Bent Mouchi Cohen»: בתו של Mouchi (Moïse) COHEN"
+    ],
+    [
+     "מניין זה",
+     "תעודת הנישואין של בנה, Misserghin, ‏14 בפברואר 1877"
+    ]
+   ]
+  },
+  "src": [
+   [
+    "d145"
+   ]
+  ]
+ },
+ {
+  "id": "sid",
+  "name": "Saïda LASRY",
+  "life": "1858–1882",
+  "gen": "gg",
+  "row": "gg",
+  "conf": "reported",
+  "parents": [
+   "sdy",
+   "suc"
+  ],
+  "spouse": [],
+  "children": [],
+  "bio": {
+   "fr": "Sœur de Maklouf LASRY, née quelques années après lui à Kelaïa Guelman. L’arbre de pierrebenoliel la fait mourir en 1882, à vingt-quatre ans ; aucun acte ne l’a encore confirmé.",
+   "en": "A sister of Maklouf LASRY, born a few years after him at Kelaïa Guelman. The tree of pierrebenoliel has her dying in 1882, at twenty-four; no act has confirmed it yet.",
+   "he": "אחותו של Maklouf LASRY, שנולדה שנים אחדות אחריו ב-Kelaïa Guelman. בעץ של pierrebenoliel היא נפטרה ב-1882, בגיל עשרים וארבע; טרם נמצאה תעודה המאשרת זאת."
+  },
+  "f": {
+   "fr": [
+    [
+     "Famille",
+     "Sœur de Maklouf LASRY"
+    ],
+    [
+     "Décès",
+     "1882, à vingt-quatre ans"
+    ],
+    [
+     "D’où cela vient",
+     "L’arbre de pierrebenoliel ; aucun acte lu"
+    ]
+   ],
+   "en": [
+    [
+     "Family",
+     "Sister of Maklouf LASRY"
+    ],
+    [
+     "Death",
+     "1882, aged twenty-four"
+    ],
+    [
+     "Where this comes from",
+     "The tree of pierrebenoliel; no act read"
+    ]
+   ],
+   "he": [
+    [
+     "משפחה",
+     "אחותו של Maklouf LASRY"
+    ],
+    [
+     "פטירה",
+     "1882, בגיל עשרים וארבע"
+    ],
+    [
+     "מניין זה",
+     "העץ של pierrebenoliel; לא נקראה תעודה"
+    ]
+   ]
+  },
+  "src": [],
+  "docs": []
  }
 ];
 const EVENTS=[
@@ -33713,6 +34386,28 @@ const EVENTS=[
  ],
  [
   1857,
+  "~1857",
+  "suc",
+  null,
+  "death",
+  {
+   "he": "פטירת Sultana COHEN ב-Kelaïa Guelman שבמרוקו, כעשרים שנה לפני נישואי בנה.",
+   "en": "Death of Sultana COHEN at Kelaïa Guelman in Morocco, about twenty years before her son’s marriage.",
+   "fr": "Décès de Sultana COHEN à Kelaïa Guelman, au Maroc, une vingtaine d’années avant le mariage de son fils."
+  },
+  {
+   "d": [
+    "d145"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1857,
   "28.01.1857",
   "aem",
   "oran",
@@ -34032,6 +34727,26 @@ const EVENTS=[
    "he": "לידת Gabriela CASORLA.",
    "en": "Birth of Gabriela CASORLA.",
    "fr": "Naissance de Gabriela CASORLA."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1861,
+  "~1861",
+  "sdy",
+  null,
+  "death",
+  {
+   "he": "פטירת Sadia LASRY ב-Kelaïa Guelman שבמרוקו, שש עשרה שנה לפני נישואי בנו.",
+   "en": "Death of Sadia LASRY at Kelaïa Guelman in Morocco, sixteen years before his son’s marriage.",
+   "fr": "Décès de Sadia LASRY à Kelaïa Guelman, au Maroc, seize ans avant le mariage de son fils."
   },
   {
    "d": [],
@@ -35547,6 +36262,27 @@ const EVENTS=[
    "d": [],
    "w": [],
    "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1882,
+  "1882",
+  "sid",
+  null,
+  "death",
+  {
+   "he": "פטירת Saïda LASRY, לפי עץ משפחה.",
+   "en": "Death of Saïda LASRY, from a family tree.",
+   "fr": "Décès de Saïda LASRY, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
    "b": [
     "MEDIONI"
    ]
@@ -38260,27 +38996,6 @@ const EVENTS=[
  [
   1898,
   "1898",
-  "nb9",
-  "boutlelis",
-  "birth",
-  {
-   "he": "לידת Nessim BEDDOK, לפי עץ משפחה.",
-   "en": "Birth of Nessim BEDDOK, from a family tree.",
-   "fr": "Naissance de Nessim BEDDOK, d’après un arbre."
-  },
-  {
-   "d": [],
-   "w": [],
-   "a": 1,
-   "q": 1,
-   "b": [
-    "MEDIONI"
-   ]
-  }
- ],
- [
-  1898,
-  "1898",
   "mes",
   "misserghin",
   "move",
@@ -38325,6 +39040,27 @@ const EVENTS=[
    ],
    "a": 1,
    "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1898,
+  "09.03.1898",
+  "nb9",
+  "boutlelis",
+  "birth",
+  {
+   "he": "לידת Nessim BEDDOK, לפי עץ משפחה.",
+   "en": "Birth of Nessim BEDDOK, from a family tree.",
+   "fr": "Naissance de Nessim BEDDOK, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
    "b": [
     "MEDIONI"
    ]
@@ -38874,27 +39610,6 @@ const EVENTS=[
  ],
  [
   1901,
-  "1901",
-  "fb9",
-  "boutlelis",
-  "birth",
-  {
-   "he": "לידת Farhi BEDDOK, לפי עץ משפחה.",
-   "en": "Birth of Farhi BEDDOK, from a family tree.",
-   "fr": "Naissance de Farhi BEDDOK, d’après un arbre."
-  },
-  {
-   "d": [],
-   "w": [],
-   "a": 1,
-   "q": 1,
-   "b": [
-    "MEDIONI"
-   ]
-  }
- ],
- [
-  1901,
   "30.01.1901",
   "sc4",
   "oran",
@@ -38953,6 +39668,27 @@ const EVENTS=[
    "w": [],
    "b": [
     "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1901,
+  "03.11.1901",
+  "fb9",
+  "boutlelis",
+  "birth",
+  {
+   "he": "לידת Farhi BEDDOK, לפי עץ משפחה.",
+   "en": "Birth of Farhi BEDDOK, from a family tree.",
+   "fr": "Naissance de Farhi BEDDOK, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
     "MEDIONI"
    ]
   }
@@ -39683,6 +40419,29 @@ const EVENTS=[
  ],
  [
   1907,
+  "~1907",
+  "chl",
+  null,
+  "marriage",
+  {
+   "he": "נישואי Chaloum LASRY ו-Pierrette Félicité Léonie TERRIER, לפי עץ משפחה.",
+   "en": "Marriage of Chaloum LASRY and Pierrette Félicité Léonie TERRIER, from a family tree.",
+   "fr": "Mariage de Chaloum LASRY et de Pierrette Félicité Léonie TERRIER, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [
+    "ptr"
+   ],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1907,
   "1907",
   "ee2",
   "oran",
@@ -39899,6 +40658,27 @@ const EVENTS=[
    "r": 1,
    "b": [
     "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1908,
+  "14.03.1908",
+  "jl8",
+  null,
+  "birth",
+  {
+   "he": "לידת Jacques LASRY, לפי עץ משפחה.",
+   "en": "Birth of Jacques LASRY, from a family tree.",
+   "fr": "Naissance de Jacques LASRY, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -40759,6 +41539,27 @@ const EVENTS=[
  [
   1915,
   "1915",
+  "jj8",
+  null,
+  "birth",
+  {
+   "he": "לידת Julie Joffrette LASRY, לפי עץ משפחה.",
+   "en": "Birth of Julie Joffrette LASRY, from a family tree.",
+   "fr": "Naissance de Julie Joffrette LASRY, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1915,
+  "1915",
   "ism",
   "oran",
   "war",
@@ -40829,7 +41630,7 @@ const EVENTS=[
   1916,
   "1916",
   "chl",
-  null,
+  "oran",
   "death",
   {
    "he": "פטירת Chaloum LASRY, לפי עץ משפחה.",
@@ -41488,27 +42289,6 @@ const EVENTS=[
  [
   1920,
   "1920",
-  "cb9",
-  null,
-  "marriage",
-  {
-   "he": "נישואי Chaloum BEDDOK ו-Esther MEDIONI, לפי עץ משפחה.",
-   "en": "Marriage of Chaloum BEDDOK and Esther MEDIONI, from a family tree.",
-   "fr": "Mariage de Chaloum BEDDOK et d’Esther MEDIONI, d’après un arbre."
-  },
-  {
-   "d": [],
-   "w": [],
-   "a": 1,
-   "q": 1,
-   "b": [
-    "MEDIONI"
-   ]
-  }
- ],
- [
-  1920,
-  "1920",
   "ch2",
   "oran",
   "war",
@@ -41944,27 +42724,6 @@ const EVENTS=[
  [
   1924,
   "1924",
-  "nb9",
-  "oran",
-  "death",
-  {
-   "he": "פטירת Nessim BEDDOK, לפי עץ משפחה.",
-   "en": "Death of Nessim BEDDOK, from a family tree.",
-   "fr": "Décès de Nessim BEDDOK, d’après un arbre."
-  },
-  {
-   "d": [],
-   "w": [],
-   "a": 1,
-   "q": 1,
-   "b": [
-    "MEDIONI"
-   ]
-  }
- ],
- [
-  1924,
-  "1924",
   "ec9",
   "misserghin",
   "birth",
@@ -42028,6 +42787,27 @@ const EVENTS=[
    ],
    "b": [
     "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1924,
+  "04.11.1924",
+  "nb9",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Nessim BEDDOK, לפי עץ משפחה.",
+   "en": "Death of Nessim BEDDOK, from a family tree.",
+   "fr": "Décès de Nessim BEDDOK, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -42326,27 +43106,6 @@ const EVENTS=[
  [
   1928,
   "1928",
-  "fb9",
-  null,
-  "marriage",
-  {
-   "he": "נישואי Farhi BEDDOK ו-Abraham BEDDOK, לפי עץ משפחה.",
-   "en": "Marriage of Farhi BEDDOK and Abraham BEDDOK, from a family tree.",
-   "fr": "Mariage de Farhi BEDDOK et d’Abraham BEDDOK, d’après un arbre."
-  },
-  {
-   "d": [],
-   "w": [],
-   "a": 1,
-   "q": 1,
-   "b": [
-    "MEDIONI"
-   ]
-  }
- ],
- [
-  1928,
-  "1928",
   "lc9",
   "misserghin",
   "birth",
@@ -42621,9 +43380,9 @@ const EVENTS=[
   "oran",
   "birth",
   {
-   "he": "Nehamia Georges MEDIONI נולד במחוז אוראן.",
-   "en": "Nehamia Georges MEDIONI is born in the department of Oran.",
-   "fr": "Naissance de Nehamia Georges MEDIONI dans le département d’Oran."
+   "he": "לידת Nehamia Georges MEDIONI באוראן.",
+   "en": "Birth of Nehamia Georges MEDIONI at Oran.",
+   "fr": "Naissance de Nehamia Georges MEDIONI à Oran."
   },
   {
    "d": [],
@@ -42691,6 +43450,29 @@ const EVENTS=[
    "d": [],
    "w": [
     "rm9"
+   ],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1933,
+  "05.04.1933",
+  "jl8",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Jacques LASRY ו-Henriette AKRICHE, לפי עץ משפחה.",
+   "en": "Marriage of Jacques LASRY and Henriette AKRICHE, from a family tree.",
+   "fr": "Mariage de Jacques LASRY et de Henriette AKRICHE, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [
+    "hak"
    ],
    "a": 1,
    "q": 1,
@@ -42953,9 +43735,9 @@ const EVENTS=[
   "oran",
   "birth",
   {
-   "he": "Sylviane BEN MOUHA נולדת במחוז אוראן.",
-   "en": "Sylviane BEN MOUHA is born in the department of Oran.",
-   "fr": "Naissance de Sylviane BEN MOUHA dans le département d’Oran."
+   "he": "לידת Sylviane BEN MOUHA באוראן.",
+   "en": "Birth of Sylviane BEN MOUHA at Oran.",
+   "fr": "Naissance de Sylviane BEN MOUHA à Oran."
   },
   {
    "d": [],
@@ -43618,6 +44400,33 @@ const EVENTS=[
   }
  ],
  [
+  1957,
+  "18.03.1957",
+  "ge",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Nehamia Georges MEDIONI ו-Sylviane BEN MOUHA.",
+   "en": "Marriage of Nehamia Georges MEDIONI and Sylviane BEN MOUHA.",
+   "fr": "Mariage de Nehamia Georges MEDIONI et de Sylviane BEN MOUHA."
+  },
+  {
+   "d": [
+    "d79"
+   ],
+   "w": [
+    "sy"
+   ],
+   "a": 1,
+   "b": [
+    "MEDIONI",
+    "BENDAHAN",
+    "BEN MOUHA",
+    "ABEKACERA"
+   ]
+  }
+ ],
+ [
   1958,
   "1958",
   "fxb",
@@ -43943,6 +44752,27 @@ const EVENTS=[
   }
  ],
  [
+  1975,
+  "23.09.1975",
+  "jl8",
+  null,
+  "death",
+  {
+   "he": "פטירת Jacques LASRY, לפי עץ משפחה.",
+   "en": "Death of Jacques LASRY, from a family tree.",
+   "fr": "Décès de Jacques LASRY, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
   1977,
   "10.02.1977",
   "cl",
@@ -43958,6 +44788,27 @@ const EVENTS=[
    "w": [],
    "b": [
     "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1978,
+  "1978",
+  "jj8",
+  null,
+  "death",
+  {
+   "he": "פטירת Julie Joffrette LASRY, לפי עץ משפחה.",
+   "en": "Death of Julie Joffrette LASRY, from a family tree.",
+   "fr": "Décès de Julie Joffrette LASRY, d’après un arbre."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -44593,8 +45444,7 @@ const MISSING={
   "תעודות הלידה של Georges ו-Sylviane.",
   "Enny BENDAHAN, ילידת אוראן 1909: אולי אחותה של Alice Aziza. התעודה שלה תכריע.",
   "אחים ואחיות נוספים של Georges ושל Sylviane.",
-  "הדרך שעשו Georges ו-Sylviane ב-1962, ובאיזו עיר נישאו.",
-  "תעודת הנישואין של Georges ו-Sylviane. לפי עדות המשפחה נישאו באלג׳יריה, והעיר עוד לא ידועה; התעודה שמורה בשירות המרכזי למעמד אישי בנאנט.",
+  "הדרך שעשו Georges ו-Sylviane ב-1962.",
   "תעודות הפטירה המלאות של Georges ושל Sylviane מ-2025. בידינו רק מספרי הרישום.",
   "מה עלה בגורלו של Moïse BEN HAMOU אחרי שגויס בספטמבר 1939. בדקתי את מפתחות הפטירות של פריז ברובע התשיעי ובאחד-עשר, 1955 עד 1974, ואין בהם Moïse BENHAMOU. גם במאגרי קורבנות השואה אין לו זכר. נותרו תיקי הירושה של פריז, ותעודות הפטירה של שני בניו.",
   "ילדים נוספים של Ichoua COHEN ושל Farget MEDIONI. Rachel הבכורה (1905) ו-Jacob (1916) נמצאו הלילה; Esther (1910) ו-Elie (1911) עומדים עדיין על אילנות יוחסין בלבד, ותעודותיהם באוראן טרם נפתחו.",
@@ -44637,7 +45487,10 @@ const MISSING={
   "אם Nessim EL MEDIONI, 1818 בערך עד 1883, ו-Malionna MEDIONI, 1805 בערך עד 1875, הם אחיו ואחותו של Joseph, כלומר ילדיו של הרב Messaoud. כך רשום באילן של Jean CARCASSONNE, ואין לכך תעודה אצלנו.",
   "באיזה יום של יולי 1863 נפטר Joseph EL MEDIONI: 23 לפי תעודת הנישואין של בנו, 28 לפי האילן של Jean CARCASSONNE. תעודת הפטירה עצמה, Oran 1863, תכריע.",
   "אחיה ואחיותיה של Esther ROBAS, ילדיהם של Salomon ROBAS ו-Hanna DARMON. באינדקס של ANOM יש שמונה תעודות ROBAS בלבד בכל אלג’יריה, ושלוש מהן שלנו; לכן יש לחפש באינדקסים השיתופיים של אוראן ב-Geneanet. עץ ב-Geni מדבר על אחות, Sultana, 1862 עד 1901, שנישאה ב-1892 ל-Israël ENKAOUA.",
-  "תעודת הפטירה של Hanna DARMON. עץ ב-Geni נוקב ב-10 באפריל 1901 באוראן, ובאינדקס של ANOM אין פטירה שלה באוראן מלבד אחת מ-1849, שאינה שלה."
+  "תעודת הפטירה של Hanna DARMON. עץ ב-Geni נוקב ב-10 באפריל 1901 באוראן, ובאינדקס של ANOM אין פטירה שלה באוראן מלבד אחת מ-1849, שאינה שלה.",
+  "תעודת הפטירה של Messaouda SANANES. פנקס הנפטרים של הקהילה היהודית ב-Tetouan, 1896 עד 1970, נקרא עכשיו בתמלול פתוח: אין בו Messaouda, ואין בו כלל BEN MOUHA או MOHA. יש בו שלושה בני SANANES שאינם שלנו: אשתו של Shemuel (1924), Abraham (1936) ו-Zohra אשת Yitshak (1936). שני שלישים מן השמות בתמלול לא פוענחו, ולכן היעדרה אינו ראיה, אך הוא מחזק את ההשערה שנפטרה באלג’יריה ולא ב-Tetouan.",
+  "רשימה של המשפחה נותנת ל-Samuel (נולד 1850) אישה ראשונה, ‏Semha Bent LABOUSE, ובת, ‏Messaouda, שנולדה ב-14 במאי 1871 ב-Mascara, לפני נישואיו ל-Nedjma ב-1874. יש לחפש את תעודת הנישואין הראשונה ואת לידתה של Messaouda.",
+  "רשימה של המשפחה אומרת שאשתו של Chaloum מ-Bou-Tlélis היא Fortunée TEBOUL, ואילו תעודת הפטירה של בנם Nathan מ-1906 כותבת Messaouda TEBOUL. יש לברר אם מדובר באישה אחת בשני שמות."
  ],
  "en": [
   "The date of Abraham BEN ATTAR’s death, Rachel’s husband, and whether they had children. The French death file holds no man of that name born between 1880 and 1890, so he died before 1970 or outside France; no children in any tree or index, and Oran’s registers after 1905 are not online.",
@@ -44661,8 +45514,7 @@ const MISSING={
   "The birth certificates of Georges and Sylviane.",
   "Enny BENDAHAN, born at Oran in 1909, may be Alice Aziza’s sister. Her birth record would settle it.",
   "Other brothers and sisters of Georges and of Sylviane.",
-  "The way Georges and Sylviane travelled in 1962, and the city where they married.",
-  "The marriage record of Georges and Sylviane. The family says they married in Algeria, with the city still unknown; the record is held by the central civil status service at Nantes.",
+  "The way Georges and Sylviane travelled in 1962.",
   "The full 2025 death records of Georges and Sylviane. We hold only the act numbers.",
   "What became of Moïse BEN HAMOU after he was called up in September 1939. I went through the Paris death indexes for the 9th and the 11th arrondissements, 1955 to 1974, and no Moïse BENHAMOU is in them, and he is in no database of Shoah victims. What is left: the Paris probate files, and the death records of his two sons.",
   "More children of Ichoua COHEN and Farget MEDIONI. The elder Rachel (1905) and Jacob (1916) were found tonight; Esther (1910) and Elie (1911) still rest on family trees alone, and their records at Oran have not been opened.",
@@ -44706,7 +45558,10 @@ const MISSING={
   "Whether Nessim EL MÉDIONI, about 1818 to 1883, and Malionna MÉDIONI, about 1805 to 1875, are Joseph’s brother and sister, and so the rabbi Messaoud’s children. Jean CARCASSONNE’s tree says so, and we have no act for it.",
   "Which day in July 1863 Joseph EL MÉDIONI died: the 23rd by his son’s marriage act, the 28th by Jean CARCASSONNE’s tree. The death act itself, Oran 1863, will settle it.",
   "The brothers and sisters of Esther ROBAS, children of Salomon ROBAS and Hanna DARMON. ANOM’s index holds only eight ROBAS acts in all Algeria, three of them ours, so the place to look is Geneanet’s collaborative indexes for Oran. A tree on Geni speaks of a sister, Sultana, 1862-1901, married in 1892 to Israël ENKAOUA.",
-  "The death act of Hanna DARMON. A tree on Geni gives 10 April 1901 at Oran; ANOM’s index holds no death of hers at Oran but one of 1849, which is not hers."
+  "The death act of Hanna DARMON. A tree on Geni gives 10 April 1901 at Oran; ANOM’s index holds no death of hers at Oran but one of 1849, which is not hers.",
+  "The death act of Messaouda SANANES. The death register of the Jewish community of Tetouan, 1896 to 1970, can now be read in an open transcription: she is not in it, and there is no BEN MOUHA or MOHA in it at all. It holds three people called SANANES, none of them ours: the wife of Shemuel (1924), Abraham (1936) and Zohra, wife of Yitshak (1936). Two thirds of the names in the transcription were not deciphered, so her absence is no proof, but it strengthens the idea that she died in Algeria and not at Tetouan.",
+  "A family list gives Samuel (born 1850) a first wife, Semha Bent LABOUSE, and a daughter, Messaouda, born 14 May 1871 at Mascara, before his marriage to Nedjma in 1874. The first marriage act and Messaouda’s birth are to be looked for.",
+  "A family list calls the wife of Chaloum of Bou-Tlélis Fortunée TEBOUL, while their son Nathan’s death act of 1906 writes Messaouda TEBOUL. Whether this is one woman under two names is to be settled."
  ],
  "fr": [
   "La date de la mort d’Abraham BEN ATTAR, mari de Rachel, et s’ils ont eu des enfants. Le fichier des décès français ne contient aucun homme de ce nom né entre 1880 et 1890 : il est donc mort avant 1970 ou hors de France ; aucun enfant dans les arbres ni dans les index, et les registres d’Oran postérieurs à 1905 ne sont pas en ligne.",
@@ -44730,8 +45585,7 @@ const MISSING={
   "Les actes de naissance de Georges et de Sylviane, conservés au Service central d’état civil de Nantes.",
   "Enny BENDAHAN, née à Oran en 1909, est peut-être la sœur d’Alice Aziza. Son acte de naissance trancherait.",
   "D’autres frères et sœurs de Georges et de Sylviane.",
-  "Le chemin pris par Georges et Sylviane en 1962, et dans quelle ville ils se sont mariés.",
-  "L’acte de mariage de Georges et Sylviane. La famille dit qu’ils se sont mariés en Algérie, la ville restant inconnue ; l’acte est conservé au Service central d’état civil à Nantes.",
+  "Le chemin pris par Georges et Sylviane en 1962.",
   "Les actes de décès complets de Georges et de Sylviane, en 2025. Nous n’avons que les numéros.",
   "Ce qu’est devenu Moïse BEN HAMOU après son rappel de septembre 1939. J’ai dépouillé les tables de décès de Paris, 9e et 11e, de 1955 à 1974 : aucun Moïse BENHAMOU, et il ne figure dans aucune base de victimes de la Shoah. Restent les dossiers de succession parisiens et les actes de décès de ses deux fils.",
   "D’autres enfants d’Ichoua COHEN et de Farget MÉDIONI. Rachel l’aînée (1905) et Jacob (1916) ont été trouvés cette nuit ; Esther (1910) et Elie (1911) ne reposent encore que sur des arbres généalogiques, et leurs actes à Oran n’ont pas été ouverts.",
@@ -44775,7 +45629,10 @@ const MISSING={
   "Si Nessim EL MÉDIONI, vers 1818-1883, et Malionna MÉDIONI, vers 1805-1875, sont bien le frère et la sœur de Joseph, donc les enfants du rabbin Messaoud. C’est ce que dit l’arbre de Jean CARCASSONNE, et nous n’en avons pas d’acte.",
   "Quel jour de juillet 1863 Joseph EL MÉDIONI est mort : le 23 d’après l’acte de mariage de son fils, le 28 d’après l’arbre de Jean CARCASSONNE. L’acte de décès lui-même, Oran 1863, tranchera.",
   "Les frères et sœurs d’Esther ROBAS, enfants de Salomon ROBAS et de Hanna DARMON. L’index de l’ANOM ne contient que huit actes ROBAS dans toute l’Algérie, dont trois sont les nôtres ; il faut donc chercher dans les index collaboratifs d’Oran sur Geneanet. Un arbre sur Geni parle d’une sœur, Sultana, 1862-1901, mariée en 1892 à Israël ENKAOUA.",
-  "L’acte de décès de Hanna DARMON. Un arbre sur Geni donne le 10 avril 1901 à Oran ; l’index de l’ANOM ne contient aucun décès d’elle à Oran, hormis un de 1849 qui n’est pas le sien."
+  "L’acte de décès de Hanna DARMON. Un arbre sur Geni donne le 10 avril 1901 à Oran ; l’index de l’ANOM ne contient aucun décès d’elle à Oran, hormis un de 1849 qui n’est pas le sien.",
+  "L’acte de décès de Messaouda SANANES. Le registre des décès de la communauté juive de Tétouan, 1896 à 1970, se lit maintenant dans une transcription ouverte : elle n’y est pas, et il n’y a aucun BEN MOUHA ni MOHA. On y trouve trois SANANES qui ne sont pas les nôtres : l’épouse de Shemuel (1924), Abraham (1936) et Zohra, épouse de Yitshak (1936). Les deux tiers des noms de la transcription n’ont pas été déchiffrés, donc son absence ne prouve rien, mais elle renforce l’idée qu’elle est morte en Algérie et non à Tétouan.",
+  "Une liste de la famille donne à Samuel (né en 1850) une première femme, Semha Bent LABOUSE, et une fille, Messaouda, née le 14 mai 1871 à Mascara, avant son mariage avec Nedjma en 1874. L’acte de ce premier mariage et la naissance de Messaouda restent à chercher.",
+  "Une liste de la famille appelle Fortunée TEBOUL la femme de Chaloum de Bou-Tlélis, tandis que l’acte de décès de leur fils Nathan, en 1906, écrit Messaouda TEBOUL. Reste à savoir s’il s’agit d’une seule femme sous deux noms."
  ]
 };
 const NTR={};

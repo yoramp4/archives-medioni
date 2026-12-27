@@ -335,7 +335,7 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
  <div class="mbody" id="mbody"></div>
 </div>
 
-<script src="data.js?v=3659647bad"></script>
+<script src="data.js?v=e7d14e0194"></script>
 <script src="stories.js?v=690efc71fb"></script>
 <script src="read.js?v=efde4a4eba"></script>
 <script src="map.js?v=1a5cb1863b"></script>
@@ -422,8 +422,8 @@ const N=s=>'<bdi>'+esc((typeof NTR!=='undefined'&&NTR[s]&&NTR[s][L])||s)+'</bdi>
 /* Two people with the same name, or nearly: say beside the name whose child each of them is,
    so that cousins do not look like one person entered twice. SX says who is a son and who a
    daughter, as the records do; anybody not listed gets wording that fits both. */
-const SX=(()=>{const o={};'q1 smd sm2 smm pm mes mdr s76 c1a chm ch2 ch3 mbh mbz nat nm1 ico iac ibc ee2 ee0 ee3 ab1 eli el2 jsp jo7 s91 jel ja1 ja2 joc jbc sc4 sbc moi elm mt8 lib bra ich jab aem jel jo9 mm6 mg0 jo0 ch9 mkc ir9 msj cb9 nb9 rm9 dam el9 lc9 ad9'.split(' ').forEach(i=>o[i]='m');
- 'es esm ram ee1 s84 ann han zar zah s77 s79 s88 hto hte jos s93 anc abc rac rc5 mac mbc ftb fh8 c1b q2 erb zhs zbh zb2 rto for az gab nd2 sml mst sea sra far mse rgb ebo ra9 al8 gl1 dj2 re3 eh9 ra1 rn1 esc ebc fbc fb9 axl ec9 an9 ali'.split(' ').forEach(i=>o[i]='f');return o})();
+const SX=(()=>{const o={};'q1 smd sm2 smm pm mes mdr s76 c1a chm ch2 ch3 mbh mbz nat nm1 ico iac ibc ee2 ee0 ee3 ab1 eli el2 jsp jo7 s91 jel ja1 ja2 joc jbc sc4 sbc moi elm mt8 lib bra ich jab aem jel jo9 mm6 mg0 jo0 ch9 mkc ir9 msj cb9 nb9 rm9 dam el9 lc9 ad9 jl8 sdy ebt adr sdl'.split(' ').forEach(i=>o[i]='m');
+ 'es esm ram ee1 s84 ann han zar zah s77 s79 s88 hto hte jos s93 anc abc rac rc5 mac mbc ftb fh8 c1b q2 erb zhs zbh zb2 rto for az gab nd2 sml mst sea sra far mse rgb ebo ra9 al8 gl1 dj2 re3 eh9 ra1 rn1 esc ebc fbc fb9 axl ec9 an9 ali ptr jj8 hak suc sid fsb'.split(' ').forEach(i=>o[i]='f');return o})();
 const givenOf=s=>{const w=s.split(' '),k=w.findIndex(x=>x.length>1&&x===x.toUpperCase()&&/[A-Z]/.test(x));return k>0?w.slice(0,k).join(' '):s};
 const sameKey=s=>{const z=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,''),g=givenOf(s);if(g===s)return '';
  return z(g).toLowerCase().replace(/h/g,'').replace(/(.)\1+/g,'$1').split(' ').sort().join(' ')+'|'+z(s.slice(g.length+1)).replace(/^(EL|BENLEB) /,'').toLowerCase().replace(/[kgq]/g,'c').replace(/[aeiouy\s-]/g,'').replace(/(.)\1+/g,'$1')};
@@ -449,9 +449,9 @@ const KEY=['ge','sy'],GROW=5;
 const G=(kids,direct,up)=>({kids,direct,up});
 /* a couple's two units meet in the middle: the left partner is last in its row, the right partner first */
 const TREE=G([],null,[
-  G(['jo0','ra1','aba','rn1','ra9','gl1','dj2','jo9','mm6','rm9','ali','al8','mg0','re3','ir9','nm1','rc5','jc6','cec','el2','chc','afb','mac','jsl','lec','elc','esc','rac','ysl','joc','ehz','iac','anc','ibc','ebc','sbc','abc','jbr','mbc','fbc','pbh','lbh','emm','jla','jo8','fxb','ec9','el9','lc9','ad9','an9','jqm','ldm','sym','ge'],'ge',[
-   G(['msj','jue','ch9','eh9','aem','ebo','s71','s76','s77','s79','s84','ja2','ftb','s88','s91','s93','jsp','mrs','isr','sac','rem','mam','eli','ch2','jos','ram','esm','chb','for','mst','ch3','ee0','jo7','far','ee1','mpb','ab1','e85','ee2','ebh','ja1','e92','ee3','tac','ee4','sal','sdl','isl','chl','dvl','axl','dam','jdm','smh','ann','stn','jab','mbh','ebd','bd1','fa2','cb9','nb9','fb9','mb9','mr9','rm8','mcz','es','ism','chm','pm'],'pm',[
-    G(['sml','sm2','nd2','jel','rgb','nat','zar','mkl','zah','sbd','han','gab','mes','moi','rto','elm','erb','q1'],'q1',[G(['jsy','jcs','mdr','zbh','zb2','c1a','c1b'],null,[G(['smd','zhs'],null,[G(['msy','mss'],null)]),G(['nsy','hte'],null,[G(['mt8','fh8'],null)])]),G(['slr','hdm'],null)]),
+  G(['jo0','ra1','aba','rn1','ra9','gl1','dj2','jo9','mm6','rm9','ali','al8','mg0','re3','ir9','nm1','rc5','jc6','cec','el2','chc','afb','jl8','hak','jj8','mac','jsl','lec','elc','esc','rac','ysl','joc','ehz','iac','anc','ibc','ebc','sbc','abc','jbr','mbc','fbc','pbh','lbh','emm','jla','jo8','fxb','ec9','el9','lc9','ad9','an9','jqm','ldm','sym','ge'],'ge',[
+   G(['msj','jue','ch9','eh9','aem','ebo','s71','s76','s77','s79','s84','ja2','ftb','s88','s91','s93','jsp','mrs','isr','sac','rem','mam','eli','ch2','jos','ram','esm','cb9','for','mst','ch3','ee0','jo7','far','ee1','mpb','ab1','e85','ee2','ebh','ja1','e92','ee3','tac','ee4','sal','sdl','isl','chl','ptr','dvl','axl','dam','jdm','smh','ann','stn','jab','mbh','ebd','bd1','fa2','nb9','fb9','mb9','mr9','rm8','mcz','es','ism','chm','pm'],'pm',[
+    G(['sml','sm2','nd2','jel','rgb','nat','zar','sid','mkl','zah','sbd','han','gab','mes','moi','rto','elm','erb','q1'],'q1',[G(['jsy','jcs','mdr','zbh','zb2','c1a','c1b','sdy','suc'],null,[G(['smd','zhs'],null,[G(['msy','mss'],null)]),G(['nsy','hte'],null,[G(['mt8','fh8'],null)])]),G(['slr','hdm'],null)]),
     G(['q2','ich','jbc','mse','mc3','sc4','mc2','mkc'],'q2',[G(['ico'],'ico',[G(['lib'],'lib'),G(['sra'],'sra')]),G(['hto'],'hto')]),
     G(['bra','sea','fea'],'bra',[G(['mkh','msi'],null),G(['moa','aya'],null,[G(['yfa','fbs'],null)])]),
     G(['mbz','msz'],null)]),
