@@ -3469,44 +3469,14 @@ const DOCS=[
   },
   "url": "https://gw.geneanet.org/vcaliselevy?lang=en&n=ben+mouha&p=raoul+messaoud",
   "transcript": {
-   "he": "לזוג Raoul BEN MOUHA ו-Clothilde ABEKACERA רשומים ארבעה ילדים: Jean Pierre Isaac MAUBAN, נשוי ל-Marlène Fortunée BOAZIS; בת ששמה מוסתר, נשואה לאדם בשם ISRAEL; בת נוספת ששמה מוסתר, נשואה ל-Jean SONIGO; וילד רביעי ששמו מוסתר והוא כבר נפטר.",
-   "en": "Raoul BEN MOUHA and Clothilde ABEKACERA are given four children: Jean Pierre Isaac MAUBAN, married to Marlène Fortunée BOAZIS; a daughter whose name is hidden, married to a man named ISRAEL; another daughter whose name is hidden, married to Jean SONIGO; and a fourth child whose name is hidden and who has died.",
-   "fr": "Raoul BEN MOUHA et Clothilde ABEKACERA ont quatre enfants : Jean Pierre Isaac MAUBAN, marié à Marlène Fortunée BOAZIS ; une fille au prénom masqué, mariée à un ISRAEL ; une autre fille au prénom masqué, mariée à Jean SONIGO ; et un quatrième enfant au prénom masqué, décédé."
+   "he": "לזוג Raoul BEN MOUHA ו-Clothilde ABEKACERA רשומים ארבעה ילדים: Jean Pierre Isaac MAUBAN; שתי בנות ששמן מוסתר, אחת מהן נשואה לאדם בשם ISRAEL; וילד רביעי ששמו מוסתר והוא כבר נפטר.",
+   "en": "Raoul BEN MOUHA and Clothilde ABEKACERA are given four children: Jean Pierre Isaac MAUBAN; two daughters whose names are hidden, one of them married to a man named ISRAEL; and a fourth child whose name is hidden and who has died.",
+   "fr": "Raoul BEN MOUHA et Clothilde ABEKACERA ont quatre enfants : Jean Pierre Isaac MAUBAN ; deux filles au prénom masqué, dont l’une est mariée à un ISRAEL ; et un quatrième enfant au prénom masqué, décédé."
   },
   "note": {
-   "he": "הילד הרביעי, שנפטר ושמו מוסתר, עשוי להיות Sylviane עצמה. אחרת היא אינה באילן הזה אף שהייתה בתו של Raoul, ולכן הוא מראה ארבעה מילדיו ולא את כולם. לפי עדות המשפחה מ-26 בדצמבר 2026, שתי הבנות המוסתרות הן Paulette ו-Simone, ו-Simone היא הנשואה ל-Jean SONIGO. זהו אילן של משתמש, לא מסמך.",
-   "en": "The fourth child, who has died and whose name is hidden, may be Sylviane herself. Otherwise she is not in this tree, though she was Raoul’s daughter, so it shows four of his children and not all of them. By the family’s word of 26 December 2026 the two hidden daughters are Paulette and Simone, and Simone is the one married to Jean SONIGO. It is a user’s tree, not a record.",
-   "fr": "Le quatrième enfant, décédé et au prénom masqué, pourrait être Sylviane elle-même. Sinon elle ne figure pas dans cet arbre, bien qu’elle fût la fille de Raoul : il montre donc quatre de ses enfants et non tous. D’après la famille, le 26 décembre 2026, les deux filles masquées sont Paulette et Simone, et c’est Simone qui a épousé Jean SONIGO. C’est l’arbre d’un utilisateur, non un acte."
-  }
- },
- {
-  "id": "d97",
-  "date": "2026",
-  "kind": "other",
-  "conf": "likely",
-  "people": [
-   "ra"
-  ],
-  "repo": {
-   "he": "Geneanet, שני אילנות של משתמשים",
-   "en": "Geneanet, two users’ family trees",
-   "fr": "Geneanet, deux arbres d’utilisateurs"
-  },
-  "title": {
-   "he": "Simone BEN MOHA, אשתו של Jean SONIGO",
-   "en": "Simone BEN MOHA, the wife of Jean SONIGO",
-   "fr": "Simone BEN MOHA, épouse de Jean SONIGO"
-  },
-  "url": "https://gw.geneanet.org/smesguich?lang=fr&n=sonigo&p=jean",
-  "transcript": {
-   "he": "אין בשני האילנות תאריכים ל-Simone ואין לה הורים.",
-   "en": "Neither tree gives Simone any dates or parents.",
-   "fr": "Aucun des deux arbres ne lui donne de dates ni de parents."
-  },
-  "note": {
-   "he": "עץ הצאצאים של Raoul מראה בת ששמה מוסתר, נשואה ל-Jean SONIGO. הצירוף הזה נדיר, ולכן סביר ש-Simone היא אותה בת, כלומר אחותה של Sylviane. אין לכך עדיין תעודה: בשני האילנות אין ל-Simone הורים ואין תאריכים, ולכן זו עדיין השערה.",
-   "en": "The descendancy chart of Raoul shows a daughter whose name is hidden, married to Jean SONIGO. That pairing is rare, so Simone is probably that daughter, and so a sister of Sylviane. No record shows it yet: neither tree gives Simone parents or dates, so it stays a theory.",
-   "fr": "L’arbre de descendance de Raoul montre une fille au prénom masqué, mariée à Jean SONIGO. Ce couple est rare : Simone est donc probablement cette fille, et une sœur de Sylviane. Aucun acte ne l’établit : ni l’un ni l’autre arbre ne lui donne de parents ou de dates, cela reste une hypothèse."
+   "he": "הילד הרביעי, שנפטר ושמו מוסתר, עשוי להיות Sylviane עצמה. אחרת היא אינה באילן הזה אף שהייתה בתו של Raoul, ולכן הוא מראה ארבעה מילדיו ולא את כולם. לפי עדות המשפחה מ-26 בדצמבר 2026, אחת משתי הבנות המוסתרות היא Paulette. זהו אילן של משתמש, לא מסמך.",
+   "en": "The fourth child, who has died and whose name is hidden, may be Sylviane herself. Otherwise she is not in this tree, though she was Raoul’s daughter, so it shows four of his children and not all of them. By the family’s word of 26 December 2026 one of the two hidden daughters is Paulette. It is a user’s tree, not a record.",
+   "fr": "Le quatrième enfant, décédé et au prénom masqué, pourrait être Sylviane elle-même. Sinon elle ne figure pas dans cet arbre, bien qu’elle fût la fille de Raoul : il montre donc quatre de ses enfants et non tous. D’après la famille, le 26 décembre 2026, l’une des deux filles masquées est Paulette. C’est l’arbre d’un utilisateur, non un acte."
   }
  },
  {
@@ -4385,9 +4355,9 @@ const DOCS=[
    "fr": "Témoignage familial sur le frère et les sœurs de Sylviane et sur les fils d’Esther"
   },
   "transcript": {
-   "he": "במשפחה ידעו גם שאישה ממשפחת MEDIONI, מהצד של Nehamia Georges, גורשה לאושוויץ, ושהיו לה שני בנים, Lucien ו-Paul, ושניהם נישאו.",
-   "en": "The family also knew that a MEDIONI woman, on Nehamia Georges’s side, had been deported to Auschwitz, and that she had two sons, Lucien and Paul, who both married.",
-   "fr": "La famille savait aussi qu’une MEDIONI, du côté de Nehamia Georges, avait été déportée à Auschwitz, et qu’elle avait deux fils, Lucien et Paul, tous deux mariés."
+   "he": "לפי עדות המשפחה, אחיה ואחיותיה של Sylviane הם Paulette הבכורה, אחות נוספת ו-Jean-Pierre. במשפחה ידעו גם שאישה ממשפחת MEDIONI, מהצד של Nehamia Georges, גורשה לאושוויץ, ושהיו לה שני בנים, Lucien ו-Paul, ושניהם נישאו.",
+   "en": "By the family’s testimony, Sylviane’s brother and sisters are Paulette the eldest, another sister and Jean-Pierre. The family also knew that a MEDIONI woman, on Nehamia Georges’s side, had been deported to Auschwitz, and that she had two sons, Lucien and Paul, who both married.",
+   "fr": "D’après le témoignage de la famille, le frère et les sœurs de Sylviane sont Paulette l’aînée, une autre sœur et Jean-Pierre. La famille savait aussi qu’une MEDIONI, du côté de Nehamia Georges, avait été déportée à Auschwitz, et qu’elle avait deux fils, Lucien et Paul, tous deux mariés."
   },
   "note": {
    "he": "עדות בעל פה מהמשפחה, 26 בדצמבר 2026, ולא תעודה. שמה של האישה שגורשה לא נאמר, אבל שמות הבנים ושיירת הגירוש מתאימים ל-Esther MEDIONI.",
@@ -13852,8 +13822,12 @@ const PEOPLE=[
      "Sidi-Bel-Abbès, פברואר 1957"
     ],
     [
+     "ילדים",
+     "ארבעה: Paulette 1934, בת נוספת, Sylviane 1936 ו-Jean-Pierre Isaac 1938, לפי עדות המשפחה. תיקו הצבאי מנה ארבעה בינואר 1941"
+    ],
+    [
      "צאצאים",
-     "אילן יוחסין מראה ארבעה מילדיו, בלי Sylviane: Jean Pierre Isaac, בת שנשאה אדם בשם ISRAEL, בת שנשאה את Jean SONIGO, וילד רביעי שנפטר ושמו מוסתר, שאולי הוא Sylviane עצמה"
+     "אילן יוחסין מראה ארבעה מילדיו, בלי Sylviane: Jean Pierre Isaac, בת שנשאה אדם בשם ISRAEL, בת נוספת, וילד רביעי שנפטר ושמו מוסתר, שאולי הוא Sylviane עצמה"
     ],
     [
      "השם MOHA",
@@ -13887,11 +13861,11 @@ const PEOPLE=[
     ],
     [
      "Children",
-     "four: Paulette 1934, Simone, Sylviane 1936 and Jean Pierre Isaac 1938, according to the family. His army file counted four in January 1941"
+     "four: Paulette 1934, another daughter, Sylviane 1936 and Jean Pierre Isaac 1938, according to the family. His army file counted four in January 1941"
     ],
     [
      "Descendants",
-     "a family tree shows four of his children, without Sylviane: Jean Pierre Isaac, a daughter married to a man named ISRAEL, a daughter married to Jean SONIGO, and a fourth child who has died and whose name is hidden, who may be Sylviane herself"
+     "a family tree shows four of his children, without Sylviane: Jean Pierre Isaac, a daughter married to a man named ISRAEL, another daughter, and a fourth child who has died and whose name is hidden, who may be Sylviane herself"
     ],
     [
      "The name MOHA",
@@ -13925,11 +13899,11 @@ const PEOPLE=[
     ],
     [
      "Enfants",
-     "quatre : Paulette 1934, Simone, Sylviane 1936 et Jean Pierre Isaac 1938, d’après la famille. Son dossier militaire en comptait quatre en janvier 1941"
+     "quatre : Paulette 1934, une autre fille, Sylviane 1936 et Jean Pierre Isaac 1938, d’après la famille. Son dossier militaire en comptait quatre en janvier 1941"
     ],
     [
      "Descendance",
-     "un arbre montre quatre de ses enfants, sans Sylviane : Jean Pierre Isaac, une fille mariée à un ISRAEL, une fille mariée à Jean SONIGO, et un quatrième enfant décédé au prénom masqué, qui pourrait être Sylviane elle-même"
+     "un arbre montre quatre de ses enfants, sans Sylviane : Jean Pierre Isaac, une fille mariée à un ISRAEL, une autre fille, et un quatrième enfant décédé au prénom masqué, qui pourrait être Sylviane elle-même"
     ],
     [
      "Le nom MOHA",
@@ -13959,9 +13933,6 @@ const PEOPLE=[
    ],
    [
     "d96"
-   ],
-   [
-    "d97"
    ],
    [
     "d123"
@@ -13998,7 +13969,6 @@ const PEOPLE=[
    "d92",
    "d95",
    "d96",
-   "d97",
    "d123",
    "d175",
    "d176",
@@ -14397,6 +14367,10 @@ const PEOPLE=[
     [
      "קבורה",
      "טולוז"
+    ],
+    [
+     "אחים ואחיות",
+     "Paulette הבכורה, אחות נוספת, ו-Jean-Pierre Isaac, לפי עדות המשפחה"
     ]
    ],
    "en": [
@@ -14426,7 +14400,7 @@ const PEOPLE=[
     ],
     [
      "Brothers and sisters",
-     "Paulette the eldest, Simone, and Jean Pierre Isaac, according to the family"
+     "Paulette the eldest, another sister, and Jean Pierre Isaac, according to the family"
     ],
     [
      "Married",
@@ -14464,7 +14438,7 @@ const PEOPLE=[
     ],
     [
      "Frères et sœurs",
-     "Paulette l’aînée, Simone, et Jean Pierre Isaac, d’après la famille"
+     "Paulette l’aînée, une autre sœur, et Jean Pierre Isaac, d’après la famille"
     ]
    ]
   },
@@ -18624,10 +18598,6 @@ const PEOPLE=[
     [
      "פטירה",
      "28 באוקטובר 2002, מרסיי, תעודה 1144"
-    ],
-    [
-     "משפחה",
-     "נשוי ל-Marlène Fortunée BOAZIS"
     ]
    ],
    "en": [
@@ -18642,10 +18612,6 @@ const PEOPLE=[
     [
      "Died",
      "28 October 2002, Marseille, act 1144"
-    ],
-    [
-     "Family",
-     "married to Marlène Fortunée BOAZIS"
     ]
    ],
    "fr": [
@@ -18660,10 +18626,6 @@ const PEOPLE=[
     [
      "Décès",
      "28 octobre 2002, Marseille, acte 1144"
-    ],
-    [
-     "Famille",
-     "marié à Marlène Fortunée BOAZIS"
     ]
    ]
   },
@@ -18682,9 +18644,7 @@ const PEOPLE=[
     "https://deces.matchid.io/id/aUO5NK20d3WL"
    ]
   ],
-  "spouse": [
-   "mfb"
-  ],
+  "spouse": [],
   "children": [],
   "docs": [
    "d96",
@@ -22553,7 +22513,6 @@ const PEOPLE=[
   "docs": [
    "d92",
    "d96",
-   "d97",
    "d123",
    "d133"
   ],
@@ -22563,9 +22522,6 @@ const PEOPLE=[
    ],
    [
     "d96"
-   ],
-   [
-    "d97"
    ],
    [
     "d123"
@@ -22631,9 +22587,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "אחותה הבכורה של Sylviane. הקשר עומד על עדות המשפחה מ-26 בדצמבר 2026. בקובץ הפטירות הצרפתי היא רשומה כילידת מחוז אוראן ב-1934, והיא חיה בפריז עד סוף ימיה. תעודת הפטירה המלאה שלה עוד תיתן את שמות ההורים.\nבאילן של vcaliselevy ב-Geneanet מופיעות שתי בנות של Raoul ששמן מוסתר: אחת נשואה ל-Jean SONIGO והשנייה לאדם בשם ISRAEL. Simone היא אשתו של SONIGO, ולכן השנייה היא Paulette. זו מסקנה שלי ולא תעודה.",
-   "en": "Sylviane’s eldest sister. The link rests on the family’s testimony of 26 December 2026. The French death file records her as born in the department of Oran in 1934, and she lived in Paris to the end of her life. Her full death record would still give the parents’ names.\nThe vcaliselevy tree on Geneanet shows two daughters of Raoul whose names are hidden, one married to Jean SONIGO and the other to a man named ISRAEL. Simone is SONIGO’s wife, so the other is Paulette. That is my inference and not a record.",
-   "fr": "Sœur aînée de Sylviane. Le lien repose sur le témoignage de la famille du 26 décembre 2026. Le fichier des décès la donne née dans le département d’Oran en 1934 ; elle a vécu à Paris jusqu’à sa mort. Son acte de décès complet donnerait encore le nom des parents.\nL’arbre vcaliselevy sur Geneanet montre deux filles de Raoul au prénom masqué, l’une mariée à Jean SONIGO et l’autre à un nommé ISRAEL. Simone étant l’épouse de SONIGO, l’autre est Paulette. C’est une déduction de ma part, non un acte."
+   "he": "אחותה הבכורה של Sylviane. הקשר עומד על עדות המשפחה מ-26 בדצמבר 2026. בקובץ הפטירות הצרפתי היא רשומה כילידת מחוז אוראן ב-1934, והיא חיה בפריז עד סוף ימיה. תעודת הפטירה המלאה שלה עוד תיתן את שמות ההורים.\nבאילן של vcaliselevy ב-Geneanet מופיעות שתי בנות של Raoul ששמן מוסתר, ואחת מהן נשואה לאדם בשם ISRAEL. על דרך השלילה, זו Paulette. זו מסקנה שלי ולא תעודה.",
+   "en": "Sylviane’s eldest sister. The link rests on the family’s testimony of 26 December 2026. The French death file records her as born in the department of Oran in 1934, and she lived in Paris to the end of her life. Her full death record would still give the parents’ names.\nThe vcaliselevy tree on Geneanet shows two daughters of Raoul whose names are hidden, one of them married to a man named ISRAEL. By elimination, that one is Paulette. That is my inference and not a record.",
+   "fr": "Sœur aînée de Sylviane. Le lien repose sur le témoignage de la famille du 26 décembre 2026. Le fichier des décès la donne née dans le département d’Oran en 1934 ; elle a vécu à Paris jusqu’à sa mort. Son acte de décès complet donnerait encore le nom des parents.\nL’arbre vcaliselevy sur Geneanet montre deux filles de Raoul au prénom masqué, dont l’une est mariée à un nommé ISRAEL. Par élimination, c’est Paulette. C’est une déduction de ma part, non un acte."
   },
   "res": [
    {
@@ -22751,34 +22707,10 @@ const PEOPLE=[
   ]
  },
  {
-  "id": "mfb",
+  "id": "sis",
   "row": "gp",
   "gen": "gp",
-  "name": "Marlène Fortunée BOAZIS",
-  "life": "",
-  "conf": "likely",
-  "f": {
-   "he": [],
-   "en": [],
-   "fr": []
-  },
-  "bio": {
-   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
-   "en": "Details of people who may be alive are not shown.",
-   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
-  },
-  "docs": [],
-  "src": [],
-  "parents": [],
-  "spouse": [
-   "jpi"
-  ]
- },
- {
-  "id": "sim",
-  "row": "gp",
-  "gen": "gp",
-  "name": "Simone BEN MOUHA",
+  "name": "Une sœur de Sylviane",
   "life": "",
   "conf": "likely",
   "f": {
@@ -22797,33 +22729,7 @@ const PEOPLE=[
    "ra",
    "cl"
   ],
-  "spouse": [
-   "jso"
-  ]
- },
- {
-  "id": "jso",
-  "row": "gp",
-  "gen": "gp",
-  "name": "Jean SONIGO",
-  "life": "",
-  "conf": "likely",
-  "f": {
-   "he": [],
-   "en": [],
-   "fr": []
-  },
-  "bio": {
-   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
-   "en": "Details of people who may be alive are not shown.",
-   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
-  },
-  "docs": [],
-  "src": [],
-  "parents": [],
-  "spouse": [
-   "sim"
-  ]
+  "spouse": []
  },
  {
   "id": "isw",
@@ -45940,7 +45846,6 @@ const MISSING={
   "צילום של המצבות ב-Bondy ושל קברו של Lucien ב-Bagneux. אין צילום לא בפנקסי הקבורה ולא ב-Geneanet; פנינו לשני משרדי בתי הקברות ב-26 בדצמבר 2026 ואנחנו ממתינים לתשובה.",
   "תעודת הלידה או הנישואין של Chaloum MEDIONI מ-Bou-Tlélis, כנראה יליד 15 בספטמבר 1873. תעודת הפטירה של בנו Nathan מ-1906 כבר מאששת שהוא בנם של Eliaou ושל Rachel TOUBOUL, שכן Ichoua COHEN נקרא בה \"דוד מצד אשתו\", אבל תעודה משלו עדיין חסרה.",
   "תעודת הפטירה המלאה של Paulette, פריז 2025, שתיתן את שמות ההורים ותהפוך את עדות המשפחה לתעודה.",
-  "תעודת הנישואין של Simone עם Jean SONIGO, שתיתן את שמות הוריה ותוכיח שהיא אחותה של Sylviane.",
   "מעשה הנישואין או הפטירה של Youssef AYACHE ושל Ferahi bent BEN SADOUN, שהיו ב-Tlemcen סביב 1840.",
   "מעשה הלידה של Semha AYACHE, Tlemcen, 20 בינואר 1873, ומעשה הפטירה של אמה Hassouna TOUATI.",
   "ההיתר הנשיאותי מ-7 באוקטובר 1895 פורסם קרוב לוודאי בעיתון הרשמי של צרפת. חיפוש שם ייתן את נוסח ההיתר ואולי פרטים נוספים.",
@@ -46010,7 +45915,6 @@ const MISSING={
   "The birth or marriage record of Chaloum MEDIONI of Bou-Tlélis, probably born on 15 September 1873. The death record of his son Nathan, in 1906, already corroborates that he is the son of Eliaou and Rachel TOUBOUL, since Ichoua COHEN is called \"uncle by marriage\" in it, but his own record is still missing.",
   "The birth record of Joseph MEDIONI at Misserghin, December 1877, and with it a check for other children of Eliaou and Rachel TOUBOUL born there.",
   "The full death record of Paulette, Paris 2025, which would give the parents’ names and turn the family’s word into a record.",
-  "Simone’s marriage record with Jean SONIGO, which would give her parents’ names and prove she is Sylviane’s sister.",
   "The marriage or death record of Youssef AYACHE and Ferahi bent BEN SADOUN, who were at Tlemcen about 1840.",
   "The birth record of Semha AYACHE, Tlemcen, 20 January 1873, and the death record of her mother Hassouna TOUATI.",
   "The presidential dispensation of 7 October 1895 was most likely printed in the French official journal. A search there would give its wording and perhaps more detail.",
@@ -46080,7 +45984,6 @@ const MISSING={
   "L’acte de naissance ou de mariage de Chaloum MEDIONI de Bou-Tlélis, probablement né le 15 septembre 1873. L’acte de décès de son fils Nathan, en 1906, corrobore déjà qu’il est le fils d’Eliaou et de Rachel TOUBOUL, puisque Ichoua COHEN y est dit « oncle par alliance », mais son propre acte manque toujours.",
   "L’acte de naissance de Joseph MEDIONI à Misserghin, décembre 1877, et avec lui la recherche d’autres enfants d’Eliaou et de Rachel TOUBOUL nés là.",
   "L’acte de décès complet de Paulette, Paris 2025, qui donnerait le nom des parents et transformerait la parole de la famille en acte.",
-  "L’acte de mariage de Simone avec Jean SONIGO, qui donnerait le nom de ses parents et prouverait qu’elle est la sœur de Sylviane.",
   "L’acte de mariage ou de décès de Youssef AYACHE et de Ferahi bent BEN SADOUN, à Tlemcen vers 1840.",
   "L’acte de naissance de Semha AYACHE, Tlemcen, 20 janvier 1873, et l’acte de décès de sa mère Hassouna TOUATI.",
   "La dispense présidentielle du 7 octobre 1895 a très probablement été publiée au Journal officiel. Une recherche y donnerait son texte et peut-être d’autres détails.",
@@ -46104,7 +46007,13 @@ const MISSING={
   "Une liste de la famille appelle Fortunée TEBOUL la femme de Chaloum de Bou-Tlélis, tandis que l’acte de décès de leur fils Nathan, en 1906, écrit Messaouda TEBOUL. Reste à savoir s’il s’agit d’une seule femme sous deux noms."
  ]
 };
-const NTR={};
+const NTR={
+ "Une sœur de Sylviane": {
+  "he": "אחות של Sylviane",
+  "en": "A sister of Sylviane",
+  "fr": "Une sœur de Sylviane"
+ }
+};
 const LOG={
  "title": {
   "he": "איפה חיפשנו",
