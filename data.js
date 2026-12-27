@@ -3240,9 +3240,9 @@ const DOCS=[
    "fr": "Le 24 juin 1892, à neuf heures un quart du matin, ont comparu Chaklouf BENHAÏM, 42 ans, employé, et Messaoud ILLOUZ, 32 ans, employé, demeurant tous deux à Oran, qui ont déclaré qu’hier 23 juin, à quatre heures du soir, le nommé MEDIONI Chaloum, sans profession, veuf d’Esther SAYAG, âgé de 78 ans, né à Tlemcen, fils de feu Samuel et de feue Zahra SAYAG, est décédé à Oran, rue de l’Aqueduc, maison CHABBAT."
   },
   "note": {
-   "he": "התעודה לא מופיעה במפתח של ANOM, וקראתי אותה בפנקס עצמו לפי התאריך, בסליל 00S213 תמונה 164. היא נותנת דור נוסף: Samuel MEDIONI ו-Zahra SAYAG, שניהם כבר לא בחיים ב-1892. היא גם אומרת שהוא נולד ב-Tlemcen ולא באוראן. הגיל 78 נותן לידה בערך ב-1814, בעוד שתעודות קודמות נותנות בערך 1824, ואת הפער הזה לא ניתן ליישב בלי תעודת לידה. הסריקה היא מהפנקס עצמו, סליל 00S213, תמונה 164. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "The record is not in ANOM’s index; I read it in the register itself by its date, reel 00S213, image 164. It gives one more generation: Samuel MEDIONI and Zahra SAYAG, both already dead by 1892. It also says he was born at Tlemcen and not at Oran. The age of 78 means a birth about 1814, while earlier records point to about 1824, and nothing settles that gap short of a birth record. The scan comes from the register itself, reel 00S213, image 164. Image: ANOM, the French overseas archives.",
-   "fr": "L’acte ne figure pas dans l’index de l’ANOM ; je l’ai lu dans le registre lui-même d’après sa date, bobine 00S213, vue 164. Il donne une génération de plus : Samuel MEDIONI et Zahra SAYAG, tous deux déjà décédés en 1892. Il indique aussi une naissance à Tlemcen et non à Oran. L’âge de 78 ans place la naissance vers 1814, alors que les actes antérieurs indiquent vers 1824, écart qu’aucun document ne tranche pour l’instant. Le fac-similé vient du registre lui-même, bobine 00S213, vue 164. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "התעודה לא מופיעה במפתח של ANOM, וקראתי אותה בפנקס עצמו לפי התאריך, בסליל 00S213 תמונה 164. היא נותנת דור נוסף: Samuel MEDIONI ו-Zahra SAYAC, שניהם כבר לא בחיים ב-1892. היא גם אומרת שהוא נולד ב-Tlemcen ולא באוראן. הגיל 78 נותן לידה בערך ב-1814, בעוד שתעודות קודמות נותנות בערך 1824, ואת הפער הזה לא ניתן ליישב בלי תעודת לידה. הסריקה היא מהפנקס עצמו, סליל 00S213, תמונה 164. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The record is not in ANOM’s index; I read it in the register itself by its date, reel 00S213, image 164. It gives one more generation: Samuel MEDIONI and Zahra SAYAC, both already dead by 1892. It also says he was born at Tlemcen and not at Oran. The age of 78 means a birth about 1814, while earlier records point to about 1824, and nothing settles that gap short of a birth record. The scan comes from the register itself, reel 00S213, image 164. Image: ANOM, the French overseas archives.",
+   "fr": "L’acte ne figure pas dans l’index de l’ANOM ; je l’ai lu dans le registre lui-même d’après sa date, bobine 00S213, vue 164. Il donne une génération de plus : Samuel MEDIONI et Zahra SAYAC, tous deux déjà décédés en 1892. Il indique aussi une naissance à Tlemcen et non à Oran. L’âge de 78 ans place la naissance vers 1814, alors que les actes antérieurs indiquent vers 1824, écart qu’aucun document ne tranche pour l’instant. Le fac-similé vient du registre lui-même, bobine 00S213, vue 164. Image : ANOM, Archives nationales d’outre-mer."
   },
   "img": [
    "scans/anom-d89-acte.jpg",
@@ -3403,9 +3403,9 @@ const DOCS=[
    "fr": "Le 30 septembre 1852 ont été mariés à Oran Joseph EL MEDIONI, maître tailleur d’habits, demeurant rue Mustapha, âgé de vingt-huit ans environ, né à Tlemcen en l’année 1824, fils légitime de Massaoud EL MEDIONI et de Zagua bent Nessim BEDOCK, tous deux décédés, et Rachel bent Abraham GABISSON, sans profession."
   },
   "note": {
-   "he": "חיפשנו אם Joseph EL MEDIONI, שגידל משפחה באוראן באותן שנים ממש כמו Chaloum, היה אחיו. התעודה אומרת שלא: הוריו הם Massaoud EL MEDIONI ו-Zagua bent Nessim BEDOCK, ואילו הוריו של Chaloum הם Samuel MEDIONI ו-Zahra SAYAG. שתי המשפחות באו מ-Tlemcen לאוראן באותה תקופה, והן קרובות לכל היותר בדרגה רחוקה. התעודה מראה גם ש-EL MEDIONI ו-MEDIONI הם אותו שם: Chaloum עצמו נקרא \"Chaloum El Médioni\" בתעודה מ-1867. נוסף על כך: ב-1851 הודיע על פטירת Messaoud הרב אדם בשם Joseph MEDIONI, בן 26, שגילו מתאים ל-Joseph הזה. אם זה אותו אדם, הוא בנו של Messaoud מאישה קודמת, ואז הוא אחיינו של Chaloum ולא אחיו. עדיין בלי תעודה שתכריע. באוראן חי באותן שנים Joseph MÉDIONI אחר, יליד Tlemcen בערך 1828, נשיא הקונסיסטוריה היהודית, שנפטר ב-1875 ושהוריו היו Mardochée ו-Nouna bent DJIAN. אין לבלבל בין השניים. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "We looked at whether Joseph EL MEDIONI, who raised a family at Oran in exactly the years Chaloum did, was his brother. The record says no: his parents are Massaoud EL MEDIONI and Zagua bent Nessim BEDOCK, while Chaloum’s are Samuel MEDIONI and Zahra SAYAG. Both families came from Tlemcen to Oran in the same period, and any kinship is distant at best. The record also shows that EL MEDIONI and MEDIONI are one name: Chaloum himself is “Chaloum El Médioni” in a record of 1867. One thing more: in 1851 the death of Messaoud the rabbi was declared by a Joseph MEDIONI, 26, whose age fits this Joseph. If it is the same man, he is Messaoud’s son by an earlier marriage, and so Chaloum’s nephew rather than his brother. No record settles it yet. A different Joseph MÉDIONI lived at Oran in those same years, born at Tlemcen about 1828, president of the Jewish consistory, who died in 1875 and whose parents were Mardochée and Nouna bent DJIAN. The two should not be confused. Image: ANOM, the French overseas archives.",
-   "fr": "Nous cherchions si Joseph EL MEDIONI, qui fonde une famille à Oran dans les mêmes années que Chaloum, était son frère. L’acte dit non : ses parents sont Massaoud EL MEDIONI et Zagua bent Nessim BEDOCK, ceux de Chaloum Samuel MEDIONI et Zahra SAYAG. Les deux familles sont venues de Tlemcen à Oran à la même époque ; une parenté serait au mieux lointaine. L’acte montre aussi qu’EL MEDIONI et MEDIONI sont un seul nom : Chaloum est lui-même « Chaloum El Médioni » dans un acte de 1867. À noter : en 1851, le décès de Messaoud le rabbin est déclaré par un Joseph MEDIONI, 26 ans, dont l’âge convient à ce Joseph. Si c’est le même homme, il est fils de Messaoud d’un premier lit, donc neveu de Chaloum et non son frère. Aucun acte ne tranche encore. Un autre Joseph MÉDIONI vivait à Oran dans ces mêmes années, né à Tlemcen vers 1828, président du consistoire israélite, mort en 1875, et dont les parents étaient Mardochée et Nouna bent DJIAN. Il ne faut pas confondre les deux. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "חיפשנו אם Joseph EL MEDIONI, שגידל משפחה באוראן באותן שנים ממש כמו Chaloum, היה אחיו. התעודה אומרת שלא: הוריו הם Massaoud EL MEDIONI ו-Zagua bent Nessim BEDOCK, ואילו הוריו של Chaloum הם Samuel MEDIONI ו-Zahra SAYAC. שתי המשפחות באו מ-Tlemcen לאוראן באותה תקופה, והן קרובות לכל היותר בדרגה רחוקה. התעודה מראה גם ש-EL MEDIONI ו-MEDIONI הם אותו שם: Chaloum עצמו נקרא \"Chaloum El Médioni\" בתעודה מ-1867. נוסף על כך: ב-1851 הודיע על פטירת Messaoud הרב אדם בשם Joseph MEDIONI, בן 26, שגילו מתאים ל-Joseph הזה. אם זה אותו אדם, הוא בנו של Messaoud מאישה קודמת, ואז הוא אחיינו של Chaloum ולא אחיו. עדיין בלי תעודה שתכריע. באוראן חי באותן שנים Joseph MÉDIONI אחר, יליד Tlemcen בערך 1828, נשיא הקונסיסטוריה היהודית, שנפטר ב-1875 ושהוריו היו Mardochée ו-Nouna bent DJIAN. אין לבלבל בין השניים. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "We looked at whether Joseph EL MEDIONI, who raised a family at Oran in exactly the years Chaloum did, was his brother. The record says no: his parents are Massaoud EL MEDIONI and Zagua bent Nessim BEDOCK, while Chaloum’s are Samuel MEDIONI and Zahra SAYAC. Both families came from Tlemcen to Oran in the same period, and any kinship is distant at best. The record also shows that EL MEDIONI and MEDIONI are one name: Chaloum himself is “Chaloum El Médioni” in a record of 1867. One thing more: in 1851 the death of Messaoud the rabbi was declared by a Joseph MEDIONI, 26, whose age fits this Joseph. If it is the same man, he is Messaoud’s son by an earlier marriage, and so Chaloum’s nephew rather than his brother. No record settles it yet. A different Joseph MÉDIONI lived at Oran in those same years, born at Tlemcen about 1828, president of the Jewish consistory, who died in 1875 and whose parents were Mardochée and Nouna bent DJIAN. The two should not be confused. Image: ANOM, the French overseas archives.",
+   "fr": "Nous cherchions si Joseph EL MEDIONI, qui fonde une famille à Oran dans les mêmes années que Chaloum, était son frère. L’acte dit non : ses parents sont Massaoud EL MEDIONI et Zagua bent Nessim BEDOCK, ceux de Chaloum Samuel MEDIONI et Zahra SAYAC. Les deux familles sont venues de Tlemcen à Oran à la même époque ; une parenté serait au mieux lointaine. L’acte montre aussi qu’EL MEDIONI et MEDIONI sont un seul nom : Chaloum est lui-même « Chaloum El Médioni » dans un acte de 1867. À noter : en 1851, le décès de Messaoud le rabbin est déclaré par un Joseph MEDIONI, 26 ans, dont l’âge convient à ce Joseph. Si c’est le même homme, il est fils de Messaoud d’un premier lit, donc neveu de Chaloum et non son frère. Aucun acte ne tranche encore. Un autre Joseph MÉDIONI vivait à Oran dans ces mêmes années, né à Tlemcen vers 1828, président du consistoire israélite, mort en 1875, et dont les parents étaient Mardochée et Nouna bent DJIAN. Il ne faut pas confondre les deux. Image : ANOM, Archives nationales d’outre-mer."
   },
   "img": [
    "scans/anom-d94-acte-page1.jpg",
@@ -4116,9 +4116,9 @@ const DOCS=[
    "fr": "La ligne d’index : « Medioni Messaoud, 2717, Oran, classe 1920, né le 23-12-1900 ». Dans la même classe et le même bureau figure une seconde ligne : « El-Medioni Messaoud Georges, 1966, Oran, classe 1920, né le 16-04-1900 »."
   },
   "note": {
-   "he": "תאריך הלידה בשורה הראשונה זהה לתעודת הלידה שלו, 23 בדצמבר 1900, אז זה התיק הצבאי שלו. יש לו עוד משמעות: בשורה השנייה יש אדם אחר לגמרי, Messaoud Georges EL-MEDIONI, שנולד ב-16 באפריל 1900 ונרשם באותה לשכה ובאותו מחזור. המשפחה זכרה את אביו של Georges Nehamia בשם Prosper או Georges, והשם Georges נשען עד כה רק על אילן יוחסין אחד. כאן, ברישום רשמי, Messaoud שלנו נרשם בלי Georges, ואילו אדם אחר בן אותה שנה ואותה עיר נושא בדיוק את השם הזה. החלק המתועד הוא שברישום שלו עצמו אין Georges, וזה מחזק את ההחלטה להציג אותו כ-Messaoud MEDIONI בלבד. מאיפה הגיע השם באילן עדיין לא ידוע, והאיש השני הוא עובדה לצידו, לא הסבר לו. מזהה הרשומה באינדקס הגיוס הוא mat339969, ודפי הפנקס עצמם מוצגים אצל המקור של פנקס הגיוס של Messaoud MEDIONI, ואינם חוזרים כאן.",
-   "fr": "La date de naissance de la première ligne est celle de son acte, le 23 décembre 1900 : c’est donc son dossier militaire. Elle porte un second sens : l’autre ligne désigne un tout autre homme, Messaoud Georges EL-MEDIONI, né le 16 avril 1900 et inscrit au même bureau dans la même classe. La famille se souvenait du père de Georges Nehamia comme Prosper ou Georges, et ce prénom ne reposait jusqu’ici que sur un seul arbre. Ici, dans un registre officiel, notre Messaoud est inscrit sans Georges, tandis qu’un autre homme de la même année et de la même ville porte précisément ce nom. La partie documentée est que son propre acte ne porte pas Georges, ce qui conforte le choix de l’afficher comme Messaoud MEDIONI seulement. D’où vient ce prénom dans l’arbre reste inconnu : cet autre homme accompagne la question sans y répondre. L’identifiant de la notice dans l’index des matricules est mat339969, et les pages du registre sont celles déjà reproduites à la source du registre matricule de Messaoud MEDIONI ; elles ne sont pas répétées ici.",
-   "en": "The birth date on the first line is the same as his birth record, 23 December 1900, so this is his army file. It carries a second meaning: the other line is a quite different man, Messaoud Georges EL-MEDIONI, born 16 April 1900 and registered at the same office in the same class. The family remembered Georges Nehamia’s father as Prosper or Georges, and the name Georges has so far rested on one family tree alone. Here, in an official register, our Messaoud is recorded without Georges, while another man of the same year and the same town carries exactly that name. The documented part is that his own record carries no Georges, which supports showing him as Messaoud MEDIONI only. Where the name in the family tree came from is still unknown, and the other man stands beside that question rather than answering it. The record’s identifier in the recruitment index is mat339969, and the register pages are those already shown at the source for Messaoud MEDIONI’s recruitment register; they are not repeated here."
+   "he": "תאריך הלידה בשורה הראשונה זהה לתעודת הלידה שלו, 23 בדצמבר 1900, אז זה התיק הצבאי שלו. יש לו עוד משמעות: בשורה השנייה יש אדם אחר לגמרי, Messaoud Georges EL-MEDIONI, שנולד ב-16 באפריל 1900 ונרשם באותה לשכה ובאותו מחזור. המשפחה זכרה את אביו של Georges Nehamia בשם Prosper או Georges, והשם Georges נשען עד כה רק על אילן יוחסין אחד. כאן, ברישום רשמי, Messaoud שלנו נרשם בלי Georges, ואילו אדם אחר בן אותה שנה ואותה עיר נושא בדיוק את השם הזה. החלק המתועד הוא שברישום שלו עצמו אין Georges, וזה מחזק את ההחלטה להציג אותו כ-Messaoud MEDIONI בלבד. מאיפה הגיע השם באילן עדיין לא ידוע, והאיש השני הוא עובדה לצידו, לא הסבר לו. מזהה הרשומה באינדקס הגיוס הוא mat339969, ודפי הפנקס עצמם מוצגים אצל המקור של פנקס הגיוס של Messaoud MEDIONI, ואינם חוזרים כאן. רשומת המפתח נותנת את סימן המדף של הפנקס, 2RM202, ואת מקום הלידה, Misserghin, כמו בתעודת הלידה. אין בצפיין של ANOM שום תמונה שלו: הפנקס עצמו לא סרוק, ויש להזמינו לפי סימן זה.",
+   "fr": "La date de naissance de la première ligne est celle de son acte, le 23 décembre 1900 : c’est donc son dossier militaire. Elle porte un second sens : l’autre ligne désigne un tout autre homme, Messaoud Georges EL-MEDIONI, né le 16 avril 1900 et inscrit au même bureau dans la même classe. La famille se souvenait du père de Georges Nehamia comme Prosper ou Georges, et ce prénom ne reposait jusqu’ici que sur un seul arbre. Ici, dans un registre officiel, notre Messaoud est inscrit sans Georges, tandis qu’un autre homme de la même année et de la même ville porte précisément ce nom. La partie documentée est que son propre acte ne porte pas Georges, ce qui conforte le choix de l’afficher comme Messaoud MEDIONI seulement. D’où vient ce prénom dans l’arbre reste inconnu : cet autre homme accompagne la question sans y répondre. L’identifiant de la notice dans l’index des matricules est mat339969, et les pages du registre sont celles déjà reproduites à la source du registre matricule de Messaoud MEDIONI ; elles ne sont pas répétées ici. La fiche d’index donne la cote du registre, 2RM202, et le lieu de naissance, Misserghin, le même que son acte de naissance. La visionneuse d’ANOM n’y montre aucune image : le registre lui-même n’est pas numérisé, et il faut le demander sous cette cote.",
+   "en": "The birth date on the first line is the same as his birth record, 23 December 1900, so this is his army file. It carries a second meaning: the other line is a quite different man, Messaoud Georges EL-MEDIONI, born 16 April 1900 and registered at the same office in the same class. The family remembered Georges Nehamia’s father as Prosper or Georges, and the name Georges has so far rested on one family tree alone. Here, in an official register, our Messaoud is recorded without Georges, while another man of the same year and the same town carries exactly that name. The documented part is that his own record carries no Georges, which supports showing him as Messaoud MEDIONI only. Where the name in the family tree came from is still unknown, and the other man stands beside that question rather than answering it. The record’s identifier in the recruitment index is mat339969, and the register pages are those already shown at the source for Messaoud MEDIONI’s recruitment register; they are not repeated here. The index entry gives the register’s shelf mark, 2RM202, and the birthplace, Misserghin, the same as his birth record. ANOM’s viewer holds no image for it: the register itself is not digitised, and it has to be ordered under that shelf mark."
   },
   "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/mat339969"
  },
@@ -4218,9 +4218,9 @@ const DOCS=[
    "fr": "La ligne d’index : « page 38 · Elmedioni · Yaakov · Tlemcen, 1805 - Oran, 1867 ». Dans le même index, sous MEDIONI, ne figure que « Medini Shmuel b’Saadia, Mostaganem (v. 1360 – v. 1430) », et le nom MEDIONI renvoie à ELMEDIONI."
   },
   "note": {
-   "he": "זה ליד, לא קשר מוכח. הרב Yaakov ELMEDIONI נושא בדיוק את שם המשפחה בכתיב שבו נכתב Chaloum עצמו בתעודת 1867, הוא נולד ב-Tlemcen כמו Chaloum, והוא נפטר באוראן באותה שנה שבה נפטרה שם Zahra SAYAG, אמם של Chaloum ו-Messaoud. גם הדור מתאים: 1805 נופל בין Messaoud, יליד 1804 בערך, לבין Chaloum, יליד 1817 בערך. אם הוא אח שלישי, תעודת הפטירה שלו באוראן ב-1867 תיתן את שמות ההורים. במפתח של ANOM אין פטירת MEDIONI באוראן ב-1867 בכלל, גם לא זו של Zahra, כך שצריך לקרוא את הפנקס עצמו. הדבר השני שהמילון מלמד: הרב Messaoch שלנו, Messaoud שנפטר ב-1851, אינו מופיע בו בין 850 רבני אלג’יריה. אפשר שהמילון חלקי, ואפשר שהוא נקרא רב בתעודה בלי שהיה רב קהילה. הספר עצמו, מלכי ישורון, יצא בירושלים ב-2000, ואפשר לקרוא בו את עמוד 38.",
-   "en": "This is a lead, not a proven link. Rabbi Yaakov ELMEDIONI carries exactly the spelling of the surname under which Chaloum himself was written in the 1867 record; he was born at Tlemcen, as Chaloum was; and he died at Oran in the same year in which Zahra SAYAG, the mother of Chaloum and Messaoud, died there. The generation fits too: 1805 falls between Messaoud, born about 1804, and Chaloum, born about 1817. If he is a third brother, his Oran death record of 1867 will give the parents’ names. ANOM’s index holds no MEDIONI death at Oran in 1867 at all, not even Zahra’s, so the register itself has to be read. The second thing the dictionary teaches: our Rabbi Messaoud, who died in 1851, is not among its 850 rabbis of Algeria. The dictionary may be incomplete, or he may have been called a rabbi in the record without leading a community. The book itself, Malkhei Yeshurun, was published at Jerusalem in 2000, and page 38 can be read in it.",
-   "fr": "C’est une piste, non un lien prouvé. Le rabbin Yaakov ELMEDIONI porte exactement l’orthographe du nom sous laquelle Chaloum lui-même est inscrit dans l’acte de 1867 ; il est né à Tlemcen comme Chaloum ; et il est mort à Oran l’année même où y mourut Zahra SAYAG, la mère de Chaloum et de Messaoud. La génération concorde aussi : 1805 se situe entre Messaoud, né vers 1804, et Chaloum, né vers 1817. S’il est un troisième frère, son acte de décès à Oran en 1867 donnera les noms des parents. L’index de l’ANOM ne contient aucun décès MEDIONI à Oran en 1867, pas même celui de Zahra : il faut donc lire le registre. Second enseignement du dictionnaire : notre rabbin Messaoud, mort en 1851, ne figure pas parmi ses 850 rabbins d’Algérie. Le dictionnaire peut être incomplet, ou il a pu être dit rabbin dans l’acte sans diriger de communauté. L’ouvrage lui-même, Malkhei Yeshurun, a paru à Jérusalem en 2000, et sa page 38 peut y être lue."
+   "he": "זה ליד, לא קשר מוכח. הרב Yaakov ELMEDIONI נושא בדיוק את שם המשפחה בכתיב שבו נכתב Chaloum עצמו בתעודת 1867, הוא נולד ב-Tlemcen כמו Chaloum, והוא נפטר באוראן באותה שנה שבה נפטרה שם Zahra SAYAC, אמם של Chaloum ו-Messaoud. גם הדור מתאים: 1805 נופל בין Messaoud, יליד 1804 בערך, לבין Chaloum, יליד 1817 בערך. אם הוא אח שלישי, תעודת הפטירה שלו באוראן ב-1867 תיתן את שמות ההורים. במפתח של ANOM אין פטירת MEDIONI באוראן ב-1867 בכלל, גם לא זו של Zahra, כך שצריך לקרוא את הפנקס עצמו. הדבר השני שהמילון מלמד: הרב Messaoch שלנו, Messaoud שנפטר ב-1851, אינו מופיע בו בין 850 רבני אלג’יריה. אפשר שהמילון חלקי, ואפשר שהוא נקרא רב בתעודה בלי שהיה רב קהילה. הספר עצמו, מלכי ישורון, יצא בירושלים ב-2000, ואפשר לקרוא בו את עמוד 38.",
+   "en": "This is a lead, not a proven link. Rabbi Yaakov ELMEDIONI carries exactly the spelling of the surname under which Chaloum himself was written in the 1867 record; he was born at Tlemcen, as Chaloum was; and he died at Oran in the same year in which Zahra SAYAC, the mother of Chaloum and Messaoud, died there. The generation fits too: 1805 falls between Messaoud, born about 1804, and Chaloum, born about 1817. If he is a third brother, his Oran death record of 1867 will give the parents’ names. ANOM’s index holds no MEDIONI death at Oran in 1867 at all, not even Zahra’s, so the register itself has to be read. The second thing the dictionary teaches: our Rabbi Messaoud, who died in 1851, is not among its 850 rabbis of Algeria. The dictionary may be incomplete, or he may have been called a rabbi in the record without leading a community. The book itself, Malkhei Yeshurun, was published at Jerusalem in 2000, and page 38 can be read in it.",
+   "fr": "C’est une piste, non un lien prouvé. Le rabbin Yaakov ELMEDIONI porte exactement l’orthographe du nom sous laquelle Chaloum lui-même est inscrit dans l’acte de 1867 ; il est né à Tlemcen comme Chaloum ; et il est mort à Oran l’année même où y mourut Zahra SAYAC, la mère de Chaloum et de Messaoud. La génération concorde aussi : 1805 se situe entre Messaoud, né vers 1804, et Chaloum, né vers 1817. S’il est un troisième frère, son acte de décès à Oran en 1867 donnera les noms des parents. L’index de l’ANOM ne contient aucun décès MEDIONI à Oran en 1867, pas même celui de Zahra : il faut donc lire le registre. Second enseignement du dictionnaire : notre rabbin Messaoud, mort en 1851, ne figure pas parmi ses 850 rabbins d’Algérie. Le dictionnaire peut être incomplet, ou il a pu être dit rabbin dans l’acte sans diriger de communauté. L’ouvrage lui-même, Malkhei Yeshurun, a paru à Jérusalem en 2000, et sa page 38 peut y être lue."
   }
  },
  {
@@ -4624,9 +4624,9 @@ const DOCS=[
    "fr": "Le 25 juin 1875, à trois heures et demie du soir, devant Alexandre CAUQUIL, officier de l’état civil d’Oran, a été déclaré le décès de Joseph MÉDIONI, propriétaire et président du consistoire israélite, âgé de quarante-sept ans, né à Tlemcen, époux de Farhi bent Ben Ichou, fils de feu Mardochée et de Nouna bent DJIAN. Il est mort le jour même à midi, à son domicile d’Oran, rue de la Prison Militaire. Déclarants : David DJIAN, 47 ans, marchand de faïence, « cousin du défunt », et Salomon Wisman, 49 ans, chaouch."
   },
   "note": {
-   "he": "התעודה הזאת לא על המשפחה שלנו, והיא נשמרת כאן כדי שלא נבלבל בין שתיהן. באוראן של המאה ה-19 חיו שתי משפחות MEDIONI שבאו שתיהן מ-Tlemcen. זו שלנו: Chaloum, בנם של Samuel MEDIONI ושל Zahra SAYAG. השנייה: בניו של Mardochée MEDIONI ושל Nouna bent DJIAN, ובהם Joseph שלפנינו, שהיה נשיא הקונסיסטוריה היהודית של אוראן. הודעה בעיתון של Tlemcen מ-1883 מראה את בני המשפחה הזאת חולקים בית שירשו ב-Tlemcen: אלמנתו Farhi BENICHOU ובנו הקטין Abraham, אחיו Isaac, אחותו Messaouda המכונה Fortunée, ו-Chaloum MEDIONI הנשוי ל-Djoar BENICHOU, שאינו ה-Chaloum שלנו. יש גם Joseph EL MEDIONI אחר, יליד Tlemcen 1824, שנישא באוראן ב-1852, ושהוא כנראה בנו של הרב Messaoud; ראו את תעודת הנישואין שלו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "This record is not about our family, and it is kept here so the two are not confused. Two MEDIONI families lived at Oran in the 19th century, both from Tlemcen. Ours: Chaloum, son of Samuel MEDIONI and Zahra SAYAG. The other: the children of Mardochée MEDIONI and Nouna bent DJIAN, among them this Joseph, president of the Jewish consistory of Oran. A notice in a Tlemcen newspaper of 1883 shows that family sharing out a house they had inherited at Tlemcen: his widow Farhi BENICHOU and his minor son Abraham, his brother Isaac, his sister Messaouda known as Fortunée, and a Chaloum MEDIONI married to Djoar BENICHOU, who is not our Chaloum. There is also another Joseph EL MEDIONI, born at Tlemcen in 1824, who married at Oran in 1852 and is probably a son of Rabbi Messaoud; see his marriage record. Image: ANOM, the French overseas archives.",
-   "fr": "Cet acte ne concerne pas notre famille ; il est conservé ici pour éviter de confondre les deux. Deux familles MEDIONI vivaient à Oran au XIXe siècle, toutes deux venues de Tlemcen. La nôtre : Chaloum, fils de Samuel MEDIONI et de Zahra SAYAG. L’autre : les enfants de Mardochée MEDIONI et de Nouna bent DJIAN, dont ce Joseph, président du consistoire israélite d’Oran. Une annonce parue dans un journal de Tlemcen en 1883 montre cette famille se partageant une maison héritée à Tlemcen : sa veuve Farhi BENICHOU et son fils mineur Abraham, son frère Isaac, sa sœur Messaouda dite Fortunée, et un Chaloum MEDIONI marié à Djoar BENICHOU, qui n’est pas le nôtre. Il existe par ailleurs un autre Joseph EL MEDIONI, né à Tlemcen en 1824, marié à Oran en 1852 et probablement fils du rabbin Messaoud ; voir son acte de mariage. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "התעודה הזאת לא על המשפחה שלנו, והיא נשמרת כאן כדי שלא נבלבל בין שתיהן. באוראן של המאה ה-19 חיו שתי משפחות MEDIONI שבאו שתיהן מ-Tlemcen. זו שלנו: Chaloum, בנם של Samuel MEDIONI ושל Zahra SAYAC. השנייה: בניו של Mardochée MEDIONI ושל Nouna bent DJIAN, ובהם Joseph שלפנינו, שהיה נשיא הקונסיסטוריה היהודית של אוראן. הודעה בעיתון של Tlemcen מ-1883 מראה את בני המשפחה הזאת חולקים בית שירשו ב-Tlemcen: אלמנתו Farhi BENICHOU ובנו הקטין Abraham, אחיו Isaac, אחותו Messaouda המכונה Fortunée, ו-Chaloum MEDIONI הנשוי ל-Djoar BENICHOU, שאינו ה-Chaloum שלנו. יש גם Joseph EL MEDIONI אחר, יליד Tlemcen 1824, שנישא באוראן ב-1852, ושהוא כנראה בנו של הרב Messaoud; ראו את תעודת הנישואין שלו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "This record is not about our family, and it is kept here so the two are not confused. Two MEDIONI families lived at Oran in the 19th century, both from Tlemcen. Ours: Chaloum, son of Samuel MEDIONI and Zahra SAYAC. The other: the children of Mardochée MEDIONI and Nouna bent DJIAN, among them this Joseph, president of the Jewish consistory of Oran. A notice in a Tlemcen newspaper of 1883 shows that family sharing out a house they had inherited at Tlemcen: his widow Farhi BENICHOU and his minor son Abraham, his brother Isaac, his sister Messaouda known as Fortunée, and a Chaloum MEDIONI married to Djoar BENICHOU, who is not our Chaloum. There is also another Joseph EL MEDIONI, born at Tlemcen in 1824, who married at Oran in 1852 and is probably a son of Rabbi Messaoud; see his marriage record. Image: ANOM, the French overseas archives.",
+   "fr": "Cet acte ne concerne pas notre famille ; il est conservé ici pour éviter de confondre les deux. Deux familles MEDIONI vivaient à Oran au XIXe siècle, toutes deux venues de Tlemcen. La nôtre : Chaloum, fils de Samuel MEDIONI et de Zahra SAYAC. L’autre : les enfants de Mardochée MEDIONI et de Nouna bent DJIAN, dont ce Joseph, président du consistoire israélite d’Oran. Une annonce parue dans un journal de Tlemcen en 1883 montre cette famille se partageant une maison héritée à Tlemcen : sa veuve Farhi BENICHOU et son fils mineur Abraham, son frère Isaac, sa sœur Messaouda dite Fortunée, et un Chaloum MEDIONI marié à Djoar BENICHOU, qui n’est pas le nôtre. Il existe par ailleurs un autre Joseph EL MEDIONI, né à Tlemcen en 1824, marié à Oran en 1852 et probablement fils du rabbin Messaoud ; voir son acte de mariage. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "c1a"
@@ -5106,9 +5106,9 @@ const DOCS=[
    "fr": "D’où vient la date « avant 1755 » pour Moise SAYAC"
   },
   "transcript": {
-   "he": "בעץ של pierrebenoliel: Moïse SAYAC, נולד לפני 1755, נשוי ל-Messaouda SAYAG ילידת 1756 לערך, ובתם Zahra, 1771 עד 1867. ההורים שלו אינם רשומים, והמקור הרשום לתאריך הוא אחד מבני המשפחה. בעץ של Norbert BENAICHE אותם פרטים, והמקור לתאריך הלידה רשום \"האילן של pierrebenoliel\", ותאריך הפטירה \"נפטר לפני בתו Zahra\". גם שם אין לו הורים. בעץ של David GORDON ובעץ של dbeddok אותה שורה, בלי הורים. בעץ של BENAICHE נקראת Zahra בשם Sarah (Zahra), ובשני עצים ניתן ל-Messaouda שם המשפחה SAYAG.",
-   "en": "In the pierrebenoliel tree: Moïse SAYAC, born before 1755, married to Messaouda SAYAG, born about 1756, and their daughter Zahra, 1771 to 1867. He has no parents there, and the source given for the date is a relative. Norbert BENAICHE’s tree carries the same, and gives as its source for the birth “the pierrebenoliel tree”, and for the death “died before his daughter Zahra”. He has no parents there either. David GORDON’s tree and the dbeddok tree carry the same line, with no parents. BENAICHE’s tree calls Zahra “Sarah (Zahra)”, and two trees give Messaouda the surname SAYAG.",
-   "fr": "Dans l’arbre de pierrebenoliel : Moïse SAYAC, né avant 1755, marié à Messaouda SAYAG, née vers 1756, et leur fille Zahra, 1771 à 1867. Il n’y a pas de parents, et la source indiquée pour la date est un membre de la famille. L’arbre de Norbert BENAICHE porte les mêmes éléments et donne pour source de la naissance « l’arbre de pierrebenoliel », et pour le décès « mort avant sa fille Zahra ». Là non plus, pas de parents. L’arbre de David GORDON et celui de dbeddok portent la même ligne, sans parents. L’arbre de BENAICHE l’appelle « Sarah (Zahra) », et deux arbres donnent à Messaouda le nom de SAYAG."
+   "he": "בעץ של pierrebenoliel: Moïse SAYAC, נולד לפני 1755, נשוי ל-Messaouda SAYAG ילידת 1756 לערך, ובתם Zahra, 1771 עד 1867. ההורים שלו אינם רשומים, והמקור הרשום לתאריך הוא אחד מבני המשפחה. בעץ אחר ב-Geneanet אותם פרטים, והמקור לתאריך הלידה רשום \"האילן של pierrebenoliel\", ותאריך הפטירה \"נפטר לפני בתו Zahra\". גם שם אין לו הורים. בעץ של David GORDON ובעץ של dbeddok אותה שורה, בלי הורים. באותו עץ אחר נקראת Zahra בשם Sarah (Zahra), ובשני עצים ניתן ל-Messaouda שם המשפחה SAYAG.",
+   "en": "In the pierrebenoliel tree: Moïse SAYAC, born before 1755, married to Messaouda SAYAG, born about 1756, and their daughter Zahra, 1771 to 1867. He has no parents there, and the source given for the date is a relative. Another tree on Geneanet carries the same, and gives as its source for the birth “the pierrebenoliel tree”, and for the death “died before his daughter Zahra”. He has no parents there either. David GORDON’s tree and the dbeddok tree carry the same line, with no parents. That other tree calls Zahra “Sarah (Zahra)”, and two trees give Messaouda the surname SAYAG.",
+   "fr": "Dans l’arbre de pierrebenoliel : Moïse SAYAC, né avant 1755, marié à Messaouda SAYAG, née vers 1756, et leur fille Zahra, 1771 à 1867. Il n’y a pas de parents, et la source indiquée pour la date est un membre de la famille. Un autre arbre sur Geneanet porte les mêmes éléments et donne pour source de la naissance « l’arbre de pierrebenoliel », et pour le décès « mort avant sa fille Zahra ». Là non plus, pas de parents. L’arbre de David GORDON et celui de dbeddok portent la même ligne, sans parents. Cet autre arbre l’appelle « Sarah (Zahra) », et deux arbres donnent à Messaouda le nom de SAYAG."
   },
   "note": {
    "he": "זה סוגר שאלה: ארבעת העצים אינם ארבעה מקורות אלא אחד, כי כל אחד העתיק מקודמו, והשורה הראשונה נשענת על אדם ולא על תעודה. התאריך עצמו נגזר מגיל 96 שרשום בתעודת הפטירה, ואותו גיל נראה מוקדם מדי. אף עץ שנמצא עד כה אינו נותן ל-Moise SAYAC הורים.",
@@ -7987,9 +7987,9 @@ const DOCS=[
    "fr": "Acte de décès : Messaoud MÉDIONI, musicien, Oran 1890"
   },
   "transcript": {
-   "he": "נפטר ב-29 בינואר 1890, רחוב d’Austerlitz, בית JAOUI, בן שמונים, בעלה של Meriem BENKIMOUN, בנם של המנוח Samuel MEDIONI ושל המנוחה Esther. אמו Esther ולא Zahra SAYAG, ולכן לפי התעודה הזאת אינו אחיו של Chaloum.",
-   "en": "Died 29 January 1890, rue d’Austerlitz, maison JAOUI, eighty years old, husband of Meriem BENKIMOUN, son of the late Samuel MEDIONI and the late Esther. His mother is Esther and not Zahra SAYAG, so by this record he is not a brother of Chaloum.",
-   "fr": "Décédé le 29 janvier 1890, rue d’Austerlitz, maison JAOUI, quatre-vingts ans, époux de Meriem BENKIMOUN, fils de feu Samuel MÉDIONI et de feue Esther. Sa mère est Esther et non Zahra SAYAG : d’après cet acte il n’est donc pas un frère de Chaloum."
+   "he": "נפטר ב-29 בינואר 1890, רחוב d’Austerlitz, בית JAOUI, בן שמונים, בעלה של Meriem BENKIMOUN, בנם של המנוח Samuel MEDIONI ושל המנוחה Esther. אמו Esther ולא Zahra SAYAC, ולכן לפי התעודה הזאת אינו אחיו של Chaloum.",
+   "en": "Died 29 January 1890, rue d’Austerlitz, maison JAOUI, eighty years old, husband of Meriem BENKIMOUN, son of the late Samuel MEDIONI and the late Esther. His mother is Esther and not Zahra SAYAC, so by this record he is not a brother of Chaloum.",
+   "fr": "Décédé le 29 janvier 1890, rue d’Austerlitz, maison JAOUI, quatre-vingts ans, époux de Meriem BENKIMOUN, fils de feu Samuel MÉDIONI et de feue Esther. Sa mère est Esther et non Zahra SAYAC : d’après cet acte il n’est donc pas un frère de Chaloum."
   },
   "note": {
    "he": "",
@@ -10681,6 +10681,195 @@ const DOCS=[
    "en": "Two independent public records, read in Geneanet’s index and not in the documents themselves. They confirm what a family list gives for him, but for the day: the list says born 13 April 1917. He is the only one of the eight Frenda children whom a source outside the family names.",
    "he": "שתי רשומות ציבוריות בלתי תלויות, שנקראו במפתח של Geneanet ולא במסמכים עצמם. הן מאשרות את מה שרשימה של המשפחה אומרת עליו, חוץ מן היום: הרשימה אומרת שנולד ב-13 באפריל 1917. הוא היחיד מבין שמונת ילדי Frenda שמקור מחוץ למשפחה מזכיר בשמו."
   }
+ },
+ {
+  "id": "d290",
+  "kind": "military",
+  "conf": "documented",
+  "date": "1916-07-20",
+  "act": "26 N 843/6",
+  "place": {
+   "fr": "Hardecourt-aux-Bois et Maurepas (Somme)",
+   "en": "Hardecourt-aux-Bois and Maurepas (Somme)",
+   "he": "Hardecourt-aux-Bois ו-Maurepas שבמחוז Somme"
+  },
+  "repo": {
+   "fr": "Service historique de la Défense, 26 N 843/6 — Mémoire des hommes, journaux des unités de la Première Guerre mondiale",
+   "en": "Service historique de la Défense, 26 N 843/6 — Mémoire des hommes, war diaries of units of the First World War",
+   "he": "Service historique de la Défense, ‏26 N 843/6 — אתר Mémoire des hommes, יומני היחידות של מלחמת העולם הראשונה"
+  },
+  "url": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/journaux-des-unites-engagees-dans-la-premiere-guerre-mondiale/faire-une-recherche?arko_default_66b0ee3a6d947--ficheFocus=arko_fiche_669e82cb09bea",
+  "img": [
+   "scans/jmo-9e-zouaves-1916-07-20-acte.jpg",
+   "scans/jmo-9e-zouaves-1916-07-20-page.jpg",
+   "scans/jmo-9e-zouaves-1916-07-20-pertes.jpg",
+   "scans/jmo-9e-zouaves-1916-07-hardecourt-carte.jpg"
+  ],
+  "how": {
+   "fr": "Journal des marches et opérations lu page à page sur le site de Mémoire des hommes, le 27 décembre 2026 ; images prises à l’écran",
+   "en": "The war diary read page by page on the Mémoire des hommes site, 27 December 2026; pictures taken from the screen",
+   "he": "יומן המלחמה נקרא עמוד אחר עמוד באתר Mémoire des hommes ב-27 בדצמבר 2026; התמונות צולמו מן המסך"
+  },
+  "people": [
+   "jb"
+  ],
+  "title": {
+   "fr": "Journal de marche du 9e régiment de marche de zouaves : l’attaque du 20 juillet 1916",
+   "en": "War diary of the 9e régiment de marche de zouaves: the attack of 20 July 1916",
+   "he": "יומן המלחמה של רגימנט הזואבים ה-9: המתקפה של 20 ביולי 1916"
+  },
+  "transcript": {
+   "fr": "« 20 juillet. Le 9e Zouaves doit attaquer à 5 heures les positions allemandes d’après l’ordre d’attaque ci-joint. À 5 heures l’attaque est déclenchée dans un ordre parfait, les vagues aux distances qui leur avaient été assignées et alignées. Un léger brouillard masquait les vagues à l’ennemi. À 5h15 les premières fusées signaux “Nous sommes ici” sont aperçues ; les objectifs étaient atteints d’un seul bond. Des détachements de nettoyeurs de tranchées étaient envoyés de suite au bois Sabot, dans la tranchée rouge où des isolés tiraillaient dans le dos des combattants. Le sous-lieutenant Joubert commandant ce détachement rendait à 10h25 sa mission terminée. Quantité de prisonniers ont été envoyés en arrière. » — Pertes de la journée : « Lieut. Berton, May blessés ; s/Lt Bry blessé ; Tués : 37 ; Blessés : 156. »",
+   "en": "“20 July. The 9e Zouaves is to attack the German positions at 5 o’clock, under the attack order attached. At 5 the attack is launched in perfect order, the waves at the distances assigned to them and in line. A light mist hid the waves from the enemy. At 5.15 the first flares signalling ‘We are here’ are seen; the objectives had been reached at a single bound. Trench-clearing parties were sent at once to the bois Sabot, into the red trench where isolated men were firing into the backs of the attackers. Second lieutenant Joubert, commanding that party, reported his task finished at 10.25. A great many prisoners have been sent to the rear.” — The day’s losses: “Lieut. Berton, May wounded; 2nd Lt Bry wounded; Killed: 37; Wounded: 156.”",
+   "he": "«20 ביולי. על רגימנט הזואבים ה-9 לתקוף בשעה 5 את העמדות הגרמניות לפי פקודת המתקפה המצורפת. בשעה 5 יוצאת המתקפה לדרך בסדר מופתי, הגלים במרחקים שנקבעו להם ובקו אחד. ערפל קל הסתיר את הגלים מעיני האויב. בשעה 5:15 נראו הזיקוקים הראשונים המסמנים “אנחנו כאן”; היעדים הושגו בזינוק אחד. חוליות לטיהור חפירות נשלחו מיד אל bois Sabot, אל החפירה האדומה, שבה ירו בודדים בגבם של הלוחמים. סגן-המשנה Joubert, מפקד החוליה, דיווח בשעה 10:25 על סיום המשימה. שבויים רבים נשלחו לעורף.» — אבדות היום: «הסגן Berton ו-May נפצעו; סגן-המשנה Bry נפצע; הרוגים: 37; פצועים: 156.»"
+  },
+  "note": {
+   "fr": "Jacob BEN MOUHA est tué ce jour-là. Le journal compte 37 tués et ne nomme que les officiers. Il porte aussi la carte du terrain, Hardecourt-aux-Bois et Maurepas, et la mention, la veille, que le poste de commandement a été porté en avant « en prévision de l’attaque […] décidée pour le lendemain ». Sa fiche « Mort pour la France » le donne au 3e zouaves de marche et sa tombe au 9e : c’est le 9e qui attaquait ce jour-là à cet endroit. Le journal dit ce que fit l’unité ce jour-là, non ce qui est arrivé à l’homme lui-même. Image : Site Mémoire des hommes, 26 N 843/6.",
+   "en": "Jacob BEN MOUHA was killed that day. The diary counts 37 killed and names only the officers. It also carries the map of the ground, Hardecourt-aux-Bois and Maurepas, and the note, the day before, that the command post had been moved forward “in view of the attack […] decided on for the morrow”. His “Mort pour la France” card puts him in the 3e zouaves de marche and his grave in the 9e: it is the 9e that attacked that day at that place. The diary tells what the unit did that day, not what happened to the man himself. Image: Site Mémoire des hommes, 26 N 843/6.",
+   "he": "Jacob BEN MOUHA נהרג באותו יום. היומן מונה 37 הרוגים ונוקב בשמות הקצינים בלבד. יש בו גם מפה של השטח, Hardecourt-aux-Bois ו-Maurepas, ואת ההערה מן היום הקודם שעמדת הפיקוד הוזזה קדימה «לקראת המתקפה […] שנקבעה למחרת». בכרטיס «Mort pour la France» שלו רשום רגימנט הזואבים ה-3 ועל קברו ה-9: הרגימנט שתקף באותו יום באותו מקום הוא ה-9. היומן מספר מה עשתה היחידה באותו יום, ולא מה קרה לו עצמו. צילום: אתר Mémoire des hommes, ‏26 N 843/6."
+  },
+  "credit": "Site Mémoire des hommes, 26 N 843/6"
+ },
+ {
+  "id": "d291",
+  "kind": "military",
+  "conf": "documented",
+  "date": "1915-04-23",
+  "act": "26 N 837/5",
+  "place": {
+   "fr": "Boesinghe et Pilckem, canal de l’Yser (Belgique)",
+   "en": "Boesinghe and Pilckem, the Yser canal (Belgium)",
+   "he": "Boesinghe ו-Pilckem, תעלת Yser בבלגיה"
+  },
+  "repo": {
+   "fr": "Service historique de la Défense, 26 N 837/5 — Mémoire des hommes, journaux des unités de la Première Guerre mondiale",
+   "en": "Service historique de la Défense, 26 N 837/5 — Mémoire des hommes, war diaries of units of the First World War",
+   "he": "Service historique de la Défense, ‏26 N 837/5 — אתר Mémoire des hommes, יומני היחידות של מלחמת העולם הראשונה"
+  },
+  "url": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/journaux-des-unites-engagees-dans-la-premiere-guerre-mondiale/faire-une-recherche?arko_default_66b0ee3a6d947--ficheFocus=arko_fiche_669e82c9caf98",
+  "img": [
+   "scans/jmo-2e-bis-zouaves-1915-04-23-acte.jpg",
+   "scans/jmo-2e-bis-zouaves-1915-04-23-page.jpg",
+   "scans/jmo-2e-bis-zouaves-1915-04-22-gaz-acte.jpg",
+   "scans/jmo-2e-bis-zouaves-1915-04-22-gaz-page.jpg",
+   "scans/jmo-2e-bis-zouaves-1915-04-23-carte.jpg"
+  ],
+  "how": {
+   "fr": "Journal des marches et opérations lu page à page sur le site de Mémoire des hommes, le 27 décembre 2026 ; images prises à l’écran",
+   "en": "The war diary read page by page on the Mémoire des hommes site, 27 December 2026; pictures taken from the screen",
+   "he": "יומן המלחמה נקרא עמוד אחר עמוד באתר Mémoire des hommes ב-27 בדצמבר 2026; התמונות צולמו מן המסך"
+  },
+  "people": [
+   "ja1"
+  ],
+  "title": {
+   "fr": "Journal de marche du 2e bis régiment de marche de zouaves : les gaz du 22 avril et la contre-attaque du 23 avril 1915",
+   "en": "War diary of the 2e bis régiment de marche de zouaves: the gas of 22 April and the counter-attack of 23 April 1915",
+   "he": "יומן המלחמה של רגימנט הזואבים 2 bis: הגזים של 22 באפריל והתקפת הנגד של 23 באפריל 1915"
+  },
+  "transcript": {
+   "fr": "« 22 avril. La matinée ne se signale par aucun incident particulier. À 17 heures, une violente attaque allemande se prononce sur tout le front du Groupement ; l’ennemi dirige sur nos tranchées des jets de “gaz asphyxiants”, qui constituent rapidement un nuage épais que le vent pousse sur nos lignes. Suffoqués, et en butte à un intense bombardement, la première ligne est contrainte de se replier, après avoir subi de fortes pertes. Les 1re et 2e compagnies du 2e bis Rgt de Zouaves, placées en réserve, essayent en vain d’arrêter ce mouvement de retraite ; immédiatement débordées et violemment prises à partie par l’artillerie lourde ennemie, soumises d’ailleurs à l’action des gaz délétères, elles sont bientôt décimées et obligées de se retirer à leur tour, la deuxième à droite sur les Canadiens, la première à gauche sur le Canal. » — « 23 avril. À 3h30, le 2e Bataillon et la Cie de Mitrailleuses reçoivent l’ordre de franchir le canal, pour prolonger la droite du 7e Zouaves, qui contre-attaque les Allemands établis entre “Boesinghe” et “Pilckem”, et assurer la liaison entre ce régiment et les Canadiens. Au reçu de cet ordre, les 5e et 6e Compagnies franchissent la passerelle établie à 2 kilomètres environ au Sud de Boesinghe et se déploient à de larges intervalles, la gauche appuyée au 7e Zouaves, la droite en liaison avec les Canadiens, sur la route “Ypres”-“Pilckem”. »",
+   "en": "“22 April. The morning passes with no particular incident. At 5 p.m. a violent German attack breaks out along the whole front of the Group; the enemy directs jets of ‘asphyxiating gas’ at our trenches, which quickly form a thick cloud that the wind drives onto our lines. Choking, and under heavy bombardment, the front line is forced to fall back after heavy losses. The 1st and 2nd companies of the 2e bis Zouaves, held in reserve, try in vain to stop this retreat; at once outflanked and violently engaged by the enemy’s heavy artillery, and themselves under the action of the poison gas, they are soon decimated and obliged to withdraw in their turn, the second to the right onto the Canadians, the first to the left onto the Canal.” — “23 April. At 3.30 a.m. the 2nd Battalion and the machine-gun company receive the order to cross the canal, to extend the right of the 7th Zouaves, which is counter-attacking the Germans established between ‘Boesinghe’ and ‘Pilckem’, and to keep the link between that regiment and the Canadians. On receiving the order the 5th and 6th companies cross the footbridge built about 2 kilometres south of Boesinghe and deploy at wide intervals, the left resting on the 7th Zouaves, the right in touch with the Canadians, on the ‘Ypres’–‘Pilckem’ road.”",
+   "he": "«22 באפריל. הבוקר עובר בלי אירוע מיוחד. בשעה 17:00 פורצת מתקפה גרמנית עזה לאורך כל חזית הקבוצה; האויב מכוון אל חפירותינו סילוני “גזים מחניקים”, שיוצרים במהירות ענן סמיך שהרוח דוחפת אל קווינו. חנוקים ונתונים להפגזה כבדה, הקו הראשון נאלץ לסגת לאחר אבדות כבדות. הפלוגות הראשונה והשנייה של רגימנט הזואבים 2 bis, שעמדו ברזרבה, מנסות לשווא לעצור את הנסיגה; הן מוקפות מיד ונתקלות באש ארטילריה כבדה, ונתונות גם הן לפעולת הגזים, ועד מהרה הן סופגות אבדות כבדות ונאלצות לסגת בתורן, השנייה ימינה אל הקנדים, הראשונה שמאלה אל התעלה.» — «23 באפריל. בשעה 3:30 מקבלים הגדוד השני ופלוגת המקלעים פקודה לחצות את התעלה, כדי להאריך את אגפו הימני של רגימנט הזואבים ה-7, התוקף את הגרמנים שהתבססו בין Boesinghe ל-Pilckem, ולשמור על הקשר בין אותו רגימנט לקנדים. עם קבלת הפקודה חוצות הפלוגות החמישית והשישית את הגשרון שהוקם כשני קילומטרים מדרום ל-Boesinghe ונפרשות במרווחים גדולים, שמאלן נשען על הזואבים ה-7 וימינן בקשר עם הקנדים, על הדרך Ypres–Pilckem.»"
+  },
+  "note": {
+   "fr": "Jacob MEDIONI, fils d’Eliaou, servait à la 6e compagnie de ce régiment : c’est l’une des deux compagnies qui franchissent le canal à 3h30 le 23 avril. Il est tué ce jour-là. La veille, le 22 avril 1915, son régiment avait subi la première grande attaque au gaz de la guerre, à Ypres. Le journal porte aussi la carte dessinée des « positions occupées le 23 avril 1915 par le 2e bis Régiment de Zouaves ». Le journal dit ce que fit l’unité ce jour-là, non ce qui est arrivé à l’homme lui-même. Image : Site Mémoire des hommes, 26 N 837/5.",
+   "en": "Jacob MEDIONI, son of Eliaou, served in the 6th company of this regiment: one of the two companies that cross the canal at 3.30 a.m. on 23 April. He was killed that day. The day before, 22 April 1915, his regiment had taken the first great gas attack of the war, at Ypres. The diary also carries the drawn map of the “positions occupied on 23 April 1915 by the 2e bis Régiment de Zouaves”. The diary tells what the unit did that day, not what happened to the man himself. Image: Site Mémoire des hommes, 26 N 837/5.",
+   "he": "Jacob MEDIONI, בנו של Eliaou, שירת בפלוגה השישית של הרגימנט הזה: אחת משתי הפלוגות שחצו את התעלה בשעה 3:30 ב-23 באפריל. הוא נהרג באותו יום. יום קודם לכן, ב-22 באפריל 1915, ספג הרגימנט שלו את מתקפת הגז הגדולה הראשונה במלחמה, ב-Ypres. ביומן יש גם מפה מצוירת של «העמדות שתפס ב-23 באפריל 1915 רגימנט הזואבים 2 bis». היומן מספר מה עשתה היחידה באותו יום, ולא מה קרה לו עצמו. צילום: אתר Mémoire des hommes, ‏26 N 837/5."
+  },
+  "credit": "Site Mémoire des hommes, 26 N 837/5"
+ },
+ {
+  "id": "d292",
+  "kind": "military",
+  "conf": "documented",
+  "date": "1918-09-24",
+  "act": "26 N 838/9",
+  "place": {
+   "fr": "Baslieux et la Croisette, au nord de la Vesle (Aisne)",
+   "en": "Baslieux and la Croisette, north of the Vesle (Aisne)",
+   "he": "Baslieux ו-la Croisette, מצפון ל-Vesle שבמחוז Aisne"
+  },
+  "repo": {
+   "fr": "Service historique de la Défense, 26 N 838/9 — Mémoire des hommes, journaux des unités de la Première Guerre mondiale",
+   "en": "Service historique de la Défense, 26 N 838/9 — Mémoire des hommes, war diaries of units of the First World War",
+   "he": "Service historique de la Défense, ‏26 N 838/9 — אתר Mémoire des hommes, יומני היחידות של מלחמת העולם הראשונה"
+  },
+  "url": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/journaux-des-unites-engagees-dans-la-premiere-guerre-mondiale/faire-une-recherche?arko_default_66b0ee3a6d947--ficheFocus=arko_fiche_669e82ca31c7e",
+  "img": [
+   "scans/jmo-3e-bis-zouaves-1918-09-24-acte.jpg",
+   "scans/jmo-3e-bis-zouaves-1918-09-24-page.jpg"
+  ],
+  "how": {
+   "fr": "Journal des marches et opérations lu page à page sur le site de Mémoire des hommes, le 27 décembre 2026 ; images prises à l’écran",
+   "en": "The war diary read page by page on the Mémoire des hommes site, 27 December 2026; pictures taken from the screen",
+   "he": "יומן המלחמה נקרא עמוד אחר עמוד באתר Mémoire des hommes ב-27 בדצמבר 2026; התמונות צולמו מן המסך"
+  },
+  "people": [
+   "ism"
+  ],
+  "title": {
+   "fr": "Journal de marche du 3e bis régiment de zouaves : le rapport sur l’attaque du 24 septembre 1918",
+   "en": "War diary of the 3e bis régiment de zouaves: the report on the attack of 24 September 1918",
+   "he": "יומן המלחמה של רגימנט הזואבים 3 bis: הדוח על המתקפה של 24 בספטמבר 1918"
+  },
+  "transcript": {
+   "fr": "« Sous-Secteur Ouest — 3e Bis de ZOUAVES — P.C. Jules, le 24 Septembre 1918. ATTAQUE du 24. À 5 heures 43, un déclenchement subit d’artillerie ennemie s’exécutait sur les premières lignes, les zones des 3 Btns et les arrières, Baslieux Village, ravin des Fondinettes. Tir très violent — le barrage est demandé de suite par les bataillons en ligne. Toutes nos lignes de liaison coupées. À 7 heures 15, nous avons les premiers renseignements. Le bombardement a été suivi 3’ après d’une attaque montée avec soin et de forts effectifs. Le détachement attaqua nos 1res lignes à droite avec des Flammenwerfer, malgré la résistance acharnée de nos zouaves […]. La droite du 1er bataillon est particulièrement éprouvée. Le Lieutenant Verrier, commandant la 1re Cie, est tué d’une balle, à la tête d’une de ses sections se lançant à la contre-attaque. […] À 9 heures 5, l’infiltration allemande se fait par la gauche Lambin, à l’Ouest de la Croisette, ravin Marion. »",
+   "en": "“Western sub-sector — 3e Bis de ZOUAVES — command post Jules, 24 September 1918. ATTACK of the 24th. At 5.43 a sudden enemy artillery fire came down on the front lines, the zones of the three battalions and the rear areas, Baslieux village, ravin des Fondinettes. Very heavy fire — the barrage is called for at once by the battalions in line. All our signal lines cut. At 7.15 we have the first reports. The bombardment was followed three minutes later by an attack carefully prepared and in strength. The detachment attacked our front lines on the right with flamethrowers, in spite of the fierce resistance of our zouaves […]. The right of the 1st battalion suffers particularly. Lieutenant Verrier, commanding the 1st company, is shot dead at the head of one of his sections as it goes forward to counter-attack. […] At 9.05 the German infiltration comes through Lambin’s left, west of la Croisette, ravin Marion.”",
+   "he": "«תת-גזרה מערבית — רגימנט הזואבים 3 bis — עמדת פיקוד Jules, 24 בספטמבר 1918. המתקפה של ה-24. בשעה 5:43 ירדה לפתע אש ארטילריה של האויב על הקווים הקדמיים, על גזרות שלושת הגדודים ועל העורף, על הכפר Baslieux ועל ערוץ Fondinettes. אש עזה מאוד — הגדודים בקו מבקשים מיד מטח חוסם. כל קווי הקשר שלנו נותקו. בשעה 7:15 הגיעו הידיעות הראשונות. שלוש דקות אחרי ההפגזה באה מתקפה שהוכנה בקפידה ובכוחות גדולים. הכוח תקף את קווינו הקדמיים מימין בלהביורים, למרות התנגדותם העיקשת של הזואבים שלנו […]. אגפו הימני של הגדוד הראשון נפגע במיוחד. הסגן Verrier, מפקד הפלוגה הראשונה, נהרג מכדור כשהוביל אחת ממחלקותיו בצאתה להתקפת הנגד. […] בשעה 9:05 חודרים הגרמנים משמאלו של Lambin, ממערב ל-la Croisette, בערוץ Marion.»"
+  },
+  "note": {
+   "fr": "Isaac MEDIONI servait à la compagnie de mitrailleuses du 1er bataillon de ce régiment — le bataillon dont le rapport dit que la droite fut « particulièrement éprouvée ». Il est tué ce 24 septembre 1918 à Glennes. Le rapport est dactylographié et nomme les officiers seuls. Le journal dit ce que fit l’unité ce jour-là, non ce qui est arrivé à l’homme lui-même. Image : Site Mémoire des hommes, 26 N 838/9.",
+   "en": "Isaac MEDIONI served in the machine-gun company of the 1st battalion of this regiment — the battalion whose right, the report says, suffered “particularly”. He was killed that 24 September 1918 at Glennes. The report is typed and names the officers only. The diary tells what the unit did that day, not what happened to the man himself. Image: Site Mémoire des hommes, 26 N 838/9.",
+   "he": "Isaac MEDIONI שירת בפלוגת המקלעים של הגדוד הראשון באותו רגימנט — הגדוד שעל אגפו הימני אומר הדוח שנפגע «במיוחד». הוא נהרג באותו 24 בספטמבר 1918 ב-Glennes. הדוח מודפס במכונת כתיבה ונוקב בשמות הקצינים בלבד. היומן מספר מה עשתה היחידה באותו יום, ולא מה קרה לו עצמו. צילום: אתר Mémoire des hommes, ‏26 N 838/9."
+  },
+  "credit": "Site Mémoire des hommes, 26 N 838/9"
+ },
+ {
+  "id": "d293",
+  "kind": "military",
+  "conf": "documented",
+  "date": "1915-05-11",
+  "act": "26 N 842/2",
+  "place": {
+   "fr": "Cote 140, bois de la Folie, Neuville-Saint-Vaast (Pas-de-Calais)",
+   "en": "Hill 140, bois de la Folie, Neuville-Saint-Vaast (Pas-de-Calais)",
+   "he": "גבעה 140, bois de la Folie, Neuville-Saint-Vaast שבמחוז Pas-de-Calais"
+  },
+  "repo": {
+   "fr": "Service historique de la Défense, 26 N 842/2 — Mémoire des hommes, journaux des unités de la Première Guerre mondiale",
+   "en": "Service historique de la Défense, 26 N 842/2 — Mémoire des hommes, war diaries of units of the First World War",
+   "he": "Service historique de la Défense, ‏26 N 842/2 — אתר Mémoire des hommes, יומני היחידות של מלחמת העולם הראשונה"
+  },
+  "url": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/journaux-des-unites-engagees-dans-la-premiere-guerre-mondiale/faire-une-recherche?arko_default_66b0ee3a6d947--ficheFocus=arko_fiche_669e82ca9faf9",
+  "img": [
+   "scans/jmo-8e-zouaves-1915-05-11-acte.jpg",
+   "scans/jmo-8e-zouaves-1915-05-11-page.jpg"
+  ],
+  "how": {
+   "fr": "Journal des marches et opérations lu page à page sur le site de Mémoire des hommes, le 27 décembre 2026 ; images prises à l’écran",
+   "en": "The war diary read page by page on the Mémoire des hommes site, 27 December 2026; pictures taken from the screen",
+   "he": "יומן המלחמה נקרא עמוד אחר עמוד באתר Mémoire des hommes ב-27 בדצמבר 2026; התמונות צולמו מן המסך"
+  },
+  "people": [
+   "ja2"
+  ],
+  "title": {
+   "fr": "Journal de marche du 8e régiment de zouaves : la journée du 11 mai 1915 et l’attaque de la cote 140",
+   "en": "War diary of the 8e régiment de zouaves: the day of 11 May 1915 and the attack on hill 140",
+   "he": "יומן המלחמה של רגימנט הזואבים ה-8: יומו של 11 במאי 1915 והמתקפה על גבעה 140"
+  },
+  "transcript": {
+   "fr": "« Journée du 11 mai. […] Le moral des zouaves est excellent malgré les fatigues physiques, la privation d’eau et le ravitaillement. 11h50 : Ordre d’attaquer la cote 140. Préparation par l’artillerie jusqu’à 14h, attaque par l’infanterie immédiatement après. Les feux de l’artillerie et des mitrailleuses rendent très difficile la transmission de cet ordre ; 3 agents de liaison sont tués ; un 4e, le zouave Faure de la 13e Cie, cependant peut s’approcher assez près de la 1re ligne ; il est atteint aux jambes par 4 balles, il tombe et lève le bras pour montrer le papier qu’il doit remettre ; de la 1re ligne, en rampant, un camarade vient chercher l’ordre et le capitaine Poulain peut en prendre connaissance ; il est exactement 13h45, c’est-à-dire 15 minutes avant le moment fixé pour l’attaque. Le capitaine Poulain est blessé à la tête une ou deux minutes après avoir reçu l’ordre […]. À 14h, le mouvement en avant commence, les mitrailleuses ennemies redoublent de violence et une section entière disparaît complètement avant d’avoir fait 20 mètres. »",
+   "en": "“The day of 11 May. […] The morale of the zouaves is excellent in spite of physical exhaustion, the lack of water and the supply. 11.50: Order to attack hill 140. Artillery preparation until 2 p.m., infantry attack immediately after. The fire of the artillery and of the machine guns makes the passing of this order very difficult; three runners are killed; a fourth, the zouave Faure of the 13th company, does get fairly close to the front line; he is hit in the legs by four bullets, falls, and raises his arm to show the paper he has to deliver; from the front line a comrade crawls out to fetch the order, and captain Poulain can read it; it is exactly 1.45 p.m., that is fifteen minutes before the hour fixed for the attack. Captain Poulain is wounded in the head a minute or two after receiving the order […]. At 2 p.m. the advance begins, the enemy machine guns redouble their violence and a whole section vanishes completely before it has gone twenty metres.”",
+   "he": "«יומו של 11 במאי. […] מצב רוחם של הזואבים מצוין, חרף העייפות הגופנית, מחסור המים והאספקה. 11:50: פקודה לתקוף את גבעה 140. הכנה ארטילרית עד השעה 14:00, ומיד אחריה מתקפת החי\"ר. אש הארטילריה והמקלעים מקשה מאוד על העברת הפקודה; שלושה רצים נהרגים; רביעי, הזואב Faure מן הפלוגה ה-13, מצליח להתקרב למדי אל הקו הראשון; ארבעה כדורים פוגעים ברגליו, הוא נופל ומרים את זרועו כדי להראות את הנייר שעליו למסור; מן הקו הראשון זוחל חבר ולוקח את הפקודה, והסרן Poulain יכול לקרוא אותה; השעה 13:45 בדיוק, כלומר רבע שעה לפני המועד שנקבע למתקפה. הסרן Poulain נפצע בראשו דקה או שתיים אחרי שקיבל את הפקודה […]. בשעה 14:00 מתחילה התנועה קדימה, מקלעי האויב מכפילים את עוזם ומחלקה שלמה נעלמת כליל בטרם עברה עשרים מטר.»"
+  },
+  "note": {
+   "fr": "Jacob MEDIONI, fils de Samuel, caporal, est tué le 11 mai 1915 à la cote 140, au bois de la Folie : c’est l’objectif que ce journal donne à son régiment ce jour-là. Sa fiche le porte au 2e régiment de zouaves, 12e compagnie, et le mémorial au 8e régiment de marche de zouaves ; c’est le 8e qui attaquait la cote 140 ce 11 mai. Le journal dit ce que fit l’unité ce jour-là, non ce qui est arrivé à l’homme lui-même. Image : Site Mémoire des hommes, 26 N 842/2.",
+   "en": "Jacob MEDIONI, son of Samuel, a corporal, was killed on 11 May 1915 at hill 140, in the bois de la Folie: the objective this diary gives his regiment that day. His card puts him in the 2e régiment de zouaves, 12th company, and the memorial in the 8e régiment de marche de zouaves; it is the 8th that attacked hill 140 that 11 May. The diary tells what the unit did that day, not what happened to the man himself. Image: Site Mémoire des hommes, 26 N 842/2.",
+   "he": "Jacob MEDIONI, בנו של Samuel, רב\"ט, נהרג ב-11 במאי 1915 בגבעה 140, ב-bois de la Folie: זה היעד שהיומן נותן לרגימנט שלו באותו יום. בכרטיסו רשום רגימנט הזואבים ה-2, פלוגה 12, ובאתר ההנצחה רגימנט הזואבים ה-8; הרגימנט שתקף את גבעה 140 ב-11 במאי הוא ה-8. היומן מספר מה עשתה היחידה באותו יום, ולא מה קרה לו עצמו. צילום: אתר Mémoire des hommes, ‏26 N 842/2."
+  },
+  "credit": "Site Mémoire des hommes, 26 N 842/2"
  }
 ];
 const PLACES=[
@@ -12544,7 +12733,7 @@ const PEOPLE=[
     ],
     [
      "הורים",
-     "Samuel MEDIONI ו-Zahra SAYAG, שניהם כבר נפטרו ב-1892"
+     "Samuel MEDIONI ו-Zahra SAYAC, שניהם כבר נפטרו ב-1892"
     ],
     [
      "אזכור",
@@ -12582,7 +12771,7 @@ const PEOPLE=[
     ],
     [
      "Parents",
-     "Samuel MEDIONI and Zahra SAYAG, both dead by 1892"
+     "Samuel MEDIONI and Zahra SAYAC, both dead by 1892"
     ],
     [
      "Mentioned",
@@ -12620,7 +12809,7 @@ const PEOPLE=[
     ],
     [
      "Parents",
-     "Samuel MÉDIONI et Zahra SAYAG, tous deux décédés avant 1892"
+     "Samuel MÉDIONI et Zahra SAYAC, tous deux décédés avant 1892"
     ],
     [
      "Mention",
@@ -12641,9 +12830,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "גנן, ואבי המשפחה שממנה יוצא כל הענף. תעודת הפטירה שלו, שנקראה בפנקס של אוראן, אומרת שנולד ב-Tlemcen ושהוריו הם Samuel MEDIONI ו-Zahra SAYAG. הוא נפטר ב-23 ביוני 1892 ב-rue de l’Aqueduc באוראן, שנה וחצי אחרי אשתו Esther SAYAC.",
-   "en": "A gardener, and the man from whom this whole branch comes. His death record, read in the Oran register, says he was born at Tlemcen and that his parents were Samuel MEDIONI and Zahra SAYAG. He died on 23 June 1892 in rue de l’Aqueduc at Oran, a year and a half after his wife Esther SAYAC.",
-   "fr": "Jardinier, et l’homme dont descend toute cette branche. Son acte de décès, lu dans le registre d’Oran, le dit né à Tlemcen, fils de Samuel MEDIONI et de Zahra SAYAG. Il est mort le 23 juin 1892 rue de l’Aqueduc à Oran, un an et demi après son épouse Esther SAYAC."
+   "he": "גנן, ואבי המשפחה שממנה יוצא כל הענף. תעודת הפטירה שלו, שנקראה בפנקס של אוראן, אומרת שנולד ב-Tlemcen ושהוריו הם Samuel MEDIONI ו-Zahra SAYAC. הוא נפטר ב-23 ביוני 1892 ב-rue de l’Aqueduc באוראן, שנה וחצי אחרי אשתו Esther SAYAC.",
+   "en": "A gardener, and the man from whom this whole branch comes. His death record, read in the Oran register, says he was born at Tlemcen and that his parents were Samuel MEDIONI and Zahra SAYAC. He died on 23 June 1892 in rue de l’Aqueduc at Oran, a year and a half after his wife Esther SAYAC.",
+   "fr": "Jardinier, et l’homme dont descend toute cette branche. Son acte de décès, lu dans le registre d’Oran, le dit né à Tlemcen, fils de Samuel MEDIONI et de Zahra SAYAC. Il est mort le 23 juin 1892 rue de l’Aqueduc à Oran, un an et demi après son épouse Esther SAYAC."
   },
   "src": [
    [
@@ -13747,6 +13936,9 @@ const PEOPLE=[
    ],
    [
     "d251"
+   ],
+   [
+    "d290"
    ]
   ],
   "docs": [
@@ -13758,7 +13950,8 @@ const PEOPLE=[
    "d98",
    "d112",
    "d251",
-   "d180"
+   "d180",
+   "d290"
   ],
   "ext": [
    [
@@ -15547,6 +15740,9 @@ const PEOPLE=[
    ],
    [
     "d121"
+   ],
+   [
+    "d292"
    ]
   ],
   "ext": [
@@ -15563,7 +15759,8 @@ const PEOPLE=[
    "d111",
    "d121",
    "d179",
-   "d216"
+   "d216",
+   "d292"
   ],
   "burial": {
    "town": {
@@ -20512,6 +20709,9 @@ const PEOPLE=[
    ],
    [
     "d231"
+   ],
+   [
+    "d291"
    ]
   ],
   "ext": [],
@@ -20598,7 +20798,8 @@ const PEOPLE=[
    "d107",
    "d115",
    "d217",
-   "d231"
+   "d231",
+   "d291"
   ]
  },
  {
@@ -22224,7 +22425,7 @@ const PEOPLE=[
  },
  {
   "id": "zhs",
-  "name": "Zahra SAYAG",
+  "name": "Zahra SAYAC",
   "life": "?–1867",
   "conf": "documented",
   "gen": 0,
@@ -22276,7 +22477,7 @@ const PEOPLE=[
     ],
     [
      "שם נוסף",
-     "בעץ של Norbert BENAICHE היא נקראת Sarah (Zahra)"
+     "בעץ אחר ב-Geneanet היא נקראת Sarah (Zahra)"
     ]
    ],
    "en": [
@@ -22298,7 +22499,7 @@ const PEOPLE=[
     ],
     [
      "Another name",
-     "Norbert BENAICHE’s tree calls her Sarah (Zahra)"
+     "Another tree on Geneanet calls her Sarah (Zahra)"
     ]
    ],
    "fr": [
@@ -22320,14 +22521,14 @@ const PEOPLE=[
     ],
     [
      "Autre nom",
-     "L’arbre de Norbert BENAICHE l’appelle Sarah (Zahra)"
+     "Un autre arbre sur Geneanet l’appelle Sarah (Zahra)"
     ]
    ]
   },
   "bio": {
-   "he": "אמו של Chaloum. היא נפטרה באוראן ב-8 במרץ 1867 ברחוב Friedland, אלמנתו של Samuel MEDIONI, ובנה Chaloum הוא שהודיע על הפטירה. התעודה כותבת שהייתה בת 96, גיל שמסרו המודיעים, והוא כנראה מוקדם מדי. מקום הלידה שלה לא נרשם. שם המשפחה שלה, SAYAC, הוא גם שם המשפחה של כלתה Esther SAYAC, ואין עדיין תעודה שמקשרת ביניהן.",
-   "en": "Chaloum’s mother. She died at Oran on 8 March 1867 in rue Friedland, the widow of Samuel MEDIONI, and it was her son Chaloum who reported the death. The record says she was 96, an age the declarants gave, and it is probably too early. Her birthplace was not recorded. Her surname, SAYAC, is also her daughter-in-law Esther SAYAC’s, and no record yet links the two.",
-   "fr": "Mère de Chaloum. Elle est morte à Oran le 8 mars 1867, rue Friedland, veuve de Samuel MEDIONI ; c’est son fils Chaloum qui a déclaré le décès. L’acte lui donne 96 ans, âge fourni par les déclarants, sans doute trop élevé. Son lieu de naissance n’est pas indiqué. Son nom, SAYAC, est aussi celui de sa belle-fille Esther SAYAC, et aucun acte ne relie encore les deux."
+   "he": "אמו של Chaloum. היא נפטרה באוראן ב-8 במרץ 1867 ברחוב Friedland, אלמנתו של Samuel MEDIONI, ובנה Chaloum הוא שהודיע על הפטירה. התעודה כותבת שהייתה בת 96, גיל שמסרו המודיעים, והוא כנראה מוקדם מדי. מקום הלידה שלה לא נרשם. שם המשפחה שלה, SAYAC, הוא גם שם המשפחה של כלתה Esther SAYAC, ואין עדיין תעודה שמקשרת ביניהן. תעודת הפטירה שלה כותבת SAYAC, כמו זו של אביה Moise; תעודת הפטירה של בנה Chaloum, מ-1892, כותבת SAYAG. שתי הצורות הן אותה משפחה.",
+   "en": "Chaloum’s mother. She died at Oran on 8 March 1867 in rue Friedland, the widow of Samuel MEDIONI, and it was her son Chaloum who reported the death. The record says she was 96, an age the declarants gave, and it is probably too early. Her birthplace was not recorded. Her surname, SAYAC, is also her daughter-in-law Esther SAYAC’s, and no record yet links the two. Her own death record spells the name “Sayac”, as does her father Moise’s; her son Chaloum’s death record of 1892 spells it “Sayag”. Both spellings are the same family.",
+   "fr": "Mère de Chaloum. Elle est morte à Oran le 8 mars 1867, rue Friedland, veuve de Samuel MEDIONI ; c’est son fils Chaloum qui a déclaré le décès. L’acte lui donne 96 ans, âge fourni par les déclarants, sans doute trop élevé. Son lieu de naissance n’est pas indiqué. Son nom, SAYAC, est aussi celui de sa belle-fille Esther SAYAC, et aucun acte ne relie encore les deux. Son acte de décès écrit son nom « Sayac », comme celui de son père Moise ; l’acte de décès de son fils Chaloum, en 1892, l’écrit « Sayag ». Les deux graphies désignent la même famille."
   },
   "children": [
    "mdr"
@@ -23611,7 +23812,8 @@ const PEOPLE=[
    "d115",
    "d193",
    "d147",
-   "d218"
+   "d218",
+   "d293"
   ],
   "src": [
    [
@@ -23631,6 +23833,9 @@ const PEOPLE=[
    ],
    [
     "d218"
+   ],
+   [
+    "d293"
    ]
   ],
   "ext": [],
@@ -25846,7 +26051,7 @@ const PEOPLE=[
   "id": "jsy",
   "row": "g6",
   "gen": "g6",
-  "name": "Joseph SAYAG",
+  "name": "Joseph SAYAC",
   "life": "~1817–?",
   "conf": "documented",
   "src": [
@@ -26995,7 +27200,7 @@ const PEOPLE=[
     ],
     [
      "עדים בלידתו",
-     "Joseph SAYAG ו-Messaoud DAHAN, שני סוחרים מאוראן"
+     "Joseph SAYAC ו-Messaoud DAHAN, שני סוחרים מאוראן"
     ]
    ],
    "en": [
@@ -27005,7 +27210,7 @@ const PEOPLE=[
     ],
     [
      "Witnesses at his birth",
-     "Joseph SAYAG and Messaoud DAHAN, two merchants of Oran"
+     "Joseph SAYAC and Messaoud DAHAN, two merchants of Oran"
     ]
    ],
    "fr": [
@@ -27015,14 +27220,14 @@ const PEOPLE=[
     ],
     [
      "Témoins à sa naissance",
-     "Joseph SAYAG et Messaoud DAHAN, deux négociants d’Oran"
+     "Joseph SAYAC et Messaoud DAHAN, deux négociants d’Oran"
     ]
    ]
   },
   "bio": {
-   "he": "בנם הבכור של Hanna MEDIONI ו-Salomon BEDDOH, שנולד שלושה-עשר חודשים אחרי חתונתם. אביו רשום סוחר בן שלושים ושלוש, אמו בת שלושים. העד הוא Joseph SAYAG, סוחר בן עשרים ותשעה, קרוב מצד אמו.",
-   "en": "The eldest son of Hanna MEDIONI and Salomon BEDDOH, born thirteen months after their wedding. His father is entered as a merchant of thirty-three, his mother as thirty. The witness is Joseph SAYAG, a merchant of twenty-nine, kin on his mother’s side.",
-   "fr": "Le fils aîné de Hanna MÉDIONI et de Salomon BEDDOH, né treize mois après leur mariage. Son père est porté négociant, trente-trois ans, sa mère trente ans. Le témoin est Joseph SAYAG, négociant de vingt-neuf ans, parent du côté maternel."
+   "he": "בנם הבכור של Hanna MEDIONI ו-Salomon BEDDOH, שנולד שלושה-עשר חודשים אחרי חתונתם. אביו רשום סוחר בן שלושים ושלוש, אמו בת שלושים. העד הוא Joseph SAYAC, סוחר בן עשרים ותשעה, קרוב מצד אמו.",
+   "en": "The eldest son of Hanna MEDIONI and Salomon BEDDOH, born thirteen months after their wedding. His father is entered as a merchant of thirty-three, his mother as thirty. The witness is Joseph SAYAC, a merchant of twenty-nine, kin on his mother’s side.",
+   "fr": "Le fils aîné de Hanna MÉDIONI et de Salomon BEDDOH, né treize mois après leur mariage. Son père est porté négociant, trente-trois ans, sa mère trente ans. Le témoin est Joseph SAYAC, négociant de vingt-neuf ans, parent du côté maternel."
   },
   "docs": [
    "d172"
@@ -34747,9 +34952,9 @@ const EVENTS=[
   "oran",
   "move",
   {
-   "he": "מגורים ב-rue de Zurich, אוראן: Joseph SAYAG.",
-   "en": "Living at rue de Zurich, Oran: Joseph SAYAG.",
-   "fr": "Domicile, rue de Zurich, Oran : Joseph SAYAG."
+   "he": "מגורים ב-rue de Zurich, אוראן: Joseph SAYAC.",
+   "en": "Living at rue de Zurich, Oran: Joseph SAYAC.",
+   "fr": "Domicile, rue de Zurich, Oran : Joseph SAYAC."
   },
   {
    "d": [
@@ -35433,9 +35638,9 @@ const EVENTS=[
   "oran",
   "move",
   {
-   "he": "מגורים ב-rue Friedland, אוראן: Zahra SAYAG.",
-   "en": "Living at rue Friedland, Oran: Zahra SAYAG.",
-   "fr": "Domicile, rue Friedland, Oran : Zahra SAYAG."
+   "he": "מגורים ב-rue Friedland, אוראן: Zahra SAYAC.",
+   "en": "Living at rue Friedland, Oran: Zahra SAYAC.",
+   "fr": "Domicile, rue Friedland, Oran : Zahra SAYAC."
   },
   {
    "d": [
@@ -35456,9 +35661,9 @@ const EVENTS=[
   "oran",
   "death",
   {
-   "he": "פטירת Zahra SAYAG.",
-   "en": "Death of Zahra SAYAG.",
-   "fr": "Décès de Zahra SAYAG."
+   "he": "פטירת Zahra SAYAC.",
+   "en": "Death of Zahra SAYAC.",
+   "fr": "Décès de Zahra SAYAC."
   },
   {
    "d": [
@@ -45750,8 +45955,8 @@ const STORY={
   "title": "מ-Tlemcen, מ-Tétouan ומירושלים לטולוז",
   "sub": "מה ידוע, ומה עדיין לא",
   "p": [
-   "הדור הרחוק ביותר שאפשר לנקוב בשמו הוא של [[smd|Samuel MEDIONI]] ו-[[zhs|Zahra SAYAG]], שחיו ב-Tlemcen בתחילת המאה התשע-עשרה. שני בניהם עברו לאוראן: [[mdr|Messaoud]], שהיה {{d100|רב בעיר}} ונפטר ב-1851 בן ארבעים ושבע, ו-[[c1a|Chaloum]], גנן, שחי עוד ארבעים שנה. {{d99|תעודת הנישואין של בנו של הרב}}, מ-1874, קוראת ל-Chaloum \"דודו של החתן מצד האב\", וזו הראיה הכתובה שהשניים היו אחים.",
-   "Zahra SAYAG {{d90|נפטרה באוראן ב-1867}}, ובתעודה היא בת תשעים ושש, גיל שקשה להאמין לו, שכן בנה Chaloum נולד בערך ב-1824, ובתעודה הודיע עליה בנה Chaloum, שלא ידע לקרוא ולחתום. אשתו של Chaloum, [[c1b|Esther SAYAC]], הייתה בתם של [[nsy|Nathan SAYAC]] ו-[[hte|Hana TOUBOUL]]. {{d178|תעודת הפטירה של Hana}}, מאוקטובר 1858, מוסיפה דור שלם: הוריה [[mt8|Moïse TOUBOUL]] ו-[[fh8|Farhi TOUBOUL]], האנשים הרחוקים ביותר בעץ מצד זה. שזו אמה של Esther הוא הסביר ביותר: שני שמות ההורים זהים לאלה שבתעודת הפטירה של Esther, והיא גרה באותו רחוב שבו נולד נכדה.",
+   "הדור הרחוק ביותר שאפשר לנקוב בשמו הוא של [[smd|Samuel MEDIONI]] ו-[[zhs|Zahra SAYAC]], שחיו ב-Tlemcen בתחילת המאה התשע-עשרה. שני בניהם עברו לאוראן: [[mdr|Messaoud]], שהיה {{d100|רב בעיר}} ונפטר ב-1851 בן ארבעים ושבע, ו-[[c1a|Chaloum]], גנן, שחי עוד ארבעים שנה. {{d99|תעודת הנישואין של בנו של הרב}}, מ-1874, קוראת ל-Chaloum \"דודו של החתן מצד האב\", וזו הראיה הכתובה שהשניים היו אחים.",
+   "Zahra SAYAC {{d90|נפטרה באוראן ב-1867}}, ובתעודה היא בת תשעים ושש, גיל שקשה להאמין לו, שכן בנה Chaloum נולד בערך ב-1824, ובתעודה הודיע עליה בנה Chaloum, שלא ידע לקרוא ולחתום. אשתו של Chaloum, [[c1b|Esther SAYAC]], הייתה בתם של [[nsy|Nathan SAYAC]] ו-[[hte|Hana TOUBOUL]]. {{d178|תעודת הפטירה של Hana}}, מאוקטובר 1858, מוסיפה דור שלם: הוריה [[mt8|Moïse TOUBOUL]] ו-[[fh8|Farhi TOUBOUL]], האנשים הרחוקים ביותר בעץ מצד זה. שזו אמה של Esther הוא הסביר ביותר: שני שמות ההורים זהים לאלה שבתעודת הפטירה של Esther, והיא גרה באותו רחוב שבו נולד נכדה.",
    "Samuel עצמו {{d230|מת ב-Misserghin ב-18 באפריל 1921}}, בכפר העתיק, בן שישים וחמש. אחיו Moïse וגיסו Ichoua COHEN באו להודיע על כך, והתעודה הזאת היא שמראה בבירור שהאופה Ichoua היה אחיה של Zaharah.",
    "בצד השני של המשפחה הגיע [[ico|Isaac COHEN]] לאוראן מירושלים. {{d149|תעודת פטירתו}}, מנובמבר 1877, כותבת \"יליד ירושלים (אסיה)\", בן שישים, \"commissionnaire\", כנראה שליח, בעלה של Anna TOUBOUL, בנם של Libe ושל Sara COHEN. באוראן היה אדם נוסף באותו שם, שנפטר ב-1879 ושתעודתו מכנה אותו רווק. ב-1884, כשנישא בנו Joseph, נשבעו החתן ואמו בפני ראש העיר שאותה תעודה קוראת לאביהם רווק בטעות, והגישו תרגום מושבע של תעודת הנישואין. שתי תעודות נישואין של הילדים, מ-1889 ומ-1901, כותבות 13 בנובמבר 1877, ושהתעודות התערבבו הוא מה שאנחנו מסיקים מכך. בתו [[q2|Zaharah]] נישאה ל-[[q1|Samuel MEDIONI]] ב-1893.",
    "משפחת BEN MOUHA באה מ-Tétouan שבמרוקו. [[ib|Isaac BEN MOUHA]], סנדלר, נולד שם בערך ב-1851, וחי ב-Sidi-Bel-Abbès עם [[ms|Messaouda SANANES]]. שתיים מתעודות ילדיהם, {{d169|מ-1892}} ו{{d170|מ-1894}}, מראות שחבר אחד, David BENZIMRA, עמד לצידם בשתי הפעמים. אותו אדם עמד ב-1911 גם לצד [[nab|Nessim]], אביה של [[cl|Clothilde]], תשע-עשרה שנה לפני שהמשפחות התחתנו.",
@@ -45767,8 +45972,8 @@ const STORY={
   "title": "From Tlemcen, Tétouan and Jerusalem to Toulouse",
   "sub": "What is known, and what is not yet",
   "p": [
-   "The furthest generation we can name is that of [[smd|Samuel MEDIONI]] and [[zhs|Zahra SAYAG]], who lived at Tlemcen in the early nineteenth century. Two of their sons moved to Oran: [[mdr|Messaoud]], {{d100|a rabbi in the town}}, who died in 1851 at forty-seven, and [[c1a|Chaloum]], a gardener, who lived forty years longer. {{d99|The marriage record of the rabbi’s son}}, in 1874, calls Chaloum \"the groom’s paternal uncle\", and that is the written proof that the two were brothers.",
-   "Zahra SAYAG {{d90|died at Oran in 1867}}, and the record makes her ninety-six, an age hard to believe, since her son Chaloum was born about 1824, and the record was declared by her son Chaloum, who could not read or sign. Chaloum’s wife, [[c1b|Esther SAYAC]], was the daughter of [[nsy|Nathan SAYAC]] and [[hte|Hana TOUBOUL]]. {{d178|Hana’s death record}}, of October 1858, adds a whole generation: her parents [[mt8|Moïse TOUBOUL]] and [[fh8|Farhi TOUBOUL]], the furthest people in the tree on that side. That she is Esther’s mother is the most likely reading: the two parents’ names are those of Esther’s own death record, and she lived in the street where her grandson was born.",
+   "The furthest generation we can name is that of [[smd|Samuel MEDIONI]] and [[zhs|Zahra SAYAC]], who lived at Tlemcen in the early nineteenth century. Two of their sons moved to Oran: [[mdr|Messaoud]], {{d100|a rabbi in the town}}, who died in 1851 at forty-seven, and [[c1a|Chaloum]], a gardener, who lived forty years longer. {{d99|The marriage record of the rabbi’s son}}, in 1874, calls Chaloum \"the groom’s paternal uncle\", and that is the written proof that the two were brothers.",
+   "Zahra SAYAC {{d90|died at Oran in 1867}}, and the record makes her ninety-six, an age hard to believe, since her son Chaloum was born about 1824, and the record was declared by her son Chaloum, who could not read or sign. Chaloum’s wife, [[c1b|Esther SAYAC]], was the daughter of [[nsy|Nathan SAYAC]] and [[hte|Hana TOUBOUL]]. {{d178|Hana’s death record}}, of October 1858, adds a whole generation: her parents [[mt8|Moïse TOUBOUL]] and [[fh8|Farhi TOUBOUL]], the furthest people in the tree on that side. That she is Esther’s mother is the most likely reading: the two parents’ names are those of Esther’s own death record, and she lived in the street where her grandson was born.",
    "Samuel himself {{d230|died at Misserghin on 18 April 1921}}, in the old village, aged sixty-five. His brother Moïse and his brother-in-law Ichoua COHEN came to report it, and it is that record which shows plainly that Ichoua the baker was Zaharah’s brother.",
    "On the other side of the family, [[ico|Isaac COHEN]] came to Oran from Jerusalem. {{d149|His death record}}, of November 1877, writes \"born at Jerusalem (Asia)\", sixty years old, a \"commissionnaire\", probably a messenger or porter, husband of Anna TOUBOUL, son of Libe and Sara COHEN. There was a second man of the same name at Oran, who died in 1879 and whose record calls him unmarried. In 1884, when his son Joseph married, the groom and his mother swore before the mayor that the record calls their father unmarried by mistake, and handed in a sworn translation of the marriage record. Two marriage records of the children, of 1889 and 1901, write 13 November 1877, and that the two records were mixed up is what we infer from that. His daughter [[q2|Zaharah]] married [[q1|Samuel MEDIONI]] in 1893.",
    "The BEN MOUHA family came from Tétouan in Morocco. [[ib|Isaac BEN MOUHA]], a shoemaker, was born there about 1851 and lived at Sidi-Bel-Abbès with [[ms|Messaouda SANANES]]. Two records of their children, {{d169|of 1892}} and {{d170|of 1894}}, show that one friend, David BENZIMRA, stood beside them both times. The same man stood in 1911 beside [[nab|Nessim]], the father of [[cl|Clothilde]], nineteen years before the two families married.",
@@ -45784,8 +45989,8 @@ const STORY={
   "title": "De Tlemcen, de Tétouan et de Jérusalem à Toulouse",
   "sub": "Ce que l’on sait, et ce que l’on ne sait pas encore",
   "p": [
-   "La génération la plus lointaine que l’on puisse nommer est celle de [[smd|Samuel MÉDIONI]] et de [[zhs|Zahra SAYAG]], qui vivaient à Tlemcen au début du XIXe siècle. Deux de leurs fils sont passés à Oran : [[mdr|Messaoud]], {{d100|rabbin de la ville}}, mort en 1851 à quarante-sept ans, et [[c1a|Chaloum]], jardinier, qui a vécu quarante ans de plus. {{d99|L’acte de mariage du fils du rabbin}}, en 1874, appelle Chaloum « l’oncle paternel du futur » : c’est la preuve écrite que les deux étaient frères.",
-   "Zahra SAYAG {{d90|est morte à Oran en 1867}}, et l’acte lui donne quatre-vingt-seize ans, un âge difficile à croire, puisque son fils Chaloum est né vers 1824, et l’acte a été déclaré par son fils Chaloum, qui ne savait ni lire ni signer. L’épouse de Chaloum, [[c1b|Esther SAYAC]], était la fille de [[nsy|Nathan SAYAC]] et de [[hte|Hana TOUBOUL]]. {{d178|L’acte de décès de Hana}}, en octobre 1858, ajoute toute une génération : ses parents [[mt8|Moïse TOUBOUL]] et [[fh8|Farhi TOUBOUL]], les personnes les plus lointaines de l’arbre de ce côté. Qu’elle soit la mère d’Esther est la lecture la plus probable : les deux noms des parents sont ceux de l’acte de décès d’Esther, et elle habitait la rue où son petit-fils est né.",
+   "La génération la plus lointaine que l’on puisse nommer est celle de [[smd|Samuel MÉDIONI]] et de [[zhs|Zahra SAYAC]], qui vivaient à Tlemcen au début du XIXe siècle. Deux de leurs fils sont passés à Oran : [[mdr|Messaoud]], {{d100|rabbin de la ville}}, mort en 1851 à quarante-sept ans, et [[c1a|Chaloum]], jardinier, qui a vécu quarante ans de plus. {{d99|L’acte de mariage du fils du rabbin}}, en 1874, appelle Chaloum « l’oncle paternel du futur » : c’est la preuve écrite que les deux étaient frères.",
+   "Zahra SAYAC {{d90|est morte à Oran en 1867}}, et l’acte lui donne quatre-vingt-seize ans, un âge difficile à croire, puisque son fils Chaloum est né vers 1824, et l’acte a été déclaré par son fils Chaloum, qui ne savait ni lire ni signer. L’épouse de Chaloum, [[c1b|Esther SAYAC]], était la fille de [[nsy|Nathan SAYAC]] et de [[hte|Hana TOUBOUL]]. {{d178|L’acte de décès de Hana}}, en octobre 1858, ajoute toute une génération : ses parents [[mt8|Moïse TOUBOUL]] et [[fh8|Farhi TOUBOUL]], les personnes les plus lointaines de l’arbre de ce côté. Qu’elle soit la mère d’Esther est la lecture la plus probable : les deux noms des parents sont ceux de l’acte de décès d’Esther, et elle habitait la rue où son petit-fils est né.",
    "Samuel lui-même {{d230|est mort à Misserghin le 18 avril 1921}}, au Vieux Village, à soixante-cinq ans. Son frère Moïse et son beau-frère Ichoua COHEN sont venus le déclarer, et c’est cet acte qui montre clairement qu’Ichoua le boulanger était le frère de Zaharah.",
    "De l’autre côté de la famille, [[ico|Isaac COHEN]] est venu à Oran depuis Jérusalem. {{d149|Son acte de décès}}, en novembre 1877, écrit « né à Jérusalem (Asie) », soixante ans, « commissionnaire », sans doute coursier ou porteur, époux d’Anna TOUBOUL, fils de Libe et de Sara COHEN. Il y avait à Oran un second homme du même nom, mort en 1879, dont l’acte le dit célibataire. En 1884, au mariage de son fils Joseph, le marié et sa mère ont juré devant le maire que cet acte dit leur père célibataire par erreur, et ont remis une traduction assermentée de l’acte de mariage. Deux actes de mariage des enfants, de 1889 et de 1901, écrivent le 13 novembre 1877, et que les deux actes aient été confondus est ce que nous en déduisons. Sa fille [[q2|Zaharah]] a épousé [[q1|Samuel MÉDIONI]] en 1893.",
    "La famille BEN MOUHA venait de Tétouan, au Maroc. [[ib|Isaac BEN MOUHA]], cordonnier, y est né vers 1851 et vivait à Sidi-Bel-Abbès avec [[ms|Messaouda SANANES]]. Deux actes de leurs enfants, {{d169|en 1892}} et {{d170|en 1894}}, montrent qu’un ami, David BENZIMRA, se tenait à leurs côtés les deux fois. Le même homme était là en 1911 auprès de [[nab|Nessim]], le père de [[cl|Clothilde]], dix-neuf ans avant que les deux familles ne s’allient.",
@@ -45810,8 +46015,8 @@ const MISSING={
   "מי היה Chaloum BEN MOUHA, יליד 1905 ונפטר ב-1959, הקבור בבית הקברות היהודי של פריז. שמו וגילו מתאימים לאח או לבן דוד של Isaac BEN MOUHA, ועדיין אין תעודה שקושרת אותו אלינו.",
   "Jacques, דוד שהמשפחה זוכרת. לא ידוע אם היה אחיו של Georges, אחיה של Sylviane, או קרוב אחר. מועמד אחד: Jacques Lucien MOUHA (Sidi-Bel-Abbès 1924, פריז 2012), אולי בנו של Nessim BEN MOUHA.",
   "פנקסי קהילת אוראן משנות ה-30 וה-40 של המאה התשע-עשרה. {{d100|תעודת הפטירה של Messaoud MEDIONI}} מ-1851 קוראת לו \"rabbin\", ולכן התואר עצמו מתועד; מה שחסר הוא איפה שימש ובאיזה בית כנסת. רב הקונסיסטואר בשנות ה-50 היה Lazare COHEN, ולכן Messaoud היה כנראה רב קהילה או דיין ולא רב ראשי.",
-  "הדור שמעל Samuel MEDIONI ו-Zahra SAYAG. בדקתי את אילנות המשתמשים הגדולים, ובאף אחד מהם אין להם הורים, ולכן התקרה אחת בכל מקום ורק תעודה תפרוץ אותה.",
-  "ברשימת רבני אלג’יריה של JewishGen מופיע \"Elmedioni, Yaakov — Tlemcen 1805 עד אוראן 1867\". הוא נולד ב-Tlemcen ונפטר באוראן בדיוק כמו המשפחה שלנו, ובאותה שנה שבה נפטרה Zahra SAYAG. האם היה אח של Chaloum ושל הרב Messaoud? מעשה הפטירה שלו באוראן ב-1867 יענה, אבל הוא אינו במפתח ודורש קריאה של הפנקס.",
+  "הדור שמעל Samuel MEDIONI ו-Zahra SAYAC. בדקתי את אילנות המשתמשים הגדולים, ובאף אחד מהם אין להם הורים, ולכן התקרה אחת בכל מקום ורק תעודה תפרוץ אותה.",
+  "ברשימת רבני אלג’יריה של JewishGen מופיע \"Elmedioni, Yaakov — Tlemcen 1805 עד אוראן 1867\". הוא נולד ב-Tlemcen ונפטר באוראן בדיוק כמו המשפחה שלנו, ובאותה שנה שבה נפטרה Zahra SAYAC. האם היה אח של Chaloum ושל הרב Messaoud? מעשה הפטירה שלו באוראן ב-1867 יענה, אבל הוא אינו במפתח ודורש קריאה של הפנקס.",
   "רישומי הקהילה היהודית בירושלים מן המחצית הראשונה של המאה התשע-עשרה, שבהם אולי נולד Isaac COHEN בערך ב-1817, ושם אביו Libe ושם אמו Sara. השם Libe (לייב) הוא אשכנזי, ולכן כדאי לחפש בפנקסי כולל אשכנזי ובמפקדי מונטיפיורי.",
   "תעודת הנישואין של Isaac COHEN ושל Hanna TOUBOUL. בשבועה שנשבעו ב-1884 הגישו תרגום של התעודה, שעשה המתורגמן המושבע ILLOUZ מן המקור. התרגום הזה אולי עדיין בתיק של בית המשפט באוראן.",
   "הסריקה של התיק הצבאי של Nessim ABIKSERA, מחזור 1905, מספר 2465, פנקס 2RM107. שרת התמונות של הארכיון אינו מוסר אותה. התיק ייתן את שמות הוריו, ויהפוך את Abraham ABIHASSIRA ואת Esther AMAR מסבירים למתועדים.",
@@ -45878,8 +46083,8 @@ const MISSING={
   "The marriage record of Chaloum MEDIONI and Esther SAYAC, about 1848 to 1853. It is not in the Oran index, and the marriage may have been rabbinical only and never registered.",
   "Who Chaloum BEN MOUHA, born 1905 and died 1959, buried in the Paris cemetery of Pantin, was. The years fit a brother or a cousin of Raoul, and no link is documented yet.",
   "The registers of the Oran community from the 1830s and 1840s. {{d100|Messaoud MEDIONI’s death record}} of 1851 calls him \"rabbin\", so the title itself is documented; what is missing is where he served and in which synagogue. The consistory’s rabbi in the 1850s was Lazare COHEN, so Messaoud was probably a community rabbi or a judge and not the chief rabbi.",
-  "The generation above Samuel MEDIONI and Zahra SAYAG. I checked the large users’ trees and not one of them gives them parents, so the ceiling is the same everywhere and only a record will break it.",
-  "JewishGen’s list of the rabbis of Algeria holds \"Elmedioni, Yaakov — Tlemcen 1805 to Oran 1867\". He was born at Tlemcen and died at Oran just as our family did, in the very year Zahra SAYAG died. Was he a brother of Chaloum and of Rabbi Messaoud? His Oran death record of 1867 would answer it, but it is not in the index and the register has to be read.",
+  "The generation above Samuel MEDIONI and Zahra SAYAC. I checked the large users’ trees and not one of them gives them parents, so the ceiling is the same everywhere and only a record will break it.",
+  "JewishGen’s list of the rabbis of Algeria holds \"Elmedioni, Yaakov — Tlemcen 1805 to Oran 1867\". He was born at Tlemcen and died at Oran just as our family did, in the very year Zahra SAYAC died. Was he a brother of Chaloum and of Rabbi Messaoud? His Oran death record of 1867 would answer it, but it is not in the index and the register has to be read.",
   "The records of the Jewish community of Jerusalem in the first half of the nineteenth century, where Isaac COHEN may have been born about 1817, with his father Libe and his mother Sara. The name Libe (Leib) is Ashkenazi, so the Ashkenazi kolel registers and the Montefiore censuses are worth searching.",
   "The marriage record of Isaac COHEN and Hanna TOUBOUL. At the oath of 1884 the family handed in a translation of it, made from the original by ILLOUZ, a sworn interpreter. That translation may still be in the court file at Oran.",
   "The scan of Nessim ABIKSERA’s army file, class 1905, number 2465, register 2RM107. The archive’s image server does not give it. The file will name his parents, and turn Abraham ABIHASSIRA and Esther AMAR from likely into documented.",
@@ -45947,8 +46152,8 @@ const MISSING={
   "L’acte de mariage de Chaloum MEDIONI et d’Esther SAYAC, vers 1848-1853. Il ne figure pas à l’index d’Oran : le mariage a peut-être été seulement rabbinique et jamais enregistré.",
   "Qui était Chaloum BEN MOUHA, né en 1905, mort en 1959, inhumé au cimetière parisien de Pantin. Les dates conviendraient à un frère ou un cousin de Raoul ; aucun lien n’est encore établi.",
   "Les registres de la communauté d’Oran des années 1830 et 1840. {{d100|L’acte de décès de Messaoud MÉDIONI}}, en 1851, le dit « rabbin » : le titre lui-même est donc documenté ; ce qui manque, c’est où il officiait et dans quelle synagogue. Le rabbin du consistoire dans les années 1850 était Lazare COHEN : Messaoud était donc sans doute un rabbin de communauté ou un juge, et non le grand rabbin.",
-  "La génération au-dessus de Samuel MEDIONI et Zahra SAYAG. J’ai vérifié les grands arbres d’utilisateurs : aucun ne leur donne de parents. Le plafond est partout le même ; seul un acte le percera.",
-  "La liste JewishGen des rabbins d’Algérie porte « Elmedioni, Yaakov — Tlemcen 1805 à Oran 1867 ». Né à Tlemcen et mort à Oran comme notre famille, et l’année même de la mort de Zahra SAYAG. Était-il un frère de Chaloum et du rabbin Messaoud ? Son acte de décès à Oran en 1867 le dirait, mais il n’est pas à l’index et il faut lire le registre.",
+  "La génération au-dessus de Samuel MEDIONI et Zahra SAYAC. J’ai vérifié les grands arbres d’utilisateurs : aucun ne leur donne de parents. Le plafond est partout le même ; seul un acte le percera.",
+  "La liste JewishGen des rabbins d’Algérie porte « Elmedioni, Yaakov — Tlemcen 1805 à Oran 1867 ». Né à Tlemcen et mort à Oran comme notre famille, et l’année même de la mort de Zahra SAYAC. Était-il un frère de Chaloum et du rabbin Messaoud ? Son acte de décès à Oran en 1867 le dirait, mais il n’est pas à l’index et il faut lire le registre.",
   "Les registres de la communauté juive de Jérusalem dans la première moitié du XIXe siècle, où Isaac COHEN serait né vers 1817, de son père Libe et de sa mère Sara. Le prénom Libe (Leib) est ashkénaze : les registres du kolel ashkénaze et les recensements Montefiore méritent d’être cherchés.",
   "L’acte de mariage d’Isaac COHEN et de Hanna TOUBOUL. Lors du serment de 1884 la famille a remis une traduction faite de l’original par ILLOUZ, interprète assermenté. Cette traduction est peut-être encore au dossier du tribunal d’Oran.",
   "Le scan du dossier militaire de Nessim ABIKSERA, classe 1905, numéro 2465, registre 2RM107. Le serveur d’images de l’archive ne le délivre pas. Le dossier nommera ses parents et fera passer Abraham ABIHASSIRA et Esther AMAR de probable à documenté.",
@@ -46324,9 +46529,9 @@ const LOG={
     "fr": "Notre arbre documenté y a été chargé comme arbre à part, et toutes les correspondances proposées ont été examinées"
    },
    "res": {
-    "he": "רוב ההתאמות הן למסמכים שכבר בידינו. אחת הביאה קרוב משפחה חי, Norbert BENAICHE, שצאצא מ-Samuel MEDIONI ומ-Zahra SAYAG",
-    "en": "Most of the matches are to records we already hold. One brought a living relative, Norbert BENAICHE, descended from Samuel MEDIONI and Zahra SAYAG",
-    "fr": "La plupart des correspondances portent sur des actes déjà en main. L’une a fait apparaître un parent vivant, Norbert BENAICHE, descendant de Samuel MÉDIONI et de Zahra SAYAG"
+    "he": "רוב ההתאמות הן למסמכים שכבר בידינו.",
+    "en": "Most of the matches are to records we already hold.",
+    "fr": "La plupart des correspondances portent sur des actes déjà en main."
    },
    "st": {
     "he": "פתוח: ההתאמות לאילנות של אחרים נפתחות רק במינוי נוסף",
@@ -46346,9 +46551,9 @@ const LOG={
     "fr": "Tous les noms, dans les arbres partagés, les collections d’actes et les relevés de sépultures et de recensements"
    },
    "res": {
-    "he": "אין בהם דור מעל Samuel MEDIONI ו-Zahra SAYAG, ואין בהם קברי משפחה באלג׳יריה",
-    "en": "None of them holds a generation above Samuel MEDIONI and Zahra SAYAG, and none holds family graves in Algeria",
-    "fr": "Aucun ne porte de génération au-dessus de Samuel MÉDIONI et Zahra SAYAG, ni de tombes de la famille en Algérie"
+    "he": "אין בהם דור מעל Samuel MEDIONI ו-Zahra SAYAC, ואין בהם קברי משפחה באלג׳יריה",
+    "en": "None of them holds a generation above Samuel MEDIONI and Zahra SAYAC, and none holds family graves in Algeria",
+    "fr": "Aucun ne porte de génération au-dessus de Samuel MÉDIONI et Zahra SAYAC, ni de tombes de la famille en Algérie"
    },
    "st": {
     "he": "סגור לעת עתה: מה שיש בהם כבר בידינו",
