@@ -505,6 +505,8 @@ function drawTree(){
   if(u.l!==v.l){const a1=u.x<v.x?u:v,b1=u.x<v.x?v:u;
    if(Math.abs(mid(b1)-mid(a1))<380)dq+='M'+(a1.x+CW)+' '+(y(a1.l)+CH/2)+'L'+b1.x+' '+(y(b1.l)+CH/2);continue;}
   const yy=y(u.l)+CH/2,L=Math.min(u.x,v.x)+CW,R=Math.max(u.x,v.x);
+  const lo=Math.min(u.x,v.x),hi=Math.max(u.x,v.x);
+  if(Object.keys(pos).some(z=>pos[z].l===u.l&&pos[z].x>lo+1&&pos[z].x<hi-1)){const t=y(u.l);dm+='M'+(lo+CW/2+12)+' '+t+'V'+(t-7)+'H'+(hi+CW/2-12)+'V'+t;continue;}
   dm+=(R-L<3)?('M'+(L-3)+' '+yy+'h6'):('M'+L+' '+yy+'H'+R);
  }}
  for(const id in pos){if(pos[id].fold)continue;
