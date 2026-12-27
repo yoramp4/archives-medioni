@@ -2404,9 +2404,9 @@ const DOCS=[
    "fr": "Notice de l’archive : Jacob BEN MOUHA, né à Sidi-Bel-Abbès le 26 octobre 1890. Matricule 1441, classe 1911, bureau d’Oran, registre 2RM140."
   },
   "note": {
-   "he": "תאריך הלידה ומקומה זהים לתעודת הלידה שלו. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "The date and place of birth match his birth record. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives.",
-   "fr": "La date et le lieu de naissance concordent avec son acte de naissance. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "תאריך הלידה ומקומה זהים לתעודת הלידה שלו. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים. רשומת המפתח נותנת את סימן המדף של הפנקס, 2RM140, את מספרו האישי 1441 במחזור 1911, ואת מקום הלידה, Bel-Abbès.",
+   "en": "The date and place of birth match his birth record. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives. The index entry gives the register’s shelf mark, 2RM140, the service number 1441 in the class of 1911, and the birthplace, Bel-Abbès.",
+   "fr": "La date et le lieu de naissance concordent avec son acte de naissance. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer. La fiche d’index donne la cote du registre, 2RM140, le numéro matricule 1441 dans la classe 1911, et le lieu de naissance, Bel-Abbès."
   },
   "pending": "25.12.2026",
   "img": [
@@ -2440,9 +2440,9 @@ const DOCS=[
    "fr": "Notice de l’archive : Isaac MEDIONI, né à Bou-Tlélis le 24 novembre 1895. Matricule 3194, classe 1915, bureau d’Oran, registre 2RM169."
   },
   "note": {
-   "he": "תעודת הלידה שלו נותנת את היום הקודם, 23 בנובמבר. התיק עשוי לגלות מה קרה לו ב-1918. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "His birth record gives the day before, 23 November. The file may show what happened to him in 1918. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives.",
-   "fr": "Son acte de naissance donne la veille, le 23 novembre. Le registre dira peut-être ce qui lui est arrivé en 1918. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "תעודת הלידה שלו נותנת את היום הקודם, 23 בנובמבר. התיק עשוי לגלות מה קרה לו ב-1918. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים. רשומת המפתח נותנת את סימן המדף של הפנקס, 2RM169, את מספרו האישי 3194 במחזור 1915, ואת מקום הלידה, Bou Tlélis.",
+   "en": "His birth record gives the day before, 23 November. The file may show what happened to him in 1918. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives. The index entry gives the register’s shelf mark, 2RM169, the service number 3194 in the class of 1915, and the birthplace, Bou Tlélis.",
+   "fr": "Son acte de naissance donne la veille, le 23 novembre. Le registre dira peut-être ce qui lui est arrivé en 1918. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer. La fiche d’index donne la cote du registre, 2RM169, le numéro matricule 3194 dans la classe 1915, et le lieu de naissance, Bou Tlélis."
   },
   "pending": "25.12.2026",
   "img": [
@@ -2476,9 +2476,9 @@ const DOCS=[
    "fr": "Notice de l’archive : Chaloum MEDIONI, né à Misserghin le 27 janvier 1894. Matricule 1545, classe 1914, bureau d’Oran, registre 2RM161."
   },
   "note": {
-   "he": "תאריך הלידה ומקומה זהים לתעודת הלידה שלו. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "The date and place of birth match his birth record. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives.",
-   "fr": "La date et le lieu de naissance concordent avec son acte de naissance. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "תאריך הלידה ומקומה זהים לתעודת הלידה שלו. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים. רשומת המפתח נותנת את סימן המדף של הפנקס, 2RM161, את מספרו האישי 1545 במחזור 1914, ואת מקום הלידה, Misserghin.",
+   "en": "The date and place of birth match his birth record. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives. The index entry gives the register’s shelf mark, 2RM161, the service number 1545 in the class of 1914, and the birthplace, Misserghin.",
+   "fr": "La date et le lieu de naissance concordent avec son acte de naissance. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer. La fiche d’index donne la cote du registre, 2RM161, le numéro matricule 1545 dans la classe 1914, et le lieu de naissance, Misserghin."
   },
   "pending": "25.12.2026",
   "img": [
@@ -2512,9 +2512,9 @@ const DOCS=[
    "fr": "Notice de l’archive : Chaloum MEDIONI, né à Misserghin le 15 septembre 1873. Matricule 435, classe 1893, bureau d’Oran, registre 2RM48."
   },
   "note": {
-   "he": "כנראה Chaloum MEDIONI מ-Bou-Tlélis: השם, המקום והשנה מתאימים, אבל עוד לא נמצאה תעודת הלידה שלו. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "Probably Chaloum MEDIONI of Bou-Tlélis: the name, place and year fit, but his birth record has not been found yet. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives.",
-   "fr": "Probablement Chaloum MEDIONI de Bou-Tlélis : le nom, le lieu et l’année concordent, mais son acte de naissance n’a pas encore été retrouvé. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "כנראה Chaloum MEDIONI מ-Bou-Tlélis: השם, המקום והשנה מתאימים, אבל עוד לא נמצאה תעודת הלידה שלו. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים. רשומת המפתח נותנת את סימן המדף של הפנקס, 2RM48, את מספרו האישי 435 במחזור 1893, ואת מקום הלידה, Misserghin.",
+   "en": "Probably Chaloum MEDIONI of Bou-Tlélis: the name, place and year fit, but his birth record has not been found yet. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives. The index entry gives the register’s shelf mark, 2RM48, the service number 435 in the class of 1893, and the birthplace, Misserghin.",
+   "fr": "Probablement Chaloum MEDIONI de Bou-Tlélis : le nom, le lieu et l’année concordent, mais son acte de naissance n’a pas encore été retrouvé. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer. La fiche d’index donne la cote du registre, 2RM48, le numéro matricule 435 dans la classe 1893, et le lieu de naissance, Misserghin."
   },
   "pending": "25.12.2026",
   "img": [
@@ -2548,9 +2548,9 @@ const DOCS=[
    "fr": "Notice de l’archive : Eliaou Isaac MEDIONI, né à Misserghin le 28 janvier 1887. Matricule 3302, classe 1907, bureau d’Oran, registre 2RM120."
   },
   "note": {
-   "he": "תאריך הלידה ומקומה זהים לתעודת הלידה שלו. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "The date and place of birth match his birth record. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives.",
-   "fr": "La date et le lieu de naissance concordent avec son acte de naissance. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "תאריך הלידה ומקומה זהים לתעודת הלידה שלו. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים. רשומת המפתח נותנת את סימן המדף של הפנקס, 2RM120, את מספרו האישי 3302 במחזור 1907, ואת מקום הלידה, Misserghin.",
+   "en": "The date and place of birth match his birth record. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives. The index entry gives the register’s shelf mark, 2RM120, the service number 3302 in the class of 1907, and the birthplace, Misserghin.",
+   "fr": "La date et le lieu de naissance concordent avec son acte de naissance. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer. La fiche d’index donne la cote du registre, 2RM120, le numéro matricule 3302 dans la classe 1907, et le lieu de naissance, Misserghin."
   },
   "pending": "25.12.2026",
   "img": [
@@ -2584,9 +2584,9 @@ const DOCS=[
    "fr": "Notice de l’archive : Jacob MEDIONI, né à Misserghin le 20 juin 1889. Matricule 795, classe 1909, bureau d’Oran, registre 2RM127."
   },
   "note": {
-   "he": "תאריך הלידה ומקומה זהים לתעודת הלידה שלו. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "The date and place of birth match his birth record. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives.",
-   "fr": "La date et le lieu de naissance concordent avec son acte de naissance. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "תאריך הלידה ומקומה זהים לתעודת הלידה שלו. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים. רשומת המפתח נותנת את סימן המדף של הפנקס, 2RM127, את מספרו האישי 795 במחזור 1909, ואת מקום הלידה, Misserghin.",
+   "en": "The date and place of birth match his birth record. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives. The index entry gives the register’s shelf mark, 2RM127, the service number 795 in the class of 1909, and the birthplace, Misserghin.",
+   "fr": "La date et le lieu de naissance concordent avec son acte de naissance. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer. La fiche d’index donne la cote du registre, 2RM127, le numéro matricule 795 dans la classe 1909, et le lieu de naissance, Misserghin."
   },
   "pending": "25.12.2026",
   "img": [
@@ -2620,9 +2620,9 @@ const DOCS=[
    "fr": "Notice de l’archive : Chaloum MEDIONI, né à Misserghin le 17 septembre 1900. Matricule 2716, classe 1920, bureau d’Oran, registre 2RM202."
   },
   "note": {
-   "he": "תאריך הלידה ומקומה זהים לתעודת הלידה שלו. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "The date and place of birth match his birth record. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives.",
-   "fr": "La date et le lieu de naissance concordent avec son acte de naissance. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "תאריך הלידה ומקומה זהים לתעודת הלידה שלו. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים. רשומת המפתח נותנת את סימן המדף של הפנקס, 2RM202, את מספרו האישי 2716 במחזור 1920, ואת מקום הלידה, Misserghin.",
+   "en": "The date and place of birth match his birth record. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives. The index entry gives the register’s shelf mark, 2RM202, the service number 2716 in the class of 1920, and the birthplace, Misserghin.",
+   "fr": "La date et le lieu de naissance concordent avec son acte de naissance. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer. La fiche d’index donne la cote du registre, 2RM202, le numéro matricule 2716 dans la classe 1920, et le lieu de naissance, Misserghin."
   },
   "pending": "25.12.2026",
   "img": [
@@ -2654,9 +2654,9 @@ const DOCS=[
    "fr": "Notice de l’archive : Chaloum BEN MOUHA, né à Tlemcen le 26 décembre 1904. Matricule 2252, classe 1924, bureau d’Oran, registre 2RM225."
   },
   "note": {
-   "he": "לא ידוע אם הוא קשור למשפחה, ולכן אינו מופיע בעץ. הרשומה הזאת עומדת בפני עצמה: לא ידוע אם האיש קשור למשפחה. השם והשנים מתאימים לענף של Isaac BEN MOUHA, ואין לכך עדיין תעודה. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "It is not known whether he is related, so he is not in the tree. This entry stands on its own: whether the man belongs to the family is not known. The name and the years fit Isaac BEN MOUHA’s branch, and no record says so yet. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives.",
-   "fr": "On ignore s’il est apparenté ; il ne figure donc pas dans l’arbre. Cette fiche reste isolée : on ignore si cet homme appartient à la famille. Le nom et les années conviennent à la branche d’Isaac BEN MOUHA, mais aucun acte ne l’établit. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "לא ידוע אם הוא קשור למשפחה, ולכן אינו מופיע בעץ. הרשומה הזאת עומדת בפני עצמה: לא ידוע אם האיש קשור למשפחה. השם והשנים מתאימים לענף של Isaac BEN MOUHA, ואין לכך עדיין תעודה. הצילום כאן הוא רשומת הקטלוג עצמה, מפני שהסריקה של התיק אינה קיימת בשרת התמונות של הארכיון. שמות התוויות מתורגמות בידי הדפדפן; הערכים הם של הארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים. רשומת המפתח נותנת את סימן המדף של הפנקס, 2RM225, את מספרו האישי 2252 במחזור 1924, ואת מקום הלידה, Tlemcen.",
+   "en": "It is not known whether he is related, so he is not in the tree. This entry stands on its own: whether the man belongs to the family is not known. The name and the years fit Isaac BEN MOUHA’s branch, and no record says so yet. The picture here is the catalogue entry itself, because the scan of the file does not exist on the archive’s image server. The field labels were translated by the browser; the values are the archive’s own. Image: ANOM, the French overseas archives. The index entry gives the register’s shelf mark, 2RM225, the service number 2252 in the class of 1924, and the birthplace, Tlemcen.",
+   "fr": "On ignore s’il est apparenté ; il ne figure donc pas dans l’arbre. Cette fiche reste isolée : on ignore si cet homme appartient à la famille. Le nom et les années conviennent à la branche d’Isaac BEN MOUHA, mais aucun acte ne l’établit. L’image est ici la notice elle-même, car la vue du registre n’existe pas sur le serveur d’images des archives. Les intitulés ont été traduits par le navigateur ; les valeurs sont celles des archives. Image : ANOM, Archives nationales d’outre-mer. La fiche d’index donne la cote du registre, 2RM225, le numéro matricule 2252 dans la classe 1924, et le lieu de naissance, Tlemcen."
   },
   "pending": "25.12.2026",
   "img": [
@@ -4116,9 +4116,9 @@ const DOCS=[
    "fr": "La ligne d’index : « Medioni Messaoud, 2717, Oran, classe 1920, né le 23-12-1900 ». Dans la même classe et le même bureau figure une seconde ligne : « El-Medioni Messaoud Georges, 1966, Oran, classe 1920, né le 16-04-1900 »."
   },
   "note": {
-   "he": "תאריך הלידה בשורה הראשונה זהה לתעודת הלידה שלו, 23 בדצמבר 1900, אז זה התיק הצבאי שלו. יש לו עוד משמעות: בשורה השנייה יש אדם אחר לגמרי, Messaoud Georges EL-MEDIONI, שנולד ב-16 באפריל 1900 ונרשם באותה לשכה ובאותו מחזור. המשפחה זכרה את אביו של Georges Nehamia בשם Prosper או Georges, והשם Georges נשען עד כה רק על אילן יוחסין אחד. כאן, ברישום רשמי, Messaoud שלנו נרשם בלי Georges, ואילו אדם אחר בן אותה שנה ואותה עיר נושא בדיוק את השם הזה. החלק המתועד הוא שברישום שלו עצמו אין Georges, וזה מחזק את ההחלטה להציג אותו כ-Messaoud MEDIONI בלבד. מאיפה הגיע השם באילן עדיין לא ידוע, והאיש השני הוא עובדה לצידו, לא הסבר לו. מזהה הרשומה באינדקס הגיוס הוא mat339969, ודפי הפנקס עצמם מוצגים אצל המקור של פנקס הגיוס של Messaoud MEDIONI, ואינם חוזרים כאן. רשומת המפתח נותנת את סימן המדף של הפנקס, 2RM202, ואת מקום הלידה, Misserghin, כמו בתעודת הלידה. אין בצפיין של ANOM שום תמונה שלו: הפנקס עצמו לא סרוק, ויש להזמינו לפי סימן זה.",
-   "fr": "La date de naissance de la première ligne est celle de son acte, le 23 décembre 1900 : c’est donc son dossier militaire. Elle porte un second sens : l’autre ligne désigne un tout autre homme, Messaoud Georges EL-MEDIONI, né le 16 avril 1900 et inscrit au même bureau dans la même classe. La famille se souvenait du père de Georges Nehamia comme Prosper ou Georges, et ce prénom ne reposait jusqu’ici que sur un seul arbre. Ici, dans un registre officiel, notre Messaoud est inscrit sans Georges, tandis qu’un autre homme de la même année et de la même ville porte précisément ce nom. La partie documentée est que son propre acte ne porte pas Georges, ce qui conforte le choix de l’afficher comme Messaoud MEDIONI seulement. D’où vient ce prénom dans l’arbre reste inconnu : cet autre homme accompagne la question sans y répondre. L’identifiant de la notice dans l’index des matricules est mat339969, et les pages du registre sont celles déjà reproduites à la source du registre matricule de Messaoud MEDIONI ; elles ne sont pas répétées ici. La fiche d’index donne la cote du registre, 2RM202, et le lieu de naissance, Misserghin, le même que son acte de naissance. La visionneuse d’ANOM n’y montre aucune image : le registre lui-même n’est pas numérisé, et il faut le demander sous cette cote.",
-   "en": "The birth date on the first line is the same as his birth record, 23 December 1900, so this is his army file. It carries a second meaning: the other line is a quite different man, Messaoud Georges EL-MEDIONI, born 16 April 1900 and registered at the same office in the same class. The family remembered Georges Nehamia’s father as Prosper or Georges, and the name Georges has so far rested on one family tree alone. Here, in an official register, our Messaoud is recorded without Georges, while another man of the same year and the same town carries exactly that name. The documented part is that his own record carries no Georges, which supports showing him as Messaoud MEDIONI only. Where the name in the family tree came from is still unknown, and the other man stands beside that question rather than answering it. The record’s identifier in the recruitment index is mat339969, and the register pages are those already shown at the source for Messaoud MEDIONI’s recruitment register; they are not repeated here. The index entry gives the register’s shelf mark, 2RM202, and the birthplace, Misserghin, the same as his birth record. ANOM’s viewer holds no image for it: the register itself is not digitised, and it has to be ordered under that shelf mark."
+   "he": "תאריך הלידה בשורה הראשונה זהה לתעודת הלידה שלו, 23 בדצמבר 1900, אז זה התיק הצבאי שלו. יש לו עוד משמעות: בשורה השנייה יש אדם אחר לגמרי, Messaoud Georges EL-MEDIONI, שנולד ב-16 באפריל 1900 ונרשם באותה לשכה ובאותו מחזור. המשפחה זכרה את אביו של Georges Nehamia בשם Prosper או Georges, והשם Georges נשען עד כה רק על אילן יוחסין אחד. כאן, ברישום רשמי, Messaoud שלנו נרשם בלי Georges, ואילו אדם אחר בן אותה שנה ואותה עיר נושא בדיוק את השם הזה. החלק המתועד הוא שברישום שלו עצמו אין Georges, וזה מחזק את ההחלטה להציג אותו כ-Messaoud MEDIONI בלבד. מאיפה הגיע השם באילן עדיין לא ידוע, והאיש השני הוא עובדה לצידו, לא הסבר לו. מזהה הרשומה באינדקס הגיוס הוא mat339969, ודפי הפנקס עצמם מוצגים אצל המקור של פנקס הגיוס של Messaoud MEDIONI, ואינם חוזרים כאן. רשומת המפתח נותנת את סימן המדף של הפנקס, 2RM202, ואת מקום הלידה, Misserghin, כמו בתעודת הלידה. דפי הפנקס עצמו כבר נמצאים כאן, בתיק הצבאי שלו.",
+   "fr": "La date de naissance de la première ligne est celle de son acte, le 23 décembre 1900 : c’est donc son dossier militaire. Elle porte un second sens : l’autre ligne désigne un tout autre homme, Messaoud Georges EL-MEDIONI, né le 16 avril 1900 et inscrit au même bureau dans la même classe. La famille se souvenait du père de Georges Nehamia comme Prosper ou Georges, et ce prénom ne reposait jusqu’ici que sur un seul arbre. Ici, dans un registre officiel, notre Messaoud est inscrit sans Georges, tandis qu’un autre homme de la même année et de la même ville porte précisément ce nom. La partie documentée est que son propre acte ne porte pas Georges, ce qui conforte le choix de l’afficher comme Messaoud MEDIONI seulement. D’où vient ce prénom dans l’arbre reste inconnu : cet autre homme accompagne la question sans y répondre. L’identifiant de la notice dans l’index des matricules est mat339969, et les pages du registre sont celles déjà reproduites à la source du registre matricule de Messaoud MEDIONI ; elles ne sont pas répétées ici. La fiche d’index donne la cote du registre, 2RM202, et le lieu de naissance, Misserghin, le même que son acte de naissance. Les pages du registre lui-même sont déjà ici, dans son dossier militaire.",
+   "en": "The birth date on the first line is the same as his birth record, 23 December 1900, so this is his army file. It carries a second meaning: the other line is a quite different man, Messaoud Georges EL-MEDIONI, born 16 April 1900 and registered at the same office in the same class. The family remembered Georges Nehamia’s father as Prosper or Georges, and the name Georges has so far rested on one family tree alone. Here, in an official register, our Messaoud is recorded without Georges, while another man of the same year and the same town carries exactly that name. The documented part is that his own record carries no Georges, which supports showing him as Messaoud MEDIONI only. Where the name in the family tree came from is still unknown, and the other man stands beside that question rather than answering it. The record’s identifier in the recruitment index is mat339969, and the register pages are those already shown at the source for Messaoud MEDIONI’s recruitment register; they are not repeated here. The index entry gives the register’s shelf mark, 2RM202, and the birthplace, Misserghin, the same as his birth record. The pages of the register itself are already here, in his military file."
   },
   "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/mat339969"
  },
@@ -10870,6 +10870,98 @@ const DOCS=[
    "he": "Jacob MEDIONI, בנו של Samuel, רב\"ט, נהרג ב-11 במאי 1915 בגבעה 140, ב-bois de la Folie: זה היעד שהיומן נותן לרגימנט שלו באותו יום. בכרטיסו רשום רגימנט הזואבים ה-2, פלוגה 12, ובאתר ההנצחה רגימנט הזואבים ה-8; הרגימנט שתקף את גבעה 140 ב-11 במאי הוא ה-8. היומן מספר מה עשתה היחידה באותו יום, ולא מה קרה לו עצמו. צילום: אתר Mémoire des hommes, ‏26 N 842/2."
   },
   "credit": "Site Mémoire des hommes, 26 N 842/2"
+ },
+ {
+  "id": "d294",
+  "kind": "newspaper",
+  "conf": "likely",
+  "date": "1907-10-03",
+  "act": "p. 2",
+  "place": {
+   "fr": "Misserghin (Oran)",
+   "en": "Misserghin (Oran)",
+   "he": "Misserghin שבמחוז Oran"
+  },
+  "repo": {
+   "fr": "Bibliothèque nationale de France, Gallica — Le Petit Oranais, 3 octobre 1907",
+   "en": "Bibliothèque nationale de France, Gallica — Le Petit Oranais, 3 October 1907",
+   "he": "הספרייה הלאומית של צרפת, Gallica — העיתון Le Petit Oranais מ-3 באוקטובר 1907"
+  },
+  "url": "https://gallica.bnf.fr/ark:/12148/bpt6k50091679/f2.item",
+  "img": [
+   "scans/petit-oranais-1907-10-03-moise-acte.jpg",
+   "scans/petit-oranais-1907-10-03-moise-page.jpg"
+  ],
+  "how": {
+   "fr": "Les 28 numéros du Petit Oranais qui portent le nom ont été ouverts un à un sur Gallica, le 28 décembre 2026 ; images prises à l’écran",
+   "en": "The 28 issues of Le Petit Oranais that carry the name were opened one by one on Gallica, 28 December 2026; pictures taken from the screen",
+   "he": "עשרים ושמונה הגיליונות של Le Petit Oranais שנושאים את השם נפתחו אחד אחד באתר Gallica ב-28 בדצמבר 2026; התמונות צולמו מן המסך"
+  },
+  "people": [
+   "moi"
+  ],
+  "title": {
+   "fr": "Le Petit Oranais : la maison de Moïse MEDIONI sur la grande rue de Misserghin",
+   "en": "Le Petit Oranais: the house of Moïse MEDIONI on the main street of Misserghin",
+   "he": "העיתון Le Petit Oranais: ביתו של Moïse MEDIONI ברחוב הראשי של Misserghin"
+  },
+  "transcript": {
+   "fr": "« […] du vol commis chez Mme Vve Léopoldo Rico, en face de chez M. Moïse Médioni, c’est-à-dire encore sur la grande rue, et non loin d’un gardien de nuit qui déclara n’avoir rien vu, rien entendu ! »",
+   "en": "\"[…] the theft at the house of Mme veuve Léopoldo Rico, opposite the house of M. Moïse Médioni, that is to say again on the main street, and not far from a night watchman who said he had seen nothing and heard nothing!\"",
+   "he": "«[…] הגניבה שנעשתה בביתה של האלמנה Léopoldo Rico, מול ביתו של מר Moïse Médioni, כלומר שוב ברחוב הראשי, ולא הרחק משומר לילה שהצהיר שלא ראה דבר ולא שמע דבר!»"
+  },
+  "note": {
+   "fr": "L’article, signé CARTOUCHE, est une lettre ouverte au préfet sur les vols commis à Misserghin en 1907. Il ne sert pas à prouver un lien de famille : il situe une maison. Moïse est né à Misserghin le 8 février 1865 et ses propres actes le disent commerçant au village de 1898 à 1907, sa fille Marie y naissant en août 1907. C’est donc très probablement lui, sans que le journal le dise. Image : Gallica / BnF, domaine public.",
+   "en": "The article, signed CARTOUCHE, is an open letter to the prefect about the thefts at Misserghin in 1907. It proves no family link; it places a house. Moïse was born at Misserghin on 8 February 1865 and his own records call him a merchant in the village from 1898 to 1907, his daughter Marie being born there in August 1907. So it is very probably him, though the paper does not say so. Image: Gallica / BnF, public domain.",
+   "he": "המאמר, החתום CARTOUCHE, הוא מכתב גלוי למושל המחוז על הגניבות ב-Misserghin בשנת 1907. אין בו הוכחה לקשר משפחתי, אבל הוא אומר היכן עמד הבית. Moïse נולד ב-Misserghin ב-8 בפברואר 1865, ובתעודות שלו הוא סוחר בכפר מ-1898 עד 1907, ובתו Marie נולדה שם באוגוסט 1907. לכן קרוב לוודאי שזה הוא, אף שהעיתון אינו אומר זאת. צילום: Gallica / BnF, נחלת הכלל."
+  },
+  "credit": "Gallica / BnF"
+ },
+ {
+  "id": "d295",
+  "kind": "death",
+  "conf": "documented",
+  "date": "2002-2009",
+  "act": "",
+  "place": {
+   "fr": "Frenda, Nice, Saint-Orens-de-Gameville et Israël",
+   "en": "Frenda, Nice, Saint-Orens-de-Gameville and Israel",
+   "he": "Frenda, ‏Nice, ‏Saint-Orens-de-Gameville וישראל"
+  },
+  "repo": {
+   "fr": "Fichier des décès de l’INSEE, par matchID — cinq enfants de Messaoud MEDIONI",
+   "en": "The INSEE death file, through matchID — five children of Messaoud MEDIONI",
+   "he": "קובץ הפטירות של INSEE, דרך matchID — חמישה מילדיו של Messaoud MEDIONI"
+  },
+  "url": "https://deces.matchid.io/id/i26maQj3o5x-",
+  "how": {
+   "fr": "Fiches lues une à une sur matchID le 28 décembre 2026. Ce sont des notices d’index, sans image d’acte ; chaque personne a sa propre page.",
+   "en": "The entries read one by one on matchID, 28 December 2026. They are index records with no picture of an act; each person has a page of their own.",
+   "he": "הרשומות נקראו אחת אחת באתר matchID ב-28 בדצמבר 2026. אלה רשומות מפתח בלי צילום של התעודה, ולכל אדם יש דף משלו."
+  },
+  "people": [
+   "fo7",
+   "et0",
+   "vv2",
+   "th4",
+   "mc9",
+   "s76"
+  ],
+  "title": {
+   "fr": "Le fichier des décès de l’INSEE : cinq des enfants de Frenda",
+   "en": "The INSEE death file: five of the Frenda children",
+   "he": "קובץ הפטירות של INSEE: חמישה מילדי Frenda"
+  },
+  "transcript": {
+   "fr": "MEDIONI Fortunee, Frenda 11/09/1907 — Nice 12/02/2002, acte 784. MEDIONI Etoile Yvonne, Frenda 12/06/1910 — Saint-Orens-de-Gameville 03/07/2009, acte 57. MEDIONI Reine Viviane, Frenda 20/07/1912 — Nice 22/11/2009, acte 4575. MEDIONI Theodore, Frenda 03/06/1914 — Israël 19/01/2003, acte 239/JDD. MEDIONI Marcelle, Frenda 14/09/1919 — Israël 03/07/2006, acte 624.",
+   "en": "MEDIONI Fortunee, Frenda 11/09/1907 — Nice 12/02/2002, act 784. MEDIONI Etoile Yvonne, Frenda 12/06/1910 — Saint-Orens-de-Gameville 03/07/2009, act 57. MEDIONI Reine Viviane, Frenda 20/07/1912 — Nice 22/11/2009, act 4575. MEDIONI Theodore, Frenda 03/06/1914 — Israel 19/01/2003, act 239/JDD. MEDIONI Marcelle, Frenda 14/09/1919 — Israel 03/07/2006, act 624.",
+   "he": "MEDIONI Fortunee, ‏Frenda ‏11/09/1907 — ‏Nice ‏12/02/2002, תעודה 784. ‏MEDIONI Etoile Yvonne, ‏Frenda ‏12/06/1910 — ‏Saint-Orens-de-Gameville ‏03/07/2009, תעודה 57. ‏MEDIONI Reine Viviane, ‏Frenda ‏20/07/1912 — ‏Nice ‏22/11/2009, תעודה 4575. ‏MEDIONI Theodore, ‏Frenda ‏03/06/1914 — ישראל 19/01/2003, תעודה 239/JDD. ‏MEDIONI Marcelle, ‏Frenda ‏14/09/1919 — ישראל 03/07/2006, תעודה 624."
+  },
+  "note": {
+   "fr": "Les cinq ne tenaient jusqu’ici qu’à une liste de la famille. Le fichier des décès les porte tous les cinq, nés à Frenda l’année que la liste donne : c’est une seconde source, indépendante de la famille. Deux d’entre eux, Théodore et Marcelle, sont morts en Israël. Étoile est morte à Saint-Orens-de-Gameville, la commune où Sylviane est morte en 2025. Le fichier ne nomme pas les parents, si bien qu’il confirme les personnes et non le lien avec Messaoud.",
+   "en": "Until now the five rested on a family list alone. The death file holds all five, born at Frenda in the year the list gives: a second source, independent of the family. Two of them, Théodore and Marcelle, died in Israel. Étoile died at Saint-Orens-de-Gameville, the town where Sylviane died in 2025. The file names no parents, so it confirms the people and not the link to Messaoud.",
+   "he": "עד כה נשענו החמישה על רשימה של המשפחה בלבד. קובץ הפטירות מחזיק את כולם, ילידי Frenda בשנה שהרשימה נותנת, וזה מקור שני שאינו מן המשפחה. שניים מהם, Théodore ו-Marcelle, נפטרו בישראל. ‏Étoile נפטרה ב-Saint-Orens-de-Gameville, היישוב שבו נפטרה Sylviane ב-2025. הקובץ אינו נוקב בשמות ההורים, ולכן הוא מאשר את האנשים ולא את הקשר ל-Messaoud."
+  }
  }
 ];
 const PLACES=[
@@ -17101,6 +17193,9 @@ const PEOPLE=[
    ],
    [
     "d220"
+   ],
+   [
+    "d294"
    ]
   ],
   "ext": [
@@ -17123,7 +17218,8 @@ const PEOPLE=[
    "d166",
    "d220",
    "d230",
-   "d232"
+   "d232",
+   "d294"
   ],
   "children": [
    "esm",
@@ -24175,12 +24271,14 @@ const PEOPLE=[
    "et0",
    "vv2",
    "th4",
-   "sv7"
+   "sv7",
+   "mc9"
   ],
   "docs": [
    "d107",
    "d186",
-   "d289"
+   "d289",
+   "d295"
   ],
   "src": [
    [
@@ -24191,6 +24289,9 @@ const PEOPLE=[
    ],
    [
     "d289"
+   ],
+   [
+    "d295"
    ]
   ],
   "ext": [],
@@ -33795,7 +33896,8 @@ const PEOPLE=[
    "et0",
    "vv2",
    "th4",
-   "sv7"
+   "sv7",
+   "mc9"
   ],
   "docs": [],
   "bio": {
@@ -33892,106 +33994,286 @@ const PEOPLE=[
  {
   "id": "fo7",
   "name": "Fortune MEDIONI",
-  "life": "1907–?",
+  "life": "1907–2002",
   "gen": "gp",
   "row": "gp",
-  "conf": "reported",
+  "conf": "corroborated",
   "parents": [
    "s76",
    "rbt"
   ],
   "spouse": [],
   "children": [],
-  "docs": [],
+  "docs": [
+   "d295"
+  ],
   "f": {
-   "fr": [],
-   "en": [],
-   "he": []
+   "fr": [
+    [
+     "Naissance",
+     "11 septembre 1907, Frenda"
+    ],
+    [
+     "Décès",
+     "12 février 2002, Nice"
+    ],
+    [
+     "D’où cela vient",
+     "Le fichier des décès de l’INSEE, qui donne les jours ; une liste de la famille pour la place dans la fratrie"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "11 September 1907, Frenda"
+    ],
+    [
+     "Death",
+     "12 February 2002, Nice"
+    ],
+    [
+     "Where this comes from",
+     "The INSEE death file, which gives the days; a family list for the place among the brothers and sisters"
+    ]
+   ],
+   "he": [
+    [
+     "לידה",
+     "11 בספטמבר 1907, ‏Frenda"
+    ],
+    [
+     "פטירה",
+     "12 בפברואר 2002, ‏Nice"
+    ],
+    [
+     "מניין זה",
+     "קובץ הפטירות של INSEE, לתאריכים; רשימה של המשפחה, למקומם בין האחים"
+    ]
+   ]
   },
   "bio": {
-   "fr": "Fille de Messaoud MEDIONI, née à Frenda en 1907, d’après une liste de la famille.",
-   "en": "A daughter of Messaoud MEDIONI, born at Frenda in 1907, by a family list.",
-   "he": "בתו של Messaoud MEDIONI, נולדה ב-Frenda ב-1907, לפי רשימה של המשפחה."
+   "fr": "Fille de Messaoud MEDIONI, née à Frenda en 1907, d’après une liste de la famille. Le fichier des décès de l’INSEE le confirme : née à Frenda le 11 septembre 1907, morte le 12 février 2002 à Nice.",
+   "en": "A daughter of Messaoud MEDIONI, born at Frenda in 1907, by a family list. The INSEE death file confirms it: born at Frenda on 11 September 1907, died on 12 February 2002 at Nice.",
+   "he": "בתו של Messaoud MEDIONI, נולדה ב-Frenda ב-1907, לפי רשימה של המשפחה. קובץ הפטירות של INSEE מאשר זאת: נולדה ב-Frenda ב-11 בספטמבר 1907, ונפטרה ב-12 בפברואר 2002 ב-Nice."
   },
-  "src": []
+  "src": [
+   [
+    "d295"
+   ]
+  ]
  },
  {
   "id": "et0",
   "name": "Étoile MEDIONI",
-  "life": "1910–?",
+  "life": "1910–2009",
   "gen": "gp",
   "row": "gp",
-  "conf": "reported",
+  "conf": "corroborated",
   "parents": [
    "s76",
    "rbt"
   ],
   "spouse": [],
   "children": [],
-  "docs": [],
+  "docs": [
+   "d295"
+  ],
   "f": {
-   "fr": [],
-   "en": [],
-   "he": []
+   "fr": [
+    [
+     "Naissance",
+     "12 juin 1910, Frenda"
+    ],
+    [
+     "Décès",
+     "3 juillet 2009, Saint-Orens-de-Gameville"
+    ],
+    [
+     "D’où cela vient",
+     "Le fichier des décès de l’INSEE, qui donne les jours ; une liste de la famille pour la place dans la fratrie"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "12 June 1910, Frenda"
+    ],
+    [
+     "Death",
+     "3 July 2009, Saint-Orens-de-Gameville"
+    ],
+    [
+     "Where this comes from",
+     "The INSEE death file, which gives the days; a family list for the place among the brothers and sisters"
+    ]
+   ],
+   "he": [
+    [
+     "לידה",
+     "12 ביוני 1910, ‏Frenda"
+    ],
+    [
+     "פטירה",
+     "3 ביולי 2009, ‏Saint-Orens-de-Gameville"
+    ],
+    [
+     "מניין זה",
+     "קובץ הפטירות של INSEE, לתאריכים; רשימה של המשפחה, למקומם בין האחים"
+    ]
+   ]
   },
   "bio": {
-   "fr": "Fille de Messaoud MEDIONI, née à Frenda en 1910, d’après une liste de la famille.",
-   "en": "A daughter of Messaoud MEDIONI, born at Frenda in 1910, by a family list.",
-   "he": "בתו של Messaoud MEDIONI, נולדה ב-Frenda ב-1910, לפי רשימה של המשפחה."
+   "fr": "Fille de Messaoud MEDIONI, née à Frenda en 1910, d’après une liste de la famille. Le fichier des décès de l’INSEE le confirme : née à Frenda le 12 juin 1910, morte le 3 juillet 2009 à Saint-Orens-de-Gameville.",
+   "en": "A daughter of Messaoud MEDIONI, born at Frenda in 1910, by a family list. The INSEE death file confirms it: born at Frenda on 12 June 1910, died on 3 July 2009 at Saint-Orens-de-Gameville.",
+   "he": "בתו של Messaoud MEDIONI, נולדה ב-Frenda ב-1910, לפי רשימה של המשפחה. קובץ הפטירות של INSEE מאשר זאת: נולדה ב-Frenda ב-12 ביוני 1910, ונפטרה ב-3 ביולי 2009 ב-Saint-Orens-de-Gameville."
   },
-  "src": []
+  "src": [
+   [
+    "d295"
+   ]
+  ]
  },
  {
   "id": "vv2",
   "name": "Viviane MEDIONI",
-  "life": "1912–?",
+  "life": "1912–2009",
   "gen": "gp",
   "row": "gp",
-  "conf": "reported",
+  "conf": "corroborated",
   "parents": [
    "s76",
    "rbt"
   ],
   "spouse": [],
   "children": [],
-  "docs": [],
+  "docs": [
+   "d295"
+  ],
   "f": {
-   "fr": [],
-   "en": [],
-   "he": []
+   "fr": [
+    [
+     "Naissance",
+     "20 juillet 1912, Frenda"
+    ],
+    [
+     "Décès",
+     "22 novembre 2009, Nice"
+    ],
+    [
+     "D’où cela vient",
+     "Le fichier des décès de l’INSEE, qui donne les jours ; une liste de la famille pour la place dans la fratrie"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "20 July 1912, Frenda"
+    ],
+    [
+     "Death",
+     "22 November 2009, Nice"
+    ],
+    [
+     "Where this comes from",
+     "The INSEE death file, which gives the days; a family list for the place among the brothers and sisters"
+    ]
+   ],
+   "he": [
+    [
+     "לידה",
+     "20 ביולי 1912, ‏Frenda"
+    ],
+    [
+     "פטירה",
+     "22 בנובמבר 2009, ‏Nice"
+    ],
+    [
+     "מניין זה",
+     "קובץ הפטירות של INSEE, לתאריכים; רשימה של המשפחה, למקומם בין האחים"
+    ]
+   ]
   },
   "bio": {
-   "fr": "Fille de Messaoud MEDIONI, née à Frenda en 1912, d’après une liste de la famille.",
-   "en": "A daughter of Messaoud MEDIONI, born at Frenda in 1912, by a family list.",
-   "he": "בתו של Messaoud MEDIONI, נולדה ב-Frenda ב-1912, לפי רשימה של המשפחה."
+   "fr": "Fille de Messaoud MEDIONI, née à Frenda en 1912, d’après une liste de la famille. Le fichier des décès de l’INSEE le confirme : née à Frenda le 20 juillet 1912, morte le 22 novembre 2009 à Nice.",
+   "en": "A daughter of Messaoud MEDIONI, born at Frenda in 1912, by a family list. The INSEE death file confirms it: born at Frenda on 20 July 1912, died on 22 November 2009 at Nice.",
+   "he": "בתו של Messaoud MEDIONI, נולדה ב-Frenda ב-1912, לפי רשימה של המשפחה. קובץ הפטירות של INSEE מאשר זאת: נולדה ב-Frenda ב-20 ביולי 1912, ונפטרה ב-22 בנובמבר 2009 ב-Nice."
   },
-  "src": []
+  "src": [
+   [
+    "d295"
+   ]
+  ]
  },
  {
   "id": "th4",
   "name": "Théodore MEDIONI",
-  "life": "1914–?",
+  "life": "1914–2003",
   "gen": "gp",
   "row": "gp",
-  "conf": "reported",
+  "conf": "corroborated",
   "parents": [
    "s76",
    "rbt"
   ],
   "spouse": [],
   "children": [],
-  "docs": [],
+  "docs": [
+   "d295"
+  ],
   "f": {
-   "fr": [],
-   "en": [],
-   "he": []
+   "fr": [
+    [
+     "Naissance",
+     "3 juin 1914, Frenda"
+    ],
+    [
+     "Décès",
+     "19 janvier 2003, Israël"
+    ],
+    [
+     "D’où cela vient",
+     "Le fichier des décès de l’INSEE, qui donne les jours ; une liste de la famille pour la place dans la fratrie"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "3 June 1914, Frenda"
+    ],
+    [
+     "Death",
+     "19 January 2003, Israel"
+    ],
+    [
+     "Where this comes from",
+     "The INSEE death file, which gives the days; a family list for the place among the brothers and sisters"
+    ]
+   ],
+   "he": [
+    [
+     "לידה",
+     "3 ביוני 1914, ‏Frenda"
+    ],
+    [
+     "פטירה",
+     "19 בינואר 2003, ‏ישראל"
+    ],
+    [
+     "מניין זה",
+     "קובץ הפטירות של INSEE, לתאריכים; רשימה של המשפחה, למקומם בין האחים"
+    ]
+   ]
   },
   "bio": {
-   "fr": "Fils de Messaoud MEDIONI, né à Frenda en 1914, d’après une liste de la famille.",
-   "en": "A son of Messaoud MEDIONI, born at Frenda in 1914, by a family list.",
-   "he": "בנו של Messaoud MEDIONI, נולד ב-Frenda ב-1914, לפי רשימה של המשפחה."
+   "fr": "Fils de Messaoud MEDIONI, né à Frenda en 1914, d’après une liste de la famille. Le fichier des décès de l’INSEE le confirme : né à Frenda le 3 juin 1914, mort le 19 janvier 2003 en Israël.",
+   "en": "A son of Messaoud MEDIONI, born at Frenda in 1914, by a family list. The INSEE death file confirms it: born at Frenda on 3 June 1914, died on 19 January 2003 in Israel.",
+   "he": "בנו של Messaoud MEDIONI, נולד ב-Frenda ב-1914, לפי רשימה של המשפחה. קובץ הפטירות של INSEE מאשר זאת: נולד ב-Frenda ב-3 ביוני 1914, ונפטר ב-19 בינואר 2003 בישראל."
   },
-  "src": []
+  "src": [
+   [
+    "d295"
+   ]
+  ]
  },
  {
   "id": "sv7",
@@ -34073,6 +34355,77 @@ const PEOPLE=[
   "src": [
    [
     "d289"
+   ]
+  ]
+ },
+ {
+  "id": "mc9",
+  "name": "Marcelle MEDIONI",
+  "life": "1919–2006",
+  "gen": "gp",
+  "row": "gp",
+  "conf": "corroborated",
+  "parents": [
+   "s76",
+   "rbt"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [
+   "d295"
+  ],
+  "f": {
+   "fr": [
+    [
+     "Naissance",
+     "14 septembre 1919, Frenda"
+    ],
+    [
+     "Décès",
+     "3 juillet 2006, Israël"
+    ],
+    [
+     "D’où cela vient",
+     "Le fichier des décès de l’INSEE, qui donne les jours ; une liste de la famille pour la place dans la fratrie"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "14 September 1919, Frenda"
+    ],
+    [
+     "Death",
+     "3 July 2006, Israel"
+    ],
+    [
+     "Where this comes from",
+     "The INSEE death file, which gives the days; a family list for the place among the brothers and sisters"
+    ]
+   ],
+   "he": [
+    [
+     "לידה",
+     "14 בספטמבר 1919, ‏Frenda"
+    ],
+    [
+     "פטירה",
+     "3 ביולי 2006, ‏ישראל"
+    ],
+    [
+     "מניין זה",
+     "קובץ הפטירות של INSEE, לתאריכים; רשימה של המשפחה, למקומם בין האחים"
+    ]
+   ]
+  },
+  "bio": {
+   "fr": "Fille cadette de Messaoud MEDIONI, née à Frenda en septembre 1919, d’après une liste de la famille. Le fichier des décès de l’INSEE le confirme : née à Frenda le 14 septembre 1919, morte le 3 juillet 2006 en Israël.",
+   "en": "The youngest daughter of Messaoud MEDIONI, born at Frenda in September 1919, by a family list. The INSEE death file confirms it: born at Frenda on 14 September 1919, died on 3 July 2006 in Israel.",
+   "he": "בתו הצעירה של Messaoud MEDIONI, נולדה ב-Frenda בספטמבר 1919, לפי רשימה של המשפחה. קובץ הפטירות של INSEE מאשר זאת: נולדה ב-Frenda ב-14 בספטמבר 1919, ונפטרה ב-3 ביולי 2006 בישראל."
+  },
+  "src": [
+   [
+    "d295"
    ]
   ]
  }
@@ -41134,6 +41487,26 @@ const EVENTS=[
  ],
  [
   1907,
+  "11.09.1907",
+  "fo7",
+  "frenda",
+  "birth",
+  {
+   "he": "לידת Fortune MEDIONI.",
+   "en": "Birth of Fortune MEDIONI.",
+   "fr": "Naissance de Fortune MEDIONI."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1907,
   "12.1907",
   "ee1",
   "boutlelis",
@@ -41439,6 +41812,26 @@ const EVENTS=[
  ],
  [
   1910,
+  "12.06.1910",
+  "et0",
+  "frenda",
+  "birth",
+  {
+   "he": "לידת Étoile MEDIONI.",
+   "en": "Birth of Étoile MEDIONI.",
+   "fr": "Naissance d’Étoile MEDIONI."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1910,
   "22.06.1910",
   "gl1",
   "oran",
@@ -41693,6 +42086,26 @@ const EVENTS=[
    "a": 1,
    "b": [
     "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1912,
+  "20.07.1912",
+  "vv2",
+  "frenda",
+  "birth",
+  {
+   "he": "לידת Viviane MEDIONI.",
+   "en": "Birth of Viviane MEDIONI.",
+   "fr": "Naissance de Viviane MEDIONI."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -41983,6 +42396,26 @@ const EVENTS=[
    "w": [
     "ftb"
    ],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1914,
+  "03.06.1914",
+  "th4",
+  "frenda",
+  "birth",
+  {
+   "he": "לידת Théodore MEDIONI.",
+   "en": "Birth of Théodore MEDIONI.",
+   "fr": "Naissance de Théodore MEDIONI."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
    "b": [
     "MEDIONI"
    ]
@@ -42735,6 +43168,26 @@ const EVENTS=[
    "a": 1,
    "b": [
     "BEN HAMOU"
+   ]
+  }
+ ],
+ [
+  1919,
+  "14.09.1919",
+  "mc9",
+  "frenda",
+  "birth",
+  {
+   "he": "לידת Marcelle MEDIONI.",
+   "en": "Birth of Marcelle MEDIONI.",
+   "fr": "Naissance de Marcelle MEDIONI."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -45635,6 +46088,26 @@ const EVENTS=[
  ],
  [
   2002,
+  "12.02.2002",
+  "fo7",
+  null,
+  "death",
+  {
+   "he": "פטירת Fortune MEDIONI ב-Nice.",
+   "en": "Death of Fortune MEDIONI at Nice.",
+   "fr": "Décès de Fortune MEDIONI à Nice."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  2002,
   "28.05.2002",
   "jqm",
   "bondy",
@@ -45672,6 +46145,26 @@ const EVENTS=[
    "b": [
     "BEN MOUHA",
     "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  2003,
+  "19.01.2003",
+  "th4",
+  null,
+  "death",
+  {
+   "he": "פטירת Théodore MEDIONI בישראל.",
+   "en": "Death of Théodore MEDIONI in Israel.",
+   "fr": "Décès de Théodore MEDIONI en Israël."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -45718,6 +46211,26 @@ const EVENTS=[
   }
  ],
  [
+  2006,
+  "03.07.2006",
+  "mc9",
+  null,
+  "death",
+  {
+   "he": "פטירת Marcelle MEDIONI בישראל.",
+   "en": "Death of Marcelle MEDIONI in Israel.",
+   "fr": "Décès de Marcelle MEDIONI en Israël."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
   2007,
   "04.09.2007",
   "es",
@@ -45736,6 +46249,46 @@ const EVENTS=[
    "b": [
     "MEDIONI",
     "COHEN"
+   ]
+  }
+ ],
+ [
+  2009,
+  "03.07.2009",
+  "et0",
+  "storens",
+  "death",
+  {
+   "he": "פטירת Étoile MEDIONI.",
+   "en": "Death of Étoile MEDIONI.",
+   "fr": "Décès d’Étoile MEDIONI."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  2009,
+  "22.11.2009",
+  "vv2",
+  null,
+  "death",
+  {
+   "he": "פטירת Viviane MEDIONI ב-Nice.",
+   "en": "Death of Viviane MEDIONI at Nice.",
+   "fr": "Décès de Viviane MEDIONI à Nice."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
