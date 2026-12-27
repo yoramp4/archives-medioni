@@ -9721,9 +9721,9 @@ const DOCS=[
    "en": "Marriage act: Abraham EL MEDIONI and Esther BEN OLLIEL, Oran 1888, act 273"
   },
   "transcript": {
-   "he": "תעודה 273. ב-29 באוגוסט 1888, בשעה שש פחות רבע בערב, בעיריית Oran. החתן: Abraham EL MEDIONI, פקיד מסחר, בן שלושים ואחת, מתגורר ב-Oran ויליד Oran מ-28 בינואר 1857, בנם הבגיר של Joseph EL MEDIONI, שנפטר ב-Oran ב-23 ביולי 1863, ושל Rachel GABISSON, בלא מקצוע, מתגוררת ב-Oran, נוכחת ומסכימה לנישואי בנה. הכלה: Esther BEN OLLIEL, בלא מקצוע, בת שבע-עשרה ואחד-עשר חודשים, מתגוררת ב-Oran וילידת Oran מ-3 בספטמבר 1870, קטינה, בתם של Makhlouf BEN OLLIEL, שנפטר ב-Oran ב-15 בינואר 1887, ושל Guenouna BEN HAÏM, בלא מקצוע, מתגוררת ב-Oran, נוכחת ומסכימה לנישואי בתה. ההכרזות נתלו בימי ראשון 19 ו-26 באוגוסט, בלא התנגדות. העדים: Makhlouf Lascar, סוחר, בן חמישים וחמש; David LÉVY Valensy, סוחר, בן שישים; Moïse BENOLIEL, סוחר, בן שישים ואחת; ו-Samuel ENKAOUA, סוחר, בן חמישים ושש, כולם מ-Oran. בני הזוג והעדים חתמו; אמהות בני הזוג אמרו שאינן יודעות לחתום.",
-   "fr": "Acte 273. Du vingt-neuf août mil huit cent quatre-vingt-huit, à quatre heures trois quarts du soir, en la Mairie d’Oran. Du sieur Abraham EL MÉDIONI, employé de commerce, âgé de trente et un ans, domicilié et né à Oran le vingt-huit janvier mil huit cent cinquante-sept, fils majeur des époux Joseph EL MÉDIONI, décédé à Oran le vingt-trois juillet mil huit cent soixante-trois, et de dame Rachel GABISSON, sans profession, domiciliée à Oran, présente et consentant au mariage de son fils. Et demoiselle Esther BEN OLLIEL, sans profession, âgée de dix-sept ans et onze mois, domiciliée et née à Oran le trois septembre mil huit cent soixante-dix, fille mineure des époux Makhlouf BEN OLLIEL, décédé à Oran le quinze janvier mil huit cent quatre-vingt-sept, et de dame Guenouna Ben Haïm, sans profession, domiciliée à Oran, présente et consentant au mariage de sa fille. Publications faites les dimanches dix-neuf et vingt-six août courant, sans opposition. Témoins : Makhlouf Lascar, négociant, âgé de cinquante-cinq ans ; David LÉVY Valensy, négociant, âgé de soixante ans ; Moïse BENOLIEL, négociant, âgé de soixante et un ans ; et Samuel ENKAOUA, négociant, âgé de cinquante-six ans, tous domiciliés à Oran. Les époux et les témoins ont signé ; les mères des époux ont dit ne savoir signer.",
-   "en": "Act 273. On 29 August 1888, at a quarter to five in the evening, at the town hall of Oran. The groom: Abraham EL MÉDIONI, a commercial employee, aged thirty-one, living at Oran and born at Oran on 28 January 1857, of age, son of Joseph EL MÉDIONI, who died at Oran on 23 July 1863, and of dame Rachel GABISSON, no profession, living at Oran, present and consenting to her son’s marriage. The bride: Esther BEN OLLIEL, no profession, aged seventeen years and eleven months, living at Oran and born at Oran on 3 September 1870, a minor, daughter of Makhlouf BEN OLLIEL, who died at Oran on 15 January 1887, and of dame Guenouna Ben Haïm, no profession, living at Oran, present and consenting to her daughter’s marriage. The banns were posted on Sunday 19 and Sunday 26 August, without opposition. Witnesses: Makhlouf Lascar, merchant, fifty-five; David LÉVY Valensy, merchant, sixty; Moïse BENOLIEL, merchant, sixty-one; and Samuel ENKAOUA, merchant, fifty-six, all living at Oran. The spouses and the witnesses signed; the mothers of the spouses said they could not sign."
+   "he": "תעודה 273. ב-29 באוגוסט 1888, בשעה שש פחות רבע בערב, בעיריית Oran. החתן: Abraham EL MEDIONI, פקיד מסחר, בן שלושים ואחת, מתגורר ב-Oran ויליד Oran מ-28 בינואר 1857, בנם הבגיר של Joseph EL MEDIONI, שנפטר ב-Oran ב-23 ביולי 1863, ושל Rachel GABISSON, בלא מקצוע, מתגוררת ב-Oran, נוכחת ומסכימה לנישואי בנה. הכלה: Esther BEN OLLIEL, בלא מקצוע, בת שבע-עשרה ואחד-עשר חודשים, מתגוררת ב-Oran וילידת Oran מ-3 בספטמבר 1870, קטינה, בתם של Makhlouf BEN OLLIEL, שנפטר ב-Oran ב-15 בינואר 1887, ושל Guenouna BEN HAÏM, בלא מקצוע, מתגוררת ב-Oran, נוכחת ומסכימה לנישואי בתה. ההכרזות נתלו בימי ראשון 19 ו-26 באוגוסט, בלא התנגדות. העדים: Makhlouf LASCAR, סוחר, בן חמישים וחמש; David LÉVY Valensy, סוחר, בן שישים; Moïse BENOLIEL, סוחר, בן שישים ואחת; ו-Samuel ENKAOUA, סוחר, בן חמישים ושש, כולם מ-Oran. בני הזוג והעדים חתמו; אמהות בני הזוג אמרו שאינן יודעות לחתום.",
+   "fr": "Acte 273. Du vingt-neuf août mil huit cent quatre-vingt-huit, à quatre heures trois quarts du soir, en la Mairie d’Oran. Du sieur Abraham EL MÉDIONI, employé de commerce, âgé de trente et un ans, domicilié et né à Oran le vingt-huit janvier mil huit cent cinquante-sept, fils majeur des époux Joseph EL MÉDIONI, décédé à Oran le vingt-trois juillet mil huit cent soixante-trois, et de dame Rachel GABISSON, sans profession, domiciliée à Oran, présente et consentant au mariage de son fils. Et demoiselle Esther BEN OLLIEL, sans profession, âgée de dix-sept ans et onze mois, domiciliée et née à Oran le trois septembre mil huit cent soixante-dix, fille mineure des époux Makhlouf BEN OLLIEL, décédé à Oran le quinze janvier mil huit cent quatre-vingt-sept, et de dame Guenouna BEN HAÏM, sans profession, domiciliée à Oran, présente et consentant au mariage de sa fille. Publications faites les dimanches dix-neuf et vingt-six août courant, sans opposition. Témoins : Makhlouf LASCAR, négociant, âgé de cinquante-cinq ans ; David LÉVY Valensy, négociant, âgé de soixante ans ; Moïse BENOLIEL, négociant, âgé de soixante et un ans ; et Samuel ENKAOUA, négociant, âgé de cinquante-six ans, tous domiciliés à Oran. Les époux et les témoins ont signé ; les mères des époux ont dit ne savoir signer.",
+   "en": "Act 273. On 29 August 1888, at a quarter to five in the evening, at the town hall of Oran. The groom: Abraham EL MÉDIONI, a commercial employee, aged thirty-one, living at Oran and born at Oran on 28 January 1857, of age, son of Joseph EL MÉDIONI, who died at Oran on 23 July 1863, and of dame Rachel GABISSON, no profession, living at Oran, present and consenting to her son’s marriage. The bride: Esther BEN OLLIEL, no profession, aged seventeen years and eleven months, living at Oran and born at Oran on 3 September 1870, a minor, daughter of Makhlouf BEN OLLIEL, who died at Oran on 15 January 1887, and of dame Guenouna BEN HAÏM, no profession, living at Oran, present and consenting to her daughter’s marriage. The banns were posted on Sunday 19 and Sunday 26 August, without opposition. Witnesses: Makhlouf LASCAR, merchant, fifty-five; David LÉVY Valensy, merchant, sixty; Moïse BENOLIEL, merchant, sixty-one; and Samuel ENKAOUA, merchant, fifty-six, all living at Oran. The spouses and the witnesses signed; the mothers of the spouses said they could not sign."
   },
   "note": {
    "he": "התעודה פותחת ענף שלם שלא היה אצלנו. היא נותנת ל-Joseph EL MEDIONI, בנו של הרב Messaoud ואחיינו של Chaloum, תאריך פטירה: 23 ביולי 1863 ב-Oran. היא מוסיפה בן, Abraham, יליד Oran 1857, ומראה ש-Rachel GABISSON הייתה בחיים ב-1888 ונכחה בנישואי בנה. התעודה נקראה מן הצילום. צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -9761,9 +9761,9 @@ const DOCS=[
    "en": "Birth act: Judas EL MEDIONI, Oran 1861, act 82"
   },
   "transcript": {
-   "he": "תעודה 82. ב-21 בינואר 1861, בארבע אחר הצהריים, לפני Alfred Carité, סגנו הראשון של ראש עיריית Oran, בסיוע Joseph Salas, מתורגמן מושבע של העירייה, התייצב Joseph EL MEDIONI, בן שלושים וארבע, בעל נכסים, מתגורר ב-Oran, rue Mustapha Ismaël, והצהיר כי ב-20 בינואר, בשבע בבוקר, נולד בביתו בן, שהוא מציג לפנינו, לו ולאשתו Farhi BENICHOU, בת שלושים ושתיים, בלא מקצוע, המתגוררת עמו; הוא נותן לילד את השם Judas. ההצגה וההצהרה נעשו בנוכחות Yentob Kardenty, בן שלושים ושבע, סוחר, מרחוב Austerlitz, ו-Gehoua Chabbat, בן שלושים, אף הוא סוחר, מרחוב Napoléon. לאחר קריאת התעודה בצרפתית ובערבית בידי המתורגמן, חתמו המצהיר, העדים והמתורגמן עמנו.",
-   "fr": "Acte 82. L’an mil huit cent soixante et un, le vingt et un janvier à quatre heures de relevée, devant nous Alfred Carité, premier adjoint au maire de la ville d’Oran, délégué pour remplir les fonctions d’officier de l’état civil, assisté de Joseph Salas, interprète assermenté attaché à cette mairie, est comparu le nommé Joseph EL MÉDIONI, âgé de trente-quatre ans, propriétaire, domicilié et demeurant à Oran, rue Mustapha Ismaël, lequel nous a déclaré que le vingt janvier courant, à sept heures du matin, il est né en son habitation un enfant du sexe masculin, qu’il nous présente, de lui déclarant et de dame Farhi BENICHOU, âgée de trente-deux ans, sans profession, son épouse, demeurant avec lui ; il donne à cet enfant le prénom de Judas. Cette présentation et déclaration faites en présence des sieurs Yentob Kardenty, âgé de trente-sept ans, négociant, demeurant rue d’Austerlitz, et Gehoua Chabbat, âgé de trente ans, aussi négociant, demeurant rue Napoléon. Et après lecture du présent acte, faite par nous en français et en arabe par l’interprète, les comparants et l’interprète ont signé avec nous.",
-   "en": "Act 82. In the year 1861, on 21 January at four in the afternoon, before Alfred Carité, first deputy to the mayor of the town of Oran, acting as registrar, assisted by Joseph Salas, sworn interpreter attached to this town hall, appeared Joseph EL MÉDIONI, aged thirty-four, a property owner, living at Oran, rue Mustapha Ismaël, who declared that on 20 January, at seven in the morning, a boy was born in his house, whom he presents to us, of himself and of dame Farhi BENICHOU, aged thirty-two, no profession, his wife, living with him; he gives the child the given name Judas. The presentation and declaration were made in the presence of Yentob Kardenty, aged thirty-seven, merchant, living in rue d’Austerlitz, and Gehoua Chabbat, aged thirty, also a merchant, living in rue Napoléon. After the act was read out by us in French and in Arabic by the interpreter, the parties and the interpreter signed with us."
+   "he": "תעודה 82. ב-21 בינואר 1861, בארבע אחר הצהריים, לפני Alfred CARITÉ, סגנו הראשון של ראש עיריית Oran, בסיוע Joseph SALAS, מתורגמן מושבע של העירייה, התייצב Joseph EL MEDIONI, בן שלושים וארבע, בעל נכסים, מתגורר ב-Oran, rue Mustapha Ismaël, והצהיר כי ב-20 בינואר, בשבע בבוקר, נולד בביתו בן, שהוא מציג לפנינו, לו ולאשתו Farhi BENICHOU, בת שלושים ושתיים, בלא מקצוע, המתגוררת עמו; הוא נותן לילד את השם Judas. ההצגה וההצהרה נעשו בנוכחות Yentob Kardenty, בן שלושים ושבע, סוחר, מרחוב Austerlitz, ו-Gehoua Chabbat, בן שלושים, אף הוא סוחר, מרחוב Napoléon. לאחר קריאת התעודה בצרפתית ובערבית בידי המתורגמן, חתמו המצהיר, העדים והמתורגמן עמנו.",
+   "fr": "Acte 82. L’an mil huit cent soixante et un, le vingt et un janvier à quatre heures de relevée, devant nous Alfred CARITÉ, premier adjoint au maire de la ville d’Oran, délégué pour remplir les fonctions d’officier de l’état civil, assisté de Joseph SALAS, interprète assermenté attaché à cette mairie, est comparu le nommé Joseph EL MÉDIONI, âgé de trente-quatre ans, propriétaire, domicilié et demeurant à Oran, rue Mustapha Ismaël, lequel nous a déclaré que le vingt janvier courant, à sept heures du matin, il est né en son habitation un enfant du sexe masculin, qu’il nous présente, de lui déclarant et de dame Farhi BENICHOU, âgée de trente-deux ans, sans profession, son épouse, demeurant avec lui ; il donne à cet enfant le prénom de Judas. Cette présentation et déclaration faites en présence des sieurs Yentob Kardenty, âgé de trente-sept ans, négociant, demeurant rue d’Austerlitz, et Gehoua Chabbat, âgé de trente ans, aussi négociant, demeurant rue Napoléon. Et après lecture du présent acte, faite par nous en français et en arabe par l’interprète, les comparants et l’interprète ont signé avec nous.",
+   "en": "Act 82. In the year 1861, on 21 January at four in the afternoon, before Alfred CARITÉ, first deputy to the mayor of the town of Oran, acting as registrar, assisted by Joseph SALAS, sworn interpreter attached to this town hall, appeared Joseph EL MÉDIONI, aged thirty-four, a property owner, living at Oran, rue Mustapha Ismaël, who declared that on 20 January, at seven in the morning, a boy was born in his house, whom he presents to us, of himself and of dame Farhi BENICHOU, aged thirty-two, no profession, his wife, living with him; he gives the child the given name Judas. The presentation and declaration were made in the presence of Yentob Kardenty, aged thirty-seven, merchant, living in rue d’Austerlitz, and Gehoua Chabbat, aged thirty, also a merchant, living in rue Napoléon. After the act was read out by us in French and in Arabic by the interpreter, the parties and the interpreter signed with us."
   },
   "note": {
    "he": "שם האב, מקצועו והרחוב מתאימים ל-Joseph EL MEDIONI שלנו: ב-1852 הוא רשום בעל נכסים ומתגורר ב-rue Mustapha, וגילו כאן נמוך בשלוש שנים מן הצפוי, הפרש רגיל בתעודות האלה. מה שאינו מתאים הוא שם האם: Farhi BENICHOU, ולא Rachel GABISSON, שנישאה לו ב-1852 והייתה בחיים ב-1888. אפשר שהיו לו שתי נשים, ואפשר שהיה ב-Oran עוד Joseph EL MEDIONI. לכן Judas נרשם אצלנו כבנו המשוער, ולא כבנו המתועד. שם ראש העיר וגם שם העד Yentob Kardenty נקראים בקושי. צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -9787,15 +9787,15 @@ const DOCS=[
    "en": "Oran"
   },
   "repo": {
-   "he": "Geneanet, האילן של Jean Carcassonne (ccf)",
-   "fr": "Geneanet, arbre de Jean Carcassonne (ccf)",
-   "en": "Geneanet, the family tree of Jean Carcassonne (ccf)"
+   "he": "Geneanet, האילן של Jean CARCASSONNE (ccf)",
+   "fr": "Geneanet, arbre de Jean CARCASSONNE (ccf)",
+   "en": "Geneanet, the family tree of Jean CARCASSONNE (ccf)"
   },
   "url": "https://gw.geneanet.org/ccf?lang=en&n=el+medioni&p=joseph+messaoud",
   "title": {
-   "he": "אילן של Jean Carcassonne: ענף Joseph EL MEDIONI, Oran",
-   "fr": "Arbre de Jean Carcassonne : la branche de Joseph EL MÉDIONI, Oran",
-   "en": "Jean Carcassonne’s tree: the branch of Joseph EL MÉDIONI, Oran"
+   "he": "אילן של Jean CARCASSONNE: ענף Joseph EL MEDIONI, Oran",
+   "fr": "Arbre de Jean CARCASSONNE : la branche de Joseph EL MÉDIONI, Oran",
+   "en": "Jean CARCASSONNE’s tree: the branch of Joseph EL MÉDIONI, Oran"
   },
   "transcript": {
    "he": "הדף של Joseph Messaoud EL MEDIONI: נולד ב-1824 ב-Tlemcen, נפטר ב-28 ביולי 1863 ב-Oran בגיל 39, חייט אמן. הוריו: Messaoud EL MEDIONI, שנפטר לפני 1852, ו-Zagda bent Nessim BEDOCK, 1790 בערך עד 1852. נישא ב-30 בספטמבר 1852 ב-Oran ל-Rachel bent Abraham GABISSON, 1836 עד 1893 או אחריה, והעד היה Abraham BENICHOU, 1804 עד 1862. ילדיהם: Messaoud 1853 עד 1893, Messaouda 1855 עד 1856, Abraham 1857, Maklouf 1859 עד 1887, Chaloum 1862. אחיו ואחותו: Malionna MEDIONI, 1805 בערך עד 1875, ו-Nessim EL MEDIONI, 1818 בערך עד 1883. בדף של בנו Abraham רשומים שמונה ילדיו ושל Esther BEN OLLIEL: Rachel 1889, Guenouna Leonie 1891, Diamante Jeanne 1892, Joseph 1894, Maklouf Maxime 1896, Alice 1898, Messaoud Georges 1900 ו-Rahmona Eliane 1903.",
@@ -9843,14 +9843,14 @@ const DOCS=[
    "en": "Birth act of Rachel EL MÉDIONI, Oran 1889, act 1608"
   },
   "transcript": {
-   "he": "ב-22 באוגוסט 1889, בשעה שמונה ושלושת רבעי בבוקר, לפני Alexis Cognier, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים ושתיים, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National, בית Deros, והציג תינוקת שנולדה ב-20 באוגוסט בשעה שבע בבוקר מנישואיו עם Esther BEN OLLIEL, בת שמונה-עשרה. שמה Esther Rachel. עדים: Makhlouf Bechali, בן שלושים וארבעה, סוחר, ו-Eliaou Djean, בן עשרים ושישה, סוחר, שניהם מ-Oran. בשוליים: ביוני 1907 נישאה Rachel EL MEDIONI ל-Jacob Ben Banoun, והנישואין נרשמו באותו יום בעיריית Oran.",
-   "fr": "Le 22 août 1889, à huit heures trois quarts du matin, devant Alexis Cognier, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-deux ans, né à Oran, employé de commerce, demeurant boulevard National, maison Deros, qui a présenté un enfant du sexe féminin né le vingt août à sept heures du matin, de son union légitime avec dame Esther BEN OLLIEL, âgée de dix-huit ans, prénommé Esther Rachel. Témoins : Makhlouf Bechali, trente-quatre ans, négociant, et Eliaou Djean, vingt-six ans, commerçant, tous deux domiciliés à Oran. En marge : par acte de juin 1907, inscrit le même jour à la mairie d’Oran, Rachel EL MÉDIONI a contracté mariage avec Jacob Ben Banoun.",
-   "en": "On 22 August 1889, at a quarter to nine in the morning, before Alexis Cognier, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-two, born at Oran, a commercial employee, living on the boulevard National, Deros house, who presented a girl born on 20 August at seven in the morning of his lawful union with Esther BEN OLLIEL, eighteen, named Esther Rachel. Witnesses: Makhlouf Bechali, thirty-four, a merchant, and Eliaou Djean, twenty-six, a tradesman, both of Oran. In the margin: by an act of June 1907, entered the same day at the Oran town hall, Rachel EL MÉDIONI married Jacob Ben Banoun."
+   "he": "ב-22 באוגוסט 1889, בשעה שמונה ושלושת רבעי בבוקר, לפני Alexis Cognier, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים ושתיים, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National, בית Deros, והציג תינוקת שנולדה ב-20 באוגוסט בשעה שבע בבוקר מנישואיו עם Esther BEN OLLIEL, בת שמונה-עשרה. שמה Esther Rachel. עדים: Makhlouf BECHALI, בן שלושים וארבעה, סוחר, ו-Eliaou DJEAN, בן עשרים ושישה, סוחר, שניהם מ-Oran. בשוליים: ביוני 1907 נישאה Rachel EL MEDIONI ל-Jacob BEN BANOUN, והנישואין נרשמו באותו יום בעיריית Oran.",
+   "fr": "Le 22 août 1889, à huit heures trois quarts du matin, devant Alexis Cognier, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-deux ans, né à Oran, employé de commerce, demeurant boulevard National, maison Deros, qui a présenté un enfant du sexe féminin né le vingt août à sept heures du matin, de son union légitime avec dame Esther BEN OLLIEL, âgée de dix-huit ans, prénommé Esther Rachel. Témoins : Makhlouf BECHALI, trente-quatre ans, négociant, et Eliaou DJEAN, vingt-six ans, commerçant, tous deux domiciliés à Oran. En marge : par acte de juin 1907, inscrit le même jour à la mairie d’Oran, Rachel EL MÉDIONI a contracté mariage avec Jacob BEN BANOUN.",
+   "en": "On 22 August 1889, at a quarter to nine in the morning, before Alexis Cognier, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-two, born at Oran, a commercial employee, living on the boulevard National, Deros house, who presented a girl born on 20 August at seven in the morning of his lawful union with Esther BEN OLLIEL, eighteen, named Esther Rachel. Witnesses: Makhlouf BECHALI, thirty-four, a merchant, and Eliaou DJEAN, twenty-six, a tradesman, both of Oran. In the margin: by an act of June 1907, entered the same day at the Oran town hall, Rachel EL MÉDIONI married Jacob BEN BANOUN."
   },
   "note": {
-   "he": "התעודה הראשונה של אחד משמונת ילדיהם. היא גם מאשרת את הנישואין ל-Jacob BEN BANOUN, שעד כה עמדו רק על האילן של Jean Carcassonne. היום בשוליים נקרא \"עשרים ביוני\", והאילן אומר 20 ביוני 1907. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "Le premier acte d’un des huit enfants. Il confirme aussi le mariage avec Jacob Ben Banoun, qui ne reposait que sur l’arbre de Jean Carcassonne. Le jour inscrit en marge se lit « vingt juin » ; l’arbre donne le 20 juin 1907. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The first act of one of the eight children. It also confirms the marriage to Jacob Ben Banoun, which rested only on Jean Carcassonne’s tree. The day in the margin reads \"the twentieth of June\"; the tree gives 20 June 1907. Image: ANOM, the French overseas archives."
+   "he": "התעודה הראשונה של אחד משמונת ילדיהם. היא גם מאשרת את הנישואין ל-Jacob BEN BANOUN, שעד כה עמדו רק על האילן של Jean CARCASSONNE. היום בשוליים נקרא \"עשרים ביוני\", והאילן אומר 20 ביוני 1907. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Le premier acte d’un des huit enfants. Il confirme aussi le mariage avec Jacob BEN BANOUN, qui ne reposait que sur l’arbre de Jean CARCASSONNE. Le jour inscrit en marge se lit « vingt juin » ; l’arbre donne le 20 juin 1907. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The first act of one of the eight children. It also confirms the marriage to Jacob BEN BANOUN, which rested only on Jean CARCASSONNE’s tree. The day in the margin reads \"the twentieth of June\"; the tree gives 20 June 1907. Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1889, acte 1608 (bobine 00S093, vue 0413)."
  },
@@ -9882,9 +9882,9 @@ const DOCS=[
    "en": "Birth act of Alice EL MÉDIONI, Oran 1898, act 1030"
   },
   "transcript": {
-   "he": "ב-28 באפריל 1898, בשעה אחת אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן ארבעים ואחת, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National, והציג תינוקת שנולדה ב-26 באפריל בשעה שבע בבוקר מנישואיו עם Esther BEN OLLIEL, בת עשרים ושבע. שמה Alice. עדים: Makhlouf Benachoury, בן עשרים ושמונה, פקיד מסחר, ו-Isaac Benabou, בן שלושים ושניים, סוכן מסחרי, שניהם מ-Oran. בשוליים: \"נישאה ב-10 בפברואר 1934 ב-Sceaux (Seine) ל-Louis André Guitton. Oran, 9 במרץ 1934, המזכיר\".",
-   "fr": "Le 28 avril 1898, à une heure du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de quarante et un ans, né à Oran, employé de commerce, demeurant à Oran, boulevard National, qui a présenté un enfant du sexe féminin né le vingt-six avril à sept heures du matin, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt-sept ans, prénommé Alice. Témoins : Makhlouf Benachoury, vingt-huit ans, employé de commerce, et Isaac Benabou, trente-deux ans, représentant de commerce, tous deux domiciliés à Oran. En marge : « Marié le 10 février 1934 à Sceaux (Seine) avec Louis André Guitton. Oran, le 9 mars 1934, le Greffier ».",
-   "en": "On 28 April 1898, at one in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Abraham EL MÉDIONI, forty-one, born at Oran, a commercial employee, living at Oran on the boulevard National, who presented a girl born on 26 April at seven in the morning of his lawful union with Esther BEN OLLIEL, twenty-seven, named Alice. Witnesses: Makhlouf Benachoury, twenty-eight, a commercial employee, and Isaac Benabou, thirty-two, a commercial agent, both of Oran. In the margin: \"Married on 10 February 1934 at Sceaux (Seine) to Louis André Guitton. Oran, 9 March 1934, the clerk.\""
+   "he": "ב-28 באפריל 1898, בשעה אחת אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן ארבעים ואחת, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National, והציג תינוקת שנולדה ב-26 באפריל בשעה שבע בבוקר מנישואיו עם Esther BEN OLLIEL, בת עשרים ושבע. שמה Alice. עדים: Makhlouf BENACHOURY, בן עשרים ושמונה, פקיד מסחר, ו-Isaac BENABOU, בן שלושים ושניים, סוכן מסחרי, שניהם מ-Oran. בשוליים: \"נישאה ב-10 בפברואר 1934 ב-Sceaux (Seine) ל-Louis André Guitton. Oran, 9 במרץ 1934, המזכיר\".",
+   "fr": "Le 28 avril 1898, à une heure du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de quarante et un ans, né à Oran, employé de commerce, demeurant à Oran, boulevard National, qui a présenté un enfant du sexe féminin né le vingt-six avril à sept heures du matin, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt-sept ans, prénommé Alice. Témoins : Makhlouf BENACHOURY, vingt-huit ans, employé de commerce, et Isaac BENABOU, trente-deux ans, représentant de commerce, tous deux domiciliés à Oran. En marge : « Marié le 10 février 1934 à Sceaux (Seine) avec Louis André Guitton. Oran, le 9 mars 1934, le Greffier ».",
+   "en": "On 28 April 1898, at one in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Abraham EL MÉDIONI, forty-one, born at Oran, a commercial employee, living at Oran on the boulevard National, who presented a girl born on 26 April at seven in the morning of his lawful union with Esther BEN OLLIEL, twenty-seven, named Alice. Witnesses: Makhlouf BENACHOURY, twenty-eight, a commercial employee, and Isaac BENABOU, thirty-two, a commercial agent, both of Oran. In the margin: \"Married on 10 February 1934 at Sceaux (Seine) to Louis André Guitton. Oran, 9 March 1934, the clerk.\""
   },
   "note": {
    "he": "הערת השוליים היא העדות המתועדת הראשונה לכך שהענף הזה עבר לצרפת: Alice נישאה ליד Paris ב-1934. צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -9921,14 +9921,14 @@ const DOCS=[
    "en": "Birth act of Messaoud Georges EL MÉDIONI, Oran 1900, act 970"
   },
   "transcript": {
-   "he": "ב-18 באפריל 1900, בשעה עשר בבוקר, לפני Emile Sartin, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן ארבעים ושלוש, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard Charlemagne 2, והציג תינוק שנולד ב-17 באפריל בשעה אחת אחר הצהריים מנישואיו עם Esther BEN OLLIEL, בת עשרים ותשע. שמותיו Messaoud, Georges. עדים: Amram Attouche, בן שלושים וארבעה, סוחר, ו-Jacob DARMON, בן ארבעים ואחת, סוכן מסחרי, שניהם מ-Oran.",
-   "fr": "Le 18 avril 1900, à dix heures du matin, devant Émile Sartin, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de quarante-trois ans, né à Oran, employé de commerce, demeurant à Oran, boulevard Charlemagne, deux, qui a présenté un enfant du sexe masculin né le dix-sept avril courant à une heure du soir, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt-neuf ans, prénommé Messaoud, Georges. Témoins : Amram Attouche, trente-quatre ans, commerçant, et Jacob DARMON, quarante et un ans, représentant de commerce, tous deux domiciliés à Oran.",
-   "en": "On 18 April 1900, at ten in the morning, before Émile Sartin, deputy mayor of Oran, appeared Abraham EL MÉDIONI, forty-three, born at Oran, a commercial employee, living at Oran, 2 boulevard Charlemagne, who presented a boy born on 17 April at one in the afternoon of his lawful union with Esther BEN OLLIEL, twenty-nine, named Messaoud, Georges. Witnesses: Amram Attouche, thirty-four, a merchant, and Jacob DARMON, forty-one, a commercial agent, both of Oran."
+   "he": "ב-18 באפריל 1900, בשעה עשר בבוקר, לפני Emile SARTIN, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן ארבעים ושלוש, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard Charlemagne 2, והציג תינוק שנולד ב-17 באפריל בשעה אחת אחר הצהריים מנישואיו עם Esther BEN OLLIEL, בת עשרים ותשע. שמותיו Messaoud, Georges. עדים: Amram Attouche, בן שלושים וארבעה, סוחר, ו-Jacob DARMON, בן ארבעים ואחת, סוכן מסחרי, שניהם מ-Oran.",
+   "fr": "Le 18 avril 1900, à dix heures du matin, devant Émile SARTIN, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de quarante-trois ans, né à Oran, employé de commerce, demeurant à Oran, boulevard Charlemagne, deux, qui a présenté un enfant du sexe masculin né le dix-sept avril courant à une heure du soir, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt-neuf ans, prénommé Messaoud, Georges. Témoins : Amram Attouche, trente-quatre ans, commerçant, et Jacob DARMON, quarante et un ans, représentant de commerce, tous deux domiciliés à Oran.",
+   "en": "On 18 April 1900, at ten in the morning, before Émile SARTIN, deputy mayor of Oran, appeared Abraham EL MÉDIONI, forty-three, born at Oran, a commercial employee, living at Oran, 2 boulevard Charlemagne, who presented a boy born on 17 April at one in the afternoon of his lawful union with Esther BEN OLLIEL, twenty-nine, named Messaoud, Georges. Witnesses: Amram Attouche, thirty-four, a merchant, and Jacob DARMON, forty-one, a commercial agent, both of Oran."
   },
   "note": {
-   "he": "האקט כותב את הלידה ב-17 באפריל וההצהרה ב-18 בו; האילן של Jean Carcassonne אומר 16 באפריל. כאן השם Messaoud Georges עומד בתעודה רשמית, כפי שהיה בשמו של סבו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "L’acte donne la naissance au 17 avril et la déclaration au 18 ; l’arbre de Jean Carcassonne dit le 16 avril. Ici le prénom Messaoud Georges figure dans un acte officiel. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The act gives the birth on 17 April and the declaration on the 18th; Jean Carcassonne’s tree says 16 April. Here the name Messaoud Georges stands in an official record. Image: ANOM, the French overseas archives."
+   "he": "האקט כותב את הלידה ב-17 באפריל וההצהרה ב-18 בו; האילן של Jean CARCASSONNE אומר 16 באפריל. כאן השם Messaoud Georges עומד בתעודה רשמית, כפי שהיה בשמו של סבו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte donne la naissance au 17 avril et la déclaration au 18 ; l’arbre de Jean CARCASSONNE dit le 16 avril. Ici le prénom Messaoud Georges figure dans un acte officiel. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act gives the birth on 17 April and the declaration on the 18th; Jean CARCASSONNE’s tree says 16 April. Here the name Messaoud Georges stands in an official record. Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1900, acte 970 (bobine 00S101, vue 0567)."
  },
@@ -9960,14 +9960,14 @@ const DOCS=[
    "en": "Birth act of Guenouna Léonie EL MÉDIONI, Oran 1891, act 272"
   },
   "transcript": {
-   "he": "ב-23 בפברואר 1891, בשעה שבע ורבע בערב, לפני Louis Roman, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים וארבעה, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National 30, והציג תינוקת שנולדה ב-21 בפברואר בשעה שש בערב מנישואיו עם Esther BEN OLLIEL, בת עשרים. שמותיה Guenouna Léonie. עדים: Salomon BEN OLLIEL, בן שלושים ואחד, סוחר, דודו של הנולד, ו-Élie Grigua, בן עשרים ותשעה, צלם. בשוליים: \"ב-22 ביוני 1910 נישאה Guenouna Léonie El Medioni ל-Maklouf Ben Hamou; נרשם בעיריית Oran, מזכיר בית המשפט ב-28 ביוני 1910\".",
-   "fr": "Le 23 février 1891, à sept heures un quart du soir, devant Louis Roman, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-quatre ans, né à Oran, employé de commerce, demeurant boulevard National numéro trente, qui a présenté un enfant du sexe féminin né le vingt et un février à six heures du soir, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt ans, prénommé Guenouna Léonie. Témoins : Salomon BEN OLLIEL, trente et un ans, commerçant, oncle du nouveau-né, et Élie Grigua, vingt-neuf ans, photographe. En marge : « Par acte en date du vingt-deux juin mil neuf cent dix, inscrit le même jour à la mairie d’Oran, Guenouna Léonie El Médioni a contracté mariage avec Maklouf Ben Hamou ; mention faite par nous, greffier du tribunal d’Oran, le 28 juin 1910 ».",
-   "en": "On 23 February 1891, at a quarter past seven in the evening, before Louis Roman, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-four, born at Oran, a commercial employee, living at 30 boulevard National, who presented a girl born on 21 February at six in the evening of his lawful union with Esther BEN OLLIEL, twenty, named Guenouna Léonie. Witnesses: Salomon BEN OLLIEL, thirty-one, a merchant, the child’s uncle, and Élie Grigua, twenty-nine, a photographer. In the margin: \"By an act of 22 June 1910, entered the same day at the Oran town hall, Guenouna Léonie El Médioni married Maklouf Ben Hamou; noted by us, clerk of the Oran court, on 28 June 1910.\""
+   "he": "ב-23 בפברואר 1891, בשעה שבע ורבע בערב, לפני Louis ROMAN, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים וארבעה, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National 30, והציג תינוקת שנולדה ב-21 בפברואר בשעה שש בערב מנישואיו עם Esther BEN OLLIEL, בת עשרים. שמותיה Guenouna Léonie. עדים: Salomon BEN OLLIEL, בן שלושים ואחד, סוחר, דודו של הנולד, ו-Élie GRIGUA, בן עשרים ותשעה, צלם. בשוליים: \"ב-22 ביוני 1910 נישאה Guenouna Léonie El Medioni ל-Maklouf Ben Hamou; נרשם בעיריית Oran, מזכיר בית המשפט ב-28 ביוני 1910\".",
+   "fr": "Le 23 février 1891, à sept heures un quart du soir, devant Louis ROMAN, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-quatre ans, né à Oran, employé de commerce, demeurant boulevard National numéro trente, qui a présenté un enfant du sexe féminin né le vingt et un février à six heures du soir, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt ans, prénommé Guenouna Léonie. Témoins : Salomon BEN OLLIEL, trente et un ans, commerçant, oncle du nouveau-né, et Élie GRIGUA, vingt-neuf ans, photographe. En marge : « Par acte en date du vingt-deux juin mil neuf cent dix, inscrit le même jour à la mairie d’Oran, Guenouna Léonie El Médioni a contracté mariage avec Maklouf Ben Hamou ; mention faite par nous, greffier du tribunal d’Oran, le 28 juin 1910 ».",
+   "en": "On 23 February 1891, at a quarter past seven in the evening, before Louis ROMAN, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-four, born at Oran, a commercial employee, living at 30 boulevard National, who presented a girl born on 21 February at six in the evening of his lawful union with Esther BEN OLLIEL, twenty, named Guenouna Léonie. Witnesses: Salomon BEN OLLIEL, thirty-one, a merchant, the child’s uncle, and Élie GRIGUA, twenty-nine, a photographer. In the margin: \"By an act of 22 June 1910, entered the same day at the Oran town hall, Guenouna Léonie El Médioni married Maklouf Ben Hamou; noted by us, clerk of the Oran court, on 28 June 1910.\""
   },
   "note": {
-   "he": "התעודה מאשרת את התאריך ואת הנישואין שהאילן של Jean Carcassonne מסר. היא גם מגלה את Salomon BEN OLLIEL, אחיה של Esther, שהיה עד ונקרא בתעודה \"דודו של הנולד\". צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "L’acte confirme la date et le mariage donnés par l’arbre de Jean Carcassonne. Il révèle aussi Salomon BEN OLLIEL, frère d’Esther, témoin et dit « oncle du nouveau-né ». Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The act confirms the date and the marriage given by Jean Carcassonne’s tree. It also brings out Salomon BEN OLLIEL, Esther’s brother, a witness called \"the child’s uncle\". Image: ANOM, the French overseas archives."
+   "he": "התעודה מאשרת את התאריך ואת הנישואין שהאילן של Jean CARCASSONNE מסר. היא גם מגלה את Salomon BEN OLLIEL, אחיה של Esther, שהיה עד ונקרא בתעודה \"דודו של הנולד\". צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte confirme la date et le mariage donnés par l’arbre de Jean CARCASSONNE. Il révèle aussi Salomon BEN OLLIEL, frère d’Esther, témoin et dit « oncle du nouveau-né ». Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act confirms the date and the marriage given by Jean CARCASSONNE’s tree. It also brings out Salomon BEN OLLIEL, Esther’s brother, a witness called \"the child’s uncle\". Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1891, acte 272 (bobine 00S110, vue 0499)."
  },
@@ -9999,14 +9999,14 @@ const DOCS=[
    "en": "Birth act of Rahmona Éliane EL MÉDIONI, Oran 1903, act 1992"
   },
   "transcript": {
-   "he": "ב-29 באוגוסט 1903, בשעה שלוש וחצי אחר הצהריים, לפני Louis MERCERON, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן ארבעים ושישה, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National 43, והציג תינוקת שנולדה ב-27 באוגוסט בשעה שתיים אחר הצהריים מנישואיו עם Esther BEN OLLIEL, בת שלושים ושתיים, ללא מקצוע. שמותיה Rahmona Éliane. עדים: Joseph Grigua, בן ארבעים ושישה, סוחר, ו-Simon Hanoun, בן עשרים ושבעה. חתמו: S. Lavaud, J. Grigua ו-A. EL MEDIONI.",
-   "fr": "Le 29 août 1903, à trois heures et demie du soir, devant Louis MERCERON, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de quarante-six ans, né à Oran, employé de commerce, demeurant boulevard National quarante-trois, qui a présenté un enfant du sexe féminin né le vingt-sept août à deux heures du soir, de son union légitime avec dame Esther BEN OLLIEL, âgée de trente-deux ans, sans profession, prénommé Rahmona Éliane. Témoins : Joseph Grigua, quarante-six ans, commerçant, et Simon Hanoun, vingt-sept ans. Signé : S. Lavaud, J. Grigua et A. EL MÉDIONI.",
-   "en": "On 29 August 1903, at half past three in the afternoon, before Louis MERCERON, deputy mayor of Oran, appeared Abraham EL MÉDIONI, forty-six, born at Oran, a commercial employee, living at 43 boulevard National, who presented a girl born on 27 August at two in the afternoon of his lawful union with Esther BEN OLLIEL, thirty-two, named Rahmona Éliane. Witnesses: Joseph Grigua, forty-six, a merchant, and Simon Hanoun, twenty-seven. Signed: S. Lavaud, J. Grigua and A. EL MÉDIONI."
+   "he": "ב-29 באוגוסט 1903, בשעה שלוש וחצי אחר הצהריים, לפני Louis MERCERON, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן ארבעים ושישה, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National 43, והציג תינוקת שנולדה ב-27 באוגוסט בשעה שתיים אחר הצהריים מנישואיו עם Esther BEN OLLIEL, בת שלושים ושתיים, ללא מקצוע. שמותיה Rahmona Éliane. עדים: Joseph GRIGUA, בן ארבעים ושישה, סוחר, ו-Simon HANOUN, בן עשרים ושבעה. חתמו: S. Lavaud, J. GRIGUA ו-A. EL MEDIONI.",
+   "fr": "Le 29 août 1903, à trois heures et demie du soir, devant Louis MERCERON, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de quarante-six ans, né à Oran, employé de commerce, demeurant boulevard National quarante-trois, qui a présenté un enfant du sexe féminin né le vingt-sept août à deux heures du soir, de son union légitime avec dame Esther BEN OLLIEL, âgée de trente-deux ans, sans profession, prénommé Rahmona Éliane. Témoins : Joseph GRIGUA, quarante-six ans, commerçant, et Simon HANOUN, vingt-sept ans. Signé : S. Lavaud, J. GRIGUA et A. EL MÉDIONI.",
+   "en": "On 29 August 1903, at half past three in the afternoon, before Louis MERCERON, deputy mayor of Oran, appeared Abraham EL MÉDIONI, forty-six, born at Oran, a commercial employee, living at 43 boulevard National, who presented a girl born on 27 August at two in the afternoon of his lawful union with Esther BEN OLLIEL, thirty-two, named Rahmona Éliane. Witnesses: Joseph GRIGUA, forty-six, a merchant, and Simon HANOUN, twenty-seven. Signed: S. Lavaud, J. GRIGUA and A. EL MÉDIONI."
   },
   "note": {
-   "he": "הצעירה בשמונת הילדים. האילן של Jean Carcassonne מסר 27 באוגוסט 1903, והתעודה מאשרת את היום. המשפחה גרה אז ב-Boulevard National 43, לעומת 30 ב-1891. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "La dernière des huit enfants. L’arbre de Jean Carcassonne donnait le 27 août 1903 et l’acte confirme le jour. La famille habite alors au 43 boulevard National, contre le 30 en 1891. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The youngest of the eight children. Jean Carcassonne’s tree gave 27 August 1903 and the act confirms the day. The family then lived at 43 boulevard National, against number 30 in 1891. Image: ANOM, the French overseas archives."
+   "he": "הצעירה בשמונת הילדים. האילן של Jean CARCASSONNE מסר 27 באוגוסט 1903, והתעודה מאשרת את היום. המשפחה גרה אז ב-Boulevard National 43, לעומת 30 ב-1891. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "La dernière des huit enfants. L’arbre de Jean CARCASSONNE donnait le 27 août 1903 et l’acte confirme le jour. La famille habite alors au 43 boulevard National, contre le 30 en 1891. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The youngest of the eight children. Jean CARCASSONNE’s tree gave 27 August 1903 and the act confirms the day. The family then lived at 43 boulevard National, against number 30 in 1891. Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1903, acte 1992 (bobine 00S091, vue 0395)."
  },
@@ -10038,14 +10038,14 @@ const DOCS=[
    "en": "Birth act of Joseph EL MÉDIONI, son of Chaloum, Oran 1897, act 1117"
   },
   "transcript": {
-   "he": "ב-14 במאי 1897, בשעה שלוש אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Chaloum EL MEDIONI, בן שלושים וחמישה, יליד Oran, סוחר, מתגורר ב-rue Leoben 17, והציג תינוק שנולד ב-13 במאי בשעה עשר בבוקר מנישואיו עם Esther HAZIZA, בת עשרים ושלוש. שמו Joseph. עדים: David Abbou, בן ארבעים וחמישה, רוכל, ו-Yaïs Guembou, בן עשרים וארבעה, פקיד מסחר. חתם: Chalom Elmédioni.",
-   "fr": "Le 14 mai 1897, à trois heures du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Chaloum EL MÉDIONI, âgé de trente-cinq ans, né à Oran, négociant, demeurant à Oran, rue Leoben numéro dix-sept, qui a présenté un enfant du sexe masculin né le treize mai à dix heures du matin, de son union légitime avec dame Esther HAZIZA, âgée de vingt-trois ans, prénommé Joseph. Témoins : David Abbou, quarante-cinq ans, colporteur, et Yaïs Guembou, vingt-quatre ans, employé de commerce. Signé : Chalom Elmédioni.",
-   "en": "On 14 May 1897, at three in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Chaloum EL MÉDIONI, thirty-five, born at Oran, a merchant, living at 17 rue Leoben, who presented a boy born on 13 May at ten in the morning of his lawful union with Esther HAZIZA, twenty-three, named Joseph. Witnesses: David Abbou, forty-five, a pedlar, and Yaïs Guembou, twenty-four, a commercial employee. Signed: Chalom Elmédioni."
+   "he": "ב-14 במאי 1897, בשעה שלוש אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Chaloum EL MEDIONI, בן שלושים וחמישה, יליד Oran, סוחר, מתגורר ב-rue Leoben 17, והציג תינוק שנולד ב-13 במאי בשעה עשר בבוקר מנישואיו עם Esther HAZIZA, בת עשרים ושלוש. שמו Joseph. עדים: David ABBOU, בן ארבעים וחמישה, רוכל, ו-Yaïs Guembou, בן עשרים וארבעה, פקיד מסחר. חתם: Chalom Elmédioni.",
+   "fr": "Le 14 mai 1897, à trois heures du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Chaloum EL MÉDIONI, âgé de trente-cinq ans, né à Oran, négociant, demeurant à Oran, rue Leoben numéro dix-sept, qui a présenté un enfant du sexe masculin né le treize mai à dix heures du matin, de son union légitime avec dame Esther HAZIZA, âgée de vingt-trois ans, prénommé Joseph. Témoins : David ABBOU, quarante-cinq ans, colporteur, et Yaïs Guembou, vingt-quatre ans, employé de commerce. Signé : Chalom Elmédioni.",
+   "en": "On 14 May 1897, at three in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Chaloum EL MÉDIONI, thirty-five, born at Oran, a merchant, living at 17 rue Leoben, who presented a boy born on 13 May at ten in the morning of his lawful union with Esther HAZIZA, twenty-three, named Joseph. Witnesses: David ABBOU, forty-five, a pedlar, and Yaïs Guembou, twenty-four, a commercial employee. Signed: Chalom Elmédioni."
   },
   "note": {
-   "he": "התעודה נמצאה בחיפוש אחר ילדיו של Abraham, והאיש שבה אינו Abraham אלא אחיו Chaloum. האילן של Jean Carcassonne מאשר: Chaloum נולד ב-Oran ב-16 בספטמבר 1862, בנם של Joseph ושל Rachel GABISSON, ונשא ב-1893 את Djohar HAZIZA. התינוק Joseph, הקרוי על שם סבו, נפטר עוד באותה שנה לפי אותו אילן. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "L’acte a été trouvé en cherchant les enfants d’Abraham ; l’homme n’est pas Abraham mais son frère Chaloum. L’arbre de Jean Carcassonne le confirme : Chaloum est né à Oran le 16 septembre 1862, fils de Joseph et de Rachel GABISSON, et il épouse Djohar HAZIZA en 1893. L’enfant Joseph, qui porte le prénom de son grand-père, meurt la même année d’après le même arbre. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The act turned up while looking for Abraham’s children; the man is not Abraham but his brother Chaloum. Jean Carcassonne’s tree confirms it: Chaloum was born at Oran on 16 September 1862, the son of Joseph and Rachel GABISSON, and married Djohar HAZIZA in 1893. The child Joseph, who carries his grandfather’s name, died that same year by the same tree. Image: ANOM, the French overseas archives."
+   "he": "התעודה נמצאה בחיפוש אחר ילדיו של Abraham, והאיש שבה אינו Abraham אלא אחיו Chaloum. האילן של Jean CARCASSONNE מאשר: Chaloum נולד ב-Oran ב-16 בספטמבר 1862, בנם של Joseph ושל Rachel GABISSON, ונשא ב-1893 את Djohar HAZIZA. התינוק Joseph, הקרוי על שם סבו, נפטר עוד באותה שנה לפי אותו אילן. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte a été trouvé en cherchant les enfants d’Abraham ; l’homme n’est pas Abraham mais son frère Chaloum. L’arbre de Jean CARCASSONNE le confirme : Chaloum est né à Oran le 16 septembre 1862, fils de Joseph et de Rachel GABISSON, et il épouse Djohar HAZIZA en 1893. L’enfant Joseph, qui porte le prénom de son grand-père, meurt la même année d’après le même arbre. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act turned up while looking for Abraham’s children; the man is not Abraham but his brother Chaloum. Jean CARCASSONNE’s tree confirms it: Chaloum was born at Oran on 16 September 1862, the son of Joseph and Rachel GABISSON, and married Djohar HAZIZA in 1893. The child Joseph, who carries his grandfather’s name, died that same year by the same tree. Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1897, acte 1117 (bobine 00S104, vue 0603)."
  },
@@ -10077,14 +10077,14 @@ const DOCS=[
    "en": "Birth act of Diamante Jeanne EL MÉDIONI, Oran 1892, act 1309"
   },
   "transcript": {
-   "he": "ב-14 ביוני 1892, בשעה שלוש ורבע אחר הצהריים, לפני Pierre Bouteire, חבר לגיון הכבוד וסגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים וחמישה, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National 34, והציג תינוקת שנולדה ב-12 ביוני בשעה אחת אחר הצהריים מנישואיו עם Esther BEN OLLIEL, בת עשרים ואחת. שמותיה Diamante Jeanne. עדים: Israël DARMON, בן שלושים ואחד, פקיד, ו-Abraham Benchetrit, בן עשרים ושישה, סוחר. בשוליים: נישאה ב-Oran ב-20 בספטמבר 1922 ל-Maxime Victor Gaurhion; פסק דין של בית המשפט האזרחי ב-Oran מ-1 במאי 1946 הורה לתקן את כתיב שם המשפחה של הבעל ל-Gaurion.",
-   "fr": "Le 14 juin 1892, à trois heures un quart du soir, devant Pierre Bouteire, officier de la Légion d’honneur, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-cinq ans, né à Oran, employé de commerce, demeurant boulevard National numéro trente-quatre, qui a présenté un enfant du sexe féminin né le douze juin à une heure du soir, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt et un ans, prénommé Diamante Jeanne. Témoins : Israël DARMON, trente et un ans, employé, et Abraham Benchetrit, vingt-six ans, commerçant. En marge : mariée à Oran le 20 septembre 1922 avec Maxime Victor Gaurhion ; par jugement du tribunal civil de première instance d’Oran du 1er mai 1946, le nom patronymique du mari doit être orthographié Gaurion.",
-   "en": "On 14 June 1892, at a quarter past three in the afternoon, before Pierre Bouteire, officer of the Legion of Honour and deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-five, born at Oran, a commercial employee, living at 34 boulevard National, who presented a girl born on 12 June at one in the afternoon of his lawful union with Esther BEN OLLIEL, twenty-one, named Diamante Jeanne. Witnesses: Israël DARMON, thirty-one, a clerk, and Abraham Benchetrit, twenty-six, a merchant. In the margin: married at Oran on 20 September 1922 to Maxime Victor Gaurhion; by a judgment of the Oran civil court of 1 May 1946 the husband’s surname is to be spelled Gaurion."
+   "he": "ב-14 ביוני 1892, בשעה שלוש ורבע אחר הצהריים, לפני Pierre BOUTEIRE, חבר לגיון הכבוד וסגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים וחמישה, יליד Oran, פקיד מסחר, מתגורר ב-Boulevard National 34, והציג תינוקת שנולדה ב-12 ביוני בשעה אחת אחר הצהריים מנישואיו עם Esther BEN OLLIEL, בת עשרים ואחת. שמותיה Diamante Jeanne. עדים: Israël DARMON, בן שלושים ואחד, פקיד, ו-Abraham BENCHETRIT, בן עשרים ושישה, סוחר. בשוליים: נישאה ב-Oran ב-20 בספטמבר 1922 ל-Maxime Victor Gaurhion; פסק דין של בית המשפט האזרחי ב-Oran מ-1 במאי 1946 הורה לתקן את כתיב שם המשפחה של הבעל ל-GAURION.",
+   "fr": "Le 14 juin 1892, à trois heures un quart du soir, devant Pierre BOUTEIRE, officier de la Légion d’honneur, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-cinq ans, né à Oran, employé de commerce, demeurant boulevard National numéro trente-quatre, qui a présenté un enfant du sexe féminin né le douze juin à une heure du soir, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt et un ans, prénommé Diamante Jeanne. Témoins : Israël DARMON, trente et un ans, employé, et Abraham BENCHETRIT, vingt-six ans, commerçant. En marge : mariée à Oran le 20 septembre 1922 avec Maxime Victor Gaurhion ; par jugement du tribunal civil de première instance d’Oran du 1er mai 1946, le nom patronymique du mari doit être orthographié GAURION.",
+   "en": "On 14 June 1892, at a quarter past three in the afternoon, before Pierre BOUTEIRE, officer of the Legion of Honour and deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-five, born at Oran, a commercial employee, living at 34 boulevard National, who presented a girl born on 12 June at one in the afternoon of his lawful union with Esther BEN OLLIEL, twenty-one, named Diamante Jeanne. Witnesses: Israël DARMON, thirty-one, a clerk, and Abraham BENCHETRIT, twenty-six, a merchant. In the margin: married at Oran on 20 September 1922 to Maxime Victor Gaurhion; by a judgment of the Oran civil court of 1 May 1946 the husband’s surname is to be spelled GAURION."
   },
   "note": {
-   "he": "התעודה נמצאה תחת הכתיב MEDIONI במפתח, ומאשרת את היום ואת הנישואין שעמדו עד כה על האילן של Jean Carcassonne. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "L’acte s’est trouvé sous l’orthographe MÉDIONI dans l’index ; il confirme le jour et le mariage qui ne reposaient que sur l’arbre de Jean Carcassonne. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The act turned up under the spelling MÉDIONI in the index; it confirms the day and the marriage that rested only on Jean Carcassonne’s tree. Image: ANOM, the French overseas archives."
+   "he": "התעודה נמצאה תחת הכתיב MEDIONI במפתח, ומאשרת את היום ואת הנישואין שעמדו עד כה על האילן של Jean CARCASSONNE. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte s’est trouvé sous l’orthographe MÉDIONI dans l’index ; il confirme le jour et le mariage qui ne reposaient que sur l’arbre de Jean CARCASSONNE. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act turned up under the spelling MÉDIONI in the index; it confirms the day and the marriage that rested only on Jean CARCASSONNE’s tree. Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1892, acte 1309 (bobine 00S109, vue 0702)."
  },
@@ -10116,14 +10116,14 @@ const DOCS=[
    "en": "Birth act of Joseph EL MÉDIONI, Oran 1894, act 1833"
   },
   "transcript": {
-   "he": "ב-20 בספטמבר 1894, לפנות ערב, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים ושבעה, יליד Oran, פקיד, מתגורר ב-Boulevard National, בית Valero, והציג תינוק שנולד ב-18 בספטמבר בשעה אחת לפנות בוקר מנישואיו עם Esther BEN OLLIEL, בת עשרים וארבע. שמו Joseph. עדים: Judas BENICHOU, בן עשרים ותשעה, שוטר, ו-Abraham KALFON, בן שלושים ושישה, פקיד. בשוליים: נישא ב-Oran ב-5 בינואר 1926 ל-Lucie Scheroun; נרשם ב-16 בינואר 1926.",
-   "fr": "Le 20 septembre 1894, au soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-sept ans, né à Oran, employé, demeurant à Oran, boulevard National, maison Valero, qui a présenté un enfant du sexe masculin né le dix-huit septembre à une heure du matin, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt-quatre ans, prénommé Joseph. Témoins : Judas BENICHOU, vingt-neuf ans, agent de police, et Abraham KALFON, trente-six ans, employé. En marge : marié à Oran le 5 janvier 1926 avec Lucie Scheroun, mention du 16 janvier 1926.",
-   "en": "On 20 September 1894, in the evening, before Joseph JOHNER, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-seven, born at Oran, a clerk, living at Oran, boulevard National, Valero house, who presented a boy born on 18 September at one in the morning of his lawful union with Esther BEN OLLIEL, twenty-four, named Joseph. Witnesses: Judas BENICHOU, twenty-nine, a policeman, and Abraham KALFON, thirty-six, a clerk. In the margin: married at Oran on 5 January 1926 to Lucie Scheroun, noted on 16 January 1926."
+   "he": "ב-20 בספטמבר 1894, לפנות ערב, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים ושבעה, יליד Oran, פקיד, מתגורר ב-Boulevard National, בית Valero, והציג תינוק שנולד ב-18 בספטמבר בשעה אחת לפנות בוקר מנישואיו עם Esther BEN OLLIEL, בת עשרים וארבע. שמו Joseph. עדים: Judas BENICHOU, בן עשרים ותשעה, שוטר, ו-Abraham KALFON, בן שלושים ושישה, פקיד. בשוליים: נישא ב-Oran ב-5 בינואר 1926 ל-Lucie SCHEROUN; נרשם ב-16 בינואר 1926.",
+   "fr": "Le 20 septembre 1894, au soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-sept ans, né à Oran, employé, demeurant à Oran, boulevard National, maison Valero, qui a présenté un enfant du sexe masculin né le dix-huit septembre à une heure du matin, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt-quatre ans, prénommé Joseph. Témoins : Judas BENICHOU, vingt-neuf ans, agent de police, et Abraham KALFON, trente-six ans, employé. En marge : marié à Oran le 5 janvier 1926 avec Lucie SCHEROUN, mention du 16 janvier 1926.",
+   "en": "On 20 September 1894, in the evening, before Joseph JOHNER, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-seven, born at Oran, a clerk, living at Oran, boulevard National, Valero house, who presented a boy born on 18 September at one in the morning of his lawful union with Esther BEN OLLIEL, twenty-four, named Joseph. Witnesses: Judas BENICHOU, twenty-nine, a policeman, and Abraham KALFON, thirty-six, a clerk. In the margin: married at Oran on 5 January 1926 to Lucie SCHEROUN, noted on 16 January 1926."
   },
   "note": {
-   "he": "התאריך 18 בספטמבר 1894 ושם הכלה Lucie SCHEROUN זהים למה שמסר האילן של Jean Carcassonne. העד Judas BENICHOU הוא שוטר, ושם המשפחה BENICHOU חוזר במשפחה כבר ב-1861. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "La date du 18 septembre 1894 et le nom de l’épouse, Lucie Scheroun, sont ceux de l’arbre de Jean Carcassonne. Le témoin Judas BENICHOU est agent de police ; le nom BENICHOU revient dans la famille dès 1861. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The date of 18 September 1894 and the bride’s name, Lucie Scheroun, are those of Jean Carcassonne’s tree. The witness Judas BENICHOU is a policeman; the BENICHOU name runs in the family from 1861 on. Image: ANOM, the French overseas archives."
+   "he": "התאריך 18 בספטמבר 1894 ושם הכלה Lucie SCHEROUN זהים למה שמסר האילן של Jean CARCASSONNE. העד Judas BENICHOU הוא שוטר, ושם המשפחה BENICHOU חוזר במשפחה כבר ב-1861. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "La date du 18 septembre 1894 et le nom de l’épouse, Lucie SCHEROUN, sont ceux de l’arbre de Jean CARCASSONNE. Le témoin Judas BENICHOU est agent de police ; le nom BENICHOU revient dans la famille dès 1861. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The date of 18 September 1894 and the bride’s name, Lucie SCHEROUN, are those of Jean CARCASSONNE’s tree. The witness Judas BENICHOU is a policeman; the BENICHOU name runs in the family from 1861 on. Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1894, acte 1833 (bobine 00S108, vue 0143)."
  },
@@ -10155,14 +10155,14 @@ const DOCS=[
    "en": "Birth act of Maklouf Maxime EL MÉDIONI, Oran 1896, act 151"
   },
   "transcript": {
-   "he": "ב-19 בינואר 1896, בשעה שמונה וחצי בבוקר, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים ותשעה, יליד Oran, פקיד מסחר, מתגורר ב-rue des Carrières, בית Valero, והציג תינוק שנולד ב-17 בינואר בשעה אחת לפנות בוקר מנישואיו עם Esther BEN OLLIEL, בת עשרים וחמש. שמותיו Maklouf Maxime. עדים: Chaloum Obadia, בן עשרים ותשעה, פקיד, ו-Nathan DAHAN, בן עשרים וארבעה, פקיד. בשוליים: נישא ב-Oran ב-22 בפברואר 1926 ל-Suzanne Jeanne Adèle Resches; נרשם ב-16 במרץ 1926.",
-   "fr": "Le 19 janvier 1896, à huit heures et demie du matin, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-neuf ans, né à Oran, employé de commerce, demeurant à Oran, rue des Carrières, maison Valero, qui a présenté un enfant du sexe masculin né le dix-sept janvier à une heure du matin, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt-cinq ans, prénommé Maklouf Maxime. Témoins : Chaloum Obadia, vingt-neuf ans, employé, et Nathan DAHAN, vingt-quatre ans, employé. En marge : marié à Oran le 22 février 1926 avec Suzanne Jeanne Adèle Resches, mention du 16 mars 1926.",
-   "en": "On 19 January 1896, at half past eight in the morning, before Joseph JOHNER, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-nine, born at Oran, a commercial employee, living at Oran, rue des Carrières, Valero house, who presented a boy born on 17 January at one in the morning of his lawful union with Esther BEN OLLIEL, twenty-five, named Maklouf Maxime. Witnesses: Chaloum Obadia, twenty-nine, a clerk, and Nathan DAHAN, twenty-four, a clerk. In the margin: married at Oran on 22 February 1926 to Suzanne Jeanne Adèle Resches, noted on 16 March 1926."
+   "he": "ב-19 בינואר 1896, בשעה שמונה וחצי בבוקר, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Abraham EL MEDIONI, בן שלושים ותשעה, יליד Oran, פקיד מסחר, מתגורר ב-rue des Carrières, בית Valero, והציג תינוק שנולד ב-17 בינואר בשעה אחת לפנות בוקר מנישואיו עם Esther BEN OLLIEL, בת עשרים וחמש. שמותיו Maklouf Maxime. עדים: Chaloum OBADIA, בן עשרים ותשעה, פקיד, ו-Nathan DAHAN, בן עשרים וארבעה, פקיד. בשוליים: נישא ב-Oran ב-22 בפברואר 1926 ל-Suzanne Jeanne Adèle RESCHES; נרשם ב-16 במרץ 1926.",
+   "fr": "Le 19 janvier 1896, à huit heures et demie du matin, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Abraham EL MÉDIONI, âgé de trente-neuf ans, né à Oran, employé de commerce, demeurant à Oran, rue des Carrières, maison Valero, qui a présenté un enfant du sexe masculin né le dix-sept janvier à une heure du matin, de son union légitime avec dame Esther BEN OLLIEL, âgée de vingt-cinq ans, prénommé Maklouf Maxime. Témoins : Chaloum OBADIA, vingt-neuf ans, employé, et Nathan DAHAN, vingt-quatre ans, employé. En marge : marié à Oran le 22 février 1926 avec Suzanne Jeanne Adèle RESCHES, mention du 16 mars 1926.",
+   "en": "On 19 January 1896, at half past eight in the morning, before Joseph JOHNER, deputy mayor of Oran, appeared Abraham EL MÉDIONI, thirty-nine, born at Oran, a commercial employee, living at Oran, rue des Carrières, Valero house, who presented a boy born on 17 January at one in the morning of his lawful union with Esther BEN OLLIEL, twenty-five, named Maklouf Maxime. Witnesses: Chaloum OBADIA, twenty-nine, a clerk, and Nathan DAHAN, twenty-four, a clerk. In the margin: married at Oran on 22 February 1926 to Suzanne Jeanne Adèle RESCHES, noted on 16 March 1926."
   },
   "note": {
-   "he": "הילד נקרא על שם דודו Maklouf, אחיו של Abraham שנפטר ב-1887. התאריך והנישואין מאשרים את האילן של Jean Carcassonne. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "L’enfant porte le nom de son oncle Maklouf, frère d’Abraham mort en 1887. La date et le mariage confirment l’arbre de Jean Carcassonne. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The child carries the name of his uncle Maklouf, Abraham’s brother who died in 1887. The date and the marriage confirm Jean Carcassonne’s tree. Image: ANOM, the French overseas archives."
+   "he": "הילד נקרא על שם דודו Maklouf, אחיו של Abraham שנפטר ב-1887. התאריך והנישואין מאשרים את האילן של Jean CARCASSONNE. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’enfant porte le nom de son oncle Maklouf, frère d’Abraham mort en 1887. La date et le mariage confirment l’arbre de Jean CARCASSONNE. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The child carries the name of his uncle Maklouf, Abraham’s brother who died in 1887. The date and the marriage confirm Jean CARCASSONNE’s tree. Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1896, acte 151 (bobine 00S105, vue 0362)."
  },
@@ -10275,9 +10275,9 @@ const DOCS=[
    "en": "On 16 June 1897, at ten in the morning, before Joseph JOHNER, deputy mayor of Oran, appeared Juan GARCIA, twenty-five, without a trade, and Julio SANCHEZ, twenty-five, without a trade, both of Oran, who declared that yesterday, 15 June, at three in the afternoon, Joseph EL MÉDIONI, one month old, born at Oran, son of Schaloum and Djohar HAZIZA, died at Oran, rue de Léoben number seventeen. The officer signed alone: the declarants said they could not sign."
   },
   "note": {
-   "he": "התעודה מאשרת מה שהאילן של Jean Carcassonne אמר, שהילד נפטר באותה שנה שבה נולד: חודש ויומיים אחרי הלידה ב-13 במאי, באותו בית ברחוב Léoben שבו נולד. המודיעים אינם מהמשפחה, שני שכנים או עוברי אורח. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "L’acte confirme ce que disait l’arbre de Jean Carcassonne, que l’enfant est mort l’année même de sa naissance : un mois et deux jours après le 13 mai, dans la maison de la rue de Léoben où il était né. Les déclarants ne sont pas de la famille, deux voisins ou passants. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The act confirms what Jean Carcassonne’s tree said, that the child died in the year he was born: a month and two days after 13 May, in the same house in rue de Léoben where he was born. The declarants are not family, two neighbours or passers-by. Image: ANOM, the French overseas archives."
+   "he": "התעודה מאשרת מה שהאילן של Jean CARCASSONNE אמר, שהילד נפטר באותה שנה שבה נולד: חודש ויומיים אחרי הלידה ב-13 במאי, באותו בית ברחוב Léoben שבו נולד. המודיעים אינם מהמשפחה, שני שכנים או עוברי אורח. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte confirme ce que disait l’arbre de Jean CARCASSONNE, que l’enfant est mort l’année même de sa naissance : un mois et deux jours après le 13 mai, dans la maison de la rue de Léoben où il était né. Les déclarants ne sont pas de la famille, deux voisins ou passants. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act confirms what Jean CARCASSONNE’s tree said, that the child died in the year he was born: a month and two days after 13 May, in the same house in rue de Léoben where he was born. The declarants are not family, two neighbours or passers-by. Image: ANOM, the French overseas archives."
   }
  },
  {
@@ -28078,7 +28078,7 @@ const PEOPLE=[
     ],
     [
      "אילן אחר",
-     "האילן של Jean Carcassonne ב-Geneanet מגיע לאותן מסקנות בנפרד, ונותן 28 ביולי 1863 לפטירתו במקום 23 ביולי"
+     "האילן של Jean CARCASSONNE ב-Geneanet מגיע לאותן מסקנות בנפרד, ונותן 28 ביולי 1863 לפטירתו במקום 23 ביולי"
     ]
    ],
    "en": [
@@ -28116,7 +28116,7 @@ const PEOPLE=[
     ],
     [
      "Another tree",
-     "Jean Carcassonne’s tree on Geneanet reaches the same conclusions independently, and gives 28 July 1863 for his death instead of 23 July"
+     "Jean CARCASSONNE’s tree on Geneanet reaches the same conclusions independently, and gives 28 July 1863 for his death instead of 23 July"
     ]
    ],
    "fr": [
@@ -28154,7 +28154,7 @@ const PEOPLE=[
     ],
     [
      "Un autre arbre",
-     "L’arbre de Jean Carcassonne sur Geneanet aboutit aux mêmes conclusions de son côté, et donne le 28 juillet 1863 pour son décès au lieu du 23 juillet"
+     "L’arbre de Jean CARCASSONNE sur Geneanet aboutit aux mêmes conclusions de son côté, et donne le 28 juillet 1863 pour son décès au lieu du 23 juillet"
     ]
    ]
   },
@@ -29228,8 +29228,8 @@ const PEOPLE=[
   "ext": [],
   "bio": {
    "he": "ילידת Oran ב-1870, בתם של Makhlouf BEN OLLIEL ושל Guenouna BEN HAÏM. אביה נפטר שנה וחצי לפני נישואיה, ואמה נכחה ונתנה את הסכמתה.",
-   "fr": "Née à Oran en 1870, fille de Makhlouf BEN OLLIEL et de Guenouna Ben Haïm. Son père meurt un an et demi avant son mariage, et sa mère est présente et consentante.",
-   "en": "Born at Oran in 1870, daughter of Makhlouf BEN OLLIEL and Guenouna Ben Haïm. Her father died a year and a half before her marriage, and her mother was present and consenting."
+   "fr": "Née à Oran en 1870, fille de Makhlouf BEN OLLIEL et de Guenouna BEN HAÏM. Son père meurt un an et demi avant son mariage, et sa mère est présente et consentante.",
+   "en": "Born at Oran in 1870, daughter of Makhlouf BEN OLLIEL and Guenouna BEN HAÏM. Her father died a year and a half before her marriage, and her mother was present and consenting."
   },
   "f": {
    "he": [
@@ -29257,7 +29257,7 @@ const PEOPLE=[
     ],
     [
      "Ses parents",
-     "Makhlouf BEN OLLIEL, décédé à Oran le 15 janvier 1887, et Guenouna Ben Haïm, présente au mariage et consentante"
+     "Makhlouf BEN OLLIEL, décédé à Oran le 15 janvier 1887, et Guenouna BEN HAÏM, présente au mariage et consentante"
     ]
    ],
    "en": [
@@ -29271,7 +29271,7 @@ const PEOPLE=[
     ],
     [
      "Her parents",
-     "Makhlouf BEN OLLIEL, who died at Oran on 15 January 1887, and Guenouna Ben Haïm, present at the marriage and consenting"
+     "Makhlouf BEN OLLIEL, who died at Oran on 15 January 1887, and Guenouna BEN HAÏM, present at the marriage and consenting"
     ]
    ]
   },
@@ -29519,8 +29519,8 @@ const PEOPLE=[
   "ext": [],
   "bio": {
    "he": "בתם הבכורה. נולדה ב-Oran ב-20 באוגוסט 1889, ובגיל שבע-עשרה נישאה ל-Jacob BEN BANOUN.",
-   "fr": "Leur fille aînée. Née à Oran le 20 août 1889, elle épouse Jacob Ben Banoun à dix-sept ans.",
-   "en": "Their eldest daughter. Born at Oran on 20 August 1889, she married Jacob Ben Banoun at seventeen."
+   "fr": "Leur fille aînée. Née à Oran le 20 août 1889, elle épouse Jacob BEN BANOUN à dix-sept ans.",
+   "en": "Their eldest daughter. Born at Oran on 20 August 1889, she married Jacob BEN BANOUN at seventeen."
   },
   "f": {
    "he": [
@@ -29540,7 +29540,7 @@ const PEOPLE=[
     ],
     [
      "Mariage",
-     "juin 1907, Oran, avec Jacob Ben Banoun, d’après la mention marginale de son acte de naissance"
+     "juin 1907, Oran, avec Jacob BEN BANOUN, d’après la mention marginale de son acte de naissance"
     ]
    ],
    "en": [
@@ -29550,7 +29550,7 @@ const PEOPLE=[
     ],
     [
      "Marriage",
-     "June 1907, Oran, to Jacob Ben Banoun, by the margin note on her birth act"
+     "June 1907, Oran, to Jacob BEN BANOUN, by the margin note on her birth act"
     ]
    ]
   },
@@ -29691,8 +29691,8 @@ const PEOPLE=[
   "ext": [],
   "bio": {
    "he": "נולדה ב-Oran ב-12 ביוני 1892. ב-1922, בגיל שלושים, נישאה ל-Maxime Victor GAURION, ושני הדברים כתובים בתעודת לידתה.",
-   "fr": "Née à Oran le 12 juin 1892. En 1922, à trente ans, elle épouse Maxime Victor Gaurion ; les deux faits sont écrits sur son acte de naissance.",
-   "en": "Born at Oran on 12 June 1892. In 1922, at thirty, she married Maxime Victor Gaurion; both facts stand on her birth act."
+   "fr": "Née à Oran le 12 juin 1892. En 1922, à trente ans, elle épouse Maxime Victor GAURION ; les deux faits sont écrits sur son acte de naissance.",
+   "en": "Born at Oran on 12 June 1892. In 1922, at thirty, she married Maxime Victor GAURION; both facts stand on her birth act."
   },
   "f": {
    "he": [
@@ -29706,7 +29706,7 @@ const PEOPLE=[
     ],
     [
      "שם הבעל",
-     "בית המשפט ב-Oran הורה ב-1946 לכתוב Gaurion ולא Gaurhion"
+     "בית המשפט ב-Oran הורה ב-1946 לכתוב GAURION ולא Gaurhion"
     ]
    ],
    "fr": [
@@ -29716,11 +29716,11 @@ const PEOPLE=[
     ],
     [
      "Mariage",
-     "20 septembre 1922, Oran, avec Maxime Victor Gaurion, d’après la mention marginale"
+     "20 septembre 1922, Oran, avec Maxime Victor GAURION, d’après la mention marginale"
     ],
     [
      "Le nom du mari",
-     "le tribunal d’Oran a ordonné en 1946 d’écrire Gaurion et non Gaurhion"
+     "le tribunal d’Oran a ordonné en 1946 d’écrire GAURION et non Gaurhion"
     ]
    ],
    "en": [
@@ -29730,11 +29730,11 @@ const PEOPLE=[
     ],
     [
      "Marriage",
-     "20 September 1922, Oran, to Maxime Victor Gaurion, by the margin note"
+     "20 September 1922, Oran, to Maxime Victor GAURION, by the margin note"
     ],
     [
      "Her husband’s name",
-     "the Oran court ordered in 1946 that it be spelled Gaurion, not Gaurhion"
+     "the Oran court ordered in 1946 that it be spelled GAURION, not Gaurhion"
     ]
    ]
   },
@@ -29783,8 +29783,8 @@ const PEOPLE=[
   "ext": [],
   "bio": {
    "he": "נולד ב-Oran ב-18 בספטמבר 1894, ונקרא על שם סבו Joseph. ב-5 בינואר 1926 נישא ל-Lucie SCHEROUN, לפי הערת השוליים בתעודת לידתו.",
-   "fr": "Né à Oran le 18 septembre 1894, il porte le nom de son grand-père Joseph. Le 5 janvier 1926 il épouse Lucie Scheroun, d’après la mention marginale de son acte de naissance.",
-   "en": "Born at Oran on 18 September 1894, he carries his grandfather Joseph’s name. On 5 January 1926 he married Lucie Scheroun, by the margin note on his birth act."
+   "fr": "Né à Oran le 18 septembre 1894, il porte le nom de son grand-père Joseph. Le 5 janvier 1926 il épouse Lucie SCHEROUN, d’après la mention marginale de son acte de naissance.",
+   "en": "Born at Oran on 18 September 1894, he carries his grandfather Joseph’s name. On 5 January 1926 he married Lucie SCHEROUN, by the margin note on his birth act."
   },
   "f": {
    "he": [
@@ -29804,7 +29804,7 @@ const PEOPLE=[
     ],
     [
      "Mariage",
-     "5 janvier 1926, Oran, avec Lucie Scheroun, d’après la mention marginale"
+     "5 janvier 1926, Oran, avec Lucie SCHEROUN, d’après la mention marginale"
     ]
    ],
    "en": [
@@ -29814,7 +29814,7 @@ const PEOPLE=[
     ],
     [
      "Marriage",
-     "5 January 1926, Oran, to Lucie Scheroun, by the margin note"
+     "5 January 1926, Oran, to Lucie SCHEROUN, by the margin note"
     ]
    ]
   },
@@ -29863,8 +29863,8 @@ const PEOPLE=[
   "ext": [],
   "bio": {
    "he": "נולד ב-Oran ב-17 בינואר 1896 ונקרא על שם דודו Maklouf. ב-22 בפברואר 1926 נישא ל-Suzanne Jeanne Adèle RESCHES, לפי הערת השוליים בתעודת לידתו.",
-   "fr": "Né à Oran le 17 janvier 1896, il porte le nom de son oncle Maklouf. Le 22 février 1926 il épouse Suzanne Jeanne Adèle Resches, d’après la mention marginale de son acte de naissance.",
-   "en": "Born at Oran on 17 January 1896, he carries his uncle Maklouf’s name. On 22 February 1926 he married Suzanne Jeanne Adèle Resches, by the margin note on his birth act."
+   "fr": "Né à Oran le 17 janvier 1896, il porte le nom de son oncle Maklouf. Le 22 février 1926 il épouse Suzanne Jeanne Adèle RESCHES, d’après la mention marginale de son acte de naissance.",
+   "en": "Born at Oran on 17 January 1896, he carries his uncle Maklouf’s name. On 22 February 1926 he married Suzanne Jeanne Adèle RESCHES, by the margin note on his birth act."
   },
   "f": {
    "he": [
@@ -29884,7 +29884,7 @@ const PEOPLE=[
     ],
     [
      "Mariage",
-     "22 février 1926, Oran, avec Suzanne Jeanne Adèle Resches, d’après la mention marginale"
+     "22 février 1926, Oran, avec Suzanne Jeanne Adèle RESCHES, d’après la mention marginale"
     ]
    ],
    "en": [
@@ -29894,7 +29894,7 @@ const PEOPLE=[
     ],
     [
      "Marriage",
-     "22 February 1926, Oran, to Suzanne Jeanne Adèle Resches, by the margin note"
+     "22 February 1926, Oran, to Suzanne Jeanne Adèle RESCHES, by the margin note"
     ]
    ]
   },
@@ -29941,9 +29941,9 @@ const PEOPLE=[
   ],
   "ext": [],
   "bio": {
-   "he": "נולדה ב-Oran ב-26 באפריל 1898. ב-1934 נישאה ליד Paris ל-Louis André GUITTON, וכך עבר הענף הזה לצרפת. האילן של Jean Carcassonne מוסיף שהייתה מהנדסת.",
-   "fr": "Née à Oran le 26 avril 1898. En 1934 elle épouse près de Paris Louis André Guitton, et cette branche passe ainsi en France. L’arbre de Jean Carcassonne ajoute qu’elle était ingénieure.",
-   "en": "Born at Oran on 26 April 1898. In 1934 she married Louis André Guitton near Paris, and so this branch moved to France. Jean Carcassonne’s tree adds that she was an engineer."
+   "he": "נולדה ב-Oran ב-26 באפריל 1898. ב-1934 נישאה ליד Paris ל-Louis André GUITTON, וכך עבר הענף הזה לצרפת. האילן של Jean CARCASSONNE מוסיף שהייתה מהנדסת.",
+   "fr": "Née à Oran le 26 avril 1898. En 1934 elle épouse près de Paris Louis André Guitton, et cette branche passe ainsi en France. L’arbre de Jean CARCASSONNE ajoute qu’elle était ingénieure.",
+   "en": "Born at Oran on 26 April 1898. In 1934 she married Louis André Guitton near Paris, and so this branch moved to France. Jean CARCASSONNE’s tree adds that she was an engineer."
   },
   "f": {
    "he": [
@@ -29957,7 +29957,7 @@ const PEOPLE=[
     ],
     [
      "מקצוע",
-     "מהנדסת, לפי האילן של Jean Carcassonne ב-Geneanet"
+     "מהנדסת, לפי האילן של Jean CARCASSONNE ב-Geneanet"
     ]
    ],
    "fr": [
@@ -29971,7 +29971,7 @@ const PEOPLE=[
     ],
     [
      "Métier",
-     "ingénieure, d’après l’arbre de Jean Carcassonne sur Geneanet"
+     "ingénieure, d’après l’arbre de Jean CARCASSONNE sur Geneanet"
     ]
    ],
    "en": [
@@ -29985,7 +29985,7 @@ const PEOPLE=[
     ],
     [
      "Trade",
-     "an engineer, by Jean Carcassonne’s tree on Geneanet"
+     "an engineer, by Jean CARCASSONNE’s tree on Geneanet"
     ]
    ]
   },
@@ -30189,15 +30189,15 @@ const PEOPLE=[
   ],
   "ext": [],
   "bio": {
-   "he": "סוחר ב-Oran, יליד העיר ב-16 בספטמבר 1862 לפי האילן של Jean Carcassonne, בנם של Joseph ושל Rachel GABISSON. שלוש תעודות של ילדיו, מ-1895, 1897 ו-1899, מראות אותו ואת אשתו Djohar HAZIZA ואת מעברי הדירה שלהם ב-Oran: rue de la Révolution, אחר כך rue de Léoben, ואחר כך rue Randon.",
-   "fr": "Négociant à Oran, né dans la ville le 16 septembre 1862 d’après l’arbre de Jean Carcassonne, fils de Joseph et de Rachel GABISSON. Trois actes de ses enfants, de 1895, 1897 et 1899, le montrent avec sa femme Djohar HAZIZA et suivent leurs déménagements dans Oran : rue de la Révolution, puis rue de Léoben, puis rue Randon.",
-   "en": "A merchant at Oran, born there on 16 September 1862 by Jean Carcassonne’s tree, son of Joseph and Rachel GABISSON. Three acts of his children, of 1895, 1897 and 1899, show him with his wife Djohar HAZIZA and follow their moves within Oran: rue de la Révolution, then rue de Léoben, then rue Randon."
+   "he": "סוחר ב-Oran, יליד העיר ב-16 בספטמבר 1862 לפי האילן של Jean CARCASSONNE, בנם של Joseph ושל Rachel GABISSON. שלוש תעודות של ילדיו, מ-1895, 1897 ו-1899, מראות אותו ואת אשתו Djohar HAZIZA ואת מעברי הדירה שלהם ב-Oran: rue de la Révolution, אחר כך rue de Léoben, ואחר כך rue Randon.",
+   "fr": "Négociant à Oran, né dans la ville le 16 septembre 1862 d’après l’arbre de Jean CARCASSONNE, fils de Joseph et de Rachel GABISSON. Trois actes de ses enfants, de 1895, 1897 et 1899, le montrent avec sa femme Djohar HAZIZA et suivent leurs déménagements dans Oran : rue de la Révolution, puis rue de Léoben, puis rue Randon.",
+   "en": "A merchant at Oran, born there on 16 September 1862 by Jean CARCASSONNE’s tree, son of Joseph and Rachel GABISSON. Three acts of his children, of 1895, 1897 and 1899, show him with his wife Djohar HAZIZA and follow their moves within Oran: rue de la Révolution, then rue de Léoben, then rue Randon."
   },
   "f": {
    "he": [
     [
      "לידה",
-     "16 בספטמבר 1862, Oran, לפי האילן של Jean Carcassonne; גילו בתעודות 1897 ו-1899 מתאים"
+     "16 בספטמבר 1862, Oran, לפי האילן של Jean CARCASSONNE; גילו בתעודות 1897 ו-1899 מתאים"
     ],
     [
      "נישואין",
@@ -30219,7 +30219,7 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "16 septembre 1862, Oran, d’après l’arbre de Jean Carcassonne ; son âge dans les actes de 1897 et de 1899 s’y accorde"
+     "16 septembre 1862, Oran, d’après l’arbre de Jean CARCASSONNE ; son âge dans les actes de 1897 et de 1899 s’y accorde"
     ],
     [
      "Mariage",
@@ -30241,7 +30241,7 @@ const PEOPLE=[
    "en": [
     [
      "Birth",
-     "16 September 1862, Oran, from Jean Carcassonne’s tree; his age in the acts of 1897 and 1899 agrees"
+     "16 September 1862, Oran, from Jean CARCASSONNE’s tree; his age in the acts of 1897 and 1899 agrees"
     ],
     [
      "Marriage",
@@ -30690,9 +30690,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "נולדה ב-Oran ב-22 באפריל 1899 בתשע בבוקר, בתם של Chaloum EL MEDIONI ושל Djohar HAZIZA. המשפחה גרה אז ב-rue Randon 5. חמישה אילנות ב-Geneanet, ובהם אלה של Jean Carcassonne ושל David GORDON, מוסיפים שנישאה ב-Oran ב-1933 ל-Haïm Émile MADAR. אין לכך תעודה, כי מפתח הנישואין של Oran ב-ANOM נגמר ב-1904.",
-   "fr": "Née à Oran le 22 avril 1899 à neuf heures du matin, fille de Chaloum EL MÉDIONI et de Djohar HAZIZA. La famille habitait alors rue Randon numéro cinq. Cinq arbres de Geneanet, dont ceux de Jean Carcassonne et de David GORDON, ajoutent qu’elle s’est mariée à Oran en 1933 avec Haïm Émile MADAR. Aucun acte ne le dit, l’index des mariages d’Oran aux ANOM s’arrêtant en 1904.",
-   "en": "Born at Oran on 22 April 1899 at nine in the morning, daughter of Chaloum EL MÉDIONI and Djohar HAZIZA. The family was then living at rue Randon number five. Five Geneanet trees, among them Jean Carcassonne’s and David GORDON’s, add that she married at Oran in 1933 to Haïm Émile MADAR. No act says so, the ANOM index of Oran marriages stopping at 1904."
+   "he": "נולדה ב-Oran ב-22 באפריל 1899 בתשע בבוקר, בתם של Chaloum EL MEDIONI ושל Djohar HAZIZA. המשפחה גרה אז ב-rue Randon 5. חמישה אילנות ב-Geneanet, ובהם אלה של Jean CARCASSONNE ושל David GORDON, מוסיפים שנישאה ב-Oran ב-1933 ל-Haïm Émile MADAR. אין לכך תעודה, כי מפתח הנישואין של Oran ב-ANOM נגמר ב-1904.",
+   "fr": "Née à Oran le 22 avril 1899 à neuf heures du matin, fille de Chaloum EL MÉDIONI et de Djohar HAZIZA. La famille habitait alors rue Randon numéro cinq. Cinq arbres de Geneanet, dont ceux de Jean CARCASSONNE et de David GORDON, ajoutent qu’elle s’est mariée à Oran en 1933 avec Haïm Émile MADAR. Aucun acte ne le dit, l’index des mariages d’Oran aux ANOM s’arrêtant en 1904.",
+   "en": "Born at Oran on 22 April 1899 at nine in the morning, daughter of Chaloum EL MÉDIONI and Djohar HAZIZA. The family was then living at rue Randon number five. Five Geneanet trees, among them Jean CARCASSONNE’s and David GORDON’s, add that she married at Oran in 1933 to Haïm Émile MADAR. No act says so, the ANOM index of Oran marriages stopping at 1904."
   },
   "res": [
    {
@@ -34854,8 +34854,8 @@ const EVENTS=[
   "marriage",
   {
    "he": "נישואי Rachel EL MEDIONI ו-Jacob BEN BANOUN, לפי הערת השוליים בתעודת לידתה.",
-   "fr": "Mariage de Rachel EL MEDIONI et de Jacob Ben Banoun, d’après la mention marginale de son acte de naissance.",
-   "en": "The marriage of Rachel EL MÉDIONI and Jacob Ben Banoun, by the margin note on her birth act."
+   "fr": "Mariage de Rachel EL MEDIONI et de Jacob BEN BANOUN, d’après la mention marginale de son acte de naissance.",
+   "en": "The marriage of Rachel EL MÉDIONI and Jacob BEN BANOUN, by the margin note on her birth act."
   },
   {
    "d": [
@@ -35016,8 +35016,8 @@ const EVENTS=[
   "marriage",
   {
    "he": "נישואי Diamante Jeanne EL MEDIONI ו-Maxime Victor GAURION.",
-   "fr": "Mariage de Diamante Jeanne EL MEDIONI et de Maxime Victor Gaurion.",
-   "en": "The marriage of Diamante Jeanne EL MÉDIONI and Maxime Victor Gaurion."
+   "fr": "Mariage de Diamante Jeanne EL MEDIONI et de Maxime Victor GAURION.",
+   "en": "The marriage of Diamante Jeanne EL MÉDIONI and Maxime Victor GAURION."
   },
   {
    "d": [
@@ -35034,8 +35034,8 @@ const EVENTS=[
   "marriage",
   {
    "he": "נישואי Joseph EL MEDIONI ו-Lucie SCHEROUN.",
-   "fr": "Mariage de Joseph EL MEDIONI et de Lucie Scheroun.",
-   "en": "The marriage of Joseph EL MÉDIONI and Lucie Scheroun."
+   "fr": "Mariage de Joseph EL MEDIONI et de Lucie SCHEROUN.",
+   "en": "The marriage of Joseph EL MÉDIONI and Lucie SCHEROUN."
   },
   {
    "d": [
@@ -35052,8 +35052,8 @@ const EVENTS=[
   "marriage",
   {
    "he": "נישואי Maklouf Maxime EL MEDIONI ו-Suzanne Jeanne Adèle RESCHES.",
-   "fr": "Mariage de Maklouf Maxime EL MEDIONI et de Suzanne Jeanne Adèle Resches.",
-   "en": "The marriage of Maklouf Maxime EL MÉDIONI and Suzanne Jeanne Adèle Resches."
+   "fr": "Mariage de Maklouf Maxime EL MEDIONI et de Suzanne Jeanne Adèle RESCHES.",
+   "en": "The marriage of Maklouf Maxime EL MÉDIONI and Suzanne Jeanne Adèle RESCHES."
   },
   {
    "d": [
@@ -35212,7 +35212,7 @@ const MISSING={
   "תעודת הפטירה עצמה של Rachel EL MEDIONI, Paris 12, 5 במרץ 1972, ב-Archives de Paris, 12D 522, וילדיה עם Abraham BEN ATTAR.",
   "מה עלה בגורלם של שמונת ילדיהם של Abraham ו-Esther. כל לידותיהם נקראו עכשיו בפנקסי Oran, וחמישה מהנישואין רשומים בשוליים, אבל פטירותיהם וילדיהם עדיין חסרים. איש מהם אינו בקובץ הפטירות הצרפתי, ולכן כנראה נפטרו לפני 1970 או מחוץ לצרפת.",
   "מיהו Chaloum EL MEDIONI האחר, יליד Tlemcen בערך ב-1851, חייט ב-Oran, שנשוי ל-Dona bent Saïd ושבנו Jacob נולד ב-21 במאי 1894 (תעודה 1132). הוא בן גילו של דור הרב Messaoud ויכול להיות קרוב, אך אין עדיין תעודה שקושרת אותו.",
-  "צאצאיהם של שמונת הילדים. האילן של Jean Carcassonne עוצר בדור שלהם, ואיש מהם אינו מופיע בקובץ הפטירות הצרפתי, כך שרובם כנראה נפטרו לפני 1970 או מחוץ לצרפת. הכיוון הטוב ביותר הוא שמות הנישואין: BEN BANOUN, BEN HAMOU, GAURHION, SCHEROUN, RESCHES ו-GUITTON.",
+  "צאצאיהם של שמונת הילדים. האילן של Jean CARCASSONNE עוצר בדור שלהם, ואיש מהם אינו מופיע בקובץ הפטירות הצרפתי, כך שרובם כנראה נפטרו לפני 1970 או מחוץ לצרפת. הכיוון הטוב ביותר הוא שמות הנישואין: BEN BANOUN, BEN HAMOU, GAURHION, SCHEROUN, RESCHES ו-GUITTON.",
   "תעודת הנישואין של Chaloum MEDIONI ו-Esther SAYAC, בערך 1848 עד 1853. אינה במפתח של אוראן, וייתכן שהנישואין נערכו רק בבית הדין הרבני ולא נרשמו.",
   "מי היה Chaloum BEN MOUHA, יליד 1905 ונפטר ב-1959, הקבור בבית הקברות היהודי של פריז. שמו וגילו מתאימים לאח או לבן דוד של Isaac BEN MOUHA, ועדיין אין תעודה שקושרת אותו אלינו.",
   "Jacques, דוד שהמשפחה זוכרת. לא ידוע אם היה אחיו של Georges, אחיה של Sylviane, או קרוב אחר. מועמד אחד: Jacques Lucien MOUHA (Sidi-Bel-Abbès 1924, פריז 2012), אולי בנו של Nessim BEN MOUHA.",
@@ -35270,15 +35270,15 @@ const MISSING={
   "ילדיהם של Abraham EL MEDIONI ושל Esther BEN OLLIEL ב-Oran. המפתח של ANOM מראה לידות EL MEDIONI באוראן בין 1889 ל-1905, ואת התעודות עצמן עוד לא קראנו.",
   "מי היה Makhlouf EL MEDIONI, סוחר ברחוב Austerlitz 14 ב-Oran, בן עשרים ותשע ב-1890, ואם גם הוא בנו של Joseph.",
   "אם ל-Joseph EL MEDIONI היו שתי נשים: Rachel GABISSON, שנישאה לו ב-1852 והייתה בחיים ב-1888, ו-Farhi BENICHOU, שתעודת 1861 קוראת לה אשתו.",
-  "אם Nessim EL MEDIONI, 1818 בערך עד 1883, ו-Malionna MEDIONI, 1805 בערך עד 1875, הם אחיו ואחותו של Joseph, כלומר ילדיו של הרב Messaoud. כך רשום באילן של Jean Carcassonne, ואין לכך תעודה אצלנו.",
-  "באיזה יום של יולי 1863 נפטר Joseph EL MEDIONI: 23 לפי תעודת הנישואין של בנו, 28 לפי האילן של Jean Carcassonne. תעודת הפטירה עצמה, Oran 1863, תכריע."
+  "אם Nessim EL MEDIONI, 1818 בערך עד 1883, ו-Malionna MEDIONI, 1805 בערך עד 1875, הם אחיו ואחותו של Joseph, כלומר ילדיו של הרב Messaoud. כך רשום באילן של Jean CARCASSONNE, ואין לכך תעודה אצלנו.",
+  "באיזה יום של יולי 1863 נפטר Joseph EL MEDIONI: 23 לפי תעודת הנישואין של בנו, 28 לפי האילן של Jean CARCASSONNE. תעודת הפטירה עצמה, Oran 1863, תכריע."
  ],
  "en": [
   "What became of Reinette EL MÉDIONI, born 1899, after her 1933 marriage to Haïm Émile MADAR.",
   "The death act itself of Rachel EL MÉDIONI, Paris 12, 5 March 1972, at the Archives de Paris, 12D 522, and her children with Abraham BEN ATTAR.",
   "What became of the eight children of Abraham and Esther. All their births have now been read in the Oran registers and five marriages stand in the margins, but their deaths and their children are still missing. None of them is in the French death file, so they probably died before 1970 or outside France.",
   "Who the other Chaloum EL MÉDIONI is: born at Tlemcen about 1851, a tailor at Oran, married to Dona bent Saïd, whose son Jacob was born on 21 May 1894 (act 1132). His age puts him in the rabbi Messaoud’s generation and he may be a relative, but no act ties him in yet.",
-  "The descendants of the eight children. Jean Carcassonne’s tree stops at their generation and none of them is in the French death file, so most probably died before 1970 or outside France. The best lead is the married names: Ben Banoun, BEN HAMOU, Gaurhion, Scheroun, Resches and Guitton.",
+  "The descendants of the eight children. Jean CARCASSONNE’s tree stops at their generation and none of them is in the French death file, so most probably died before 1970 or outside France. The best lead is the married names: BEN BANOUN, BEN HAMOU, Gaurhion, SCHEROUN, RESCHES and Guitton.",
   "The marriage record of Chaloum MEDIONI and Esther SAYAC, about 1848 to 1853. It is not in the Oran index, and the marriage may have been rabbinical only and never registered.",
   "Who Chaloum BEN MOUHA, born 1905 and died 1959, buried in the Paris cemetery of Pantin, was. The years fit a brother or a cousin of Raoul, and no link is documented yet.",
   "The registers of the Oran community from the 1830s and 1840s. {{d100|Messaoud MEDIONI’s death record}} of 1851 calls him \"rabbin\", so the title itself is documented; what is missing is where he served and in which synagogue. The consistory’s rabbi in the 1850s was Lazare COHEN, so Messaoud was probably a community rabbi or a judge and not the chief rabbi.",
@@ -35336,15 +35336,15 @@ const MISSING={
   "The children of Abraham EL MÉDIONI and Esther BEN OLLIEL at Oran. The ANOM index shows EL MÉDIONI births at Oran between 1889 and 1905, and we have not yet read the acts.",
   "Who Makhlouf EL MÉDIONI was, a merchant at 14 rue d’Austerlitz in Oran, aged twenty-nine in 1890, and whether he too was a son of Joseph.",
   "Whether Joseph EL MÉDIONI had two wives: Rachel GABISSON, whom he married in 1852 and who was still alive in 1888, and Farhi BENICHOU, whom the act of 1861 calls his wife.",
-  "Whether Nessim EL MÉDIONI, about 1818 to 1883, and Malionna MÉDIONI, about 1805 to 1875, are Joseph’s brother and sister, and so the rabbi Messaoud’s children. Jean Carcassonne’s tree says so, and we have no act for it.",
-  "Which day in July 1863 Joseph EL MÉDIONI died: the 23rd by his son’s marriage act, the 28th by Jean Carcassonne’s tree. The death act itself, Oran 1863, will settle it."
+  "Whether Nessim EL MÉDIONI, about 1818 to 1883, and Malionna MÉDIONI, about 1805 to 1875, are Joseph’s brother and sister, and so the rabbi Messaoud’s children. Jean CARCASSONNE’s tree says so, and we have no act for it.",
+  "Which day in July 1863 Joseph EL MÉDIONI died: the 23rd by his son’s marriage act, the 28th by Jean CARCASSONNE’s tree. The death act itself, Oran 1863, will settle it."
  ],
  "fr": [
   "Ce qu’est devenue Reinette EL MÉDIONI, née en 1899, après son mariage de 1933 avec Haïm Émile MADAR.",
   "L’acte de décès lui-même de Rachel EL MÉDIONI, Paris 12, 5 mars 1972, aux Archives de Paris, 12D 522, et ses enfants avec Abraham BEN ATTAR.",
   "Ce que sont devenus les huit enfants d’Abraham et d’Esther. Toutes leurs naissances sont maintenant lues dans les registres d’Oran et cinq mariages figurent en marge, mais leurs décès et leurs enfants manquent encore. Aucun d’eux n’est au fichier des décès français : ils sont sans doute morts avant 1970 ou hors de France.",
   "Qui est l’autre Chaloum EL MÉDIONI, né à Tlemcen vers 1851, tailleur à Oran, marié à Dona bent Saïd, dont le fils Jacob naît le 21 mai 1894 (acte 1132). Son âge le place dans la génération du rabbin Messaoud et il pourrait être un parent, mais aucun acte ne le rattache encore.",
-  "Les descendants des huit enfants. L’arbre de Jean Carcassonne s’arrête à leur génération et aucun d’eux ne figure au fichier des décès français, donc la plupart sont sans doute morts avant 1970 ou hors de France. La meilleure piste est les noms de mariage : Ben Banoun, BEN HAMOU, Gaurhion, Scheroun, Resches et Guitton.",
+  "Les descendants des huit enfants. L’arbre de Jean CARCASSONNE s’arrête à leur génération et aucun d’eux ne figure au fichier des décès français, donc la plupart sont sans doute morts avant 1970 ou hors de France. La meilleure piste est les noms de mariage : BEN BANOUN, BEN HAMOU, Gaurhion, SCHEROUN, RESCHES et Guitton.",
   "L’acte de mariage de Chaloum MEDIONI et d’Esther SAYAC, vers 1848-1853. Il ne figure pas à l’index d’Oran : le mariage a peut-être été seulement rabbinique et jamais enregistré.",
   "Qui était Chaloum BEN MOUHA, né en 1905, mort en 1959, inhumé au cimetière parisien de Pantin. Les dates conviendraient à un frère ou un cousin de Raoul ; aucun lien n’est encore établi.",
   "Les registres de la communauté d’Oran des années 1830 et 1840. {{d100|L’acte de décès de Messaoud MÉDIONI}}, en 1851, le dit « rabbin » : le titre lui-même est donc documenté ; ce qui manque, c’est où il officiait et dans quelle synagogue. Le rabbin du consistoire dans les années 1850 était Lazare COHEN : Messaoud était donc sans doute un rabbin de communauté ou un juge, et non le grand rabbin.",
@@ -35402,8 +35402,8 @@ const MISSING={
   "Les enfants d’Abraham EL MÉDIONI et d’Esther BEN OLLIEL à Oran. L’index de l’ANOM montre des naissances EL MÉDIONI à Oran entre 1889 et 1905, et nous n’avons pas encore lu les actes.",
   "Qui était Makhlouf EL MÉDIONI, négociant au 14 rue d’Austerlitz à Oran, âgé de vingt-neuf ans en 1890, et s’il était lui aussi un fils de Joseph.",
   "Si Joseph EL MÉDIONI a eu deux épouses : Rachel GABISSON, qu’il épouse en 1852 et qui vit encore en 1888, et Farhi BENICHOU, que l’acte de 1861 appelle son épouse.",
-  "Si Nessim EL MÉDIONI, vers 1818-1883, et Malionna MÉDIONI, vers 1805-1875, sont bien le frère et la sœur de Joseph, donc les enfants du rabbin Messaoud. C’est ce que dit l’arbre de Jean Carcassonne, et nous n’en avons pas d’acte.",
-  "Quel jour de juillet 1863 Joseph EL MÉDIONI est mort : le 23 d’après l’acte de mariage de son fils, le 28 d’après l’arbre de Jean Carcassonne. L’acte de décès lui-même, Oran 1863, tranchera."
+  "Si Nessim EL MÉDIONI, vers 1818-1883, et Malionna MÉDIONI, vers 1805-1875, sont bien le frère et la sœur de Joseph, donc les enfants du rabbin Messaoud. C’est ce que dit l’arbre de Jean CARCASSONNE, et nous n’en avons pas d’acte.",
+  "Quel jour de juillet 1863 Joseph EL MÉDIONI est mort : le 23 d’après l’acte de mariage de son fils, le 28 d’après l’arbre de Jean CARCASSONNE. L’acte de décès lui-même, Oran 1863, tranchera."
  ]
 };
 const NTR={};
