@@ -243,7 +243,8 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
 .edline.full{color:#7a3b1d;background:#fbf1e6}
 
 .card.fold{align-items:center;justify-content:center;border-style:dashed;color:var(--ink2);font-size:14px;background:var(--paper2,transparent)}
-#focusbar{position:absolute;z-index:29;top:calc(8px + env(safe-area-inset-top));inset-inline-start:50%;transform:translateX(-50%);display:none;gap:8px;align-items:center;max-width:92vw}
+#focusbar{position:fixed;z-index:29;bottom:calc(114px + env(safe-area-inset-bottom));left:50%;width:max-content;transform:translateX(-50%);display:none;gap:8px;align-items:center;max-width:92vw}
+#focusbar .btn{white-space:nowrap;flex:none}
 #focusbar .who{font-size:13.5px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #dav img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
 
