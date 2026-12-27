@@ -1,6 +1,6 @@
 # Sources
 
-246 records. This file is written by the script that builds the site.
+245 records. This file is written by the script that builds the site.
 
 | | Record | Date | People | Kept at | Certainty | Scan |
 |---|---|---|---|---|---|---|
@@ -143,7 +143,6 @@
 | d143 | The matches the site offered our tree, 26 December 2026 | 2026 | Zahra MEDIONI, Farget MEDIONI, Hanna MEDIONI, Zaharah COHEN, David MEDIONI, Abraham MEDIONI, Abraham MEDIONI, Esther MEDIONI, Eliaou Isaac MEDIONI, Chaloum MEDIONI, Esther MEDIONI, Rachel MEDIONI, Israël MEDIONI, Joseph MEDIONI, Esther SAYAC, Messaoud MEDIONI | MyHeritage: matches to trees on Geni and Filae | Likely |  |
 | d144 | Where the date “before 1755” for Moise SAYAC comes from | 2026 | Moise SAYAC, Messaouda, Zahra SAYAG | Geneanet: four trees of Algerian Jewish families | Likely |  |
 | d145 | Marriage record: Maklouf LASRY and Zahra EL MEDIONI, Misserghin 1877, act 1 | 1877-02-14 | Zahra MEDIONI, Maklouf LASRY, Chaloum MEDIONI, Esther SAYAC | [ANOM, reel 000850, images 353 and 354](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/02750acf592d573486d3cad5612e584c>) | Documented | [1](scans/misserghin-1877-1-lasry-medioni-acte-1.jpg) [2](scans/misserghin-1877-1-lasry-medioni-acte-2.jpg) [3](scans/misserghin-1877-1-lasry-medioni-acte-3.jpg) [4](scans/misserghin-1877-1-lasry-medioni-page.jpg) |
-| d146 | “Mort pour la France” card: Isaac MEDIONI, 1918 | 1918-09-24 | Isaac MEDIONI | [Mémoire des hommes, through the pierrebenoliel tree on Geneanet, document 192904](<https://en.geneanet.org/archives/actes/actesenligne/192904>) | Documented | [1](scans/mpf-1918-isaac-medioni.jpg) |
 | d147 | Jacob MEDIONI’s name on the Ring of Remembrance at Notre-Dame-de-Lorette | 2026 | Jacob MEDIONI, Farhi TEBOUL | [Geneanet, cemeteries and memorials, record 4014831](<https://www.geneanet.org/cimetieres/view/4014831/persons/>) | Documented |  |
 | d148 | Birth record: Joseph MEDIONI, Misserghin 1877 | 1877-12-22 | Joseph MEDIONI, Eliaou MEDIONI, Rachel TOUBOUL | [ANOM, reel 00S255, image 469](<https://recherche-bases-anom.culture.gouv.fr/iiif/ETAT_CIVIL%2FETAT_CIVIL%2FALGERIE%2F00S255%2FDAFANCAOM02_ALGEC00S255_0469.jpg/full/2171,/0/default.jpg>) | Documented | [1](scans/anom-d148-acte.jpg) [2](scans/anom-d148-page.jpg) |
 | d149 | Death record: Isaac COHEN, born at Jerusalem, Oran 1877 | 1877-11-13 | Isaac COHEN, Hanna TOUBOUL, Libe COHEN, Sara COHEN | [ANOM, reel 00S156, image 027](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/c44941ba8a0f69c219ad524a8f30e3f8>) | Documented | [1](scans/anom-d149-acte.jpg) [2](scans/anom-d149-page.jpg) |

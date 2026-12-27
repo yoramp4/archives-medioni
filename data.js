@@ -1261,9 +1261,9 @@ const DOCS=[
    "en": "Act no. 37, birth of 20 June. In the year 1889, on 22 June at four in the afternoon, before us THOMANN Georges, mayor of the commune of Misserghin, arrondissement and department of Oran, acting as registrar, appeared MÉDIONI Eliaou, merchant, aged thirty-nine, living at Misserghin, who presented to us a male child that he told us was born on 20 June at five in the morning at his home in Misserghin, the lawful son of MÉDIONI Eliaou and of TOUBOUL Rachel, his wife, of no trade, living with him, and to which child the declarant stated he gave the first name Jacob. The declaration and presentation were made in the presence of GOMEZ François, wigmaker, aged forty-four, and of VIELLE François, clerk, aged fifty-five, both living in this commune. The act was read to the declarant and the witnesses, who signed it with us having been asked to."
   },
   "note": {
-   "he": "הקריאה המלאה, מתוך צילום התעודה עצמה, מחליפה קריאה חלקית. האב נקרא כאן MÉDIONI ולא EL MEDIONI, והוא סוחר בן שלושים ותשע, מה שמעמיד את לידתו בערך ב-1850, כמו שכבר ידענו. העד השני, VIELLE François, מופיע כעד גם בתעודות אחרות של Misserghin באותן שנים, והוא שכן ולא קרוב. בשולי התעודה אין שום הערה מאוחרת, לא נישואים ולא מוות, אף ש-Jacob נהרג ב-1915. למטה משמאל, במקום שבו חותם המצהיר, יש חתימה בכתב יד שנראה עברי, כנראה של Eliaou; עוד לא פענחנו אותה. חתמו המצהיר, שני העדים וראש העיר. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "La lecture complète, faite sur l’image de l’acte, remplace une lecture partielle. Le père y est écrit MÉDIONI et non EL MEDIONI, négociant, âgé de trente-neuf ans, ce qui place sa naissance vers 1850, comme nous le savions. Le second témoin, VIELLE François, se retrouve comme témoin dans d’autres actes de Misserghin des mêmes années : un voisin, non un parent. Aucune mention marginale postérieure, ni mariage ni décès, bien que Jacob ait été tué en 1915. En bas à gauche, là où signe le déclarant, une signature qui paraît en cursive hébraïque, sans doute celle d’Eliaou ; nous ne l’avons pas encore déchiffrée. Ont signé le comparant, les deux témoins et le maire. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The full reading, taken from the image of the act itself, replaces a partial one. The father is written MÉDIONI here and not EL MEDIONI, a merchant aged thirty-nine, which places his birth about 1850, as we already knew. The second witness, VIELLE François, appears as a witness in other Misserghin acts of the same years: a neighbour, not a relative. There is no later marginal note, neither marriage nor death, although Jacob was killed in 1915. At the foot on the left, where the declarant signs, stands a signature that looks like cursive Hebrew, probably Eliaou’s; we have not deciphered it yet. The declarant, the two witnesses and the mayor signed. Image: ANOM, the French overseas archives."
+   "he": "הקריאה המלאה, מתוך צילום התעודה עצמה, מחליפה קריאה חלקית. האב נקרא כאן MÉDIONI ולא EL MEDIONI, והוא סוחר בן שלושים ותשע, מה שמעמיד את לידתו בערך ב-1850, כמו שכבר ידענו. העד השני, VIELLE François, מופיע כעד גם בתעודות אחרות של Misserghin באותן שנים, והוא שכן ולא קרוב. בשולי התעודה אין שום הערה מאוחרת, לא נישואים ולא מוות, אף ש-Jacob נהרג ב-1915. למטה משמאל, במקום שבו חותם המצהיר, יש חתימה בכתב יד שנראה עברי, כנראה של Eliaou; עוד לא פענחנו אותה. חתמו המצהיר, שני העדים וראש העיר. אלא שבתעודות של 1887 ושל 1897 נכתב שהמצהיר הצהיר שאינו יודע לחתום, ולכן הייחוס עדיין אינו ודאי. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "La lecture complète, faite sur l’image de l’acte, remplace une lecture partielle. Le père y est écrit MÉDIONI et non EL MEDIONI, négociant, âgé de trente-neuf ans, ce qui place sa naissance vers 1850, comme nous le savions. Le second témoin, VIELLE François, se retrouve comme témoin dans d’autres actes de Misserghin des mêmes années : un voisin, non un parent. Aucune mention marginale postérieure, ni mariage ni décès, bien que Jacob ait été tué en 1915. En bas à gauche, là où signe le déclarant, une signature qui paraît en cursive hébraïque, sans doute celle d’Eliaou ; nous ne l’avons pas encore déchiffrée. Ont signé le comparant, les deux témoins et le maire. Les actes de 1887 et de 1897 portent cependant que le déclarant a certifié ne savoir signer, de sorte que l’attribution reste incertaine. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The full reading, taken from the image of the act itself, replaces a partial one. The father is written MÉDIONI here and not EL MEDIONI, a merchant aged thirty-nine, which places his birth about 1850, as we already knew. The second witness, VIELLE François, appears as a witness in other Misserghin acts of the same years: a neighbour, not a relative. There is no later marginal note, neither marriage nor death, although Jacob was killed in 1915. At the foot on the left, where the declarant signs, stands a signature that looks like cursive Hebrew, probably Eliaou’s; we have not deciphered it yet. The declarant, the two witnesses and the mayor signed. The acts of 1887 and 1897, however, both record that the declarant certified he could not sign, so the attribution is not certain. Image: ANOM, the French overseas archives."
   }
  },
  {
@@ -5246,46 +5246,6 @@ const DOCS=[
   "pid": "misserghin"
  },
  {
-  "id": "d146",
-  "kind": "militaire",
-  "conf": "documented",
-  "date": "1918-09-24",
-  "place": {
-   "he": "Glennes",
-   "en": "Glennes",
-   "fr": "Glennes"
-  },
-  "repo": {
-   "he": "Mémoire des hommes, דרך העץ של pierrebenoliel ב-Geneanet, מסמך 192904",
-   "en": "Mémoire des hommes, through the pierrebenoliel tree on Geneanet, document 192904",
-   "fr": "Mémoire des hommes, via l’arbre de pierrebenoliel sur Geneanet, document 192904"
-  },
-  "url": "https://en.geneanet.org/archives/actes/actesenligne/192904",
-  "img": [
-   "scans/mpf-1918-isaac-medioni.jpg"
-  ],
-  "credit": "Mémoire des hommes (SGA) / Geneanet, pierrebenoliel",
-  "title": {
-   "he": "כרטיס \"מת למען צרפת\": Isaac MEDIONI, 1918",
-   "en": "“Mort pour la France” card: Isaac MEDIONI, 1918",
-   "fr": "Fiche « Mort pour la France » : Isaac MEDIONI, 1918"
-  },
-  "transcript": {
-   "he": "החלק שממלא הגדוד: שם MÉDIONI, שם פרטי Isaac, דרגה חייל מן השורה, יחידה הגדוד השלישי בִּיס של הזואבים. מספר 13503 ביחידה, מחזור 1915, ומספר 3194 בלשכת הגיוס של אוראן. מת למען צרפת ב-24 בספטמבר 1918 ב-Glennes, ובסוגריים כתוב המחוז Marne. סוג המוות: נהרג בידי האויב. נולד ב-24 בספטמבר 1895 ב-Bou-Tlélis, Lourmel, מחוז אוראן.",
-   "en": "The part filled in by the regiment: surname MÉDIONI, first name Isaac, rank private, unit the 3rd bis regiment of zouaves. Number 13503 in the regiment, class 1915, and number 3194 at the Oran recruiting office. Died for France on 24 September 1918 at Glennes, with the department written in brackets as Marne. Manner of death: killed by the enemy. Born 24 September 1895 at Bou-Tlélis, Lourmel, department of Oran.",
-   "fr": "La partie remplie par le corps : nom MÉDIONI, prénom Isaac, grade soldat de 2e classe, corps 3e bis de zouaves. N° 13503 au corps, classe 1915, et n° 3194 au recrutement d’Oran. Mort pour la France le 24 septembre 1918 à Glennes, le département porté entre parenthèses étant la Marne. Genre de mort : tué à l’ennemi. Né le 24 septembre 1895 à Bou-Tlélis, Lourmel, département d’Oran."
-  },
-  "note": {
-   "he": "הכרטיס הזה הוא המקור השני לתאריך הפטירה, 24 בספטמבר, ולכן אפשר לסגור את השאלה: הוא נפל בספטמבר ולא בנובמבר, ומה שכתוב ב-MémorialGenWeb שגוי. תאריך הלידה שעל הכרטיס, 24 בספטמבר 1895, הועתק בטעות משורת הפטירה: התעודה אומרת 23 בנובמבר 1895. שם המקום נכתב Glennes, והמחוז שבסוגריים, Marne, כנראה שגוי: Glennes נמצאת ב-Aisne, עשרים קילומטר מ-Cormicy שבה נקבר. הכרטיס נמצא בתוך עץ של אדם אחר ב-Geneanet. צילום: Mémoire des hommes, משרד ההגנה של צרפת.",
-   "en": "This card is the second source for the date of death, 24 September, so the question can be closed: he fell in September and not in November, and MémorialGenWeb is wrong. The birth date on the card, 24 September 1895, was copied by mistake from the line above: the record says 23 November 1895. The place is written Glennes, and the department in brackets, Marne, is probably wrong: Glennes lies in the Aisne, twenty kilometres from Cormicy where he is buried. The card sat inside another person’s tree on Geneanet, in a section we had not been looking at. Image: Mémoire des hommes, the French ministry of defence.",
-   "fr": "Cette fiche est la seconde source pour la date du décès, le 24 septembre : la question est donc tranchée, il est tombé en septembre et non en novembre, et MémorialGenWeb se trompe. La date de naissance portée sur la fiche, 24 septembre 1895, a été recopiée par erreur de la ligne du dessus : l’acte dit 23 novembre 1895. Le lieu est écrit Glennes, et le département entre parenthèses, la Marne, est sans doute faux : Glennes est dans l’Aisne, à vingt kilomètres de Cormicy où il est enterré. Image : Mémoire des hommes, ministère des Armées."
-  },
-  "people": [
-   "ism"
-  ],
-  "pid": "glennes"
- },
- {
   "id": "d147",
   "kind": "tombe",
   "conf": "documented",
@@ -6644,9 +6604,9 @@ const DOCS=[
    "fr": "Acte de décès : Hana TOUBOUL, veuve de Nathan SAYAC, Oran 1858"
   },
   "transcript": {
-   "he": "ב-18 באוקטובר 1858 התייצבו בעיריית אוראן Joseph SAYAC, בן ארבעים ואחת, פועל יומי, הגר ברחוב Zurich, ו-Moise SAYAC, בן שלושים ושמונה, סבל, הגר במבוי Quatre Bras, בן דודו של הראשון, והודיעו ש-Hana TOUBOUL, ילידת אוראן, בת שמונים ושלוש, אלמנתו של Nathan SAYAC, נפטרה אתמול, 17 באוקטובר, בשלוש אחר הצהריים, בבית בנה ברחוב Zurich. היא בתם של המנוח Moise TOUBOUL ושל המנוחה Farhi TOUBOUL.",
-   "en": "On 18 October 1858 there appeared at the town hall of Oran Joseph SAYAC, forty-one, a day labourer, living in rue de Zurich, and Moise SAYAC, thirty-eight, a porter, living in the impasse des Quatre Bras, first cousin of the first, who declared that Hana TOUBOUL, born at Oran, eighty-three, widow of Nathan SAYAC, died yesterday, 17 October, at three in the afternoon, at her son’s home in rue de Zurich. She is the daughter of the late Moise TOUBOUL and the late Farhi TOUBOUL.",
-   "fr": "Le 18 octobre 1858 ont comparu à la mairie d’Oran Joseph SAYAC, quarante et un ans, journalier, demeurant rue de Zurich, et Moise SAYAC, trente-huit ans, portefaix, demeurant impasse des Quatre Bras, cousin germain du premier, qui ont déclaré que Hana TOUBOUL, née à Oran, quatre-vingt-trois ans, veuve de Nathan SAYAC, est décédée hier, 17 octobre, à trois heures du soir, au domicile de son fils, rue de Zurich. Elle est fille de feu Moise TOUBOUL et de feue Farhi TOUBOUL."
+   "he": "ב-18 באוקטובר 1858 התייצבו בעיריית אוראן Joseph SAYAC, בן ארבעים ואחת, פועל יומי, הגר ברחוב Zurich, \"בנה של הנפטרת\", ו-Moise SAYAC, בן שלושים ושמונה, סבל, הגר במבוי Quatre Bras, בן דודו של הראשון, והודיעו ש-Hana TOUBOUL, ילידת אוראן, בת שמונים ושלוש, אלמנתו של Nathan SAYAC, נפטרה אתמול, 17 באוקטובר, בשלוש אחר הצהריים, בבית בנה ברחוב Zurich. היא בתם של המנוח Moise TOUBOUL ושל המנוחה Farhi TOUBOUL.",
+   "en": "On 18 October 1858 there appeared at the town hall of Oran Joseph SAYAC, forty-one, a day labourer, living in rue de Zurich, \"son of the deceased\", and Moise SAYAC, thirty-eight, a porter, living in the impasse des Quatre Bras, first cousin of the first, who declared that Hana TOUBOUL, born at Oran, eighty-three, widow of Nathan SAYAC, died yesterday, 17 October, at three in the afternoon, at her son’s home in rue de Zurich. She is the daughter of the late Moise TOUBOUL and the late Farhi TOUBOUL.",
+   "fr": "Le 18 octobre 1858 ont comparu à la mairie d’Oran Joseph SAYAC, quarante et un ans, journalier, demeurant rue de Zurich, « fils de la défunte », et Moise SAYAC, trente-huit ans, portefaix, demeurant impasse des Quatre Bras, cousin germain du premier, qui ont déclaré que Hana TOUBOUL, née à Oran, quatre-vingt-trois ans, veuve de Nathan SAYAC, est décédée hier, 17 octobre, à trois heures du soir, au domicile de son fils, rue de Zurich. Elle est fille de feu Moise TOUBOUL et de feue Farhi TOUBOUL."
   },
   "note": {
    "he": "התעודה מוסיפה דור שלם: הוריה של Hana, Moise TOUBOUL ו-Farhi TOUBOUL, הם האנשים הרחוקים ביותר בעץ מצד זה. היא גם מראה ש-Nathan SAYAC כבר נפטר באוקטובר 1858, ונותנת לה בן, Joseph SAYAC, יליד 1817 בערך. ששמות שני בני הזוג זהים לאלה שבתעודת הפטירה של Esther SAYAC מ-1891, ושהיא גרה באותו רחוב Zurich שבו נולד נכדה Eliaou ב-1851, מאשרים שזו אמה של Esther. הגיל שמונים ושלוש כנראה מופרז: הוא היה עושה אותה בת חמישים ושלוש בלידת Esther. צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -8204,9 +8164,9 @@ const DOCS=[
    "fr": "MÉDIONI Isaac, soldat de 2e classe, 3e bis de zouaves, n° 15503 au corps, classe 1915/1914, matricule 3194 au recrutement d’Oran. « Mort pour la France le 24 septembre 1918 à Glennes (Marne) ». Genre de mort : « tué à l’ennemi ». « Né le 24 septembre 1895 à Ben Helis Lourmel, département d’Oran ». Acte transcrit le 31 décembre 1919 à la commune mixte de Misserghin."
   },
   "note": {
-   "he": "הכרטיס סוגר שתי שאלות פתוחות. התאריך הוא 24 בספטמבר 1918, כמו בפנקס של Misserghin ובפנקס בית הקברות, ולא נובמבר. המקום הוא Glennes: הפקיד כתב בסוגריים Marne, אך מסד הנתונים של הצבא מציב את Glennes ב-Aisne, מחוז 02, והיא אכן שם, כשלושים קילומטרים מ-Cormicy שבה הוא קבור. תאריך הלידה שבכרטיס, 24 בספטמבר 1895, חוזר על יום מותו; תעודת הלידה שלו נותנת 23 בנובמבר 1895. צילום: Mémoire des hommes, משרד ההגנה של צרפת.",
-   "en": "The card closes two open questions. The date is 24 September 1918, as in the Misserghin register and the cemetery register, and not November. The place is Glennes: the clerk wrote Marne in brackets, but the army’s database places Glennes in the Aisne, department 02, and that is where it is, some thirty kilometres from Cormicy where he lies. The birth date on the card, 24 September 1895, repeats the day of his death; his birth record gives 23 November 1895. Image: Mémoire des hommes, the French ministry of defence.",
-   "fr": "La fiche referme deux questions ouvertes. La date est le 24 septembre 1918, comme dans le registre de Misserghin et celui du cimetière, et non novembre. Le lieu est Glennes : le clerc a écrit Marne entre parenthèses, mais la base de l’armée place Glennes dans l’Aisne, département 02, et c’est bien là qu’elle se trouve, à une trentaine de kilomètres de Cormicy où il repose. La date de naissance de la fiche, le 24 septembre 1895, répète le jour de sa mort ; son acte de naissance donne le 23 novembre 1895. Image : Mémoire des hommes, ministère des Armées."
+   "he": "הכרטיס סוגר שתי שאלות פתוחות. התאריך הוא 24 בספטמבר 1918, כמו בפנקס של Misserghin ובפנקס בית הקברות, ולא נובמבר. המקום הוא Glennes: הפקיד כתב בסוגריים Marne, אך מסד הנתונים של הצבא מציב את Glennes ב-Aisne, מחוז 02, והיא אכן שם, כשלושים קילומטרים מ-Cormicy שבה הוא קבור. תאריך הלידה שבכרטיס, 24 בספטמבר 1895, חוזר על יום מותו; תעודת הלידה שלו נותנת 23 בנובמבר 1895. אותו כרטיס נמצא גם ב-Geneanet, בעץ של pierrebenoliel, מסמך 192904. צילום: Mémoire des hommes, משרד ההגנה של צרפת.",
+   "en": "The card closes two open questions. The date is 24 September 1918, as in the Misserghin register and the cemetery register, and not November. The place is Glennes: the clerk wrote Marne in brackets, but the army’s database places Glennes in the Aisne, department 02, and that is where it is, some thirty kilometres from Cormicy where he lies. The birth date on the card, 24 September 1895, repeats the day of his death; his birth record gives 23 November 1895. The same card is also on Geneanet, in the pierrebenoliel tree, document 192904. Image: Mémoire des hommes, the French ministry of defence.",
+   "fr": "La fiche referme deux questions ouvertes. La date est le 24 septembre 1918, comme dans le registre de Misserghin et celui du cimetière, et non novembre. Le lieu est Glennes : le clerc a écrit Marne entre parenthèses, mais la base de l’armée place Glennes dans l’Aisne, département 02, et c’est bien là qu’elle se trouve, à une trentaine de kilomètres de Cormicy où il repose. La date de naissance de la fiche, le 24 septembre 1895, répète le jour de sa mort ; son acte de naissance donne le 23 novembre 1895. La même fiche figure aussi sur Geneanet, dans l’arbre pierrebenoliel, document 192904. Image : Mémoire des hommes, ministère des Armées."
   },
   "people": [
    "ism"
@@ -10369,22 +10329,22 @@ const PEOPLE=[
     "d230"
    ],
    [
-    "d234"
-   ],
-   [
-    "d220"
-   ],
-   [
     "d109"
-   ],
-   [
-    "d111"
    ],
    [
     "d110"
    ],
    [
+    "d111"
+   ],
+   [
     "d122"
+   ],
+   [
+    "d220"
+   ],
+   [
+    "d234"
    ]
   ],
   "ext": [
@@ -10403,14 +10363,14 @@ const PEOPLE=[
    "d49",
    "d50",
    "d51",
-   "d234",
    "d1",
-   "d220",
    "d109",
-   "d111",
-   "d230",
    "d110",
-   "d122"
+   "d111",
+   "d122",
+   "d220",
+   "d230",
+   "d234"
   ]
  },
  {
@@ -10492,16 +10452,16 @@ const PEOPLE=[
     "d109"
    ],
    [
-    "d111"
-   ],
-   [
-    "d230"
-   ],
-   [
     "d110"
    ],
    [
+    "d111"
+   ],
+   [
     "d122"
+   ],
+   [
+    "d230"
    ]
   ],
   "ext": [
@@ -10519,14 +10479,14 @@ const PEOPLE=[
    "d12",
    "d14",
    "d15",
-   "d151",
    "d1",
    "d109",
-   "d111",
-   "d230",
    "d110",
+   "d111",
    "d122",
-   "d143"
+   "d143",
+   "d151",
+   "d230"
   ]
  },
  {
@@ -10662,25 +10622,25 @@ const PEOPLE=[
     "d73"
    ],
    [
-    "d163"
+    "d114"
    ],
    [
     "d148"
    ],
    [
+    "d159"
+   ],
+   [
     "d162"
    ],
    [
-    "d114"
-   ],
-   [
-    "d165"
+    "d163"
    ],
    [
     "d164"
    ],
    [
-    "d159"
+    "d165"
    ],
    [
     "d167"
@@ -10727,15 +10687,15 @@ const PEOPLE=[
    "d107",
    "d72",
    "d73",
-   "d163",
-   "d148",
-   "d162",
-   "d114",
-   "d165",
-   "d164",
-   "d159",
-   "d167",
    "d1",
+   "d114",
+   "d148",
+   "d159",
+   "d162",
+   "d163",
+   "d164",
+   "d165",
+   "d167",
    "d219",
    "d231",
    "d232",
@@ -10953,9 +10913,9 @@ const PEOPLE=[
    "d116",
    "d121",
    "d2",
-   "d236",
    "d143",
-   "d235"
+   "d235",
+   "d236"
   ],
   "ext": [
    [
@@ -11140,8 +11100,8 @@ const PEOPLE=[
    "d78",
    "d121",
    "d1",
-   "d236",
-   "d235"
+   "d235",
+   "d236"
   ],
   "photo": "photos/alice-aziza-portrait.jpg",
   "burial": {
@@ -11363,6 +11323,9 @@ const PEOPLE=[
     "d168"
    ],
    [
+    "d55"
+   ],
+   [
     "d130"
    ],
    [
@@ -11370,9 +11333,6 @@ const PEOPLE=[
    ],
    [
     "d163"
-   ],
-   [
-    "d55"
    ],
    [
     "d230"
@@ -11402,10 +11362,12 @@ const PEOPLE=[
    "d104",
    "d126",
    "d168",
+   "d55",
    "d130",
    "d145",
    "d163",
-   "d55",
+   "d213",
+   "d214",
    "d230"
   ],
   "parents": [
@@ -11535,13 +11497,13 @@ const PEOPLE=[
     "d91"
    ],
    [
-    "d178"
+    "d55"
    ],
    [
     "d145"
    ],
    [
-    "d55"
+    "d178"
    ],
    [
     "d230"
@@ -11566,11 +11528,11 @@ const PEOPLE=[
    "d102",
    "d126",
    "d168",
-   "d178",
-   "d145",
    "d55",
-   "d230",
-   "d143"
+   "d143",
+   "d145",
+   "d178",
+   "d230"
   ],
   "parents": [
    "nsy",
@@ -11842,7 +11804,8 @@ const PEOPLE=[
    "d34",
    "d95",
    "d169",
-   "d170"
+   "d170",
+   "d212"
   ]
  },
  {
@@ -12288,9 +12251,9 @@ const PEOPLE=[
    "d96",
    "d97",
    "d123",
-   "d181",
    "d175",
-   "d176"
+   "d176",
+   "d181"
   ]
  },
  {
@@ -12406,9 +12369,9 @@ const PEOPLE=[
    "d95",
    "d123",
    "d10",
-   "d181",
    "d175",
-   "d176"
+   "d176",
+   "d181"
   ],
   "src": [
    [
@@ -13179,8 +13142,8 @@ const PEOPLE=[
   "docs": [
    "d56",
    "d123",
-   "d134",
-   "d118"
+   "d118",
+   "d134"
   ],
   "f": {
    "he": [
@@ -13255,10 +13218,10 @@ const PEOPLE=[
     "d92"
    ],
    [
-    "d134"
+    "d118"
    ],
    [
-    "d118"
+    "d134"
    ]
   ],
   "ext": [
@@ -13503,23 +13466,15 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "24 בספטמבר 1918, Glennes, נהרג בקרב"
+     "24 בספטמבר 1918 ב-Glennes שב-Aisne, \"tué à l’ennemi\", שבעה שבועות לפני סוף המלחמה"
     ],
     [
      "רישום הפטירה",
      "31 בדצמבר 1919, Misserghin, מעשה 149"
     ],
     [
-     "המסמך הצבאי",
-     "כרטיס \"מת למען צרפת\" מאשר את ה-24 בספטמבר 1918"
-    ],
-    [
      "בצבא",
      "טוראי שני בגדוד 3e bis de Zouaves, מספר 15503 בגדוד, מחזור 1915, מספר 3194 בלשכת הגיוס של אוראן"
-    ],
-    [
-     "נפילתו",
-     "24 בספטמבר 1918 ב-Glennes שב-Aisne, \"tué à l’ennemi\", שבעה שבועות לפני סוף המלחמה"
     ]
    ],
    "en": [
@@ -13537,23 +13492,15 @@ const PEOPLE=[
     ],
     [
      "Died",
-     "24 September 1918, Glennes, killed by the enemy"
+     "24 September 1918 at Glennes in the Aisne, \"tué à l’ennemi\", seven weeks before the war ended"
     ],
     [
      "Death entered",
      "31 December 1919, Misserghin, act 149"
     ],
     [
-     "The military paper",
-     "His “Mort pour la France” card confirms 24 September 1918"
-    ],
-    [
      "In the army",
      "A second-class soldier of the 3e bis de Zouaves, number 15503 in the regiment, class 1915, number 3194 at the Oran recruiting office"
-    ],
-    [
-     "Killed",
-     "24 September 1918 at Glennes in the Aisne, \"tué à l’ennemi\", seven weeks before the war ended"
     ]
    ],
    "fr": [
@@ -13571,23 +13518,15 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "24 septembre 1918, Glennes, tué à l’ennemi"
+     "24 septembre 1918 à Glennes, dans l’Aisne, « tué à l’ennemi », sept semaines avant la fin de la guerre"
     ],
     [
      "Transcription",
      "31 décembre 1919, Misserghin, acte 149"
     ],
     [
-     "Le document militaire",
-     "Sa fiche « Mort pour la France » confirme le 24 septembre 1918"
-    ],
-    [
      "Au régiment",
      "Soldat de 2e classe au 3e bis de zouaves, n° 15503 au corps, classe 1915, matricule 3194 au recrutement d’Oran"
-    ],
-    [
-     "Mort au combat",
-     "Le 24 septembre 1918 à Glennes, dans l’Aisne, « tué à l’ennemi », sept semaines avant la fin de la guerre"
     ]
    ]
   },
@@ -13613,9 +13552,6 @@ const PEOPLE=[
     "d111"
    ],
    [
-    "d146"
-   ],
-   [
     "d179"
    ],
    [
@@ -13637,10 +13573,9 @@ const PEOPLE=[
    "d108",
    "d109",
    "d111",
-   "d146",
-   "d216",
+   "d121",
    "d179",
-   "d121"
+   "d216"
   ],
   "burial": {
    "town": {
@@ -13783,9 +13718,9 @@ const PEOPLE=[
    "d49",
    "d50",
    "d51",
-   "d234",
    "d220",
-   "d230"
+   "d230",
+   "d234"
   ]
  },
  {
@@ -13906,7 +13841,8 @@ const PEOPLE=[
    "erb"
   ],
   "docs": [
-   "d50"
+   "d50",
+   "d143"
   ],
   "f": {
    "he": [
@@ -13937,6 +13873,9 @@ const PEOPLE=[
    [
     "d50",
     ""
+   ],
+   [
+    "d143"
    ]
   ]
  },
@@ -13957,10 +13896,10 @@ const PEOPLE=[
   "docs": [
    "d51",
    "d220",
-   "d240",
+   "d238",
    "d239",
-   "d242",
-   "d238"
+   "d240",
+   "d242"
   ],
   "f": {
    "he": [
@@ -14008,16 +13947,16 @@ const PEOPLE=[
     "d220"
    ],
    [
-    "d240"
+    "d238"
    ],
    [
     "d239"
    ],
    [
-    "d242"
+    "d240"
    ],
    [
-    "d238"
+    "d242"
    ]
   ]
  },
@@ -14034,10 +13973,10 @@ const PEOPLE=[
   "docs": [
    "d51",
    "d220",
-   "d240",
+   "d238",
    "d239",
-   "d242",
-   "d238"
+   "d240",
+   "d242"
   ],
   "f": {
    "he": [
@@ -14100,10 +14039,10 @@ const PEOPLE=[
     "d220"
    ],
    [
-    "d240"
+    "d239"
    ],
    [
-    "d239"
+    "d240"
    ],
    [
     "d242"
@@ -14251,9 +14190,6 @@ const PEOPLE=[
     "d211"
    ],
    [
-    "d181"
-   ],
-   [
     "d171"
    ],
    [
@@ -14261,6 +14197,9 @@ const PEOPLE=[
    ],
    [
     "d176"
+   ],
+   [
+    "d181"
    ],
    [
     "d229"
@@ -14274,12 +14213,12 @@ const PEOPLE=[
   ],
   "docs": [
    "d47",
-   "d181",
    "d171",
-   "d210",
-   "d211",
    "d175",
    "d176",
+   "d181",
+   "d210",
+   "d211",
    "d229"
   ],
   "parents": [
@@ -14337,10 +14276,10 @@ const PEOPLE=[
     "d211"
    ],
    [
-    "d181"
+    "d171"
    ],
    [
-    "d171"
+    "d181"
    ],
    [
     "d229"
@@ -14354,8 +14293,8 @@ const PEOPLE=[
   ],
   "docs": [
    "d47",
-   "d181",
    "d171",
+   "d181",
    "d210",
    "d211",
    "d229"
@@ -14420,10 +14359,10 @@ const PEOPLE=[
   "docs": [
    "d88",
    "d177",
-   "d224",
    "d222",
-   "d228",
-   "d225"
+   "d224",
+   "d225",
+   "d228"
   ],
   "src": [
    [
@@ -14433,16 +14372,16 @@ const PEOPLE=[
     "d177"
    ],
    [
-    "d224"
-   ],
-   [
     "d222"
    ],
    [
-    "d228"
+    "d224"
    ],
    [
     "d225"
+   ],
+   [
+    "d228"
    ]
   ]
  },
@@ -14534,8 +14473,8 @@ const PEOPLE=[
   ],
   "docs": [
    "d177",
-   "d226",
-   "d224"
+   "d224",
+   "d226"
   ]
  },
  {
@@ -14639,19 +14578,19 @@ const PEOPLE=[
     "d232"
    ],
    [
-    "d161"
+    "d110"
    ],
    [
     "d160"
+   ],
+   [
+    "d161"
    ],
    [
     "d166"
    ],
    [
     "d220"
-   ],
-   [
-    "d110"
    ]
   ],
   "ext": [
@@ -14668,13 +14607,13 @@ const PEOPLE=[
    "d40",
    "d42",
    "d87",
-   "d161",
+   "d110",
    "d160",
+   "d161",
    "d166",
    "d220",
-   "d232",
    "d230",
-   "d110"
+   "d232"
   ],
   "children": [
    "esm",
@@ -15408,11 +15347,11 @@ const PEOPLE=[
   "docs": [
    "d55",
    "d168",
+   "d143",
    "d172",
    "d173",
    "d201",
-   "d202",
-   "d143"
+   "d202"
   ],
   "spouse": [
    "sbd"
@@ -15978,17 +15917,17 @@ const PEOPLE=[
     "https://deces.matchid.io/id/JoX-ifwyjLw9"
    ]
   ],
+  "docs": [
+   "d139",
+   "d221"
+  ],
   "src": [
    [
-    "d221"
+    "d139"
    ],
    [
-    "d139"
+    "d221"
    ]
-  ],
-  "docs": [
-   "d221",
-   "d139"
   ]
  },
  {
@@ -16165,18 +16104,18 @@ const PEOPLE=[
   "children": [],
   "docs": [
    "d96",
-   "d136",
-   "d123"
+   "d123",
+   "d136"
   ],
   "src": [
    [
     "d96"
    ],
    [
-    "d136"
+    "d123"
    ],
    [
-    "d123"
+    "d136"
    ]
   ]
  },
@@ -16511,25 +16450,25 @@ const PEOPLE=[
     "d233"
    ],
    [
-    "d163"
+    "d114"
    ],
    [
     "d148"
    ],
    [
+    "d159"
+   ],
+   [
     "d162"
    ],
    [
-    "d114"
-   ],
-   [
-    "d165"
+    "d163"
    ],
    [
     "d164"
    ],
    [
-    "d159"
+    "d165"
    ],
    [
     "d167"
@@ -16600,13 +16539,13 @@ const PEOPLE=[
    "d30",
    "d36",
    "d93",
-   "d163",
-   "d148",
-   "d162",
    "d114",
-   "d165",
-   "d164",
+   "d148",
    "d159",
+   "d162",
+   "d163",
+   "d164",
+   "d165",
    "d167",
    "d219",
    "d231",
@@ -16635,10 +16574,10 @@ const PEOPLE=[
     "d42"
    ],
    [
-    "d161"
+    "d160"
    ],
    [
-    "d160"
+    "d161"
    ],
    [
     "d166"
@@ -16701,8 +16640,8 @@ const PEOPLE=[
    "d23",
    "d40",
    "d42",
-   "d161",
    "d160",
+   "d161",
    "d166"
   ]
  },
@@ -16718,10 +16657,10 @@ const PEOPLE=[
     "d9"
    ],
    [
-    "d161"
+    "d143"
    ],
    [
-    "d143"
+    "d161"
    ]
   ],
   "ext": [],
@@ -16756,8 +16695,8 @@ const PEOPLE=[
   },
   "docs": [
    "d9",
-   "d161",
-   "d143"
+   "d143",
+   "d161"
   ],
   "spouse": [
    "chb"
@@ -16825,8 +16764,8 @@ const PEOPLE=[
   },
   "docs": [
    "d9",
-   "d161",
-   "d143"
+   "d143",
+   "d161"
   ]
  },
  {
@@ -16976,9 +16915,9 @@ const PEOPLE=[
   "docs": [
    "d20",
    "d107",
+   "d143",
    "d200",
-   "d232",
-   "d143"
+   "d232"
   ],
   "spouse": [
    "mpb"
@@ -17002,10 +16941,10 @@ const PEOPLE=[
     "d182"
    ],
    [
-    "d219"
+    "d143"
    ],
    [
-    "d143"
+    "d219"
    ]
   ],
   "ext": [],
@@ -17065,9 +17004,9 @@ const PEOPLE=[
   "docs": [
    "d21",
    "d67",
-   "d219",
+   "d143",
    "d182",
-   "d143"
+   "d219"
   ],
   "spouse": [
    "ebh"
@@ -17662,11 +17601,11 @@ const PEOPLE=[
    "d44",
    "d45",
    "d46",
+   "d143",
    "d152",
    "d204",
    "d205",
-   "d215",
-   "d143"
+   "d215"
   ],
   "spouse": [
    "ich"
@@ -17786,7 +17725,7 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "23 באפריל 1915, תעלת האיזר, בלגיה, מת למען צרפת"
+     "23 באפריל 1915 בתעלת היזר בבלגיה, \"tué à l’ennemi\", ביום השני של הקרב השני על Ypres"
     ],
     [
      "תיק צבאי",
@@ -17795,10 +17734,6 @@ const PEOPLE=[
     [
      "בצבא",
      "חייל בגדוד 2e bis de Zouaves, הפלוגה השישית, מחזור 1909"
-    ],
-    [
-     "נפילתו",
-     "23 באפריל 1915 בתעלת היזר בבלגיה, \"tué à l’ennemi\", ביום השני של הקרב השני על Ypres"
     ]
    ],
    "en": [
@@ -17812,7 +17747,7 @@ const PEOPLE=[
     ],
     [
      "Died",
-     "23 April 1915, the Yser canal, Belgium, died for France"
+     "23 April 1915 at the Canal de l’Yser in Belgium, \"tué à l’ennemi\", on the second day of the Second Battle of Ypres"
     ],
     [
      "Army file",
@@ -17821,10 +17756,6 @@ const PEOPLE=[
     [
      "In the army",
      "A soldier of the 2e bis de Zouaves, the sixth company, class 1909"
-    ],
-    [
-     "Killed",
-     "23 April 1915 at the Canal de l’Yser in Belgium, \"tué à l’ennemi\", on the second day of the Second Battle of Ypres"
     ]
    ],
    "fr": [
@@ -17838,7 +17769,7 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "23 avril 1915, canal de l’Yser, Belgique, mort pour la France"
+     "23 avril 1915 au canal de l’Yser, en Belgique, « tué à l’ennemi », le deuxième jour de la seconde bataille d’Ypres"
     ],
     [
      "Dossier militaire",
@@ -17847,10 +17778,6 @@ const PEOPLE=[
     [
      "Au régiment",
      "Soldat au 2e bis de zouaves, 6e compagnie, classe 1909"
-    ],
-    [
-     "Mort au combat",
-     "Le 23 avril 1915 au canal de l’Yser, en Belgique, « tué à l’ennemi », le deuxième jour de la seconde bataille d’Ypres"
     ]
    ]
   },
@@ -17944,10 +17871,10 @@ const PEOPLE=[
    "d31",
    "d32",
    "d66",
-   "d199",
-   "d241",
+   "d143",
    "d198",
-   "d143"
+   "d199",
+   "d241"
   ],
   "spouse": [
    "mst"
@@ -18044,9 +17971,9 @@ const PEOPLE=[
   "docs": [
    "d31",
    "d32",
+   "d198",
    "d199",
-   "d241",
-   "d198"
+   "d241"
   ]
  },
  {
@@ -18263,13 +18190,13 @@ const PEOPLE=[
     "d152"
    ],
    [
-    "d241"
-   ],
-   [
     "d219"
    ],
    [
     "d220"
+   ],
+   [
+    "d241"
    ]
   ],
   "docs": [
@@ -18284,13 +18211,13 @@ const PEOPLE=[
    "d46",
    "d152",
    "d204",
-   "d241",
+   "d205",
+   "d215",
    "d219",
    "d220",
    "d223",
-   "d205",
-   "d215",
-   "d230"
+   "d230",
+   "d241"
   ],
   "ext": []
  },
@@ -20223,6 +20150,8 @@ const PEOPLE=[
   "docs": [
    "d99",
    "d107",
+   "d106",
+   "d174",
    "d185",
    "d186",
    "d187",
@@ -20233,11 +20162,9 @@ const PEOPLE=[
    "d192",
    "d193",
    "d194",
-   "d174",
-   "d196",
-   "d197",
    "d195",
-   "d106"
+   "d196",
+   "d197"
   ],
   "src": [
    [
@@ -20286,10 +20213,10 @@ const PEOPLE=[
     "d197"
    ],
    [
-    "d174"
+    "d106"
    ],
    [
-    "d106"
+    "d174"
    ]
   ],
   "ext": [],
@@ -20379,6 +20306,8 @@ const PEOPLE=[
   "docs": [
    "d99",
    "d107",
+   "d106",
+   "d174",
    "d186",
    "d187",
    "d188",
@@ -20388,11 +20317,9 @@ const PEOPLE=[
    "d192",
    "d193",
    "d194",
-   "d174",
-   "d196",
-   "d197",
    "d195",
-   "d106"
+   "d196",
+   "d197"
   ],
   "src": [
    [
@@ -20438,10 +20365,10 @@ const PEOPLE=[
     "d197"
    ],
    [
-    "d174"
+    "d106"
    ],
    [
-    "d106"
+    "d174"
    ]
   ],
   "ext": [],
@@ -20527,8 +20454,8 @@ const PEOPLE=[
    "d107",
    "d115",
    "d193",
-   "d218",
-   "d147"
+   "d147",
+   "d218"
   ],
   "src": [
    [
@@ -20567,7 +20494,7 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "11 במאי 1915, Neuville-Saint-Vaast, מת למען צרפת"
+     "11 במאי 1915 בגבעה 140 ביער la Folie ליד Neuville-Saint-Vaast. גופתו לא זוהתה, ומותו נקבע בפסק דין של בית המשפט של Mascara ב-2 במרץ 1921"
     ],
     [
      "תיק צבאי",
@@ -20580,10 +20507,6 @@ const PEOPLE=[
     [
      "בצבא",
      "רב\"ט בגדוד הזואבים השני, הפלוגה השתים-עשרה, מספר 02520 בגדוד, מחזור 1906, מספר 1994 בלשכת הגיוס של אוראן"
-    ],
-    [
-     "נפילתו",
-     "11 במאי 1915 בגבעה 140 ביער la Folie ליד Neuville-Saint-Vaast. גופתו לא זוהתה, ומותו נקבע בפסק דין של בית המשפט של Mascara ב-2 במרץ 1921"
     ]
    ],
    "en": [
@@ -20601,7 +20524,7 @@ const PEOPLE=[
     ],
     [
      "Died",
-     "11 May 1915, Neuville-Saint-Vaast, died for France"
+     "11 May 1915 at hill 140 in the Bois de la Folie near Neuville-Saint-Vaast. His body was never identified, and his death was fixed by a judgment of the court of Mascara on 2 March 1921"
     ],
     [
      "Army file",
@@ -20614,10 +20537,6 @@ const PEOPLE=[
     [
      "In the army",
      "A corporal of the 2nd Zouave Regiment, the twelfth company, number 02520 in the regiment, class 1906, number 1994 at the Oran recruiting office"
-    ],
-    [
-     "Killed",
-     "11 May 1915 at hill 140 in the Bois de la Folie near Neuville-Saint-Vaast. His body was never identified, and his death was fixed by a judgment of the court of Mascara on 2 March 1921"
     ]
    ],
    "fr": [
@@ -20635,7 +20554,7 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "11 mai 1915, Neuville-Saint-Vaast, mort pour la France"
+     "11 mai 1915 à la cote 140 au bois de la Folie, près de Neuville-Saint-Vaast. Son corps n’a jamais été identifié, et sa mort a été fixée par un jugement du tribunal de Mascara le 2 mars 1921"
     ],
     [
      "Dossier militaire",
@@ -20648,10 +20567,6 @@ const PEOPLE=[
     [
      "Au régiment",
      "Caporal au 2e régiment de zouaves, 12e compagnie, n° 02520 au corps, classe 1906, matricule 1994 au recrutement d’Oran"
-    ],
-    [
-     "Mort au combat",
-     "Le 11 mai 1915 à la cote 140 au bois de la Folie, près de Neuville-Saint-Vaast. Son corps n’a jamais été identifié, et sa mort a été fixée par un jugement du tribunal de Mascara le 2 mars 1921"
     ]
    ]
   },
@@ -20729,7 +20644,7 @@ const PEOPLE=[
   "bio": {
    "he": "אשתו של Jacob, בנו של Samuel. נישאו ב-Frenda באפריל 1914, והיא התאלמנה בתוך שנה וחצי. שם נישואיה רשום בשולי תעודת הלידה של בעלה. על אנדרטת הזיכרון היא נקראת גם Berthe.",
    "fr": "L’épouse de Jacob, fils de Samuel. Mariés à Frenda en avril 1914, elle est veuve en moins d’un an et demi. Leur mariage est porté en marge de l’acte de naissance de son mari. Sur l’Anneau de la Mémoire elle est aussi nommée Berthe.",
-   "en": "The wife of Jacob, son of Samuel. They married at Frenda in April 1914 and she was a widow within a year and a half. Their marriage is entered in the margin of her husband’s birth act. On the Ring of Remembrance she is also called Berthe."
+   "en": "The wife of Jacob, son of Samuel. They married at Frenda in April 1914 and she was a widow within a year and a half. Their marriage is entered in the margin of her husband's birth act. On the Ring of Remembrance she is also called Berthe."
   }
  },
  {
@@ -22493,9 +22408,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
-   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
-   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+   "he": "אשתו של Eliaou Isaac MEDIONI. הם נישאו באוראן ב-8 בינואר 1913, והוריה היו נוכחים.",
+   "en": "The wife of Eliaou Isaac MEDIONI. They married at Oran on 8 January 1913, with her parents present.",
+   "fr": "Épouse d’Eliaou Isaac MEDIONI. Ils se sont mariés à Oran le 8 janvier 1913, en présence de ses parents à elle."
   },
   "docs": [
    "d219"
@@ -22660,10 +22575,10 @@ const PEOPLE=[
   "conf": "documented",
   "src": [
    [
-    "d143"
+    "d178"
    ],
    [
-    "d178"
+    "d143"
    ]
   ],
   "ext": [],
@@ -22680,7 +22595,7 @@ const PEOPLE=[
     ],
     [
      "הערה",
-     "אחיה של Esther SAYAC. בתעודת הפטירה של אמם, מאוקטובר 1858, הוא רשום בן ארבעים ואחת, פועל יומי מרחוב Zurich. העד השני בתעודת הלידה של Hanna הוא Joseph ROFFÉ, חנווני בן 22, ולא הוא"
+     "בתעודת הפטירה של אמם, מ-18 באוקטובר 1858, הוא המצהיר הראשון: \"בנה של הנפטרת\", בן ארבעים ואחת, פועל יומי, הגר ברחוב Zurich. אמו גרה אצלו"
     ]
    ],
    "en": [
@@ -22690,7 +22605,7 @@ const PEOPLE=[
     ],
     [
      "Note",
-     "The brother of Esther SAYAC. In their mother’s death record of October 1858 he is forty-one, a day labourer of rue de Zurich. The second witness in Hanna’s birth record is Joseph ROFFÉ, a grocer of 22, and not him"
+     "In their mother’s death record of 18 October 1858 he is the first to declare: \"son of the deceased\", forty-one, a day labourer, living in rue de Zurich. His mother lived with him"
     ]
    ],
    "fr": [
@@ -22700,7 +22615,7 @@ const PEOPLE=[
     ],
     [
      "Note",
-     "Le frère d’Esther SAYAC. Dans l’acte de décès de leur mère, en octobre 1858, il a quarante et un ans, journalier rue de Zurich. Le second témoin de l’acte de naissance de Hanna est Joseph ROFFÉ, épicier de 22 ans, et non lui"
+     "Dans l’acte de décès de leur mère, du 18 octobre 1858, il est le premier déclarant : « fils de la défunte », quarante et un ans, journalier, demeurant rue de Zurich. Sa mère vivait chez lui"
     ]
    ]
   },
@@ -22976,11 +22891,11 @@ const PEOPLE=[
   "docs": [
    "d150",
    "d154",
+   "d157",
    "d243",
    "d244",
    "d245",
-   "d246",
-   "d157"
+   "d246"
   ]
  },
  {
@@ -23466,11 +23381,11 @@ const PEOPLE=[
   },
   "docs": [
    "d183",
+   "d184",
    "d206",
    "d207",
    "d208",
-   "d209",
-   "d184"
+   "d209"
   ]
  },
  {
@@ -23556,11 +23471,11 @@ const PEOPLE=[
   },
   "docs": [
    "d183",
+   "d184",
    "d206",
    "d207",
    "d208",
-   "d209",
-   "d184"
+   "d209"
   ]
  },
  {
@@ -23614,9 +23529,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "בנם הבכור של Hanna MEDIONI ו-Salomon BEDDOH, שנולד שלושה-עשר חודשים אחרי חתונתם. אביו רשום סוחר בן שלושים ושלוש, אמו בת שלושים. העד הוא Joseph SAYAG, סוחר בן עשרים ותשעה, קרוב מצד אמו.",
-   "en": "The eldest son of Hanna MEDIONI and Salomon BEDDOH, born thirteen months after their wedding. His father is entered as a merchant of thirty-three, his mother as thirty. The witness is Joseph SAYAG, a merchant of twenty-nine, kin on his mother’s side.",
-   "fr": "Le fils aîné de Hanna MÉDIONI et de Salomon BEDDOH, né treize mois après leur mariage. Son père est porté négociant, trente-trois ans, sa mère trente ans. Le témoin est Joseph SAYAG, négociant de vingt-neuf ans, parent du côté maternel."
+   "he": "בנם הבכור של Hanna MEDIONI ו-Salomon BEDDOH, שנולד שלושה-עשר חודשים אחרי חתונתם. אביו רשום סוחר בן שלושים ושלוש, אמו בת שלושים. העד הוא Joseph SAYAG, סוחר בן עשרים ותשעה. זה לא Joseph SAYAC, אחיה של סבתו Esther, שנולד בערך ב-1817, ואין תעודה שאומרת אם היה קרוב.",
+   "en": "The eldest son of Hanna MEDIONI and Salomon BEDDOH, born thirteen months after their wedding. His father is entered as a merchant of thirty-three, his mother as thirty. The witness is Joseph SAYAG, a merchant of twenty-nine. He is not the Joseph SAYAC who was his grandmother Esther’s brother, born about 1817, and no record says whether he was kin.",
+   "fr": "Le fils aîné de Hanna MÉDIONI et de Salomon BEDDOH, né treize mois après leur mariage. Son père est porté négociant, trente-trois ans, sa mère trente ans. Le témoin est Joseph SAYAG, négociant de vingt-neuf ans. Ce n’est pas le Joseph SAYAC frère de sa grand-mère Esther, né vers 1817, et aucun acte ne dit s’il était parent."
   },
   "docs": [
    "d172"
@@ -23648,11 +23563,7 @@ const PEOPLE=[
     ],
     [
      "לידה ופטירה",
-     "1 בפברואר 1911, בשעה 1:30 לפנות בוקר, Sidi-Bel-Abbès, רחוב Flatters. נולדה ללא רוח חיים, \"התאומה השנייה\""
-    ],
-    [
-     "לידה",
-     "1 בפברואר 1911 בשעה 1:30 לפנות בוקר, Sidi-Bel-Abbès, rue Flatters, \"התאומה השנייה\", תעודה 102. נולדה ללא רוח חיים"
+     "1 בפברואר 1911, בשעה 1:30 לפנות בוקר, Sidi-Bel-Abbès, רחוב Flatters. נולדה ללא רוח חיים, \"התאומה השנייה\", תעודה 102"
     ]
    ],
    "en": [
@@ -23662,11 +23573,7 @@ const PEOPLE=[
     ],
     [
      "Born and died",
-     "1 February 1911, at half past one in the morning, Sidi-Bel-Abbès, rue Flatters. Stillborn, \"the second twin\""
-    ],
-    [
-     "Born",
-     "1 February 1911 at half past one in the morning, Sidi-Bel-Abbès, rue Flatters, \"the second twin\", act 102. Stillborn"
+     "1 February 1911, at half past one in the morning, Sidi-Bel-Abbès, rue Flatters. Stillborn, \"the second twin\", act 102"
     ]
    ],
    "fr": [
@@ -23676,11 +23583,7 @@ const PEOPLE=[
     ],
     [
      "Naissance et décès",
-     "1er février 1911, à une heure et demie du matin, Sidi-Bel-Abbès, rue Flatters. Née sans vie, « deuxième jumelle »"
-    ],
-    [
-     "Naissance",
-     "1er février 1911 à une heure et demie du matin, Sidi-Bel-Abbès, rue Flatters, « deuxième jumelle », acte 102. Née sans vie"
+     "1er février 1911, à une heure et demie du matin, Sidi-Bel-Abbès, rue Flatters. Née sans vie, « deuxième jumelle », acte 102"
     ]
    ]
   },
@@ -24647,10 +24550,10 @@ const PEOPLE=[
    ]
   ],
   "docs": [
-   "d227",
+   "d225",
    "d226",
-   "d228",
-   "d225"
+   "d227",
+   "d228"
   ]
  },
  {
