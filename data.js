@@ -33587,7 +33587,7 @@ const EVENTS=[
   "sba",
   "birth",
   {
-   "he": "Rachel BEN MOUHA נולדת. היא תמות בגיל שש.",
+   "he": "Rachel BEN MOUHA נולדת. היא תמות בגיל חמש.",
    "en": "Rachel BEN MOUHA is born. She will die at five.",
    "fr": "Naissance de Rachel BEN MOUHA. Elle mourra à cinq ans."
   },
