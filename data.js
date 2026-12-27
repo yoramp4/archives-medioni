@@ -753,7 +753,9 @@ const DOCS=[
    "q1",
    "erb",
    "c1a",
-   "c1b"
+   "c1b",
+   "slr",
+   "hdm"
   ],
   "conf": "documented",
   "img": [
@@ -8895,14 +8897,14 @@ const DOCS=[
    "fr": "L’acte de décès d’Esther ROBAS, Oran 1887"
   },
   "transcript": {
-   "he": "27 במאי 1887, בשמונה ושלושה רבעים בבוקר, לפני Alexandre Samuel, סגן ראש העיר של אוראן. הופיעו Samuel MEDIONI, בן 31, בעלה של המנוחה, גנן, ו-Simon MALKA, בן 39, סוחר, שניהם מאוראן. הם הצהירו שהיום, 27 במאי, בחמש בבוקר, מתה Esther ROBAS, אשתו של Samuel MEDIONI, בת 26, ילידת אוראן, בתם של Salomon ROBAS ושל Zamma DARMON, בביתה שברחוב המהפכה, בית האלמנה BOUHAIM. חתומים: \"Medion Samuel\" באותיות לטיניות, ולצדן חתימה באותיות עבריות.",
-   "en": "27 May 1887, at a quarter to nine in the morning, before Alexandre Samuel, deputy mayor of Oran. There appeared Samuel MEDIONI, 31, husband of the deceased, a gardener, and Simon MALKA, 39, a merchant, both of Oran. They declared that today, 27 May, at five in the morning, Esther ROBAS, wife of Samuel MEDIONI, aged 26, born at Oran, daughter of Salomon ROBAS and of Zamma DARMON, died at her home, rue de la Révolution, maison veuve BOUHAIM. Signed: \"Medion Samuel\" in Latin letters, and beside it a signature in Hebrew letters.",
-   "fr": "27 mai 1887, à huit heures trois quarts du matin, devant Alexandre Samuel, adjoint au maire d’Oran. Ont comparu Samuel MÉDIONI, 31 ans, époux de la défunte, jardinier, et Simon MALKA, 39 ans, marchand, tous deux d’Oran. Ils ont déclaré qu’aujourd’hui, 27 mai, à cinq heures du matin, Esther ROBAS, épouse de Samuel MÉDIONI, âgée de 26 ans, née à Oran, fille de Salomon ROBAS et de Zamma DARMON, est décédée en son domicile, rue de la Révolution, maison veuve BOUHAIM. Signé : « Medion Samuel » en lettres latines, et à côté une signature en lettres hébraïques."
+   "he": "הופיעו Samuel MEDIONI, בן 31, בעלה של המנוחה, גנן, ו-Simon MALKA, בן 39, סוחר, שניהם מאוראן. הם הצהירו שהיום, 27 במאי, בחמש בבוקר, מתה Esther ROBAS, אשתו של Samuel MEDIONI, בת 26, ילידת אוראן, בתם של Salomon ROBAS ושל Zamma DARMON, בביתה שברחוב המהפכה, בית האלמנה BOUHAIM. חתומים: \"Medion Samuel\" באותיות לטיניות, ולצדן חתימה באותיות עבריות.",
+   "en": "There appeared Samuel MEDIONI, 31, husband of the deceased, a gardener, and Simon MALKA, 39, a merchant, both of Oran. They declared that today, 27 May, at five in the morning, Esther ROBAS, wife of Samuel MEDIONI, aged 26, born at Oran, daughter of Salomon ROBAS and of Zamma DARMON, died at her home, rue de la Révolution, maison veuve BOUHAIM. Signed: \"Medion Samuel\" in Latin letters, and beside it a signature in Hebrew letters.",
+   "fr": "Ont comparu Samuel MÉDIONI, 31 ans, époux de la défunte, jardinier, et Simon MALKA, 39 ans, marchand, tous deux d’Oran. Ils ont déclaré qu’aujourd’hui, 27 mai, à cinq heures du matin, Esther ROBAS, épouse de Samuel MÉDIONI, âgée de 26 ans, née à Oran, fille de Salomon ROBAS et de Zamma DARMON, est décédée en son domicile, rue de la Révolution, maison veuve BOUHAIM. Signé : « Medion Samuel » en lettres latines, et à côté une signature en lettres hébraïques."
   },
   "note": {
-   "he": "התעודה מוסיפה שלושה דברים: Samuel היה גנן ב-1887, כאחיו Eliaou; הוא עצמו הודיע על מות אשתו; ושם אמה של Esther כתוב כאן Zamma DARMON, ולא Hanna DARMON כמו במקור אחר. שתי הצורות נשמרות זו לצד זו. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "The record adds three things: Samuel was a gardener in 1887, like his brother Eliaou; he reported his wife’s death himself; and Esther’s mother is written here as Zamma DARMON, not Hanna DARMON as in another source. Both forms are kept side by side. Image: ANOM, the French overseas archives.",
-   "fr": "L’acte ajoute trois choses : Samuel était jardinier en 1887, comme son frère Eliaou ; il a déclaré lui-même la mort de sa femme ; et la mère d’Esther est écrite ici Zamma DARMON, et non Hanna DARMON comme dans une autre source. Les deux formes sont gardées côte à côte. Image : ANOM, Archives nationales d’outre-mer."
+   "he": "התעודה מוסיפה שלושה דברים: Samuel היה גנן ב-1887, כאחיו Eliaou; הוא עצמו הודיע על מות אשתו; ושם אמה של Esther כתוב כאן Zamma DARMON, ולא Hanna DARMON כמו בתעודות של 1859 ושל 1879. שתי הצורות נשמרות זו לצד זו. החתימה באותיות עבריות היא כנראה של המצהיר השני, Simon MALKA. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "en": "The record adds three things: Samuel was a gardener in 1887, like his brother Eliaou; he reported his wife’s death himself; and Esther’s mother is written here as Zamma DARMON, not Hanna DARMON as in the acts of 1859 and 1879. Both forms are kept side by side. The signature in Hebrew letters is likely that of the second declarant, Simon MALKA. Image: ANOM, the French overseas archives.",
+   "fr": "L’acte ajoute trois choses : Samuel était jardinier en 1887, comme son frère Eliaou ; il a déclaré lui-même la mort de sa femme ; et la mère d’Esther est écrite ici Zamma DARMON, et non Hanna DARMON comme dans les actes de 1859 et de 1879. Les deux formes sont gardées côte à côte. La signature en lettres hébraïques est vraisemblablement celle du second déclarant, Simon MALKA. Image : ANOM, Archives nationales d’outre-mer."
   },
   "people": [
    "erb",
@@ -10038,14 +10040,14 @@ const DOCS=[
    "en": "Birth act of Joseph EL MÉDIONI, son of Chaloum, Oran 1897, act 1117"
   },
   "transcript": {
-   "he": "ב-14 במאי 1897, בשעה שלוש אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Chaloum EL MEDIONI, בן שלושים וחמישה, יליד Oran, סוחר, מתגורר ב-rue Leoben 17, והציג תינוק שנולד ב-13 במאי בשעה עשר בבוקר מנישואיו עם Djohar HAZIZA, בת עשרים ושלוש. שמו Joseph. עדים: David ABBOU, בן ארבעים וחמישה, רוכל, ו-Sadia GUENBOUN, בן עשרים וארבעה, פקיד מסחר. חתם: Chalom Elmédioni.",
-   "fr": "Le 14 mai 1897, à trois heures du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Chaloum EL MÉDIONI, âgé de trente-cinq ans, né à Oran, négociant, demeurant à Oran, rue Leoben numéro dix-sept, qui a présenté un enfant du sexe masculin né le treize mai à dix heures du matin, de son union légitime avec dame Djohar HAZIZA, âgée de vingt-trois ans, prénommé Joseph. Témoins : David ABBOU, quarante-cinq ans, colporteur, et Sadia GUENBOUN, vingt-quatre ans, employé de commerce. Signé : Chalom Elmédioni.",
-   "en": "On 14 May 1897, at three in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Chaloum EL MÉDIONI, thirty-five, born at Oran, a merchant, living at 17 rue Leoben, who presented a boy born on 13 May at ten in the morning of his lawful union with Djohar HAZIZA, twenty-three, named Joseph. Witnesses: David ABBOU, forty-five, a pedlar, and Sadia GUENBOUN, twenty-four, a commercial employee. Signed: Chalom Elmédioni."
+   "he": "ב-14 במאי 1897, בשעה שלוש אחר הצהריים, לפני Joseph JOHNER, סגן ראש עיריית Oran, התייצב Chaloum EL MEDIONI, בן שלושים וחמישה, יליד Oran, סוחר, מתגורר ב-rue Leoben 17, והציג תינוק שנולד ב-13 במאי בשעה עשר בבוקר מנישואיו עם Djohar HAZIZA, בת עשרים ושלוש. שמו Joseph. עדים: David ABBOU, בן ארבעים וחמישה, רוכל, ו-Sadia GUENOUN, בן עשרים וארבעה, פקיד מסחר. חתם: Chalom Elmédioni.",
+   "fr": "Le 14 mai 1897, à trois heures du soir, devant Joseph JOHNER, adjoint au maire d’Oran, a comparu Chaloum EL MÉDIONI, âgé de trente-cinq ans, né à Oran, négociant, demeurant à Oran, rue Leoben numéro dix-sept, qui a présenté un enfant du sexe masculin né le treize mai à dix heures du matin, de son union légitime avec dame Djohar HAZIZA, âgée de vingt-trois ans, prénommé Joseph. Témoins : David ABBOU, quarante-cinq ans, colporteur, et Sadia GUENOUN, vingt-quatre ans, employé de commerce. Signé : Chalom Elmédioni.",
+   "en": "On 14 May 1897, at three in the afternoon, before Joseph JOHNER, deputy mayor of Oran, appeared Chaloum EL MÉDIONI, thirty-five, born at Oran, a merchant, living at 17 rue Leoben, who presented a boy born on 13 May at ten in the morning of his lawful union with Djohar HAZIZA, twenty-three, named Joseph. Witnesses: David ABBOU, forty-five, a pedlar, and Sadia GUENOUN, twenty-four, a commercial employee. Signed: Chalom Elmédioni."
   },
   "note": {
-   "he": "התעודה נמצאה בחיפוש אחר ילדיו של Abraham, והאיש שבה אינו Abraham אלא אחיו Chaloum. האילן של Jean CARCASSONNE מאשר: Chaloum נולד ב-Oran ב-16 בספטמבר 1862, בנם של Joseph ושל Rachel GABISSON, ונשא ב-1893 את Djohar HAZIZA. התינוק Joseph, הקרוי על שם סבו, נפטר עוד באותה שנה לפי אותו אילן. האם נקראת בתעודה הזאת Djohar HAZIZA, כמו בתעודות 1895 ו-1899, ולא Esther. העד השני חתם GUENOUN Sadia, ובגוף התעודה שמו נכתב GUENBOUN. צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "fr": "L’acte a été trouvé en cherchant les enfants d’Abraham ; l’homme n’est pas Abraham mais son frère Chaloum. L’arbre de Jean CARCASSONNE le confirme : Chaloum est né à Oran le 16 septembre 1862, fils de Joseph et de Rachel GABISSON, et il épouse Djohar HAZIZA en 1893. L’enfant Joseph, qui porte le prénom de son grand-père, meurt la même année d’après le même arbre. La mère est nommée ici Djohar HAZIZA, comme dans les actes de 1895 et de 1899, et non Esther. Le second témoin a signé « Guenoun Sadia » ; dans le corps de l’acte le nom est écrit GUENBOUN. Image : ANOM, Archives nationales d’outre-mer.",
-   "en": "The act turned up while looking for Abraham’s children; the man is not Abraham but his brother Chaloum. Jean CARCASSONNE’s tree confirms it: Chaloum was born at Oran on 16 September 1862, the son of Joseph and Rachel GABISSON, and married Djohar HAZIZA in 1893. The child Joseph, who carries his grandfather’s name, died that same year by the same tree. The mother is named here Djohar HAZIZA, as in the acts of 1895 and 1899, not Esther. The second witness signed \"Guenoun Sadia\"; in the body of the act the name is written GUENBOUN. Image: ANOM, the French overseas archives."
+   "he": "התעודה נמצאה בחיפוש אחר ילדיו של Abraham, והאיש שבה אינו Abraham אלא אחיו Chaloum. האילן של Jean CARCASSONNE מאשר: Chaloum נולד ב-Oran ב-16 בספטמבר 1862, בנם של Joseph ושל Rachel GABISSON, ונשא ב-1893 את Djohar HAZIZA. התינוק Joseph, הקרוי על שם סבו, נפטר עוד באותה שנה לפי אותו אילן. האם נקראת בתעודה הזאת Djohar HAZIZA, כמו בתעודות 1895 ו-1899, ולא Esther. העד השני, Sadia GUENOUN, חתם בשם הזה והתעודה כותבת אותו כך. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "L’acte a été trouvé en cherchant les enfants d’Abraham ; l’homme n’est pas Abraham mais son frère Chaloum. L’arbre de Jean CARCASSONNE le confirme : Chaloum est né à Oran le 16 septembre 1862, fils de Joseph et de Rachel GABISSON, et il épouse Djohar HAZIZA en 1893. L’enfant Joseph, qui porte le prénom de son grand-père, meurt la même année d’après le même arbre. La mère est nommée ici Djohar HAZIZA, comme dans les actes de 1895 et de 1899, et non Esther. Le second témoin, Sadia GUENOUN, signe de ce nom et l’acte l’écrit de même. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The act turned up while looking for Abraham’s children; the man is not Abraham but his brother Chaloum. Jean CARCASSONNE’s tree confirms it: Chaloum was born at Oran on 16 September 1862, the son of Joseph and Rachel GABISSON, and married Djohar HAZIZA in 1893. The child Joseph, who carries his grandfather’s name, died that same year by the same tree. The mother is named here Djohar HAZIZA, as in the acts of 1895 and 1899, not Esther. The second witness, Sadia GUENOUN, signed with that name and the act writes it the same way. Image: ANOM, the French overseas archives."
   },
   "credit": "Archives nationales d’outre-mer, état civil d’Oran, 1897, acte 1117 (bobine 00S104, vue 0603)."
  },
@@ -10348,6 +10350,49 @@ const DOCS=[
    "fr": "L’acte a été trouvé après que l’arbre de Pascale CHOUKROUN sur Geneanet eut donné son nom et celui de ses parents. La mention marginale porte le même mariage que celle de l’acte de naissance de Rachel : le 20 février 1923 à Oran. Les deux actes se confirment l’un l’autre, l’homme est donc documenté. L’acte ne dit pas quand il est mort. Image : ANOM, Archives nationales d’outre-mer.",
    "en": "The act was found after Pascale CHOUKROUN’s Geneanet tree gave his name and his parents’. The margin carries the same marriage as the margin of Rachel’s birth act: 20 February 1923 at Oran. The two acts confirm each other, so the man is documented. The act does not say when he died. Image: ANOM, the French overseas archives."
   }
+ },
+ {
+  "id": "d275",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1859-10-22",
+  "act": "Oran 1859, acte 948",
+  "place": {
+   "he": "Oran",
+   "fr": "Oran",
+   "en": "Oran"
+  },
+  "repo": {
+   "he": "ANOM, סליל 00S134, תמונה 0355",
+   "fr": "ANOM, bobine 00S134, vue 0355",
+   "en": "ANOM, reel 00S134, image 0355"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/da720cc2e22e54fdd06042d9fd62aa3a",
+  "img": [
+   "scans/oran-1859-948-maria-robas-acte.jpg",
+   "scans/oran-1859-948-maria-robas-page.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), état civil d’Algérie, Oran 1859, acte 948",
+  "title": {
+   "he": "תעודת לידה: בת ל-Salomon ROBAS ול-Hanna DARMON, אוראן 1859, תעודה 948",
+   "fr": "Acte de naissance : fille de Salomon ROBAS et de Hanna DARMON, Oran 1859, acte 948",
+   "en": "Birth act: daughter of Salomon ROBAS and Hanna DARMON, Oran 1859, act 948"
+  },
+  "transcript": {
+   "he": "ב-22 באוקטובר 1859, בשתיים אחר הצהריים, לפני Gustave Alfred CARITÉ, סגן ראש העיר אוראן, בעזרת המתורגמן המושבע Joseph SALAS, התייצב Salomon ROBAS, בן 28, רוכל, מתגורר באוראן ברחוב Napoléon. הוא הצהיר שב-20 באוקטובר, בשמונה בבוקר, נולדה בביתו בת, שלו ולאשתו dame Hanna DARMON, בת 25, בלא מקצוע, המתגוררת עמו, ושהוא קורא לה Maria. עדים: Judas EMZELLEK, בן 27, חייט, רחוב Napoléon, ו-Messaoud DARMON, בן 24, רוכל, רחוב Wagram. לאחר שהתעודה הוקראה בצרפתית ובערבית בידי המתורגמן, אמרו הנוכחים שאינם יודעים לכתוב, והתעודה נחתמה בידי הפקיד והמתורגמן.",
+   "fr": "Le 22 octobre 1859, à deux heures de relevée, devant Gustave Alfred CARITÉ, premier adjoint au maire d’Oran, assisté du sieur Joseph SALAS, interprète dûment assermenté, « est comparu le nommé Salomon Robas, âgé de vingt huit ans, colporteur, domicilié et demeurant à Oran, rue Napoléon, lequel nous a déclaré que le vingt Octobre courant, à huit heures du matin, il est né en son habitation un enfant du sexe féminin qu’il nous présente, de lui déclarant et de dame Hanna Darmon, âgée de vingt cinq ans, sans profession, son épouse, demeurant avec lui ; il donne à l’enfant le prénom de Maria ». Témoins : Judas EMZELLEK, vingt sept ans, tailleur d’habits, rue Napoléon, et Messaoud DARMON, vingt quatre ans, colporteur, rue Wagram. Lecture faite en français et en arabe par l’interprète, les comparants ont dit ne savoir écrire ; l’officier et l’interprète ont signé.",
+   "en": "On 22 October 1859, at two in the afternoon, before Gustave Alfred CARITÉ, first deputy mayor of Oran, assisted by Joseph SALAS, sworn interpreter, appeared Salomon ROBAS, aged twenty-eight, pedlar, living at Oran, rue Napoléon, who declared that on 20 October, at eight in the morning, a daughter was born in his house, of himself and of his wife Hanna DARMON, aged twenty-five, no profession, living with him, and that he gives the child the name Maria. Witnesses: Judas EMZELLEK, twenty-seven, tailor, rue Napoléon, and Messaoud DARMON, twenty-four, pedlar, rue Wagram. The act was read in French and in Arabic by the interpreter; those present said they could not write, and the registrar and the interpreter signed."
+  },
+  "note": {
+   "he": "זו התעודה הראשונה שבידינו שבה Salomon ROBAS ו-Hanna DARMON מופיעים בעצמם, עם גילם, מקצועו וכתובתם. הגילים נותנים לידה בערך ב-1831 ובערך ב-1834. תעודת הנישואין של Esther ROBAS מ-1879, שאליה צורפה תמצית מתעודת לידתה, נותנת לה את אותם הורים ואת התאריך 22 באוקטובר 1859, שהוא יום הרישום של התעודה הזאת. לכן קרוב לוודאי שזו היא, רשומה בשם Maria. זו מסקנה שלנו ולא עובדה בתעודה. העד Messaoud DARMON, רוכל בן 24, הוא כנראה אחיה של Hanna. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "C’est le premier acte où Salomon ROBAS et Hanna DARMON paraissent eux-mêmes, avec leur âge, son métier et leur adresse. Les âges donnent une naissance vers 1831 et vers 1834. L’acte de mariage d’Esther ROBAS, en 1879, établi sur son extrait de naissance, lui donne les mêmes parents et la date du 22 octobre 1859, qui est le jour de l’enregistrement de cet acte : c’est donc très probablement elle, inscrite sous le prénom de Maria. C’est une conclusion de notre part et non ce que dit l’acte. Le témoin Messaoud DARMON, colporteur de vingt quatre ans, est vraisemblablement le frère de Hanna. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "This is the first record in which Salomon ROBAS and Hanna DARMON appear themselves, with their ages, his trade and their address. The ages give births about 1831 and about 1834. Esther ROBAS’s marriage act of 1879, drawn up from the extract of her birth, gives her the same parents and the date 22 October 1859, which is this act’s day of registration, so she is most likely the child, entered under the name Maria. That is our conclusion and not what the act says. The witness Messaoud DARMON, a pedlar of twenty-four, is likely Hanna’s brother. Image: ANOM, the French overseas archives."
+  },
+  "people": [
+   "erb",
+   "slr",
+   "hdm"
+  ]
  }
 ];
 const PLACES=[
@@ -15168,11 +15213,11 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "22 באוקטובר 1859, אוראן"
+     "20 באוקטובר 1859, אוראן, נרשמה ב-22 (תעודה 948, שבה השם הוא Maria)"
     ],
     [
      "הורים",
-     "Salomon ROBAS (מת ב-1864) ו-Hanna DARMON, שתעודת 1887 כותבת את שמה Zamma"
+     "Salomon ROBAS, רוכל, שנפטר ב-1864, ו-Hanna DARMON; תעודת 1887 כותבת את שמה Zamma"
     ],
     [
      "נישואין",
@@ -15190,11 +15235,11 @@ const PEOPLE=[
    "en": [
     [
      "Born",
-     "22 October 1859, Oran"
+     "20 October 1859, Oran, registered on the 22nd (act 948, where the name is Maria)"
     ],
     [
      "Parents",
-     "Salomon ROBAS (died in 1864) and Hanna DARMON, whose name the act of 1887 writes as Zamma"
+     "Salomon ROBAS, pedlar, who died in 1864, and Hanna DARMON; the act of 1887 writes her name Zamma"
     ],
     [
      "Married",
@@ -15212,11 +15257,11 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "22 octobre 1859, Oran"
+     "20 octobre 1859, Oran, déclarée le 22 (acte 948, où le prénom est Maria)"
     ],
     [
      "Parents",
-     "Salomon ROBAS (mort en 1864) et Hanna DARMON, dont l’acte de 1887 écrit le prénom Zamma"
+     "Salomon ROBAS, colporteur, mort en 1864, et Hanna DARMON ; l’acte de 1887 écrit son prénom Zamma"
     ],
     [
      "Mariage",
@@ -15267,6 +15312,9 @@ const PEOPLE=[
    ],
    [
     "d230"
+   ],
+   [
+    "d275"
    ]
   ],
   "ext": [],
@@ -15278,7 +15326,12 @@ const PEOPLE=[
    "d51",
    "d220",
    "d230",
-   "d234"
+   "d234",
+   "d275"
+  ],
+  "parents": [
+   "slr",
+   "hdm"
   ],
   "res": [
    {
@@ -16706,7 +16759,7 @@ const PEOPLE=[
   "row": "g5",
   "gen": "g5",
   "name": "Zahra MEDIONI",
-  "life": "1858–?",
+  "life": "1858–1943",
   "conf": "documented",
   "parents": [
    "c1a",
@@ -16728,7 +16781,7 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "1943, אוראן"
+     "1943, אוראן, לפי אילנות יוחסין בלבד"
     ]
    ],
    "en": [
@@ -16764,7 +16817,7 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "1943, Oran"
+     "1943, Oran, d’après des arbres seulement"
     ]
    ]
   },
@@ -18838,7 +18891,7 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Rachel MEDIONI",
-  "life": "1896–?",
+  "life": "1896–1968",
   "conf": "documented",
   "src": [
    [
@@ -18864,7 +18917,7 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "26 במאי 1968"
+     "26 במאי 1968, לפי אילנות יוחסין בלבד"
     ]
    ],
    "en": [
@@ -18884,7 +18937,7 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "26 mai 1968"
+     "26 mai 1968, d’après des arbres seulement"
     ]
    ]
   },
@@ -19405,7 +19458,7 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Israël MEDIONI",
-  "life": "1896–?",
+  "life": "1896–1933",
   "conf": "documented",
   "src": [
    [
@@ -19432,7 +19485,7 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "1933, אוראן"
+     "1933, אוראן, לפי אילנות יוחסין בלבד"
     ]
    ],
    "en": [
@@ -19460,7 +19513,7 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "1933, Oran"
+     "1933, Oran, d’après des arbres seulement"
     ]
    ]
   },
@@ -19482,7 +19535,7 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Joseph MEDIONI",
-  "life": "1898–?",
+  "life": "1898–1935",
   "conf": "documented",
   "src": [
    [
@@ -19509,7 +19562,7 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "1935, אוראן"
+     "1935, אוראן, לפי אילנות יוחסין בלבד"
     ]
    ],
    "en": [
@@ -19537,7 +19590,7 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "1935, Oran"
+     "1935, Oran, d’après des arbres seulement"
     ]
    ]
   },
@@ -30835,6 +30888,220 @@ const PEOPLE=[
    "fr": "Né à Aïn-Témouchent le 22 juillet 1885, fils de Jacob BEN ATTAR, commerçant, et d’Esther BEN DAOUD. Marié à Oran le 20 février 1923 avec Rachel EL MÉDIONI ; les mentions marginales de son acte de naissance et de celui de Rachel portent la même date. Au relevé du décès de Rachel à Paris en 1972, elle est déjà sa veuve.",
    "en": "Born at Aïn-Témouchent on 22 July 1885, son of Jacob BEN ATTAR, a trader, and Esther BEN DAOUD. He married at Oran on 20 February 1923 to Rachel EL MÉDIONI; the margins of his birth act and of hers carry the same date. At Rachel’s death entry in Paris in 1972 she is already his widow."
   }
+ },
+ {
+  "id": "slr",
+  "row": "g6",
+  "gen": "g6",
+  "name": "Salomon ROBAS",
+  "life": "~1831–1864",
+  "conf": "documented",
+  "spouse": [
+   "hdm"
+  ],
+  "children": [
+   "erb"
+  ],
+  "docs": [
+   "d275",
+   "d234",
+   "d17"
+  ],
+  "src": [
+   [
+    "d275"
+   ],
+   [
+    "d234"
+   ],
+   [
+    "d17"
+   ]
+  ],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "בערך 1831; בתעודה של 1859 הוא בן 28"
+    ],
+    [
+     "מקצוע",
+     "רוכל (colporteur), אוראן"
+    ],
+    [
+     "נישואין",
+     "עם Hanna DARMON"
+    ],
+    [
+     "פטירה",
+     "9 באוגוסט 1864, אוראן, לפי תעודת הנישואין של בתו מ-1879"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "vers 1831 ; l’acte de 1859 lui donne vingt-huit ans"
+    ],
+    [
+     "Métier",
+     "colporteur, à Oran"
+    ],
+    [
+     "Mariage",
+     "avec Hanna DARMON"
+    ],
+    [
+     "Décès",
+     "9 août 1864, Oran, selon l’acte de mariage de sa fille en 1879"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "about 1831; the act of 1859 gives his age as twenty-eight"
+    ],
+    [
+     "Trade",
+     "pedlar (colporteur), at Oran"
+    ],
+    [
+     "Married",
+     "to Hanna DARMON"
+    ],
+    [
+     "Death",
+     "9 August 1864, Oran, by his daughter’s marriage act of 1879"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "אביה של Esther ROBAS, אשתו הראשונה של Samuel MEDIONI. בתעודת הלידה של בתו, באוקטובר 1859, הוא רוכל בן 28 המתגורר ברחוב Napoléon באוראן ואינו יודע לכתוב. לפי תעודת הנישואין שלה הוא נפטר באוראן ב-9 באוגוסט 1864, כשהייתה בת ארבע. השם נכתב גם ROUBACH.",
+   "fr": "Père d’Esther ROBAS, première femme de Samuel MEDIONI. À l’acte de naissance de sa fille, en octobre 1859, il est colporteur, âgé de vingt-huit ans, demeurant rue Napoléon à Oran, et ne sait pas écrire. D’après l’acte de mariage de celle-ci, il meurt à Oran le 9 août 1864, quand elle a quatre ans. Le nom s’écrit aussi ROUBACH.",
+   "en": "Father of Esther ROBAS, Samuel MEDIONI’s first wife. In his daughter’s birth act of October 1859 he is a pedlar of twenty-eight, living in rue Napoléon at Oran, and cannot write. By her marriage act he died at Oran on 9 August 1864, when she was four. The name is also written ROUBACH."
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1859",
+      "d275"
+     ]
+    ],
+    "a": {
+     "he": "rue Napoléon, אוראן",
+     "en": "rue Napoléon, Oran",
+     "fr": "rue Napoléon, Oran"
+    },
+    "at": "oran/rue Napoléon"
+   }
+  ]
+ },
+ {
+  "id": "hdm",
+  "row": "g6",
+  "gen": "g6",
+  "name": "Hanna DARMON",
+  "life": "~1834–?",
+  "conf": "documented",
+  "spouse": [
+   "slr"
+  ],
+  "children": [
+   "erb"
+  ],
+  "docs": [
+   "d275",
+   "d234",
+   "d17"
+  ],
+  "src": [
+   [
+    "d275"
+   ],
+   [
+    "d234"
+   ],
+   [
+    "d17"
+   ]
+  ],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "בערך 1834; היא בת 25 בתעודה של 1859 ובת 45 בתעודה של 1879"
+    ],
+    [
+     "נישואין",
+     "עם Salomon ROBAS"
+    ],
+    [
+     "שמה",
+     "Hanna בתעודות של 1859 ושל 1879; בתעודת הפטירה של בתה מ-1887 נכתב Zamma"
+    ],
+    [
+     "פטירה",
+     "10 באפריל 1901 לפי אילן ב-Geni; עדיין לא נמצאה תעודה"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "vers 1834 ; elle a vingt-cinq ans à l’acte de 1859 et quarante-cinq à celui de 1879"
+    ],
+    [
+     "Mariage",
+     "avec Salomon ROBAS"
+    ],
+    [
+     "Son prénom",
+     "Hanna dans les actes de 1859 et de 1879 ; l’acte de décès de sa fille, en 1887, écrit Zamma"
+    ],
+    [
+     "Décès",
+     "10 avril 1901 d’après un arbre sur Geni ; aucun acte trouvé pour l’instant"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "about 1834; she is twenty-five in the act of 1859 and forty-five in that of 1879"
+    ],
+    [
+     "Married",
+     "to Salomon ROBAS"
+    ],
+    [
+     "Her name",
+     "Hanna in the acts of 1859 and 1879; her daughter’s death act of 1887 writes Zamma"
+    ],
+    [
+     "Death",
+     "10 April 1901 by a tree on Geni; no record found yet"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "אמה של Esther ROBAS. בתעודה של 1859 היא בת 25, בלא מקצוע, ומתגוררת עם בעלה ברחוב Napoléon. ב-1879, אלמנה בת 45 מאוראן, היא נוכחת ב-Misserghin בנישואי בתה ומסכימה להם. אחד העדים ב-1859, Messaoud DARMON בן 24, הוא כנראה אחיה.",
+   "fr": "Mère d’Esther ROBAS. À l’acte de 1859 elle a vingt-cinq ans, sans profession, et demeure avec son mari rue Napoléon. En 1879, veuve, âgée de quarante-cinq ans et domiciliée à Oran, elle assiste à Misserghin au mariage de sa fille et y consent. L’un des témoins de 1859, Messaoud DARMON, vingt-quatre ans, est vraisemblablement son frère.",
+   "en": "Mother of Esther ROBAS. In the act of 1859 she is twenty-five, without profession, living with her husband in rue Napoléon. In 1879, a widow of forty-five living at Oran, she is present at Misserghin at her daughter’s marriage and consents to it. One of the witnesses of 1859, Messaoud DARMON, twenty-four, is likely her brother."
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1859",
+      "d275"
+     ]
+    ],
+    "a": {
+     "he": "rue Napoléon, אוראן",
+     "en": "rue Napoléon, Oran",
+     "fr": "rue Napoléon, Oran"
+    },
+    "at": "oran/rue Napoléon"
+   }
+  ]
  }
 ];
 const EVENTS=[
@@ -30953,6 +31220,50 @@ const EVENTS=[
   {
    "d": [],
    "w": []
+  }
+ ],
+ [
+  1831,
+  "~1831",
+  "slr",
+  null,
+  "birth",
+  {
+   "he": "לידת Salomon ROBAS: בערך 1831; בתעודה של 1859 הוא בן 28.",
+   "en": "Birth of Salomon ROBAS: about 1831; the act of 1859 gives his age as twenty-eight.",
+   "fr": "Naissance de Salomon ROBAS : vers 1831 ; l’acte de 1859 lui donne vingt-huit ans."
+  },
+  {
+   "d": [
+    "d275"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1834,
+  "~1834",
+  "hdm",
+  null,
+  "birth",
+  {
+   "he": "לידת Hanna DARMON: בערך 1834; היא בת 25 בתעודה של 1859 ובת 45 בתעודה של 1879.",
+   "en": "Birth of Hanna DARMON: about 1834; she is twenty-five in the act of 1859 and forty-five in that of 1879.",
+   "fr": "Naissance de Hanna DARMON : vers 1834 ; elle a vingt-cinq ans à l’acte de 1859 et quarante-cinq à celui de 1879."
+  },
+  {
+   "d": [
+    "d275"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
   }
  ],
  [
@@ -31642,6 +31953,31 @@ const EVENTS=[
  ],
  [
   1859,
+  "1859",
+  "slr",
+  "oran",
+  "move",
+  {
+   "he": "מגורים ב-rue Napoléon, אוראן: Salomon ROBAS, Hanna DARMON.",
+   "en": "Living at rue Napoléon, Oran: Salomon ROBAS, Hanna DARMON.",
+   "fr": "Domicile, rue Napoléon, Oran : Salomon ROBAS, Hanna DARMON."
+  },
+  {
+   "d": [
+    "d275"
+   ],
+   "w": [
+    "hdm"
+   ],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1859,
   "19.09.1859",
   "jbc",
   "oran",
@@ -31663,7 +31999,7 @@ const EVENTS=[
  ],
  [
   1859,
-  "22.10.1859",
+  "20.10.1859",
   "erb",
   "oran",
   "birth",
@@ -31674,6 +32010,7 @@ const EVENTS=[
   },
   {
    "d": [
+    "d275",
     "d17"
    ],
    "w": [],
@@ -31861,14 +32198,14 @@ const EVENTS=[
  ],
  [
   1864,
-  "1864",
-  "erb",
-  null,
+  "09.08.1864",
+  "slr",
+  "oran",
   "death",
   {
-   "he": "פטירת Salomon ROBAS, אביה של Esther.",
-   "en": "Death of Salomon ROBAS, Esther’s father.",
-   "fr": "Décès de Salomon ROBAS, père d’Esther."
+   "he": "פטירת Salomon ROBAS.",
+   "en": "Death of Salomon ROBAS.",
+   "fr": "Décès de Salomon ROBAS."
   },
   {
    "d": [
@@ -35949,6 +36286,27 @@ const EVENTS=[
  ],
  [
   1901,
+  "10.04.1901",
+  "hdm",
+  null,
+  "death",
+  {
+   "he": "פטירת Hanna DARMON: 10 באפריל 1901 לפי אילן ב-Geni; עדיין לא נמצאה תעודה.",
+   "en": "Death of Hanna DARMON: 10 April 1901 by a tree on Geni; no record found yet.",
+   "fr": "Décès de Hanna DARMON : 10 avril 1901 d’après un arbre sur Geni ; aucun acte trouvé pour l’instant."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1901,
   "27.05.1901",
   "anc",
   "misserghin",
@@ -38847,9 +39205,9 @@ const EVENTS=[
   "oran",
   "marriage",
   {
-   "he": "Isaac COHEN נישא באוראן ל-Esther HAZIZA.",
-   "en": "Isaac COHEN marries Esther HAZIZA at Oran.",
-   "fr": "Isaac COHEN épouse Esther HAZIZA à Oran."
+   "he": "Isaac COHEN נישא באוראן ל-Djohar HAZIZA.",
+   "en": "Isaac COHEN marries Djohar HAZIZA at Oran.",
+   "fr": "Isaac COHEN épouse Djohar HAZIZA à Oran."
   },
   {
    "d": [
@@ -40055,9 +40413,9 @@ const EVENTS=[
   null,
   "death",
   {
-   "he": "פטירת Rachel MEDIONI.",
-   "en": "Death of Rachel MEDIONI.",
-   "fr": "Décès de Rachel MEDIONI."
+   "he": "פטירת Rachel MEDIONI: 26 במאי 1968, לפי אילנות יוחסין בלבד.",
+   "en": "Death of Rachel MEDIONI: 26 May 1968.",
+   "fr": "Décès de Rachel MEDIONI : 26 mai 1968, d’après des arbres seulement."
   },
   {
    "d": [
@@ -40065,10 +40423,10 @@ const EVENTS=[
    ],
    "w": [],
    "a": 1,
+   "q": 1,
    "b": [
     "MEDIONI"
-   ],
-   "q": 1
+   ]
   }
  ],
  [
