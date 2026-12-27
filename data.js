@@ -1239,9 +1239,9 @@ const DOCS=[
   "act": "37",
   "place": "misserghin",
   "repo": {
-   "he": "ארכיון צרפת שמעבר לים (ANOM)",
-   "en": "National Overseas Archives (ANOM)",
-   "fr": "Archives nationales d’outre-mer (ANOM)"
+   "he": "הארכיון הלאומי של צרפת שמעבר לים (ANOM), בובינה 00S255, תמונה 0673",
+   "fr": "Archives nationales d’outre-mer (ANOM), bobine 00S255, vue 0673",
+   "en": "Archives nationales d’outre-mer (ANOM), reel 00S255, view 0673"
   },
   "ark": "ark:/61561/e837ec1b564949a8534c6b7d6c76169a",
   "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/e837ec1b564949a8534c6b7d6c76169a",
@@ -1256,14 +1256,14 @@ const DOCS=[
    "scans/anom-d30-page.jpg"
   ],
   "transcript": {
-   "he": "קריאה חלקית. Jacob, נולד ב-20 ביוני 1889 בחמש בבוקר ל-Eliaou MEDIONI, בן 39, סוחר, ול-Rachel TOUBOUL.",
-   "en": "Partial reading. Jacob, born 20 June 1889 at five in the morning to Eliaou MEDIONI, 39, trader, and Rachel TOUBOUL.",
-   "fr": "Lecture partielle. Jacob, né le 20 juin 1889 à cinq heures du matin d’Eliaou MEDIONI, 39 ans, négociant, et de Rachel TOUBOUL."
+   "he": "תעודה 37, לידה מן ה-20 ביוני. בשנת 1889, ב-22 ביוני בארבע אחר הצהריים, לפנינו THOMANN Georges, ראש העיר של Misserghin שבנפת אוראן ובמחוז אוראן, הממלא את תפקיד פקיד מרשם האוכלוסין, התייצב MÉDIONI Eliaou, סוחר, בן שלושים ותשע, מתגורר ב-Misserghin, והציג לפנינו ילד ממין זכר שאמר לנו כי נולד ב-20 ביוני בחמש בבוקר בביתו ב-Misserghin, בנם החוקי של MÉDIONI Eliaou ושל TOUBOUL Rachel, אשתו, בלא מקצוע, המתגוררת עמו, והמצהיר אמר שהוא נותן לילד את השם Jacob. ההצהרה וההצגה נעשו בנוכחות GOMEZ François, ספר, בן ארבעים וארבע, ושל VIELLE François, פקיד, בן חמישים וחמש, שניהם מתגוררים בקהילה זו. התעודה הוקראה למצהיר ולעדים, שחתמו עמנו לאחר שנתבקשו לכך.",
+   "fr": "Acte n° 37, naissance du 20 juin. « L’an mil huit cent quatre-vingt-neuf, le vingt deux juin à quatre heures du soir, par-devant nous Thomann Georges, maire de la commune de Misserghin, arrondissement et département d’Oran, remplissant les fonctions d’officier de l’état civil, a comparu Médioni Eliaou, négociant, âgé de trente neuf ans, demeurant à Misserghin, lequel nous a présenté un enfant du sexe masculin qu’il nous a dit être né le vingt juin à cinq heures du matin dans son domicile à Misserghin, fils légitime de Médioni Eliaou et de Touboul Rachel, son épouse, sans profession, demeurant avec lui, et auquel enfant le comparant a déclaré donner le prénom de Jacob. Ces déclaration et présentation ont été faites en présence de Gomez François, perruquier, âgé de quarante quatre ans, et de Vielle François, employé, âgé de cinquante cinq ans, tous deux domiciliés en cette commune. Lecture faite du présent acte au comparant et aux témoins, qui ont signé avec nous de ce requis. »",
+   "en": "Act no. 37, birth of 20 June. In the year 1889, on 22 June at four in the afternoon, before us THOMANN Georges, mayor of the commune of Misserghin, arrondissement and department of Oran, acting as registrar, appeared MÉDIONI Eliaou, merchant, aged thirty-nine, living at Misserghin, who presented to us a male child that he told us was born on 20 June at five in the morning at his home in Misserghin, the lawful son of MÉDIONI Eliaou and of TOUBOUL Rachel, his wife, of no trade, living with him, and to which child the declarant stated he gave the first name Jacob. The declaration and presentation were made in the presence of GOMEZ François, wigmaker, aged forty-four, and of VIELLE François, clerk, aged fifty-five, both living in this commune. The act was read to the declarant and the witnesses, who signed it with us having been asked to."
   },
   "note": {
-   "he": "צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "Image: ANOM, the French overseas archives.",
-   "fr": "Image : ANOM, Archives nationales d’outre-mer."
+   "he": "הקריאה המלאה, מתוך צילום התעודה עצמה, מחליפה קריאה חלקית. האב נקרא כאן MÉDIONI ולא EL MEDIONI, והוא סוחר בן שלושים ותשע, מה שמעמיד את לידתו בערך ב-1850, כמו שכבר ידענו. העד השני, VIELLE François, מופיע כעד גם בתעודות אחרות של Misserghin באותן שנים, והוא שכן ולא קרוב. בשולי התעודה אין שום הערה מאוחרת, לא נישואים ולא מוות, אף ש-Jacob נהרג ב-1915. למטה משמאל, במקום שבו חותם המצהיר, יש חתימה בכתב יד שנראה עברי, כנראה של Eliaou; עוד לא פענחנו אותה. חתמו המצהיר, שני העדים וראש העיר. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "La lecture complète, faite sur l’image de l’acte, remplace une lecture partielle. Le père y est écrit MÉDIONI et non EL MEDIONI, négociant, âgé de trente-neuf ans, ce qui place sa naissance vers 1850, comme nous le savions. Le second témoin, VIELLE François, se retrouve comme témoin dans d’autres actes de Misserghin des mêmes années : un voisin, non un parent. Aucune mention marginale postérieure, ni mariage ni décès, bien que Jacob ait été tué en 1915. En bas à gauche, là où signe le déclarant, une signature qui paraît en cursive hébraïque, sans doute celle d’Eliaou ; nous ne l’avons pas encore déchiffrée. Ont signé le comparant, les deux témoins et le maire. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "The full reading, taken from the image of the act itself, replaces a partial one. The father is written MÉDIONI here and not EL MEDIONI, a merchant aged thirty-nine, which places his birth about 1850, as we already knew. The second witness, VIELLE François, appears as a witness in other Misserghin acts of the same years: a neighbour, not a relative. There is no later marginal note, neither marriage nor death, although Jacob was killed in 1915. At the foot on the left, where the declarant signs, stands a signature that looks like cursive Hebrew, probably Eliaou’s; we have not deciphered it yet. The declarant, the two witnesses and the mayor signed. Image: ANOM, the French overseas archives."
   }
  },
  {
@@ -3600,7 +3600,7 @@ const DOCS=[
    "scans/tombe-albert-jacob-ben-mouha.jpg",
    "scans/tombe-albert-jacob-ben-mouha-plaque.jpg"
   ],
-  "credit": "Photo : cl1949, Geneanet, CC BY-NC-SA 2.0"
+  "credit": "Photo : cl1949, Geneanet, licence CC BY-NC-SA 2.0."
  },
  {
   "id": "d99",
@@ -4115,9 +4115,9 @@ const DOCS=[
    "fr": "bobine 00S255, vue 0596"
   },
   "transcript": {
-   "he": "תעודה 59. ב-14 בנובמבר 1885 בשמונה בבוקר, לפני CHOMAM Georges, ראש העיר ופקיד מרשם האוכלוסין של Misserghin, מחוז אוראן, התייצב MÉDIONI Eliaou, סוחר, בן 36, תושב Misserghin, והציג תינוקת שנולדה שלשום בשעה אחת לפנות בוקר, לו ולאשתו TEBOUL Rachel, בת 34, ללא מקצוע, הגרה עמו, והצהיר שברצונו לתת לה את השם Carmel. העדים: MARCIN Jean, בן 38, ו-KARRAU Jean, בן 48, שניהם מ-Misserghin.",
-   "en": "Act 59. On 14 November 1885 at eight in the morning, before CHOMAM Georges, mayor and registrar of Misserghin, department of Oran, appeared MÉDIONI Eliaou, merchant, aged 36, living at Misserghin, who presented a child of the female sex, born the day before yesterday at one in the morning, to him and to his wife TEBOUL Rachel, aged 34, without profession, living with him, and declared that he wished to give her the first name Carmel. Witnesses: MARCIN Jean, 38, and KARRAU Jean, 48, both of Misserghin.",
-   "fr": "Acte 59. Le 14 novembre 1885 à huit heures du matin, par-devant CHOMAM Georges, maire et officier de l’état civil de Misserghin, département d’Oran, a comparu MÉDIONI Eliaou, commerçant, âgé de 36 ans, domicilié à Misserghin, lequel a présenté un enfant de sexe féminin, né avant-hier à une heure du matin, de lui et de son épouse TEBOUL Rachel, âgée de 34 ans, sans profession, domiciliée avec lui, et a déclaré vouloir lui donner le prénom de Carmel. Témoins : MARCIN Jean, 38 ans, et KARRAU Jean, 48 ans, de Misserghin."
+   "he": "תעודה 59. ב-14 בנובמבר 1885 בשמונה בבוקר, לפני THOMANN Georges, ראש העיר ופקיד מרשם האוכלוסין של Misserghin, מחוז אוראן, התייצב MÉDIONI Eliaou, סוחר, בן 36, תושב Misserghin, והציג תינוקת שנולדה שלשום בשעה אחת לפנות בוקר, לו ולאשתו TEBOUL Rachel, בת 34, ללא מקצוע, הגרה עמו, והצהיר שברצונו לתת לה את השם Carmel. העדים: MARCIN Jean, בן 38, ו-KARRAU Jean, בן 48, שניהם מ-Misserghin.",
+   "en": "Act 59. On 14 November 1885 at eight in the morning, before THOMANN Georges, mayor and registrar of Misserghin, department of Oran, appeared MÉDIONI Eliaou, merchant, aged 36, living at Misserghin, who presented a child of the female sex, born the day before yesterday at one in the morning, to him and to his wife TEBOUL Rachel, aged 34, without profession, living with him, and declared that he wished to give her the first name Carmel. Witnesses: MARCIN Jean, 38, and KARRAU Jean, 48, both of Misserghin.",
+   "fr": "Acte 59. Le 14 novembre 1885 à huit heures du matin, par-devant THOMANN Georges, maire et officier de l’état civil de Misserghin, département d’Oran, a comparu MÉDIONI Eliaou, commerçant, âgé de 36 ans, domicilié à Misserghin, lequel a présenté un enfant de sexe féminin, né avant-hier à une heure du matin, de lui et de son épouse TEBOUL Rachel, âgée de 34 ans, sans profession, domiciliée avec lui, et a déclaré vouloir lui donner le prénom de Carmel. Témoins : MARCIN Jean, 38 ans, et KARRAU Jean, 48 ans, de Misserghin."
   },
   "note": {
    "he": "זו התעודה שהופכת את Carmel מרמז באילן יוחסין לאדם מתועד: בת, לא בן, שנולדה ב-12 בנובמבר 1885. היא גם נותנת את גילי ההורים, שמהם Eliaou נולד בערך ב-1849 ו-Rachel בערך ב-1851. ב-1885 Eliaou רשום כסוחר, וב-1894, בתעודת הלידה של Abraham, כפועל יום. צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -4136,9 +4136,9 @@ const DOCS=[
    "ja2"
   ],
   "repo": {
-   "he": "ארכיון ANOM, פנקסי הגיוס",
-   "en": "ANOM, the military registers",
-   "fr": "ANOM, registres matricules"
+   "he": "הארכיון הלאומי של צרפת שמעבר לים (ANOM), פנקסי הגיוס של לשכת אוראן",
+   "fr": "Archives nationales d’outre-mer (ANOM), registres matricules du bureau d’Oran",
+   "en": "Archives nationales d’outre-mer (ANOM), recruitment registers of the Oran office"
   },
   "title": {
    "he": "פנקסי הגיוס של אוראן: שני תיקיו של Jacob MEDIONI, 795 ו-1994",
@@ -4151,10 +4151,16 @@ const DOCS=[
    "fr": "Deux lignes de l’index : « Medioni Jacob, 795, Oran, classe 1909, né le 20-06-1889 » et « Medioni Jacob, 1994, Oran, classe 1906, né le 06-02-1886 ». Le même index compte onze autres Jacob MEDIONI pour toute l’Algérie, dont EL MEDIONI Jacob, 289, Oran, classe 1906, né le 31-07-1886."
   },
   "note": {
-   "he": "שני התיקים הצבאיים של שני בני הדודים קיימים, ומספרי התיק ותאריכי הלידה תואמים בדיוק את מה שידענו: 795 לבן של Eliaou, שנולד ב-20 ביוני 1889, ו-1994 לבן של Samuel, שנולד ב-6 בפברואר 1886. זה מאשר ממקור עצמאי את ההפרדה בין השניים, ואת התיקון של MémorialGenWeb, שלפיו כרטיס מאגר הצבא של זה מ-1886 נושא בטעות את תאריך הלידה של זה מ-1889. את התיקים עצמם לא ניתן לפתוח: ANOM מחזיר שגיאה לכל הסריקות של פנקסי הגיוס, בכל הגדלים. הם נכללים בפנייה שכבר נשלחה לארכיון. את הסריקה עצמה ANOM אינו מגיש, ולכן אין כאן קישור: מגיעים אליה דרך חיפוש פנקסי הגיוס באתר ANOM, לפי לשכת אוראן, המחזור ומספר התיק שלמעלה. הרשומות נקראו באינדקס הגיוס של ANOM, ואין להן כתובת משלהן: מגיעים אליהן בחיפוש בפנקסי הגיוס, לשכת אוראן, מחזור 1909 תיק 795 ומחזור 1906 תיק 1994. הסריקות עצמן אינן נפתחות.",
-   "en": "Both cousins’ army files exist, and the file numbers and birth dates match exactly what we knew: 795 for Eliaou’s son, born 20 June 1889, and 1994 for Samuel’s son, born 6 February 1886. This confirms from an independent source that the two are separate men, and it backs MémorialGenWeb’s correction that the army database card of the one born in 1886 carries the birth date of the one born in 1889. The files themselves cannot be opened: ANOM returns an error for every scan of the recruitment registers, at every size. They are part of the request already sent to the archive. ANOM does not serve the image itself, so there is no link here: it is reached through the recruitment-register search on the ANOM site, by the Oran office, the class and the file number above. The entries were read in ANOM’s recruitment index and have no address of their own: they are reached by searching the recruitment registers, bureau of Oran, class of 1909 file 795 and class of 1906 file 1994. The scans themselves do not open.",
-   "fr": "Les deux dossiers militaires des cousins existent, et les numéros et dates de naissance correspondent exactement à ce que nous savions : 795 pour le fils d’Eliaou, né le 20 juin 1889, et 1994 pour le fils de Samuel, né le 6 février 1886. Cela confirme par une source indépendante qu’il s’agit de deux hommes distincts, et appuie la correction de MémorialGenWeb selon laquelle la fiche de celui né en 1886 porte la date de naissance de celui né en 1889. Les dossiers eux-mêmes restent inaccessibles : ANOM renvoie une erreur pour toutes les vues des registres matricules, à toutes les tailles. Ils figurent dans la demande déjà adressée à l’archive. ANOM ne fournit pas l’image elle-même, il n’y a donc pas de lien ici : on y accède par la recherche des registres matricules sur le site de l’ANOM, avec le bureau d’Oran, la classe et le numéro de dossier ci-dessus. Les fiches ont été lues dans l’index des matricules de l’ANOM et n’ont pas d’adresse propre : on y accède par la recherche dans les registres matricules, bureau d’Oran, classe 1909 n° 795 et classe 1906 n° 1994. Les vues elles-mêmes ne s’ouvrent pas."
-  }
+   "he": "שני התיקים הצבאיים של שני בני הדודים קיימים, ומספרי התיק ותאריכי הלידה תואמים בדיוק את מה שידענו: 795 לבן של Eliaou, שנולד ב-20 ביוני 1889, ו-1994 לבן של Samuel, שנולד ב-6 בפברואר 1886. זה מאשר ממקור עצמאי את ההפרדה בין השניים, ואת התיקון של MémorialGenWeb, שלפיו כרטיס מאגר הצבא של זה מ-1886 נושא בטעות את תאריך הלידה של זה מ-1889. שתי הרשומות נמצאו עכשיו באינדקס הגיוס של ANOM, ולכל אחת כתובת משלה: תיק 795, מחזור 1909, בובינה 2RM127, מזהה mat278141, ותיק 1994, מחזור 1906, בובינה 2RM112, מזהה mat523629. דפי הפנקסים עצמם לא נסרקו, והצופה מראה \"1 / 0\", ולכן הצילומים כאן הם של רשומות האינדקס. הפנקסים עצמם נכללים בפנייה שכבר נשלחה לארכיון. צילום: ANOM, ארכיון צרפת שמעבר לים.",
+   "fr": "Les deux dossiers militaires des cousins existent, et les numéros et dates de naissance correspondent exactement à ce que nous savions : 795 pour le fils d’Eliaou, né le 20 juin 1889, et 1994 pour le fils de Samuel, né le 6 février 1886. Cela confirme par une source indépendante qu’il s’agit de deux hommes distincts, et appuie la correction de MémorialGenWeb selon laquelle la fiche de celui né en 1886 porte la date de naissance de celui né en 1889. Les deux notices ont été retrouvées dans l’index des matricules de l’ANOM, chacune avec son adresse : le dossier 795, classe 1909, bobine 2RM127, identifiant mat278141, et le dossier 1994, classe 1906, bobine 2RM112, identifiant mat523629. Les pages des registres ne sont pas numérisées, la visionneuse affichant « 1 / 0 » ; les images ci-dessous sont donc celles des notices de l’index. Les registres eux-mêmes figurent dans la demande déjà adressée à l’archive. Image : ANOM, Archives nationales d’outre-mer.",
+   "en": "Both cousins’ army files exist, and the file numbers and birth dates match exactly what we knew: 795 for Eliaou’s son, born 20 June 1889, and 1994 for Samuel’s son, born 6 February 1886. This confirms from an independent source that the two are separate men, and it backs MémorialGenWeb’s correction that the army database card of the one born in 1886 carries the birth date of the one born in 1889. Both entries have now been found in ANOM’s recruitment index, each with an address of its own: file 795, class of 1909, reel 2RM127, identifier mat278141, and file 1994, class of 1906, reel 2RM112, identifier mat523629. The register pages themselves are not digitised, the viewer showing \"1 / 0\", so the pictures here are of the index notices. The registers themselves are part of the request already sent to the archive. Image: ANOM, the French overseas archives."
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/mat278141",
+  "img": [
+   "scans/anom-matricule-notice-jacob-795.jpg",
+   "scans/anom-matricule-notice-jacob-1994.jpg"
+  ],
+  "credit": "Archives nationales d’outre-mer (ANOM), registres matricules du recrutement, bureau d’Oran."
  },
  {
   "id": "d116",
@@ -4181,10 +4187,11 @@ const DOCS=[
    "fr": "La ligne d’index : « Medioni Messaoud, 2717, Oran, classe 1920, né le 23-12-1900 ». Dans la même classe et le même bureau figure une seconde ligne : « El-Medioni Messaoud Georges, 1966, Oran, classe 1920, né le 16-04-1900 »."
   },
   "note": {
-   "he": "תאריך הלידה בשורה הראשונה זהה לתעודת הלידה שלו, 23 בדצמבר 1900, אז זה התיק הצבאי שלו. יש לו עוד משמעות: בשורה השנייה יש אדם אחר לגמרי, Messaoud Georges EL-MEDIONI, שנולד ב-16 באפריל 1900 ונרשם באותה לשכה ובאותו מחזור. המשפחה זכרה את אביו של Georges Nehamia בשם Prosper או Georges, והשם Georges נשען עד כה רק על אילן יוחסין אחד. כאן, ברישום רשמי, Messaoud שלנו נרשם בלי Georges, ואילו אדם אחר בן אותה שנה ואותה עיר נושא בדיוק את השם הזה. החלק המתועד הוא שברישום שלו עצמו אין Georges, וזה מחזק את ההחלטה להציג אותו כ-Messaoud MEDIONI בלבד. מאיפה הגיע השם באילן עדיין לא ידוע, והאיש השני הוא עובדה לצידו, לא הסבר לו. את הסריקה אי אפשר לפתוח, כמו בכל פנקסי הגיוס. את הסריקה עצמה ANOM אינו מגיש, ולכן אין כאן קישור: מגיעים אליה דרך חיפוש פנקסי הגיוס באתר ANOM, לפי לשכת אוראן, המחזור ומספר התיק שלמעלה. הרשומה נקראה באינדקס הגיוס של ANOM, ואין לה כתובת משלה: מגיעים אליה בחיפוש בפנקסי הגיוס, לשכת אוראן, מחזור 1920, תיק 2717. הסריקה עצמה אינה נפתחת.",
-   "en": "The birth date on the first line is the same as his birth record, 23 December 1900, so this is his army file. It carries a second meaning: the other line is a quite different man, Messaoud Georges EL-MEDIONI, born 16 April 1900 and registered at the same office in the same class. The family remembered Georges Nehamia’s father as Prosper or Georges, and the name Georges has so far rested on one family tree alone. Here, in an official register, our Messaoud is recorded without Georges, while another man of the same year and the same town carries exactly that name. The documented part is that his own record carries no Georges, which supports showing him as Messaoud MEDIONI only. Where the name in the family tree came from is still unknown, and the other man stands beside that question rather than answering it. The scan cannot be opened, as with every recruitment register. ANOM does not serve the image itself, so there is no link here: it is reached through the recruitment-register search on the ANOM site, by the Oran office, the class and the file number above. The entry was read in ANOM’s recruitment index and has no address of its own: it is reached by searching the recruitment registers, bureau of Oran, class of 1920, file 2717. The scan itself does not open.",
-   "fr": "La date de naissance de la première ligne est celle de son acte, le 23 décembre 1900 : c’est donc son dossier militaire. Elle porte un second sens : l’autre ligne désigne un tout autre homme, Messaoud Georges EL-MEDIONI, né le 16 avril 1900 et inscrit au même bureau dans la même classe. La famille se souvenait du père de Georges Nehamia comme Prosper ou Georges, et ce prénom ne reposait jusqu’ici que sur un seul arbre. Ici, dans un registre officiel, notre Messaoud est inscrit sans Georges, tandis qu’un autre homme de la même année et de la même ville porte précisément ce nom. La partie documentée est que son propre acte ne porte pas Georges, ce qui conforte le choix de l’afficher comme Messaoud MEDIONI seulement. D’où vient ce prénom dans l’arbre reste inconnu : cet autre homme accompagne la question sans y répondre. La vue est inaccessible, comme pour tous les registres matricules. ANOM ne fournit pas l’image elle-même, il n’y a donc pas de lien ici : on y accède par la recherche des registres matricules sur le site de l’ANOM, avec le bureau d’Oran, la classe et le numéro de dossier ci-dessus. La fiche a été lue dans l’index des matricules de l’ANOM et n’a pas d’adresse propre : on y accède par la recherche dans les registres matricules, bureau d’Oran, classe 1920, n° 2717. La vue elle-même ne s’ouvre pas."
-  }
+   "he": "תאריך הלידה בשורה הראשונה זהה לתעודת הלידה שלו, 23 בדצמבר 1900, אז זה התיק הצבאי שלו. יש לו עוד משמעות: בשורה השנייה יש אדם אחר לגמרי, Messaoud Georges EL-MEDIONI, שנולד ב-16 באפריל 1900 ונרשם באותה לשכה ובאותו מחזור. המשפחה זכרה את אביו של Georges Nehamia בשם Prosper או Georges, והשם Georges נשען עד כה רק על אילן יוחסין אחד. כאן, ברישום רשמי, Messaoud שלנו נרשם בלי Georges, ואילו אדם אחר בן אותה שנה ואותה עיר נושא בדיוק את השם הזה. החלק המתועד הוא שברישום שלו עצמו אין Georges, וזה מחזק את ההחלטה להציג אותו כ-Messaoud MEDIONI בלבד. מאיפה הגיע השם באילן עדיין לא ידוע, והאיש השני הוא עובדה לצידו, לא הסבר לו. מזהה הרשומה באינדקס הגיוס הוא mat339969, ודפי הפנקס עצמם מוצגים אצל המקור של פנקס הגיוס של Messaoud MEDIONI, ואינם חוזרים כאן.",
+   "fr": "La date de naissance de la première ligne est celle de son acte, le 23 décembre 1900 : c’est donc son dossier militaire. Elle porte un second sens : l’autre ligne désigne un tout autre homme, Messaoud Georges EL-MEDIONI, né le 16 avril 1900 et inscrit au même bureau dans la même classe. La famille se souvenait du père de Georges Nehamia comme Prosper ou Georges, et ce prénom ne reposait jusqu’ici que sur un seul arbre. Ici, dans un registre officiel, notre Messaoud est inscrit sans Georges, tandis qu’un autre homme de la même année et de la même ville porte précisément ce nom. La partie documentée est que son propre acte ne porte pas Georges, ce qui conforte le choix de l’afficher comme Messaoud MEDIONI seulement. D’où vient ce prénom dans l’arbre reste inconnu : cet autre homme accompagne la question sans y répondre. L’identifiant de la notice dans l’index des matricules est mat339969, et les pages du registre sont celles déjà reproduites à la source du registre matricule de Messaoud MEDIONI ; elles ne sont pas répétées ici.",
+   "en": "The birth date on the first line is the same as his birth record, 23 December 1900, so this is his army file. It carries a second meaning: the other line is a quite different man, Messaoud Georges EL-MEDIONI, born 16 April 1900 and registered at the same office in the same class. The family remembered Georges Nehamia’s father as Prosper or Georges, and the name Georges has so far rested on one family tree alone. Here, in an official register, our Messaoud is recorded without Georges, while another man of the same year and the same town carries exactly that name. The documented part is that his own record carries no Georges, which supports showing him as Messaoud MEDIONI only. Where the name in the family tree came from is still unknown, and the other man stands beside that question rather than answering it. The record’s identifier in the recruitment index is mat339969, and the register pages are those already shown at the source for Messaoud MEDIONI’s recruitment register; they are not repeated here."
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/mat339969"
  },
  {
   "id": "d117",
@@ -4805,7 +4812,7 @@ const DOCS=[
   },
   "url": "https://deces.matchid.io/id/fe1Uvkr7tX2e",
   "transcript": {
-   "he": "המרשם רושם: BEN HAMOU Paul, Abraham, לידה: 09.12.1926, מוסטגנם. פטירה: 16.02.2000, Boulogne-Billancourt.",
+   "he": "המרשם רושם: BEN HAMOU Paul, Abraham, לידה: 09.12.1926, Mostaganem. פטירה: 16.02.2000, Boulogne-Billancourt.",
    "en": "The file records: BEN HAMOU Paul, Abraham, born 09.12.1926, Mostaganem; died 16.02.2000, Boulogne-Billancourt.",
    "fr": "Le fichier porte : BEN HAMOU Paul, Abraham, naissance 09.12.1926, Mostaganem ; décès 16.02.2000, Boulogne-Billancourt."
   },
@@ -20660,7 +20667,7 @@ const PEOPLE=[
   "gen": "gg",
   "name": "Farhi TEBOUL",
   "life": "?–?",
-  "conf": "likely",
+  "conf": "documented",
   "parents": [],
   "spouse": [
    "ja2"
@@ -20669,6 +20676,7 @@ const PEOPLE=[
   "docs": [
    "d106",
    "d107",
+   "d193",
    "d147"
   ],
   "src": [
@@ -20680,6 +20688,9 @@ const PEOPLE=[
    ],
    [
     "d147"
+   ],
+   [
+    "d193"
    ]
   ],
   "ext": [],
@@ -20716,9 +20727,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "אשתו של Jacob בנו של Samuel. הם נישאו ב-Frenda באפריל 1914, והיא התאלמנה בתוך שנה ושנייה. באילן היוחסין היא נקראת גם Berthe.",
-   "en": "The wife of Jacob the son of Samuel. They married at Frenda in April 1914, and she was widowed within a year and a half. The family tree also calls her Berthe.",
-   "fr": "L’épouse de Jacob, fils de Samuel. Mariés à Frenda en avril 1914, elle est veuve en moins d’un an et demi. L’arbre la nomme aussi Berthe."
+   "he": "אשתו של Jacob, בנו של Samuel. נישאו ב-Frenda באפריל 1914, והיא התאלמנה בתוך שנה וחצי. שם נישואיה רשום בשולי תעודת הלידה של בעלה. על אנדרטת הזיכרון היא נקראת גם Berthe.",
+   "fr": "L’épouse de Jacob, fils de Samuel. Mariés à Frenda en avril 1914, elle est veuve en moins d’un an et demi. Leur mariage est porté en marge de l’acte de naissance de son mari. Sur l’Anneau de la Mémoire elle est aussi nommée Berthe.",
+   "en": "The wife of Jacob, son of Samuel. They married at Frenda in April 1914 and she was a widow within a year and a half. Their marriage is entered in the margin of her husband’s birth act. On the Ring of Remembrance she is also called Berthe."
   }
  },
  {
