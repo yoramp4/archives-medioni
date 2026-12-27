@@ -152,11 +152,11 @@ dt{color:var(--ink2)} dd{margin:0}
 .x{position:absolute;inset-inline-end:12px;top:12px;width:32px;height:32px;border-radius:50%;
  background:#efe9dd;display:grid;place-items:center;font-size:17px;color:var(--ink2)}
 .yr{padding:3px 2px;margin:-3px 0;color:var(--accent);text-decoration:underline dotted;text-underline-offset:3px;font:inherit}
-.stv{direction:ltr;position:relative;height:min(58vh,460px);overflow:auto;border:1px solid var(--line);border-radius:12px;background:#efe9da;cursor:grab}
+.stv{direction:ltr;position:relative;height:min(50vh,440px);overflow:auto;border:1px solid var(--line);border-radius:12px;background:#efe9da;cursor:grab}
 .stv.drag{cursor:grabbing;user-select:none}
 .stp{position:relative}.stp img,.stp svg{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
-.stp polyline{fill:none;stroke:var(--red);stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.28;vector-effect:non-scaling-stroke}
-.stp polyline.on{opacity:.62}
+.stp polyline{fill:none;stroke:var(--red);stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.42;vector-effect:non-scaling-stroke}
+.stp polyline.on{opacity:.75}
 .stn{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;display:grid;place-items:center;background:none;border:0;padding:0;z-index:1}
 .stn b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font:600 14px/1 system-ui;border:2px solid #fffdf9;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 .stn.area b{border-radius:7px;background:var(--gold)}
@@ -334,7 +334,7 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
 <script src="stories.js?v=690efc71fb"></script>
 <script src="read.js?v=efde4a4eba"></script>
 <script src="map.js?v=1a5cb1863b"></script>
-<script src="streets.js?v=8fae4315e5"></script>
+<script src="streets.js?v=d2fe40bbd6"></script>
 <script>
 const $=id=>document.getElementById(id);
 let L='fr';try{L=localStorage.getItem('ft_lang')||'fr'}catch(e){}
@@ -798,14 +798,14 @@ function fillStreets(el,pick){
   el.querySelectorAll('.stn,.stl button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i));el.querySelectorAll('polyline').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));
   const src=s.st.src||(s.now?T.src:[]);
   box.innerHTML='<h3>'+(i+1)+'. '+stName(s)+'</h3>'+(s.now?'<div>'+esc(u('resNow'))+' <bdi dir="ltr">'+esc(s.now)+'</bdi></div>':'')+'<small style="color:var(--ink2)">'+esc(u(s.st.x?'stX':s.st.a?'stQ':'stA'))+(src.length?' '+esc(u('stS'))+(L==='fr'?' : ':': ')+srcLinks(src)+'.':'')+'</small>'+stHouses(s);wire(box);
-  if(move)size(Math.max(z,.8),m[0],m[1])};
+  if(move)size(z,m[0],m[1])};
  el.querySelectorAll('.stn').forEach(b=>b.onclick=()=>choose(+b.dataset.i));
  el.querySelectorAll('.stl button').forEach(b=>b.onclick=()=>{choose(+b.dataset.i,1);v.scrollIntoView({block:'nearest',behavior:'smooth'})});
  el.querySelectorAll('.stz button').forEach(b=>b.onclick=()=>size(z*b.dataset.z,(v.scrollLeft+v.clientWidth/2)/z,(v.scrollTop+v.clientHeight/2)/z));
  /* a mouse drags the plan; a finger scrolls it by itself */
  let g=null;v.onpointerdown=e=>{if(e.pointerType==='mouse'&&!e.target.closest('.stn')){g=[e.clientX+v.scrollLeft,e.clientY+v.scrollTop];v.classList.add('drag');v.setPointerCapture(e.pointerId)}};
  v.onpointermove=e=>{if(g){v.scrollLeft=g[0]-e.clientX;v.scrollTop=g[1]-e.clientY}};v.onpointerup=v.onpointercancel=()=>{g=null;v.classList.remove('drag')};
- wire(el);z=.8;choose(Math.max(0,R.on.findIndex(s=>s.key===pick)),1);
+ wire(el);z=T.z;choose(Math.max(0,R.on.findIndex(s=>s.key===pick)),1);
 }
 /* the street map of one address, from a person's card */
 function openStreet(at){const o=stOf(at);if(!o||!o.st)return;closePerson();openPlace(o.town,o.key)}
@@ -825,7 +825,7 @@ function drawPlaces(){
   const cnt=p=>EVENTS.filter(e=>e[3]===p.id).length,used=PLACES.filter(cnt);
   for(const rg of ['na','fr','pl','il']){const g=used.filter(p=>p.region===rg);if(!g.length)continue;
    h+='<div class="sect">'+esc(REG[rg][L])+'</div>'+(g.length>1?mapSVG(g.map(p=>({...p,label:cnt(p),r:12+Math.sqrt(cnt(p))*2.4}))):'')+
-    g.sort((x,y)=>cnt(y)-cnt(x)).map(p=>'<details class="tale" data-at="'+p.id+'"><summary style="padding:12px 16px"><h2 style="font-size:18px"><bdi>'+esc(p.name)+'</bdi></h2><span class="y">'+(cnt(p)>1?cnt(p)+' '+esc(u('events')):esc({he:'אירוע אחד',en:'1 event',fr:'1 événement'}[L]))+'</span></summary><div class="txt" style="font-size:16px">'+(STREETS[p.id]?'<div class="stm" data-town="'+p.id+'"></div>':'')+(p.now||p.note?'<p class="chk">'+(p.now?esc(u('today'))+' <bdi>'+esc(p.now)+'</bdi>. ':'')+(p.note?B(p.note[L]):'')+'</p>':'')+EVENTS.filter(e=>e[3]===p.id).map(evRow).join('')+'</div></details>').join('')}
+    g.sort((x,y)=>cnt(y)-cnt(x)).map(p=>'<details class="tale" data-at="'+p.id+'"><summary style="padding:12px 16px"><h2 style="font-size:18px"><bdi>'+esc(p.name)+'</bdi>'+(STREETS[p.id]?' <small style="font:400 13px system-ui;color:var(--red);white-space:nowrap">'+esc(u('stT'))+'</small>':'')+'</h2><span class="y">'+(cnt(p)>1?cnt(p)+' '+esc(u('events')):esc({he:'אירוע אחד',en:'1 event',fr:'1 événement'}[L]))+'</span></summary><div class="txt" style="font-size:16px">'+(STREETS[p.id]?'<div class="stm" data-town="'+p.id+'"></div>':'')+(p.now||p.note?'<p class="chk">'+(p.now?esc(u('today'))+' <bdi>'+esc(p.now)+'</bdi>. ':'')+(p.note?B(p.note[L]):'')+'</p>':'')+EVENTS.filter(e=>e[3]===p.id).map(evRow).join('')+'</div></details>').join('')}
  }
  a.innerHTML=h;wire(a);
  /* a street map is drawn when its town is opened, so its picture loads only then */
