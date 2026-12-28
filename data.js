@@ -7513,6 +7513,7 @@ const DOCS=[
    "fr": ""
   },
   "people": [
+   "jbd",
    "ee1"
   ]
  },
@@ -14308,7 +14309,8 @@ const PEOPLE=[
    },
    "detail": null,
    "doc": "d112"
-  }
+  },
+  "spouse": []
  },
  {
   "id": "ra",
@@ -15730,7 +15732,8 @@ const PEOPLE=[
     },
     "at": "paris/rue Basfroi 44"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "row": "gp",
@@ -15880,7 +15883,8 @@ const PEOPLE=[
     },
     "at": "paris/rue Basfroi 44"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "chm",
@@ -16130,7 +16134,8 @@ const PEOPLE=[
      "fr": "Misserghin"
     }
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "erb",
@@ -16469,7 +16474,8 @@ const PEOPLE=[
     "at": "oran/rue de la Révolution 77",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "row": "gg",
@@ -16754,7 +16760,8 @@ const PEOPLE=[
     "at": "sba/rue Lord Byron",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "nab",
@@ -17539,7 +17546,8 @@ const PEOPLE=[
   "docs": [
    "d6",
    "d69"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "zar",
@@ -17620,7 +17628,8 @@ const PEOPLE=[
     "at": "oran/rue de Zurich",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "nat",
@@ -17721,7 +17730,8 @@ const PEOPLE=[
     "at": "oran/rue d’Austerlitz",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "zah",
@@ -18083,7 +18093,8 @@ const PEOPLE=[
     "d53",
     ""
    ]
-  ]
+  ],
+  "spouse": []
  },
  {
   "row": "gg",
@@ -18141,7 +18152,8 @@ const PEOPLE=[
     "d54",
     ""
    ]
-  ]
+  ],
+  "spouse": []
  },
  {
   "row": "gg",
@@ -18211,7 +18223,8 @@ const PEOPLE=[
     "d54",
     ""
    ]
-  ]
+  ],
+  "spouse": []
  },
  {
   "row": "gg",
@@ -18362,7 +18375,8 @@ const PEOPLE=[
     "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/2f9c1802fcf7971943a29138e10657de"
    ]
   ],
-  "src": []
+  "src": [],
+  "spouse": []
  },
  {
   "id": "han",
@@ -18866,7 +18880,8 @@ const PEOPLE=[
   "docs": [
    "d34",
    "d170"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "nib",
@@ -19181,7 +19196,9 @@ const PEOPLE=[
     "https://deces.matchid.io/id/aUO5NK20d3WL"
    ]
   ],
-  "spouse": [],
+  "spouse": [
+   "mfb"
+  ],
   "children": [],
   "docs": [
    "d96",
@@ -20064,7 +20081,8 @@ const PEOPLE=[
    "d9",
    "d143",
    "d161"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "jos",
@@ -20130,7 +20148,8 @@ const PEOPLE=[
    "d9",
    "d160",
    "d166"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "ee1",
@@ -20451,7 +20470,8 @@ const PEOPLE=[
    "d22",
    "d167",
    "d143"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "eli",
@@ -20497,7 +20517,8 @@ const PEOPLE=[
   },
   "docs": [
    "d23"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "gab",
@@ -20811,7 +20832,8 @@ const PEOPLE=[
   "docs": [
    "d256",
    "d163"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "far",
@@ -21022,7 +21044,8 @@ const PEOPLE=[
    "d107",
    "d164",
    "d143"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "ja1",
@@ -21140,7 +21163,8 @@ const PEOPLE=[
    "d217",
    "d231",
    "d291"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "ch3",
@@ -21409,7 +21433,8 @@ const PEOPLE=[
   },
   "docs": [
    "d31"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "el2",
@@ -21455,7 +21480,8 @@ const PEOPLE=[
   },
   "docs": [
    "d32"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "ich",
@@ -21941,7 +21967,8 @@ const PEOPLE=[
   "parents": [
    "far",
    "ich"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "esc",
@@ -21987,7 +22014,8 @@ const PEOPLE=[
   "parents": [
    "far",
    "ich"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "elc",
@@ -22033,7 +22061,8 @@ const PEOPLE=[
   "parents": [
    "far",
    "ich"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "lec",
@@ -22299,7 +22328,8 @@ const PEOPLE=[
    [
     "d142"
    ]
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "mam",
@@ -22345,7 +22375,8 @@ const PEOPLE=[
   "parents": [
    "moi",
    "for"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "rem",
@@ -22391,7 +22422,8 @@ const PEOPLE=[
   "parents": [
    "moi",
    "for"
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "pel",
@@ -22536,7 +22568,8 @@ const PEOPLE=[
    [
     "d171"
    ]
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "nsy",
@@ -23270,7 +23303,9 @@ const PEOPLE=[
    "ra",
    "cl"
   ],
-  "spouse": []
+  "spouse": [
+   "jso"
+  ]
  },
  {
   "id": "isw",
@@ -28826,7 +28861,9 @@ const PEOPLE=[
    "pm",
    "az"
   ],
-  "spouse": [],
+  "spouse": [
+   "fsb"
+  ],
   "f": {
    "he": [
     [
@@ -28931,7 +28968,9 @@ const PEOPLE=[
    "pm",
    "az"
   ],
-  "spouse": [],
+  "spouse": [
+   "ebt"
+  ],
   "f": {
    "he": [
     [
@@ -30899,7 +30938,8 @@ const PEOPLE=[
     "at": "oran/boulevard National",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "gl1",
@@ -30991,7 +31031,8 @@ const PEOPLE=[
     "at": "oran/boulevard National 30",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "dj2",
@@ -31083,7 +31124,8 @@ const PEOPLE=[
     "at": "oran/boulevard National 34",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "jo9",
@@ -31163,7 +31205,8 @@ const PEOPLE=[
     "at": "oran/boulevard National",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "mm6",
@@ -31242,7 +31285,8 @@ const PEOPLE=[
     "at": "oran/rue des Carrières",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "al8",
@@ -31334,7 +31378,8 @@ const PEOPLE=[
     "at": "oran/boulevard National",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "mg0",
@@ -31402,7 +31447,8 @@ const PEOPLE=[
     "at": "oran/boulevard Charlemagne 2",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "re3",
@@ -31470,7 +31516,8 @@ const PEOPLE=[
     "at": "oran/boulevard National 43",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "ch9",
@@ -31862,7 +31909,8 @@ const PEOPLE=[
     "at": "oran/rue Leoben 17",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "ra1",
@@ -32047,7 +32095,8 @@ const PEOPLE=[
     "at": "oran/rue Randon 5",
     "k": "h"
    }
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "aba",
@@ -32410,7 +32459,8 @@ const PEOPLE=[
    [
     "d282"
    ]
-  ]
+  ],
+  "spouse": []
  },
  {
   "id": "ir9",
@@ -32473,7 +32523,8 @@ const PEOPLE=[
    "fr": "Il a vécu sept ans. Pas encore d’acte : l’index de l’ANOM ne va pas jusqu’aux naissances d’Oran de 1905.",
    "en": "He lived seven years. No act yet: ANOM’s index does not reach the Oran births of 1905."
   },
-  "src": []
+  "src": [],
+  "spouse": []
  },
  {
   "id": "msj",
@@ -34717,6 +34768,581 @@ const PEOPLE=[
    [
     "d300"
    ]
+  ]
+ },
+ {
+  "id": "jbd",
+  "row": "pa",
+  "gen": "pa",
+  "name": "Joséphine BEDOUCK",
+  "parents": [
+   "ee1",
+   "mpb"
+  ],
+  "spouse": [],
+  "life": "1908–?",
+  "conf": "documented",
+  "docs": [
+   "d200"
+  ],
+  "src": [
+   [
+    "d200"
+   ]
+  ],
+  "bio": {
+   "he": "בתם של Messaoud BEDOUCK ושל Esther MEDIONI. נולדה ב-Bou-Tlélis בצהריים. בשולי תעודת הלידה שלה רשומים נישואין באוראן, בערך במרץ 1925, ל-Albert Abraham AYACHE.",
+   "en": "Daughter of Messaoud BEDOUCK and Esther MEDIONI, born at Bou-Tlélis at noon. The margin of her birth record notes a marriage at Oran, about March 1925, to Albert Abraham AYACHE.",
+   "fr": "Fille de Messaoud BEDOUCK et d’Esther MEDIONI, née à Bou-Tlélis à midi. La marge de son acte de naissance porte un mariage à Oran, vers mars 1925, avec Albert Abraham AYACHE."
+  },
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "15 בנובמבר 1908, Bou-Tlélis, תעודה 201"
+    ],
+    [
+     "נישואין",
+     "בערך במרץ 1925, אוראן, ל-Albert Abraham AYACHE"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "15 November 1908, Bou-Tlélis, act 201"
+    ],
+    [
+     "Marriage",
+     "About March 1925, Oran, to Albert Abraham AYACHE"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "15 novembre 1908, Bou-Tlélis, acte 201"
+    ],
+    [
+     "Mariage",
+     "Vers mars 1925, Oran, avec Albert Abraham AYACHE"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "mfb",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Marlène Fortunée BOAZIS",
+  "life": "",
+  "conf": "likely",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [],
+  "spouse": [
+   "jpi"
+  ]
+ },
+ {
+  "id": "jso",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Jean SONIGO",
+  "life": "",
+  "conf": "likely",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [],
+  "spouse": [
+   "sim"
+  ]
+ },
+ {
+  "id": "cha",
+  "row": "pa",
+  "gen": "pa",
+  "name": "Charles MEDIONI",
+  "life": "",
+  "conf": "likely",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [
+   "ann"
+  ],
+  "spouse": []
+ },
+ {
+  "id": "tj1",
+  "row": 20,
+  "gen": "pa",
+  "name": "Jean-Paul TEDGUI",
+  "life": "",
+  "conf": "likely",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [
+   "luc",
+   "rtd"
+  ],
+  "spouse": []
+ },
+ {
+  "id": "tj2",
+  "row": 21,
+  "gen": "pa",
+  "name": "Jacqueline TEDGUI",
+  "life": "",
+  "conf": "likely",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [
+   "luc",
+   "rtd"
+  ],
+  "spouse": []
+ },
+ {
+  "id": "tj3",
+  "row": 22,
+  "gen": "pa",
+  "name": "Chantal TEDGUI",
+  "life": "",
+  "conf": "likely",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [
+   "luc",
+   "rtd"
+  ],
+  "spouse": []
+ },
+ {
+  "id": "com",
+  "row": 6,
+  "gen": "gp",
+  "name": "Colette MEDIONI",
+  "life": "",
+  "conf": "corroborated",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [
+   "pm",
+   "az"
+  ],
+  "spouse": [
+   "adr"
+  ]
+ },
+ {
+  "id": "smm",
+  "row": 7,
+  "gen": "gp",
+  "name": "Samuel MEDIONI",
+  "life": "",
+  "conf": "corroborated",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [
+   "pm",
+   "az"
+  ],
+  "spouse": []
+ },
+ {
+  "id": "fsb",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Fernande SEBBAN",
+  "life": "",
+  "conf": "reported",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [],
+  "spouse": [
+   "jqm"
+  ]
+ },
+ {
+  "id": "adr",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Armand DRAY",
+  "life": "",
+  "conf": "reported",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [],
+  "spouse": [
+   "com"
+  ]
+ },
+ {
+  "id": "ebt",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Émile BENTATA",
+  "life": "?–~1961",
+  "conf": "reported",
+  "f": {
+   "he": [
+    [
+     "משפחה",
+     "בעלה הראשון של Zahrie Lydie MEDIONI"
+    ]
+   ],
+   "en": [
+    [
+     "Family",
+     "First husband of Zahrie Lydie MEDIONI"
+    ]
+   ],
+   "fr": [
+    [
+     "Famille",
+     "Premier mari de Zahrie Lydie MEDIONI"
+    ]
+   ]
+  },
+  "bio": {
+   "fr": "Premier mari de Zahrie Lydie MEDIONI, la fille aînée de Messaoud MEDIONI et d’Alice Aziza BENDAHAN. Une liste de la famille le dit mort à Oran vers 1961 ; Lydie s’est remariée ensuite.",
+   "en": "The first husband of Zahrie Lydie MEDIONI, the eldest daughter of Messaoud MEDIONI and Alice Aziza BENDAHAN. A family list has him dying at Oran about 1961; Lydie married again afterwards.",
+   "he": "בעלה הראשון של Zahrie Lydie MEDIONI, בתם הבכורה של Messaoud MEDIONI ושל Alice Aziza BENDAHAN. רשימה של המשפחה אומרת שנפטר ב-Oran בערך ב-1961; ‏Lydie נישאה אחריו שנית."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [],
+  "spouse": [
+   "ldm"
+  ]
+ },
+ {
+  "id": "pr7",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Prosper MEDIONI",
+  "life": "",
+  "conf": "reported",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [
+   "isr",
+   "sac"
+  ],
+  "spouse": [
+   "man"
+  ]
+ },
+ {
+  "id": "man",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Marie ANTON",
+  "life": "",
+  "conf": "reported",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [],
+  "spouse": [
+   "pr7"
+  ]
+ },
+ {
+  "id": "mrm",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Marie MEDIONI",
+  "life": "",
+  "conf": "reported",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [
+   "isr",
+   "sac"
+  ],
+  "spouse": [
+   "jeb"
+  ]
+ },
+ {
+  "id": "jeb",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Jacques ELBASE",
+  "life": "",
+  "conf": "reported",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [],
+  "spouse": [
+   "mrm"
+  ]
+ },
+ {
+  "id": "jj1",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Jean-Jacques MEDIONI",
+  "life": "",
+  "conf": "reported",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [
+   "isr",
+   "sac"
+  ],
+  "spouse": [
+   "suz"
+  ]
+ },
+ {
+  "id": "suz",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Suzanne SEBBAN",
+  "life": "",
+  "conf": "reported",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [],
+  "spouse": [
+   "jj1"
+  ]
+ },
+ {
+  "id": "pie",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Pierre MEDIONI",
+  "life": "",
+  "conf": "reported",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [
+   "jsp",
+   "mrs"
+  ],
+  "spouse": [
+   "mah"
+  ]
+ },
+ {
+  "id": "mah",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Marie Angèle HERNANDEZ",
+  "life": "1931–2002",
+  "conf": "reported",
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "13 בדצמבר 1931, ‏Oran"
+    ],
+    [
+     "פטירה",
+     "31 באוגוסט 2002, ‏Le Pradet"
+    ]
+   ],
+   "en": [
+    [
+     "Birth",
+     "13 December 1931, Oran"
+    ],
+    [
+     "Death",
+     "31 August 2002, Le Pradet (Var)"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "13 décembre 1931, Oran"
+    ],
+    [
+     "Décès",
+     "31 août 2002, Le Pradet (Var)"
+    ]
+   ]
+  },
+  "bio": {
+   "fr": "Femme de Pierre MEDIONI, née à Oran en 1931 et morte au Pradet, dans le Var, le 31 août 2002, d’après une liste de la famille.",
+   "en": "The wife of Pierre MEDIONI, born at Oran in 1931 and dead at Le Pradet in the Var on 31 August 2002, by a family list.",
+   "he": "אשתו של Pierre MEDIONI, נולדה ב-Oran ב-1931 ונפטרה ב-Le Pradet שבדרום צרפת ב-31 באוגוסט 2002, לפי רשימה של המשפחה."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [],
+  "spouse": [
+   "pie"
   ]
  }
 ];
@@ -41973,6 +42599,28 @@ const EVENTS=[
  ],
  [
   1908,
+  "15.11.1908",
+  "jbd",
+  "boutlelis",
+  "birth",
+  {
+   "he": "לידת Joséphine BEDOUCK.",
+   "en": "Birth of Joséphine BEDOUCK.",
+   "fr": "Naissance de Joséphine BEDOUCK."
+  },
+  {
+   "d": [
+    "d200"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1908,
   "08.12.1908",
   "cl",
   "sba",
@@ -44134,6 +44782,28 @@ const EVENTS=[
    "q": 1,
    "b": [
     "COHEN"
+   ]
+  }
+ ],
+ [
+  1925,
+  "~1925",
+  "jbd",
+  "oran",
+  "marriage",
+  {
+   "he": "נישואי Joséphine BEDOUCK ו-Albert Abraham AYACHE. בערך במרץ 1925, אוראן, ל-Albert Abraham AYACHE.",
+   "en": "Marriage of Joséphine BEDOUCK and Albert Abraham AYACHE. About March 1925, Oran, to Albert Abraham AYACHE.",
+   "fr": "Mariage de Joséphine BEDOUCK et d’Albert Abraham AYACHE. Vers mars 1925, Oran, avec Albert Abraham AYACHE."
+  },
+  {
+   "d": [
+    "d200"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
