@@ -14352,7 +14352,7 @@ const PEOPLE=[
     ],
     [
      "ילדים",
-     "ארבעה: Paulette 1934, בת נוספת, Sylviane 1936 ו-Jean-Pierre Isaac 1938, לפי עדות המשפחה. תיקו הצבאי מנה ארבעה בינואר 1941"
+     "ארבעה: Paulette 1934, Simone, Sylviane 1936 ו-Jean-Pierre Isaac 1938, לפי עדות המשפחה. תיקו הצבאי מנה ארבעה בינואר 1941"
     ],
     [
      "צאצאים",
@@ -14390,7 +14390,7 @@ const PEOPLE=[
     ],
     [
      "Children",
-     "four: Paulette 1934, another daughter, Sylviane 1936 and Jean Pierre Isaac 1938, according to the family. His army file counted four in January 1941"
+     "four: Paulette 1934, Simone, Sylviane 1936 and Jean Pierre Isaac 1938, according to the family. His army file counted four in January 1941"
     ],
     [
      "Descendants",
@@ -14428,7 +14428,7 @@ const PEOPLE=[
     ],
     [
      "Enfants",
-     "quatre : Paulette 1934, une autre fille, Sylviane 1936 et Jean Pierre Isaac 1938, d’après la famille. Son dossier militaire en comptait quatre en janvier 1941"
+     "quatre : Paulette 1934, Simone, Sylviane 1936 et Jean Pierre Isaac 1938, d’après la famille. Son dossier militaire en comptait quatre en janvier 1941"
     ],
     [
      "Descendance",
@@ -14899,7 +14899,7 @@ const PEOPLE=[
     ],
     [
      "אחים ואחיות",
-     "Paulette הבכורה, אחות נוספת, ו-Jean-Pierre Isaac, לפי עדות המשפחה"
+     "Paulette הבכורה, Simone, ו-Jean-Pierre Isaac, לפי עדות המשפחה"
     ]
    ],
    "en": [
@@ -14929,7 +14929,7 @@ const PEOPLE=[
     ],
     [
      "Brothers and sisters",
-     "Paulette the eldest, another sister, and Jean Pierre Isaac, according to the family"
+     "Paulette the eldest, Simone, and Jean Pierre Isaac, according to the family"
     ],
     [
      "Married",
@@ -14967,7 +14967,7 @@ const PEOPLE=[
     ],
     [
      "Frères et sœurs",
-     "Paulette l’aînée, une autre sœur, et Jean Pierre Isaac, d’après la famille"
+     "Paulette l’aînée, Simone, et Jean Pierre Isaac, d’après la famille"
     ]
    ]
   },
@@ -23248,10 +23248,10 @@ const PEOPLE=[
   ]
  },
  {
-  "id": "sis",
+  "id": "sim",
   "row": "gp",
   "gen": "gp",
-  "name": "Une sœur de Sylviane",
+  "name": "Simone BEN MOUHA",
   "life": "",
   "conf": "likely",
   "f": {
@@ -47063,13 +47063,7 @@ const MISSING={
   "Une liste de la famille appelle Fortunée TEBOUL la femme de Chaloum de Bou-Tlélis, tandis que l’acte de décès de leur fils Nathan, en 1906, écrit Messaouda TEBOUL. Reste à savoir s’il s’agit d’une seule femme sous deux noms."
  ]
 };
-const NTR={
- "Une sœur de Sylviane": {
-  "he": "אחות של Sylviane",
-  "en": "A sister of Sylviane",
-  "fr": "Une sœur de Sylviane"
- }
-};
+const NTR={};
 const LOG={
  "title": {
   "he": "איפה חיפשנו",
