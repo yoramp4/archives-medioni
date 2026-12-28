@@ -10921,46 +10921,290 @@ const DOCS=[
   "id": "d295",
   "kind": "death",
   "conf": "documented",
-  "date": "2002-2009",
-  "act": "",
+  "date": "2002-02-12",
+  "act": "784",
   "place": {
-   "fr": "Frenda, Nice, Saint-Orens-de-Gameville et Israël",
-   "en": "Frenda, Nice, Saint-Orens-de-Gameville and Israel",
-   "he": "Frenda, ‏Nice, ‏Saint-Orens-de-Gameville וישראל"
+   "fr": "Nice",
+   "en": "Nice",
+   "he": "Nice"
   },
   "repo": {
-   "fr": "Fichier des décès de l’INSEE, par matchID — cinq enfants de Messaoud MEDIONI",
-   "en": "The INSEE death file, through matchID — five children of Messaoud MEDIONI",
-   "he": "קובץ הפטירות של INSEE, דרך matchID — חמישה מילדיו של Messaoud MEDIONI"
+   "fr": "Fichier des décès de l’INSEE, consulté par matchID",
+   "en": "The INSEE death file, read through matchID",
+   "he": "קובץ הפטירות של INSEE, דרך matchID"
+  },
+  "url": "https://deces.matchid.io/id/3GiwpeHKo8gQ",
+  "how": {
+   "fr": "Fiche lue sur matchID le 28 décembre 2026. C’est une notice d’index, sans image d’acte.",
+   "en": "The entry read on matchID, 28 December 2026. It is an index record with no picture of an act.",
+   "he": "הרשומה נקראה באתר matchID ב-28 בדצמבר 2026. זו רשומת מפתח בלי צילום של התעודה."
+  },
+  "people": [
+   "fo7"
+  ],
+  "title": {
+   "fr": "Fichier des décès : Fortunée MEDIONI, 1907-2002",
+   "en": "The death file: Fortunée MEDIONI, 1907-2002",
+   "he": "קובץ הפטירות: ‏Fortunée MEDIONI, ‏1907-2002"
+  },
+  "transcript": {
+   "fr": "MEDIONI Fortunee, Frenda 11/09/1907 — Nice 12/02/2002, acte 784. Nom à l’état civil : Fortunee.",
+   "en": "MEDIONI Fortunee, Frenda 11/09/1907 — Nice 12/02/2002, act 784. The name on the register: Fortunee.",
+   "he": "MEDIONI Fortunee, Frenda 11/09/1907 — Nice 12/02/2002, תעודה 784. השם במרשם: Fortunee."
+  },
+  "note": {
+   "fr": "Jusqu’ici elle ne tenait qu’à une liste de la famille, qui donne un prénom et une année. Le fichier des décès la porte née à Frenda la même année, ce qui fait une seconde source, hors de la famille, et ajoute les jours. Le fichier ne nomme pas les parents : il confirme la personne et non le lien avec Messaoud.",
+   "en": "Until now she rested on a family list alone, which gives a first name and a year. The death file holds her, born at Frenda in the same year, which makes a second source outside the family, and adds the days. The file names no parents: it confirms the person and not the link to Messaoud.",
+   "he": "עד כה היא נשענה רק על רשימה של המשפחה, שנותנת שם פרטי ושנה. קובץ הפטירות מחזיק את שמה, ילידת Frenda באותה שנה, וזה מקור שני שאינו מן המשפחה, והוא מוסיף את התאריכים. הקובץ אינו נוקב בשמות ההורים, ולכן הוא מאשר את האדם ולא את הקשר ל-Messaoud."
+  }
+ },
+ {
+  "id": "d296",
+  "kind": "death",
+  "conf": "documented",
+  "date": "2009-07-03",
+  "act": "57",
+  "place": {
+   "fr": "Saint-Orens-de-Gameville",
+   "en": "Saint-Orens-de-Gameville",
+   "he": "Saint-Orens-de-Gameville"
+  },
+  "repo": {
+   "fr": "Fichier des décès de l’INSEE, consulté par matchID",
+   "en": "The INSEE death file, read through matchID",
+   "he": "קובץ הפטירות של INSEE, דרך matchID"
   },
   "url": "https://deces.matchid.io/id/i26maQj3o5x-",
   "how": {
-   "fr": "Fiches lues une à une sur matchID le 28 décembre 2026. Ce sont des notices d’index, sans image d’acte ; chaque personne a sa propre page.",
-   "en": "The entries read one by one on matchID, 28 December 2026. They are index records with no picture of an act; each person has a page of their own.",
-   "he": "הרשומות נקראו אחת אחת באתר matchID ב-28 בדצמבר 2026. אלה רשומות מפתח בלי צילום של התעודה, ולכל אדם יש דף משלו."
+   "fr": "Fiche lue sur matchID le 28 décembre 2026. C’est une notice d’index, sans image d’acte.",
+   "en": "The entry read on matchID, 28 December 2026. It is an index record with no picture of an act.",
+   "he": "הרשומה נקראה באתר matchID ב-28 בדצמבר 2026. זו רשומת מפתח בלי צילום של התעודה."
   },
   "people": [
+   "et0"
+  ],
+  "title": {
+   "fr": "Fichier des décès : Étoile MEDIONI, 1910-2009",
+   "en": "The death file: Étoile MEDIONI, 1910-2009",
+   "he": "קובץ הפטירות: ‏Étoile MEDIONI, ‏1910-2009"
+  },
+  "transcript": {
+   "fr": "MEDIONI Etoile Yvonne, Frenda 12/06/1910 — Saint-Orens-de-Gameville 03/07/2009, acte 57. Nom à l’état civil : Etoile Yvonne.",
+   "en": "MEDIONI Etoile Yvonne, Frenda 12/06/1910 — Saint-Orens-de-Gameville 03/07/2009, act 57. The name on the register: Etoile Yvonne.",
+   "he": "MEDIONI Etoile Yvonne, Frenda 12/06/1910 — Saint-Orens-de-Gameville 03/07/2009, תעודה 57. השם במרשם: Etoile Yvonne."
+  },
+  "note": {
+   "fr": "Jusqu’ici elle ne tenait qu’à une liste de la famille, qui donne un prénom et une année. Le fichier des décès la porte née à Frenda la même année, ce qui fait une seconde source, hors de la famille, et ajoute les jours. Le fichier ne nomme pas les parents : il confirme la personne et non le lien avec Messaoud.",
+   "en": "Until now she rested on a family list alone, which gives a first name and a year. The death file holds her, born at Frenda in the same year, which makes a second source outside the family, and adds the days. The file names no parents: it confirms the person and not the link to Messaoud.",
+   "he": "עד כה היא נשענה רק על רשימה של המשפחה, שנותנת שם פרטי ושנה. קובץ הפטירות מחזיק את שמה, ילידת Frenda באותה שנה, וזה מקור שני שאינו מן המשפחה, והוא מוסיף את התאריכים. הקובץ אינו נוקב בשמות ההורים, ולכן הוא מאשר את האדם ולא את הקשר ל-Messaoud."
+  }
+ },
+ {
+  "id": "d297",
+  "kind": "death",
+  "conf": "documented",
+  "date": "2009-11-22",
+  "act": "4575",
+  "place": {
+   "fr": "Nice",
+   "en": "Nice",
+   "he": "Nice"
+  },
+  "repo": {
+   "fr": "Fichier des décès de l’INSEE, consulté par matchID",
+   "en": "The INSEE death file, read through matchID",
+   "he": "קובץ הפטירות של INSEE, דרך matchID"
+  },
+  "url": "https://deces.matchid.io/id/xSGJV7BwnMNG",
+  "how": {
+   "fr": "Fiche lue sur matchID le 28 décembre 2026. C’est une notice d’index, sans image d’acte.",
+   "en": "The entry read on matchID, 28 December 2026. It is an index record with no picture of an act.",
+   "he": "הרשומה נקראה באתר matchID ב-28 בדצמבר 2026. זו רשומת מפתח בלי צילום של התעודה."
+  },
+  "people": [
+   "vv2"
+  ],
+  "title": {
+   "fr": "Fichier des décès : Viviane MEDIONI, 1912-2009",
+   "en": "The death file: Viviane MEDIONI, 1912-2009",
+   "he": "קובץ הפטירות: ‏Viviane MEDIONI, ‏1912-2009"
+  },
+  "transcript": {
+   "fr": "MEDIONI Reine Viviane, Frenda 20/07/1912 — Nice 22/11/2009, acte 4575. Nom à l’état civil : Reine Viviane.",
+   "en": "MEDIONI Reine Viviane, Frenda 20/07/1912 — Nice 22/11/2009, act 4575. The name on the register: Reine Viviane.",
+   "he": "MEDIONI Reine Viviane, Frenda 20/07/1912 — Nice 22/11/2009, תעודה 4575. השם במרשם: Reine Viviane."
+  },
+  "note": {
+   "fr": "Jusqu’ici elle ne tenait qu’à une liste de la famille, qui donne un prénom et une année. Le fichier des décès la porte née à Frenda la même année, ce qui fait une seconde source, hors de la famille, et ajoute les jours. Le fichier ne nomme pas les parents : il confirme la personne et non le lien avec Messaoud.",
+   "en": "Until now she rested on a family list alone, which gives a first name and a year. The death file holds her, born at Frenda in the same year, which makes a second source outside the family, and adds the days. The file names no parents: it confirms the person and not the link to Messaoud.",
+   "he": "עד כה היא נשענה רק על רשימה של המשפחה, שנותנת שם פרטי ושנה. קובץ הפטירות מחזיק את שמה, ילידת Frenda באותה שנה, וזה מקור שני שאינו מן המשפחה, והוא מוסיף את התאריכים. הקובץ אינו נוקב בשמות ההורים, ולכן הוא מאשר את האדם ולא את הקשר ל-Messaoud."
+  }
+ },
+ {
+  "id": "d298",
+  "kind": "death",
+  "conf": "documented",
+  "date": "2003-01-19",
+  "act": "239/JDD",
+  "place": {
+   "fr": "Israël",
+   "en": "Israel",
+   "he": "ישראל"
+  },
+  "repo": {
+   "fr": "Fichier des décès de l’INSEE, consulté par matchID",
+   "en": "The INSEE death file, read through matchID",
+   "he": "קובץ הפטירות של INSEE, דרך matchID"
+  },
+  "url": "https://deces.matchid.io/id/Rc_PW5APQ8Jp",
+  "how": {
+   "fr": "Fiche lue sur matchID le 28 décembre 2026. C’est une notice d’index, sans image d’acte.",
+   "en": "The entry read on matchID, 28 December 2026. It is an index record with no picture of an act.",
+   "he": "הרשומה נקראה באתר matchID ב-28 בדצמבר 2026. זו רשומת מפתח בלי צילום של התעודה."
+  },
+  "people": [
+   "th4"
+  ],
+  "title": {
+   "fr": "Fichier des décès : Théodore MEDIONI, 1914-2003",
+   "en": "The death file: Théodore MEDIONI, 1914-2003",
+   "he": "קובץ הפטירות: ‏Théodore MEDIONI, ‏1914-2003"
+  },
+  "transcript": {
+   "fr": "MEDIONI Theodore, Frenda 03/06/1914 — Israël 19/01/2003, acte 239/JDD. Nom à l’état civil : Theodore.",
+   "en": "MEDIONI Theodore, Frenda 03/06/1914 — Israel 19/01/2003, act 239/JDD. The name on the register: Theodore.",
+   "he": "MEDIONI Theodore, Frenda 03/06/1914 — ישראל 19/01/2003, תעודה 239/JDD. השם במרשם: Theodore."
+  },
+  "note": {
+   "fr": "Jusqu’ici il ne tenait qu’à une liste de la famille, qui donne un prénom et une année. Le fichier des décès le porte né à Frenda la même année, ce qui fait une seconde source, hors de la famille, et ajoute les jours. Le fichier ne nomme pas les parents : il confirme la personne et non le lien avec Messaoud.",
+   "en": "Until now he rested on a family list alone, which gives a first name and a year. The death file holds him, born at Frenda in the same year, which makes a second source outside the family, and adds the days. The file names no parents: it confirms the person and not the link to Messaoud.",
+   "he": "עד כה הוא נשען רק על רשימה של המשפחה, שנותנת שם פרטי ושנה. קובץ הפטירות מחזיק את שמו, יליד Frenda באותה שנה, וזה מקור שני שאינו מן המשפחה, והוא מוסיף את התאריכים. הקובץ אינו נוקב בשמות ההורים, ולכן הוא מאשר את האדם ולא את הקשר ל-Messaoud."
+  }
+ },
+ {
+  "id": "d299",
+  "kind": "death",
+  "conf": "documented",
+  "date": "2006-07-03",
+  "act": "624",
+  "place": {
+   "fr": "Israël",
+   "en": "Israel",
+   "he": "ישראל"
+  },
+  "repo": {
+   "fr": "Fichier des décès de l’INSEE, consulté par matchID",
+   "en": "The INSEE death file, read through matchID",
+   "he": "קובץ הפטירות של INSEE, דרך matchID"
+  },
+  "url": "https://deces.matchid.io/id/EEh5DuBVuwB6",
+  "how": {
+   "fr": "Fiche lue sur matchID le 28 décembre 2026. C’est une notice d’index, sans image d’acte.",
+   "en": "The entry read on matchID, 28 December 2026. It is an index record with no picture of an act.",
+   "he": "הרשומה נקראה באתר matchID ב-28 בדצמבר 2026. זו רשומת מפתח בלי צילום של התעודה."
+  },
+  "people": [
+   "mc9"
+  ],
+  "title": {
+   "fr": "Fichier des décès : Marcelle MEDIONI, 1919-2006",
+   "en": "The death file: Marcelle MEDIONI, 1919-2006",
+   "he": "קובץ הפטירות: ‏Marcelle MEDIONI, ‏1919-2006"
+  },
+  "transcript": {
+   "fr": "MEDIONI Marcelle, Frenda 14/09/1919 — Israël 03/07/2006, acte 624. Nom à l’état civil : Marcelle.",
+   "en": "MEDIONI Marcelle, Frenda 14/09/1919 — Israel 03/07/2006, act 624. The name on the register: Marcelle.",
+   "he": "MEDIONI Marcelle, Frenda 14/09/1919 — ישראל 03/07/2006, תעודה 624. השם במרשם: Marcelle."
+  },
+  "note": {
+   "fr": "Jusqu’ici elle ne tenait qu’à une liste de la famille, qui donne un prénom et une année. Le fichier des décès la porte née à Frenda la même année, ce qui fait une seconde source, hors de la famille, et ajoute les jours. Le fichier ne nomme pas les parents : il confirme la personne et non le lien avec Messaoud.",
+   "en": "Until now she rested on a family list alone, which gives a first name and a year. The death file holds her, born at Frenda in the same year, which makes a second source outside the family, and adds the days. The file names no parents: it confirms the person and not the link to Messaoud.",
+   "he": "עד כה היא נשענה רק על רשימה של המשפחה, שנותנת שם פרטי ושנה. קובץ הפטירות מחזיק את שמה, ילידת Frenda באותה שנה, וזה מקור שני שאינו מן המשפחה, והוא מוסיף את התאריכים. הקובץ אינו נוקב בשמות ההורים, ולכן הוא מאשר את האדם ולא את הקשר ל-Messaoud."
+  }
+ },
+ {
+  "id": "d300",
+  "kind": "newspaper",
+  "conf": "corroborated",
+  "date": "1955-05-13",
+  "act": "p. 5",
+  "place": {
+   "fr": "Frenda (Oran)",
+   "en": "Frenda (Oran)",
+   "he": "Frenda שבמחוז Oran"
+  },
+  "repo": {
+   "fr": "L'Écho d'Oran, 13 mai 1955, avis de décès, par MyHeritage",
+   "en": "L'Écho d'Oran, 13 May 1955, death notices, through MyHeritage",
+   "he": "העיתון L'Écho d'Oran מ-13 במאי 1955, מודעות אבל, דרך MyHeritage"
+  },
+  "url": "https://www.myheritage.com/research/collection-12031/france-names-stories-in-newspapers?itemId=280244122-&action=showRecord",
+  "people": [
+   "rbt",
+   "s76",
+   "ab3",
+   "ch5",
    "fo7",
    "et0",
    "vv2",
    "th4",
-   "mc9",
-   "s76"
+   "sv7",
+   "mc9"
   ],
   "title": {
-   "fr": "Le fichier des décès de l’INSEE : cinq des enfants de Frenda",
-   "en": "The INSEE death file: five of the Frenda children",
-   "he": "קובץ הפטירות של INSEE: חמישה מילדי Frenda"
+   "fr": "L'Écho d'Oran : avis de décès de Rebecca TEBOUL, femme de Messaoud MEDIONI, Frenda 1955",
+   "en": "L'Écho d'Oran: death notice of Rebecca TEBOUL, wife of Messaoud MEDIONI, Frenda 1955",
+   "he": "העיתון L'Écho d'Oran: מודעת האבל על Rebecca TEBOUL, אשתו של Messaoud MEDIONI, ב-Frenda ב-1955"
   },
   "transcript": {
-   "fr": "MEDIONI Fortunee, Frenda 11/09/1907 — Nice 12/02/2002, acte 784. MEDIONI Etoile Yvonne, Frenda 12/06/1910 — Saint-Orens-de-Gameville 03/07/2009, acte 57. MEDIONI Reine Viviane, Frenda 20/07/1912 — Nice 22/11/2009, acte 4575. MEDIONI Theodore, Frenda 03/06/1914 — Israël 19/01/2003, acte 239/JDD. MEDIONI Marcelle, Frenda 14/09/1919 — Israël 03/07/2006, acte 624.",
-   "en": "MEDIONI Fortunee, Frenda 11/09/1907 — Nice 12/02/2002, act 784. MEDIONI Etoile Yvonne, Frenda 12/06/1910 — Saint-Orens-de-Gameville 03/07/2009, act 57. MEDIONI Reine Viviane, Frenda 20/07/1912 — Nice 22/11/2009, act 4575. MEDIONI Theodore, Frenda 03/06/1914 — Israel 19/01/2003, act 239/JDD. MEDIONI Marcelle, Frenda 14/09/1919 — Israel 03/07/2006, act 624.",
-   "he": "MEDIONI Fortunee, ‏Frenda ‏11/09/1907 — ‏Nice ‏12/02/2002, תעודה 784. ‏MEDIONI Etoile Yvonne, ‏Frenda ‏12/06/1910 — ‏Saint-Orens-de-Gameville ‏03/07/2009, תעודה 57. ‏MEDIONI Reine Viviane, ‏Frenda ‏20/07/1912 — ‏Nice ‏22/11/2009, תעודה 4575. ‏MEDIONI Theodore, ‏Frenda ‏03/06/1914 — ישראל 19/01/2003, תעודה 239/JDD. ‏MEDIONI Marcelle, ‏Frenda ‏14/09/1919 — ישראל 03/07/2006, תעודה 624."
+   "fr": "« FRENDA. — M. Médioni Messaoud, […] ont la douleur de vous faire part du décès de leur chère et regrettée Madame Messaoud MEDIONI née Teboul Rebecca, […] survenu le 12 mai 1955. Les obsèques auront lieu à Frenda le 13 mai 1955 à 16 heures. »",
+   "en": "\"FRENDA. — M. Médioni Messaoud, […] have the sorrow to inform you of the death of their dear and regretted Madame Messaoud MEDIONI née Teboul Rebecca, […] which took place on 12 May 1955. The burial will be at Frenda on 13 May 1955 at 4 in the afternoon.\"",
+   "he": "«FRENDA. — מר Médioni Messaoud, […] מודיעים בצער על פטירתה של היקרה להם Madame Messaoud MEDIONI לבית Teboul Rebecca, […] ביום 12 במאי 1955. ההלוויה תצא ב-Frenda ב-13 במאי 1955 בשעה ארבע אחר הצהריים.»"
   },
   "note": {
-   "fr": "Les cinq ne tenaient jusqu’ici qu’à une liste de la famille. Le fichier des décès les porte tous les cinq, nés à Frenda l’année que la liste donne : c’est une seconde source, indépendante de la famille. Deux d’entre eux, Théodore et Marcelle, sont morts en Israël. Étoile est morte à Saint-Orens-de-Gameville, la commune où Sylviane est morte en 2025. Le fichier ne nomme pas les parents, si bien qu’il confirme les personnes et non le lien avec Messaoud.",
-   "en": "Until now the five rested on a family list alone. The death file holds all five, born at Frenda in the year the list gives: a second source, independent of the family. Two of them, Théodore and Marcelle, died in Israel. Étoile died at Saint-Orens-de-Gameville, the town where Sylviane died in 2025. The file names no parents, so it confirms the people and not the link to Messaoud.",
-   "he": "עד כה נשענו החמישה על רשימה של המשפחה בלבד. קובץ הפטירות מחזיק את כולם, ילידי Frenda בשנה שהרשימה נותנת, וזה מקור שני שאינו מן המשפחה. שניים מהם, Théodore ו-Marcelle, נפטרו בישראל. ‏Étoile נפטרה ב-Saint-Orens-de-Gameville, היישוב שבו נפטרה Sylviane ב-2025. הקובץ אינו נוקב בשמות ההורים, ולכן הוא מאשר את האנשים ולא את הקשר ל-Messaoud."
+   "fr": "L’avis confirme de l’extérieur ce qu’une liste de la famille dit des huit enfants. Il date la mort de Rebecca du 12 mai 1955 et son enterrement à Frenda du lendemain, et il montre Messaoud encore vivant. Il apprend aussi que Viviane était mariée à Léon MOUCHNINO.",
+   "en": "The notice confirms from outside what a family list says of the eight children. It dates Rebecca’s death to 12 May 1955 and her burial at Frenda to the next day, and it shows Messaoud still alive. It also tells us that Viviane was married to Léon MOUCHNINO.",
+   "he": "המודעה מאשרת ממקור חיצוני את מה שרשימה של המשפחה אומרת על שמונת הילדים. היא קובעת את פטירתה של Rebecca ל-12 במאי 1955 ואת הלוויתה ב-Frenda למחרת, ומראה ש-Messaoud עוד היה בחיים. היא גם מלמדת ש-Viviane הייתה נשואה ל-Léon MOUCHNINO."
+  }
+ },
+ {
+  "id": "d301",
+  "kind": "grave",
+  "conf": "corroborated",
+  "date": "2003-01-19",
+  "place": {
+   "fr": "Jérusalem",
+   "en": "Jerusalem",
+   "he": "ירושלים"
+  },
+  "repo": {
+   "fr": "BillionGraves, pierre tombale photographiée avec sa position GPS, cimetière Har HaMenouhot, Givat Shaul, Jérusalem",
+   "en": "BillionGraves, headstone photographed with its GPS position, Har HaMenuchot cemetery, Givat Shaul, Jerusalem",
+   "he": "BillionGraves, מצבה שצולמה עם מיקום ה-GPS שלה, בית העלמין הר המנוחות, גבעת שאול, ירושלים"
+  },
+  "url": "https://billiongraves.com/grave/%D7%9E%D7%9B%D7%9C%D7%95%D7%A3-%D7%AA%D7%90%D7%95%D7%93%D7%95%D7%A8-%D7%9E%D7%93%D7%99%D7%95%D7%A0%D7%99/22005636",
+  "how": {
+   "fr": "Trouvé le 28 décembre 2026 en cherchant les descendants de Théodore ; la pierre est indexée sous son nom hébreu",
+   "en": "Found on 28 December 2026 while looking for Théodore’s descendants; the stone is indexed under his Hebrew name",
+   "he": "נמצאה ב-28 בדצמבר 2026 בחיפוש אחר צאצאיו של Théodore; המצבה רשומה תחת שמו העברי"
+  },
+  "people": [
+   "th4"
+  ],
+  "title": {
+   "fr": "Pierre tombale de Théodore MEDIONI, cimetière Har HaMenouhot, Jérusalem",
+   "en": "Gravestone of Théodore MEDIONI, Har HaMenuchot cemetery, Jerusalem",
+   "he": "מצבתו של Théodore MEDIONI, הר המנוחות, ירושלים"
+  },
+  "transcript": {
+   "fr": "Traduit de l’hébreu : « […] fils de Rebecca et de Messaoud, né le 29 sivan 5674 à Frenda (Algérie), mort le 16 chevat 5763 à Jérusalem ».",
+   "en": "Translated from the Hebrew: \"[…] son of Rebecca and Messaoud, born 29 Sivan 5674 at Frenda (Algeria), died 16 Shevat 5763 at Jerusalem\".",
+   "he": "«[…] בן רבקה ומסעוד / נולד כ״ט בסיון תרע״ד / בפרנדה (אלג׳יריה) / נפטר ט״ז בשבט תשס״ג / בירושלים»"
+  },
+  "note": {
+   "fr": "La pierre porte son nom hébreu, Makhlouf, et nomme ses deux parents, ce qui la rattache sans doute possible à cette famille. Le 16 chevat 5763 est le 19 janvier 2003, la date même du fichier français des décès ; les deux arbres en ligne qui donnent le 17 janvier 2002 se trompent. En revanche le 29 sivan 5674 tombe le 23 juin 1914, alors que les actes français donnent le 3 juin : la pierre et l’état civil diffèrent de vingt jours, et c’est l’état civil qui est gardé ici.",
+   "en": "The stone carries his Hebrew name, Makhlouf, and names both his parents, which ties it to this family beyond doubt. 16 Shevat 5763 is 19 January 2003, the very date in the French death file; the two online trees that give 17 January 2002 are wrong. The Hebrew birth date, 29 Sivan 5674, falls on 23 June 1914, where the French records say 3 June: the stone and the registry differ by twenty days, and the registry is kept here.",
+   "he": "על המצבה שמו העברי, מכלוף, ושמות שני הוריו, וזה קושר אותה למשפחה הזאת בלי ספק. ט״ז בשבט תשס״ג הוא 19 בינואר 2003, בדיוק התאריך שבמרשם הפטירות הצרפתי; שני עצי היוחסין המקוונים שנותנים 17 בינואר 2002 טועים. לעומת זאת כ״ט בסיון תרע״ד חל ב-23 ביוני 1914, ואילו התעודות הצרפתיות נותנות 3 ביוני: המצבה והמרשם נבדלים בעשרים יום, וכאן נשמר המרשם."
   }
  }
 ];
@@ -24278,7 +24522,7 @@ const PEOPLE=[
    "d107",
    "d186",
    "d289",
-   "d295"
+   "d300"
   ],
   "src": [
    [
@@ -24291,7 +24535,7 @@ const PEOPLE=[
     "d289"
    ],
    [
-    "d295"
+    "d300"
    ]
   ],
   "ext": [],
@@ -33884,7 +34128,7 @@ const PEOPLE=[
   "life": "~1880–1955",
   "gen": "gg",
   "row": "gg",
-  "conf": "reported",
+  "conf": "corroborated",
   "parents": [],
   "spouse": [
    "s76"
@@ -33899,11 +34143,13 @@ const PEOPLE=[
    "sv7",
    "mc9"
   ],
-  "docs": [],
+  "docs": [
+   "d300"
+  ],
   "bio": {
-   "fr": "Femme de Messaoud MEDIONI, née vers 1880 à Tiaret et morte à Frenda en 1955, d’après une liste de la famille. Huit enfants, nés à Mascara puis à Frenda entre 1903 et 1919.",
-   "en": "The wife of Messaoud MEDIONI, born about 1880 at Tiaret and dead at Frenda in 1955, by a family list. Eight children, born at Mascara and then at Frenda between 1903 and 1919.",
-   "he": "אשתו של Messaoud MEDIONI, נולדה בערך ב-1880 ב-Tiaret ונפטרה ב-Frenda ב-1955, לפי רשימה של המשפחה. שמונה ילדים, שנולדו ב-Mascara ואחר כך ב-Frenda בין 1903 ל-1919."
+   "fr": "Femme de Messaoud MEDIONI, née vers 1880 à Tiaret et morte à Frenda en 1955, d’après une liste de la famille. Huit enfants, nés à Mascara puis à Frenda entre 1903 et 1919. L'avis de décès paru dans L'Écho d'Oran du 13 mai 1955 date sa mort du 12 mai 1955 et son enterrement à Frenda le lendemain à 16 heures.",
+   "en": "The wife of Messaoud MEDIONI, born about 1880 at Tiaret and dead at Frenda in 1955, by a family list. Eight children, born at Mascara and then at Frenda between 1903 and 1919. The death notice in L’Écho d’Oran of 13 May 1955 dates her death to 12 May 1955 and her burial at Frenda the next day at 4 in the afternoon.",
+   "he": "אשתו של Messaoud MEDIONI, נולדה בערך ב-1880 ב-Tiaret ונפטרה ב-Frenda ב-1955, לפי רשימה של המשפחה. שמונה ילדים, שנולדו ב-Mascara ואחר כך ב-Frenda בין 1903 ל-1919. מודעת האבל שפורסמה ב-L’Écho d’Oran ב-13 במאי 1955 קובעת את פטירתה ליום 12 במאי 1955 ואת קבורתה ב-Frenda למחרת בשעה ארבע אחר הצהריים."
   },
   "f": {
    "fr": [
@@ -33937,7 +34183,11 @@ const PEOPLE=[
     ]
    ]
   },
-  "src": []
+  "src": [
+   [
+    "d300"
+   ]
+  ]
  },
  {
   "id": "ab3",
@@ -33952,7 +34202,9 @@ const PEOPLE=[
   ],
   "spouse": [],
   "children": [],
-  "docs": [],
+  "docs": [
+   "d300"
+  ],
   "f": {
    "fr": [],
    "en": [],
@@ -33963,7 +34215,11 @@ const PEOPLE=[
    "en": "The eldest son of Messaoud MEDIONI and Rebecca TEBOUL, born at Mascara in 1903, by a family list.",
    "he": "בנם הבכור של Messaoud MEDIONI ושל Rebecca TEBOUL, נולד ב-Mascara ב-1903, לפי רשימה של המשפחה."
   },
-  "src": []
+  "src": [
+   [
+    "d300"
+   ]
+  ]
  },
  {
   "id": "ch5",
@@ -33978,7 +34234,9 @@ const PEOPLE=[
   ],
   "spouse": [],
   "children": [],
-  "docs": [],
+  "docs": [
+   "d300"
+  ],
   "f": {
    "fr": [],
    "en": [],
@@ -33989,7 +34247,11 @@ const PEOPLE=[
    "en": "A son of Messaoud MEDIONI, born at Mascara in 1905 and dead at Nice in 1985, by a family list.",
    "he": "בנו של Messaoud MEDIONI, נולד ב-Mascara ב-1905 ונפטר ב-Nice ב-1985, לפי רשימה של המשפחה."
   },
-  "src": []
+  "src": [
+   [
+    "d300"
+   ]
+  ]
  },
  {
   "id": "fo7",
@@ -34005,7 +34267,8 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d295"
+   "d295",
+   "d300"
   ],
   "f": {
    "fr": [
@@ -34059,6 +34322,9 @@ const PEOPLE=[
   "src": [
    [
     "d295"
+   ],
+   [
+    "d300"
    ]
   ]
  },
@@ -34076,7 +34342,8 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d295"
+   "d296",
+   "d300"
   ],
   "f": {
    "fr": [
@@ -34129,7 +34396,10 @@ const PEOPLE=[
   },
   "src": [
    [
-    "d295"
+    "d296"
+   ],
+   [
+    "d300"
    ]
   ]
  },
@@ -34147,7 +34417,8 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d295"
+   "d297",
+   "d300"
   ],
   "f": {
    "fr": [
@@ -34200,7 +34471,10 @@ const PEOPLE=[
   },
   "src": [
    [
-    "d295"
+    "d297"
+   ],
+   [
+    "d300"
    ]
   ]
  },
@@ -34218,7 +34492,9 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d295"
+   "d298",
+   "d300",
+   "d301"
   ],
   "f": {
    "fr": [
@@ -34228,7 +34504,7 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "19 janvier 2003, Israël"
+     "19 janvier 2003, en Israël"
     ],
     [
      "D’où cela vient",
@@ -34265,13 +34541,19 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "fr": "Fils de Messaoud MEDIONI, né à Frenda en 1914, d’après une liste de la famille. Le fichier des décès de l’INSEE le confirme : né à Frenda le 3 juin 1914, mort le 19 janvier 2003 en Israël.",
-   "en": "A son of Messaoud MEDIONI, born at Frenda in 1914, by a family list. The INSEE death file confirms it: born at Frenda on 3 June 1914, died on 19 January 2003 in Israel.",
-   "he": "בנו של Messaoud MEDIONI, נולד ב-Frenda ב-1914, לפי רשימה של המשפחה. קובץ הפטירות של INSEE מאשר זאת: נולד ב-Frenda ב-3 ביוני 1914, ונפטר ב-19 בינואר 2003 בישראל."
+   "fr": "Fils de Messaoud MEDIONI, né à Frenda en 1914, d’après une liste de la famille. Le fichier des décès de l’INSEE le confirme : né à Frenda le 3 juin 1914, mort le 19 janvier 2003 en Israël. Sa pierre tombale, au cimetière Har HaMenouhot de Jérusalem, porte son nom hébreu, Makhlouf, et le nom de ses deux parents ; il est mort à Jérusalem.",
+   "en": "A son of Messaoud MEDIONI, born at Frenda in 1914, by a family list. The INSEE death file confirms it: born at Frenda on 3 June 1914, died on 19 January 2003 in Israel. His gravestone, at the Har HaMenuchot cemetery in Jerusalem, carries his Hebrew name, Makhlouf, and the names of both his parents; he died at Jerusalem.",
+   "he": "בנו של Messaoud MEDIONI, נולד ב-Frenda ב-1914, לפי רשימה של המשפחה. קובץ הפטירות של INSEE מאשר זאת: נולד ב-Frenda ב-3 ביוני 1914, ונפטר ב-19 בינואר 2003 בישראל. על מצבתו בהר המנוחות בירושלים חקוק שמו העברי, מכלוף, ושמות שני הוריו; הוא נפטר בירושלים."
   },
   "src": [
    [
-    "d295"
+    "d298"
+   ],
+   [
+    "d300"
+   ],
+   [
+    "d301"
    ]
   ]
  },
@@ -34289,7 +34571,8 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d289"
+   "d289",
+   "d300"
   ],
   "f": {
    "fr": [
@@ -34355,6 +34638,9 @@ const PEOPLE=[
   "src": [
    [
     "d289"
+   ],
+   [
+    "d300"
    ]
   ]
  },
@@ -34372,7 +34658,8 @@ const PEOPLE=[
   "spouse": [],
   "children": [],
   "docs": [
-   "d295"
+   "d299",
+   "d300"
   ],
   "f": {
    "fr": [
@@ -34382,7 +34669,7 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "3 juillet 2006, Israël"
+     "3 juillet 2006, en Israël"
     ],
     [
      "D’où cela vient",
@@ -34425,7 +34712,10 @@ const PEOPLE=[
   },
   "src": [
    [
-    "d295"
+    "d299"
+   ],
+   [
+    "d300"
    ]
   ]
  }
@@ -46155,12 +46445,14 @@ const EVENTS=[
   null,
   "death",
   {
-   "he": "פטירת Théodore MEDIONI בישראל.",
-   "en": "Death of Théodore MEDIONI in Israel.",
-   "fr": "Décès de Théodore MEDIONI en Israël."
+   "he": "פטירת Théodore MEDIONI בירושלים.",
+   "en": "Death of Théodore MEDIONI in Jerusalem.",
+   "fr": "Décès de Théodore MEDIONI à Jérusalem."
   },
   {
-   "d": [],
+   "d": [
+    "d298"
+   ],
    "w": [],
    "a": 1,
    "b": [
@@ -46222,7 +46514,9 @@ const EVENTS=[
    "fr": "Décès de Marcelle MEDIONI en Israël."
   },
   {
-   "d": [],
+   "d": [
+    "d299"
+   ],
    "w": [],
    "a": 1,
    "b": [
@@ -46264,7 +46558,9 @@ const EVENTS=[
    "fr": "Décès d’Étoile MEDIONI."
   },
   {
-   "d": [],
+   "d": [
+    "d296"
+   ],
    "w": [],
    "a": 1,
    "b": [
@@ -46284,7 +46580,9 @@ const EVENTS=[
    "fr": "Décès de Viviane MEDIONI à Nice."
   },
   {
-   "d": [],
+   "d": [
+    "d297"
+   ],
    "w": [],
    "a": 1,
    "b": [
