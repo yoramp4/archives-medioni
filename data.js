@@ -2897,9 +2897,9 @@ const DOCS=[
   ],
   "conf": "likely",
   "transcript": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "צילום אטלייה: החתן בחליפה כהה ובעניבת פרפר לבנה, מגבעת וכפפות בידו, והכלה בשמלה לבנה קצרה, בהינומה ובזר פרחים על הראש.",
+   "en": "A studio portrait: the groom in a dark suit and white bow tie, hat and gloves in his hand, the bride in a short white dress with a veil and a band of flowers.",
+   "fr": "Portrait d’atelier : le marié en costume sombre et nœud papillon blanc, chapeau et gants à la main, la mariée en robe blanche courte, voile et couronne de fleurs."
   },
   "note": {
    "he": "תמונה מאוסף המשפחה. הזיהוי בא מהמשפחה ולא ממסמך, והתאריך מוערך לפי הנישואין ב-3 בפברואר 1926 ולפי הלבוש. העותק שבידינו צבוע בצבע, והמקור היה בשחור-לבן.",
@@ -2910,11 +2910,6 @@ const DOCS=[
    "he": "זו תמונה מאוסף המשפחה, ואין לה דף באתר אחר.",
    "en": "This is a photograph from the family’s collection, and no other site has a page for it.",
    "fr": "C’est une photo de la collection familiale : aucun autre site n’a de page pour elle."
-  },
-  "alt": {
-   "he": "החתן והכלה בחתונתם, צילום אטלייה",
-   "en": "The groom and the bride at their wedding, in a studio",
-   "fr": "Le marié et la mariée, en atelier"
   }
  },
  {
@@ -2942,9 +2937,9 @@ const DOCS=[
   ],
   "conf": "likely",
   "transcript": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "Sylviane ו-Nehamia Georges יושבים ליד שולחן ופניהם למצלמה. בשולי התמונה בני משפחה נוספים.",
+   "en": "Sylviane and Nehamia Georges sit at a table, both facing the camera. Other members of the family are at the edges of the picture.",
+   "fr": "Sylviane et Nehamia Georges sont assis à une table, face à l’objectif. D’autres membres de la famille figurent sur les bords."
   },
   "note": {
    "he": "תמונה מאוסף המשפחה, בלי תאריך ובלי מקום ידוע. הזיהוי בא מהמשפחה.",
@@ -2955,11 +2950,6 @@ const DOCS=[
    "he": "זו תמונה מאוסף המשפחה, ואין לה דף באתר אחר.",
    "en": "This is a photograph from the family’s collection, and no other site has a page for it.",
    "fr": "C’est une photo de la collection familiale : aucun autre site n’a de page pour elle."
-  },
-  "alt": {
-   "he": "שניהם יושבים ליד שולחן",
-   "en": "The two of them seated at a table",
-   "fr": "Tous deux assis à une table"
   }
  },
  {
@@ -2987,9 +2977,9 @@ const DOCS=[
   ],
   "conf": "likely",
   "transcript": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "תצלום צבע על שפת הים: Sylviane מלפנים, ובעלה Nehamia Georges מאחוריה.",
+   "en": "A colour snapshot by the sea: Sylviane in front, her husband Nehamia Georges behind her.",
+   "fr": "Instantané en couleurs au bord de la mer : Sylviane devant, son mari Nehamia Georges derrière elle."
   },
   "note": {
    "he": "תמונה מאוסף המשפחה, בלי תאריך ובלי מקום ידוע. הזיהוי בא מהמשפחה. לפי הלבוש אפשר לשער שנות השבעים, וזו השערה ולא תאריך ידוע.",
@@ -3000,11 +2990,6 @@ const DOCS=[
    "he": "זו תמונה מאוסף המשפחה, ואין לה דף באתר אחר.",
    "en": "This is a photograph from the family’s collection, and no other site has a page for it.",
    "fr": "C’est une photo de la collection familiale : aucun autre site n’a de page pour elle."
-  },
-  "alt": {
-   "he": "Sylviane מלפנים ו-Nehamia Georges מאחוריה, על שפת הים",
-   "en": "Sylviane in front and Nehamia Georges behind her, by the sea",
-   "fr": "Sylviane devant et Nehamia Georges derrière elle, au bord de la mer"
   }
  },
  {
@@ -3031,9 +3016,9 @@ const DOCS=[
   ],
   "conf": "likely",
   "transcript": {
-   "he": "",
-   "en": "",
-   "fr": ""
+   "he": "Nehamia Georges בגיל מבוגר, יושב בבית הכנסת.",
+   "en": "Nehamia Georges late in life, seated in a synagogue.",
+   "fr": "Nehamia Georges âgé, assis dans une synagogue."
   },
   "note": {
    "he": "תמונה מאוסף המשפחה, בלי תאריך. הזיהוי בא מהמשפחה.",
@@ -3044,11 +3029,6 @@ const DOCS=[
    "he": "זו תמונה מאוסף המשפחה, ואין לה דף באתר אחר.",
    "en": "This is a photograph from the family’s collection, and no other site has a page for it.",
    "fr": "C’est une photo de la collection familiale : aucun autre site n’a de page pour elle."
-  },
-  "alt": {
-   "he": "הוא יושב בבית הכנסת, בגיל מבוגר",
-   "en": "He sits in a synagogue, late in life",
-   "fr": "Il est assis dans une synagogue, âgé"
   }
  },
  {
@@ -7533,7 +7513,6 @@ const DOCS=[
    "fr": ""
   },
   "people": [
-   "jbd",
    "ee1"
   ]
  },
@@ -10651,19 +10630,14 @@ const DOCS=[
    "he": "תצלום דיוקן ממוסגר של Messaoud MEDIONI"
   },
   "transcript": {
-   "fr": "",
-   "en": "",
-   "he": ""
+   "fr": "Portrait en noir et blanc d’un homme âgé, en costume sombre, chemise blanche et cravate, les cheveux dégarnis, le visage de face.",
+   "en": "A black and white portrait of an older man in a dark suit, white shirt and tie, balding, facing the camera.",
+   "he": "תצלום דיוקן בשחור-לבן של איש מבוגר בחליפה כהה, חולצה לבנה ועניבה, שׂערו דליל, פניו אל המצלמה."
   },
   "note": {
    "fr": "Le portrait est encadré avec l’attestation des sapeurs-pompiers de 1956 et la médaille de 1945, qui sont à lui. La famille dit que c’est bien lui. La comparaison avec la photographie de mariage de 1926 ne tranche pas : quarante ans séparent les deux images, et rien n’y contredit l’identification.",
    "en": "The portrait is framed together with the firemen’s attestation of 1956 and the medal of 1945, which are his. The family says it is him. Comparing it with the wedding photograph of 1926 settles nothing either way: forty years lie between the two pictures, and nothing in them contradicts the identification.",
    "he": "התצלום ממוסגר יחד עם אישור מכבי האש מ-1956 ועם העיטור מ-1945, ששניהם שלו. במשפחה אומרים שזה הוא. ההשוואה לתצלום החתונה מ-1926 אינה מכריעה: ארבעים שנה מפרידות בין שתי התמונות, ואין בהן דבר הסותר את הזיהוי."
-  },
-  "alt": {
-   "he": "איש מבוגר בחליפה ובעניבה, פניו למצלמה",
-   "en": "An older man in a suit and tie, facing the camera",
-   "fr": "Un homme âgé en costume et cravate, de face"
   }
  },
  {
@@ -11209,6 +11183,10 @@ const DOCS=[
    "he": "BillionGraves, מצבה שצולמה עם מיקום ה-GPS שלה, בית העלמין הר המנוחות, גבעת שאול, ירושלים"
   },
   "url": "https://billiongraves.com/grave/%D7%9E%D7%9B%D7%9C%D7%95%D7%A3-%D7%AA%D7%90%D7%95%D7%93%D7%95%D7%A8-%D7%9E%D7%93%D7%99%D7%95%D7%A0%D7%99/22005636",
+  "img": [
+   "scans/billiongraves-theodore-medioni-acte.jpg",
+   "scans/billiongraves-theodore-medioni-page.jpg"
+  ],
   "how": {
    "fr": "Trouvé le 28 décembre 2026 en cherchant les descendants de Théodore ; la pierre est indexée sous son nom hébreu",
    "en": "Found on 28 December 2026 while looking for Théodore’s descendants; the stone is indexed under his Hebrew name",
@@ -11228,9 +11206,54 @@ const DOCS=[
    "he": "«[…] בן רבקה ומסעוד / נולד כ״ט בסיון תרע״ד / בפרנדה (אלג׳יריה) / נפטר ט״ז בשבט תשס״ג / בירושלים»"
   },
   "note": {
-   "fr": "La pierre porte son nom hébreu, Makhlouf, et nomme ses deux parents, ce qui la rattache sans doute possible à cette famille. Le 16 chevat 5763 est le 19 janvier 2003, la date même du fichier français des décès ; les deux arbres en ligne qui donnent le 17 janvier 2002 se trompent. En revanche le 29 sivan 5674 tombe le 23 juin 1914, alors que les actes français donnent le 3 juin : la pierre et l’état civil diffèrent de vingt jours, et c’est l’état civil qui est gardé ici.",
-   "en": "The stone carries his Hebrew name, Makhlouf, and names both his parents, which ties it to this family beyond doubt. 16 Shevat 5763 is 19 January 2003, the very date in the French death file; the two online trees that give 17 January 2002 are wrong. The Hebrew birth date, 29 Sivan 5674, falls on 23 June 1914, where the French records say 3 June: the stone and the registry differ by twenty days, and the registry is kept here.",
-   "he": "על המצבה שמו העברי, מכלוף, ושמות שני הוריו, וזה קושר אותה למשפחה הזאת בלי ספק. ט״ז בשבט תשס״ג הוא 19 בינואר 2003, בדיוק התאריך שבמרשם הפטירות הצרפתי; שני עצי היוחסין המקוונים שנותנים 17 בינואר 2002 טועים. לעומת זאת כ״ט בסיון תרע״ד חל ב-23 ביוני 1914, ואילו התעודות הצרפתיות נותנות 3 ביוני: המצבה והמרשם נבדלים בעשרים יום, וכאן נשמר המרשם."
+   "fr": "La pierre porte son nom hébreu, Makhlouf, et nomme ses deux parents, ce qui la rattache sans doute possible à cette famille. Le 16 chevat 5763 est le 19 janvier 2003, la date même du fichier français des décès ; les deux arbres en ligne qui donnent le 17 janvier 2002 se trompent. En revanche le 29 sivan 5674 tombe le 23 juin 1914, alors que les actes français donnent le 3 juin : la pierre et l’état civil diffèrent de vingt jours, et c’est l’état civil qui est gardé ici. Image : BillionGraves.",
+   "en": "The stone carries his Hebrew name, Makhlouf, and names both his parents, which ties it to this family beyond doubt. 16 Shevat 5763 is 19 January 2003, the very date in the French death file; the two online trees that give 17 January 2002 are wrong. The Hebrew birth date, 29 Sivan 5674, falls on 23 June 1914, where the French records say 3 June: the stone and the registry differ by twenty days, and the registry is kept here. Image: BillionGraves.",
+   "he": "על המצבה שמו העברי, מכלוף, ושמות שני הוריו, וזה קושר אותה למשפחה הזאת בלי ספק. ט״ז בשבט תשס״ג הוא 19 בינואר 2003, בדיוק התאריך שבמרשם הפטירות הצרפתי; שני עצי היוחסין המקוונים שנותנים 17 בינואר 2002 טועים. לעומת זאת כ״ט בסיון תרע״ד חל ב-23 ביוני 1914, ואילו התעודות הצרפתיות נותנות 3 ביוני: המצבה והמרשם נבדלים בעשרים יום, וכאן נשמר המרשם. צילום: BillionGraves."
+  }
+ },
+ {
+  "id": "d302",
+  "kind": "military",
+  "conf": "documented",
+  "date": "1915-10-02",
+  "place": {
+   "fr": "Genève",
+   "en": "Geneva",
+   "he": "ז׳נבה"
+  },
+  "repo": {
+   "fr": "Comité international de la Croix-Rouge, archives historiques 1914-1918, fichier principal des armées française et belge, liasse MEDI",
+   "en": "International Committee of the Red Cross, historical archives 1914-1918, French and Belgian army main file, packet MEDI",
+   "he": "הוועד הבינלאומי של הצלב האדום, הארכיון ההיסטורי 1914-1918, התיק הראשי של הצבא הצרפתי והבלגי, חבילה MEDI"
+  },
+  "url": "https://grandeguerre.icrc.org/en/File/Search#/6/2/246/0/French%20or%20Belgian/Military/MEDIONI",
+  "img": [
+   "scans/icrc-jacob-medioni-1915-acte.jpg",
+   "scans/icrc-jacob-medioni-1915-page.jpg"
+  ],
+  "how": {
+   "fr": "Trouvée le 28 décembre 2026 en lisant la liasse MEDI carte par carte, après que le fichier des enquêtes se fut révélé vide de ce nom",
+   "en": "Found on 28 December 2026 by reading the MEDI packet card by card, after the investigation file had proved to hold no such name",
+   "he": "נמצא ב-28 בדצמבר 2026 בקריאת חבילת MEDI כרטיס אחר כרטיס, לאחר שבתיק הפניות לא נמצא השם"
+  },
+  "people": [
+   "ja2",
+   "ftb"
+  ],
+  "title": {
+   "fr": "Fiche de la Croix-Rouge : recherche de Jacob MEDIONI, disparu le 12 mai 1915, demandée par sa femme",
+   "en": "Red Cross card: the search for Jacob MEDIONI, missing 12 May 1915, asked for by his wife",
+   "he": "כרטיס הצלב האדום: החיפוש אחר Jacob MEDIONI, שנעדר ב-12 במאי 1915, לבקשת אשתו"
+  },
+  "transcript": {
+   "fr": "« M E D  U5406 / F.s.M. / MEDIONI Jacob / Soldat au 2me Zouaves, 3me Bataillon, 12me Comp., secteur 109. Disparu 12 mai 1915. [à la main] Neuville-St-Vaast / Rép : Mme Berthe Teboul, épouse Jacob Médioni, Frenda, Oran. / Négatif envoyé 2 oct. 15 / [une ligne manuscrite peu lisible, datée 6.6.18 ou 5.6.18] »",
+   "en": "\"M E D  U5406 / F.s.M. / MEDIONI Jacob / Soldat au 2me Zouaves, 3me Bataillon, 12me Comp., secteur 109. Disparu 12 mai 1915. [in hand] Neuville-St-Vaast / Rép: Mme Berthe Teboul, épouse Jacob Médioni, Frenda, Oran. / Négatif envoyé 2 oct. 15 / [a handwritten line, hard to read, dated 6.6.18 or 5.6.18]\"",
+   "he": "«M E D  U5406 / F.s.M. / MEDIONI Jacob / Soldat au 2me Zouaves, 3me Bataillon, 12me Comp., secteur 109. Disparu 12 mai 1915. [בכתב יד] Neuville-St-Vaast / Rép: Mme Berthe Teboul, épouse Jacob Médioni, Frenda, Oran. / Négatif envoyé 2 oct. 15 / [שורה בכתב יד שקשה לפענח, מתוארכת 6.6.18 או 5.6.18]»"
+  },
+  "note": {
+   "fr": "C'est bien Jacob fils de Samuel : le 2e zouaves, la 12e compagnie, Neuville-Saint-Vaast et la date, que la Croix-Rouge note au 12 mai là où le tribunal fixera le 11, se retrouvent tous sur sa fiche matricule. Frenda tranche le reste. La fiche apprend son bataillon, le 3e, et son secteur, le 109, qui ne sont pas sur la fiche matricule ; elle montre Berthe établie à Frenda en 1915 ; et elle date la recherche. Le négatif part le 2 octobre 1915 et le dossier se ferme en juin 1918 : trois ans sans rien, et c'est pourquoi il a fallu le jugement déclaratif de Mascara en 1921. La dernière ligne manuscrite n'est pas sûre. Image : Comité international de la Croix-Rouge.",
+   "en": "It is Jacob son of Samuel: the 2nd zouaves, the 12th company, Neuville-Saint-Vaast and the date, which the Red Cross set down as 12 May where the court would fix 11 May, all stand on his matricule card too. Frenda settles the rest. The card adds his battalion, the 3rd, and his sector, 109, which the matricule card does not give; it shows Berthe living at Frenda in 1915; and it dates the search. The negative answer went out on 2 October 1915 and the file closed in June 1918: three years and nothing, which is why the declaratory judgment of Mascara was needed in 1921. The last handwritten line is not certain. Image: the International Committee of the Red Cross.",
+   "he": "זהו Jacob בנו של Samuel: גדוד הזואבים השני, הפלוגה השתים-עשרה, Neuville-Saint-Vaast והתאריך, שהצלב האדום רשם 12 במאי ובית המשפט קבע לימים 11 בו, כולם מופיעים גם בתיקו הצבאי. Frenda מכריעה את השאר. הכרטיס מוסיף את גדוד המשנה השלישי ואת גזרה 109, שאינם בתיק הצבאי; הוא מראה ש-Berthe ישבה ב-Frenda ב-1915; והוא מתארך את החיפוש. התשובה השלילית נשלחה ב-2 באוקטובר 1915 והתיק נסגר ביוני 1918: שלוש שנים ללא דבר, ומכאן הצורך בפסק הדין של Mascara ב-1921. השורה האחרונה בכתב יד אינה ודאית. צילום: הוועד הבינלאומי של הצלב האדום."
   }
  }
 ];
@@ -12956,9 +12979,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "נולדה באוראן ב-8 בפברואר 1906. בטבלת הלידות של העיר ובהערת הנישואין של 1926 שמה Alice Aziza BENDAHAN; באילנות יוחסין מופיע גם Dahan. לפי Geneanet הוריה הם Nehamia DAHAN ו-Cota AZERAD.\nנישאה באוראן ב-3 בפברואר 1926, חמישה ימים לפני יום הולדתה העשרים, ונפטרה בסביבות 1980.\nהיא קבורה לצד בעלה בחלקה IV של בית הקברות הבין־עירוני של Bondy, והפנקס נותן את שנת פטירתה, 1980.",
-   "en": "Born at Oran on 8 February 1906. The city’s birth table and the 1926 marriage note both give Alice Aziza BENDAHAN; family trees also give Dahan. According to Geneanet her parents were Nehamia DAHAN and Cota AZERAD.\nShe married at Oran on 3 February 1926, five days before her twentieth birthday, and died around 1980.\nShe lies beside her husband in division IV of the intercommunal cemetery of Bondy, and the registry gives her year of death, 1980.",
-   "fr": "Née à Oran le 8 février 1906. La table des naissances de la ville et la mention de mariage de 1926 donnent Alice Aziza BENDAHAN ; des arbres donnent aussi Dahan. Selon Geneanet, ses parents sont Nehamia DAHAN et Cota AZERAD.\nElle se marie à Oran le 3 février 1926, cinq jours avant ses vingt ans, et meurt vers 1980.\nElle repose auprès de son mari à la division IV du cimetière intercommunal de Bondy, et le registre donne son année de décès, 1980."
+   "he": "נולדה באוראן ב-8 בפברואר 1906. בטבלת הלידות של העיר ובהערת הנישואין של 1926 שמה Alice Aziza BENDAHAN; באילנות יוחסין מופיע גם Dahan. לפי Geneanet הוריה הם Nehamia DAHAN ו-Cota AZERAD.\nנישאה באוראן ב-3 בפברואר 1926, חמישה ימים לפני יום הולדתה העשרים, ונפטרה בסביבות 1980.\nבתמונת החתונה שבידי המשפחה היא בשמלה לבנה קצרה ובהינומה, כבת עשרים.\nהיא קבורה לצד בעלה בחלקה IV של בית הקברות הבין־עירוני של Bondy, והפנקס נותן את שנת פטירתה, 1980.",
+   "en": "Born at Oran on 8 February 1906. The city’s birth table and the 1926 marriage note both give Alice Aziza BENDAHAN; family trees also give Dahan. According to Geneanet her parents were Nehamia DAHAN and Cota AZERAD.\nShe married at Oran on 3 February 1926, five days before her twentieth birthday, and died around 1980.\nIn the wedding photograph the family keeps she wears a short white dress and a veil, about twenty years old.\nShe lies beside her husband in division IV of the intercommunal cemetery of Bondy, and the registry gives her year of death, 1980.",
+   "fr": "Née à Oran le 8 février 1906. La table des naissances de la ville et la mention de mariage de 1926 donnent Alice Aziza BENDAHAN ; des arbres donnent aussi Dahan. Selon Geneanet, ses parents sont Nehamia DAHAN et Cota AZERAD.\nElle se marie à Oran le 3 février 1926, cinq jours avant ses vingt ans, et meurt vers 1980.\nSur la photographie de mariage conservée par la famille, elle porte une robe blanche courte et un voile, à vingt ans environ.\nElle repose auprès de son mari à la division IV du cimetière intercommunal de Bondy, et le registre donne son année de décès, 1980."
   },
   "src": [
    [
@@ -24213,7 +24236,8 @@ const PEOPLE=[
    "d193",
    "d147",
    "d218",
-   "d293"
+   "d293",
+   "d302"
   ],
   "src": [
    [
@@ -24233,6 +24257,9 @@ const PEOPLE=[
    ],
    [
     "d218"
+   ],
+   [
+    "d302"
    ],
    [
     "d293"
@@ -24268,6 +24295,10 @@ const PEOPLE=[
     [
      "בצבא",
      "רב\"ט בגדוד הזואבים השני, הפלוגה השתים-עשרה, מספר 02520 בגדוד, מחזור 1906, מספר 1994 בלשכת הגיוס של אוראן"
+    ],
+    [
+     "גדוד משנה וגזרה",
+     "גדוד המשנה השלישי, גזרה 109, לפי כרטיס הצלב האדום"
     ]
    ],
    "en": [
@@ -24298,6 +24329,10 @@ const PEOPLE=[
     [
      "In the army",
      "A corporal of the 2nd Zouave Regiment, the twelfth company, number 02520 in the regiment, class 1906, number 1994 at the Oran recruiting office"
+    ],
+    [
+     "Battalion and sector",
+     "3rd battalion, sector 109, from the Red Cross card"
     ]
    ],
    "fr": [
@@ -24328,6 +24363,10 @@ const PEOPLE=[
     [
      "Au régiment",
      "Caporal au 2e régiment de zouaves, 12e compagnie, n° 02520 au corps, classe 1906, matricule 1994 au recrutement d’Oran"
+    ],
+    [
+     "Bataillon et secteur",
+     "3e bataillon, secteur 109, d’après la fiche de la Croix-Rouge"
     ]
    ]
   },
@@ -24341,7 +24380,7 @@ const PEOPLE=[
   "id": "ftb",
   "row": "gg",
   "gen": "gg",
-  "name": "Farhi TEBOUL",
+  "name": "Farhi (Berthe) TEBOUL",
   "life": "?–?",
   "conf": "documented",
   "parents": [],
@@ -24353,7 +24392,8 @@ const PEOPLE=[
    "d106",
    "d107",
    "d193",
-   "d147"
+   "d147",
+   "d302"
   ],
   "src": [
    [
@@ -24364,6 +24404,9 @@ const PEOPLE=[
    ],
    [
     "d147"
+   ],
+   [
+    "d302"
    ],
    [
     "d193"
@@ -24379,6 +24422,10 @@ const PEOPLE=[
     [
      "שמה בצרפתית",
      "Berthe, כפי שרשום לצד שמו על טבעת הזיכרון"
+    ],
+    [
+     "החיפוש אחר בעלה",
+     "ב-1915 פנתה אל הצלב האדום בז׳נבה וביקשה שיחפשו את Jacob. התשובה השלילית נשלחה אליה ל-Frenda ב-2 באוקטובר 1915, והתיק נסגר ב-1918"
     ]
    ],
    "en": [
@@ -24389,6 +24436,10 @@ const PEOPLE=[
     [
      "Her French name",
      "Berthe, as it stands beside his on the Ring of Remembrance"
+    ],
+    [
+     "The search for her husband",
+     "in 1915 she wrote to the Red Cross at Geneva to have Jacob looked for. The negative answer was sent to her at Frenda on 2 October 1915 and the file closed in 1918"
     ]
    ],
    "fr": [
@@ -24399,14 +24450,33 @@ const PEOPLE=[
     [
      "Son prénom français",
      "Berthe, tel qu’il figure à côté du sien sur l’Anneau de la Mémoire"
+    ],
+    [
+     "La recherche de son mari",
+     "en 1915 elle s'adresse à la Croix-Rouge à Genève pour faire rechercher Jacob. Le négatif lui est envoyé à Frenda le 2 octobre 1915 et le dossier se ferme en 1918"
     ]
    ]
   },
   "bio": {
-   "he": "אשתו של Jacob, בנו של Samuel. נישאו ב-Frenda באפריל 1914, והיא התאלמנה בתוך שנה וחצי. שם נישואיה רשום בשולי תעודת הלידה של בעלה. על אנדרטת הזיכרון היא נקראת גם Berthe.",
-   "fr": "L’épouse de Jacob, fils de Samuel. Mariés à Frenda en avril 1914, elle est veuve en moins d’un an et demi. Leur mariage est porté en marge de l’acte de naissance de son mari. Sur l’Anneau de la Mémoire elle est aussi nommée Berthe.",
-   "en": "The wife of Jacob, son of Samuel. They married at Frenda in April 1914 and she was a widow within a year and a half. Their marriage is entered in the margin of her husband's birth act. On the Ring of Remembrance she is also called Berthe."
-  }
+   "he": "אשתו של Jacob, בנו של Samuel. נישאו ב-Frenda באפריל 1914, והיא התאלמנה בתוך שנה וחצי. שם נישואיה רשום בשולי תעודת הלידה של בעלה. על אנדרטת הזיכרון היא נקראת גם Berthe. ב-1915 פנתה אל הצלב האדום בז׳נבה וביקשה שיחפשו את בעלה הנעדר; התשובה השלילית הגיעה אליה ל-Frenda ב-2 באוקטובר 1915.",
+   "fr": "L’épouse de Jacob, fils de Samuel. Mariés à Frenda en avril 1914, elle est veuve en moins d’un an et demi. Leur mariage est porté en marge de l’acte de naissance de son mari. Sur l’Anneau de la Mémoire elle est aussi nommée Berthe. En 1915 elle s'adresse à la Croix-Rouge à Genève pour faire rechercher son mari disparu ; le négatif lui parvient à Frenda le 2 octobre 1915.",
+   "en": "The wife of Jacob, son of Samuel. They married at Frenda in April 1914 and she was a widow within a year and a half. Their marriage is entered in the margin of her husband's birth act. On the Ring of Remembrance she is also called Berthe. In 1915 she wrote to the Red Cross at Geneva to have her missing husband looked for; the negative answer reached her at Frenda on 2 October 1915."
+  },
+  "res": [
+   {
+    "s": [
+     [
+      "1915",
+      "d302"
+     ]
+    ],
+    "a": {
+     "he": "Frenda",
+     "en": "Frenda",
+     "fr": "Frenda"
+    }
+   }
+  ]
  },
  {
   "id": "sml",
@@ -34796,64 +34866,6 @@ const PEOPLE=[
   ]
  },
  {
-  "id": "jbd",
-  "row": "pa",
-  "gen": "pa",
-  "name": "Joséphine BEDOUCK",
-  "parents": [
-   "ee1",
-   "mpb"
-  ],
-  "spouse": [],
-  "life": "1908–?",
-  "conf": "documented",
-  "docs": [
-   "d200"
-  ],
-  "src": [
-   [
-    "d200"
-   ]
-  ],
-  "bio": {
-   "he": "בתם של Messaoud BEDOUCK ושל Esther MEDIONI. נולדה ב-Bou-Tlélis בצהריים. בשולי תעודת הלידה שלה רשומים נישואין באוראן, בערך במרץ 1925, ל-Albert Abraham AYACHE.",
-   "en": "Daughter of Messaoud BEDOUCK and Esther MEDIONI, born at Bou-Tlélis at noon. The margin of her birth record notes a marriage at Oran, about March 1925, to Albert Abraham AYACHE.",
-   "fr": "Fille de Messaoud BEDOUCK et d’Esther MEDIONI, née à Bou-Tlélis à midi. La marge de son acte de naissance porte un mariage à Oran, vers mars 1925, avec Albert Abraham AYACHE."
-  },
-  "f": {
-   "he": [
-    [
-     "לידה",
-     "15 בנובמבר 1908, Bou-Tlélis, תעודה 201"
-    ],
-    [
-     "נישואין",
-     "בערך במרץ 1925, אוראן, ל-Albert Abraham AYACHE"
-    ]
-   ],
-   "en": [
-    [
-     "Birth",
-     "15 November 1908, Bou-Tlélis, act 201"
-    ],
-    [
-     "Marriage",
-     "About March 1925, Oran, to Albert Abraham AYACHE"
-    ]
-   ],
-   "fr": [
-    [
-     "Naissance",
-     "15 novembre 1908, Bou-Tlélis, acte 201"
-    ],
-    [
-     "Mariage",
-     "Vers mars 1925, Oran, avec Albert Abraham AYACHE"
-    ]
-   ]
-  }
- },
- {
   "id": "mfb",
   "row": "gp",
   "gen": "gp",
@@ -34922,6 +34934,31 @@ const PEOPLE=[
   "src": [],
   "parents": [
    "ann"
+  ],
+  "spouse": []
+ },
+ {
+  "id": "jbd",
+  "row": "pa",
+  "gen": "pa",
+  "name": "Josephine BEDOUCK",
+  "life": "",
+  "conf": "documented",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [
+   "ee1",
+   "mpb"
   ],
   "spouse": []
  },
@@ -42624,28 +42661,6 @@ const EVENTS=[
  ],
  [
   1908,
-  "15.11.1908",
-  "jbd",
-  "boutlelis",
-  "birth",
-  {
-   "he": "לידת Joséphine BEDOUCK.",
-   "en": "Birth of Joséphine BEDOUCK.",
-   "fr": "Naissance de Joséphine BEDOUCK."
-  },
-  {
-   "d": [
-    "d200"
-   ],
-   "w": [],
-   "a": 1,
-   "b": [
-    "MEDIONI"
-   ]
-  }
- ],
- [
-  1908,
   "08.12.1908",
   "cl",
   "sba",
@@ -43513,6 +43528,29 @@ const EVENTS=[
    "b": [
     "MEDIONI",
     "COHEN"
+   ]
+  }
+ ],
+ [
+  1915,
+  "1915",
+  "ftb",
+  "frenda",
+  "move",
+  {
+   "he": "מגורים ב-Frenda: Farhi (Berthe) TEBOUL.",
+   "en": "Living at Frenda: Farhi (Berthe) TEBOUL.",
+   "fr": "Domicile, Frenda : Farhi (Berthe) TEBOUL."
+  },
+  {
+   "d": [
+    "d302"
+   ],
+   "w": [],
+   "a": 1,
+   "r": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -44807,28 +44845,6 @@ const EVENTS=[
    "q": 1,
    "b": [
     "COHEN"
-   ]
-  }
- ],
- [
-  1925,
-  "~1925",
-  "jbd",
-  "oran",
-  "marriage",
-  {
-   "he": "נישואי Joséphine BEDOUCK ו-Albert Abraham AYACHE. בערך במרץ 1925, אוראן, ל-Albert Abraham AYACHE.",
-   "en": "Marriage of Joséphine BEDOUCK and Albert Abraham AYACHE. About March 1925, Oran, to Albert Abraham AYACHE.",
-   "fr": "Mariage de Joséphine BEDOUCK et d’Albert Abraham AYACHE. Vers mars 1925, Oran, avec Albert Abraham AYACHE."
-  },
-  {
-   "d": [
-    "d200"
-   ],
-   "w": [],
-   "a": 1,
-   "b": [
-    "MEDIONI"
    ]
   }
  ],
