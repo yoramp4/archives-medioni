@@ -343,7 +343,7 @@ html[dir=rtl] #sheet h2{margin:0 0 12px 44px}
  <div class="mbody" id="mbody"></div>
 </div>
 
-<script src="data.js?v=20fc0b9da9"></script>
+<script src="data.js?v=8a72ecc12c"></script>
 <script src="stories.js?v=690efc71fb"></script>
 <script src="read.js?v=efde4a4eba"></script>
 <script src="map.js?v=1a5cb1863b"></script>
@@ -669,7 +669,7 @@ const TABS=[['story','tabStory'],['family','tabFamily'],['sources','tabSources']
 function openPerson(id){
  PID=id;TAB='story';
  const p=P[id];
- $('dav').innerHTML=p.photo?'<img src="'+p.photo+'" alt="">':'';if(!p.photo)$('dav').textContent=p.name.split(' ').filter(w=>/^[A-ZÉÈ]/.test(w)).slice(0,2).map(w=>w[0]).join('');
+ $('dav').innerHTML=p.photo?'<img src="'+p.photo+'" alt="'+esc(p.name)+'">':'';if(!p.photo)$('dav').textContent=p.name.split(' ').filter(w=>/^[A-ZÉÈ]/.test(w)).slice(0,2).map(w=>w[0]).join('');
  $('dnm').innerHTML=N(p.name);
  $('dsb').innerHTML=(ofw(p.id)?'<bdi>'+esc(ofw(p.id))+'</bdi> · ':'')+'<i class="dot c-'+p.conf+'"></i><bdi dir="ltr">'+esc(DT(p.life))+'</bdi> · '+esc(t(p.conf));
  $('dtabs').innerHTML=TABS.map(([k,l])=>'<button data-t="'+k+'">'+esc(t(l))+'</button>').join('');
@@ -764,9 +764,9 @@ function openDoc(id,im,ln){
  $('mtitle').innerHTML=B(d.title[L]);
  const im0=d.img||[],read=im0.some(u=>READ[u]);
  $('mbody').innerHTML=(read?'<div class="hint"><span>'+esc(u('tap'))+'</span><button id="allTx">'+esc(u('all'))+'</button></div>':'')+
-  im0.map((s,i)=>'<div class="scan"><div class="in" data-img="'+i+'"><img src="'+s+'" alt="'+esc(d.title[L])+'">'+
+  im0.map((s,i)=>'<div class="scan"><div class="in" data-img="'+i+'"><img src="'+s+'" alt="'+esc(d.title[L]+(d.alt?'. '+d.alt[L]:''))+'">'+
    (READ[s]||[]).map((l,k)=>'<button class="ln" data-l="'+k+'" style="left:'+l[0]+'%;top:'+l[1]+'%;width:'+(l[2]-l[0]).toFixed(1)+'%;height:'+(l[3]-l[1]).toFixed(1)+'%" aria-label="'+esc(l[4])+'"><span>'+esc(l[4])+'</span></button>').join('')+'</div></div>').join('')+
-  '<div class="sheet"><h3>'+esc(d.pending?u('index'):u('says'))+'</h3>'+(im0.length?'':'<p class="chk">'+esc(d.pending?u('noOpen')+' '+d.pending+'.':u(d.url?'noScan':'noCopy'))+'</p>')+'<div class="trans">'+B(d.transcript[L])+'</div>'+(d.note[L]?'<p style="margin:12px 0 0">'+B(d.note[L])+'</p>':'')+
+  '<div class="sheet">'+(d.pending||d.transcript[L]?'<h3>'+esc(d.pending?u('index'):u('says'))+'</h3>':'')+(im0.length?'':'<p class="chk">'+esc(d.pending?u('noOpen')+' '+d.pending+'.':u(d.url?'noScan':'noCopy'))+'</p>')+(d.transcript[L]?'<div class="trans">'+B(d.transcript[L])+'</div>':'')+(d.note[L]?'<p style="margin:'+(d.transcript[L]||!im0.length?'12px':'0')+' 0 0">'+B(d.note[L])+'</p>':'')+
    (read?'<details class="more"><summary>'+esc(u('verb'))+'</summary><p class="chk">'+esc(u('twice'))+'</p>'+im0.map((s,i)=>READ[s]?'<div class="verb" data-of="'+i+'">'+READ[s].map((l,k)=>'<button data-l="'+k+'">'+mark3(l[4])+'</button>').join('')+'</div>':'').join('<hr style="border:0;border-top:1px solid var(--line);margin:12px 0">')+'</details>':'')+'</div>'+
   '<div class="sheet">'+((d.people||[]).length?'<h3>'+esc(u('whoIn'))+'</h3><div class="bar" style="margin:4px 0 14px">'+d.people.map(i=>P[i]).filter(Boolean).map(p=>'<button class="btn" data-p="'+p.id+'">'+N(p.name)+ofh(p.id,1)+'</button>').join('')+'</div>':'')+
    '<p style="margin:0 0 8px;color:var(--ink2);font-size:14px">'+B(d.repo[L])+(d.act?'<br><bdi dir="ltr">n° '+esc(d.act)+' · '+esc(DT(d.date))+'</bdi>':'')+'<br><i class="dot c-'+d.conf+'"></i>'+esc(t(d.conf))+'</p>'+

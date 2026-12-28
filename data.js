@@ -2897,9 +2897,9 @@ const DOCS=[
   ],
   "conf": "likely",
   "transcript": {
-   "he": "צילום אטלייה: החתן בחליפה כהה ובעניבת פרפר לבנה, מגבעת וכפפות בידו, והכלה בשמלה לבנה קצרה, בהינומה ובזר פרחים על הראש.",
-   "en": "A studio portrait: the groom in a dark suit and white bow tie, hat and gloves in his hand, the bride in a short white dress with a veil and a band of flowers.",
-   "fr": "Portrait d’atelier : le marié en costume sombre et nœud papillon blanc, chapeau et gants à la main, la mariée en robe blanche courte, voile et couronne de fleurs."
+   "he": "",
+   "en": "",
+   "fr": ""
   },
   "note": {
    "he": "תמונה מאוסף המשפחה. הזיהוי בא מהמשפחה ולא ממסמך, והתאריך מוערך לפי הנישואין ב-3 בפברואר 1926 ולפי הלבוש. העותק שבידינו צבוע בצבע, והמקור היה בשחור-לבן.",
@@ -2910,6 +2910,11 @@ const DOCS=[
    "he": "זו תמונה מאוסף המשפחה, ואין לה דף באתר אחר.",
    "en": "This is a photograph from the family’s collection, and no other site has a page for it.",
    "fr": "C’est une photo de la collection familiale : aucun autre site n’a de page pour elle."
+  },
+  "alt": {
+   "he": "החתן והכלה בחתונתם, צילום אטלייה",
+   "en": "The groom and the bride at their wedding, in a studio",
+   "fr": "Le marié et la mariée, en atelier"
   }
  },
  {
@@ -2937,9 +2942,9 @@ const DOCS=[
   ],
   "conf": "likely",
   "transcript": {
-   "he": "Sylviane ו-Nehamia Georges יושבים ליד שולחן ופניהם למצלמה. בשולי התמונה בני משפחה נוספים.",
-   "en": "Sylviane and Nehamia Georges sit at a table, both facing the camera. Other members of the family are at the edges of the picture.",
-   "fr": "Sylviane et Nehamia Georges sont assis à une table, face à l’objectif. D’autres membres de la famille figurent sur les bords."
+   "he": "",
+   "en": "",
+   "fr": ""
   },
   "note": {
    "he": "תמונה מאוסף המשפחה, בלי תאריך ובלי מקום ידוע. הזיהוי בא מהמשפחה.",
@@ -2950,6 +2955,11 @@ const DOCS=[
    "he": "זו תמונה מאוסף המשפחה, ואין לה דף באתר אחר.",
    "en": "This is a photograph from the family’s collection, and no other site has a page for it.",
    "fr": "C’est une photo de la collection familiale : aucun autre site n’a de page pour elle."
+  },
+  "alt": {
+   "he": "שניהם יושבים ליד שולחן",
+   "en": "The two of them seated at a table",
+   "fr": "Tous deux assis à une table"
   }
  },
  {
@@ -2977,9 +2987,9 @@ const DOCS=[
   ],
   "conf": "likely",
   "transcript": {
-   "he": "תצלום צבע על שפת הים: Sylviane מלפנים, ובעלה Nehamia Georges מאחוריה.",
-   "en": "A colour snapshot by the sea: Sylviane in front, her husband Nehamia Georges behind her.",
-   "fr": "Instantané en couleurs au bord de la mer : Sylviane devant, son mari Nehamia Georges derrière elle."
+   "he": "",
+   "en": "",
+   "fr": ""
   },
   "note": {
    "he": "תמונה מאוסף המשפחה, בלי תאריך ובלי מקום ידוע. הזיהוי בא מהמשפחה. לפי הלבוש אפשר לשער שנות השבעים, וזו השערה ולא תאריך ידוע.",
@@ -2990,6 +3000,11 @@ const DOCS=[
    "he": "זו תמונה מאוסף המשפחה, ואין לה דף באתר אחר.",
    "en": "This is a photograph from the family’s collection, and no other site has a page for it.",
    "fr": "C’est une photo de la collection familiale : aucun autre site n’a de page pour elle."
+  },
+  "alt": {
+   "he": "Sylviane מלפנים ו-Nehamia Georges מאחוריה, על שפת הים",
+   "en": "Sylviane in front and Nehamia Georges behind her, by the sea",
+   "fr": "Sylviane devant et Nehamia Georges derrière elle, au bord de la mer"
   }
  },
  {
@@ -3016,9 +3031,9 @@ const DOCS=[
   ],
   "conf": "likely",
   "transcript": {
-   "he": "Nehamia Georges בגיל מבוגר, יושב בבית הכנסת.",
-   "en": "Nehamia Georges late in life, seated in a synagogue.",
-   "fr": "Nehamia Georges âgé, assis dans une synagogue."
+   "he": "",
+   "en": "",
+   "fr": ""
   },
   "note": {
    "he": "תמונה מאוסף המשפחה, בלי תאריך. הזיהוי בא מהמשפחה.",
@@ -3029,6 +3044,11 @@ const DOCS=[
    "he": "זו תמונה מאוסף המשפחה, ואין לה דף באתר אחר.",
    "en": "This is a photograph from the family’s collection, and no other site has a page for it.",
    "fr": "C’est une photo de la collection familiale : aucun autre site n’a de page pour elle."
+  },
+  "alt": {
+   "he": "הוא יושב בבית הכנסת, בגיל מבוגר",
+   "en": "He sits in a synagogue, late in life",
+   "fr": "Il est assis dans une synagogue, âgé"
   }
  },
  {
@@ -10631,14 +10651,19 @@ const DOCS=[
    "he": "תצלום דיוקן ממוסגר של Messaoud MEDIONI"
   },
   "transcript": {
-   "fr": "Portrait en noir et blanc d’un homme âgé, en costume sombre, chemise blanche et cravate, les cheveux dégarnis, le visage de face.",
-   "en": "A black and white portrait of an older man in a dark suit, white shirt and tie, balding, facing the camera.",
-   "he": "תצלום דיוקן בשחור-לבן של איש מבוגר בחליפה כהה, חולצה לבנה ועניבה, שׂערו דליל, פניו אל המצלמה."
+   "fr": "",
+   "en": "",
+   "he": ""
   },
   "note": {
    "fr": "Le portrait est encadré avec l’attestation des sapeurs-pompiers de 1956 et la médaille de 1945, qui sont à lui. La famille dit que c’est bien lui. La comparaison avec la photographie de mariage de 1926 ne tranche pas : quarante ans séparent les deux images, et rien n’y contredit l’identification.",
    "en": "The portrait is framed together with the firemen’s attestation of 1956 and the medal of 1945, which are his. The family says it is him. Comparing it with the wedding photograph of 1926 settles nothing either way: forty years lie between the two pictures, and nothing in them contradicts the identification.",
    "he": "התצלום ממוסגר יחד עם אישור מכבי האש מ-1956 ועם העיטור מ-1945, ששניהם שלו. במשפחה אומרים שזה הוא. ההשוואה לתצלום החתונה מ-1926 אינה מכריעה: ארבעים שנה מפרידות בין שתי התמונות, ואין בהן דבר הסותר את הזיהוי."
+  },
+  "alt": {
+   "he": "איש מבוגר בחליפה ובעניבה, פניו למצלמה",
+   "en": "An older man in a suit and tie, facing the camera",
+   "fr": "Un homme âgé en costume et cravate, de face"
   }
  },
  {
@@ -12931,9 +12956,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "נולדה באוראן ב-8 בפברואר 1906. בטבלת הלידות של העיר ובהערת הנישואין של 1926 שמה Alice Aziza BENDAHAN; באילנות יוחסין מופיע גם Dahan. לפי Geneanet הוריה הם Nehamia DAHAN ו-Cota AZERAD.\nנישאה באוראן ב-3 בפברואר 1926, חמישה ימים לפני יום הולדתה העשרים, ונפטרה בסביבות 1980.\nבתמונת החתונה שבידי המשפחה היא בשמלה לבנה קצרה ובהינומה, כבת עשרים.\nהיא קבורה לצד בעלה בחלקה IV של בית הקברות הבין־עירוני של Bondy, והפנקס נותן את שנת פטירתה, 1980.",
-   "en": "Born at Oran on 8 February 1906. The city’s birth table and the 1926 marriage note both give Alice Aziza BENDAHAN; family trees also give Dahan. According to Geneanet her parents were Nehamia DAHAN and Cota AZERAD.\nShe married at Oran on 3 February 1926, five days before her twentieth birthday, and died around 1980.\nIn the wedding photograph the family keeps she wears a short white dress and a veil, about twenty years old.\nShe lies beside her husband in division IV of the intercommunal cemetery of Bondy, and the registry gives her year of death, 1980.",
-   "fr": "Née à Oran le 8 février 1906. La table des naissances de la ville et la mention de mariage de 1926 donnent Alice Aziza BENDAHAN ; des arbres donnent aussi Dahan. Selon Geneanet, ses parents sont Nehamia DAHAN et Cota AZERAD.\nElle se marie à Oran le 3 février 1926, cinq jours avant ses vingt ans, et meurt vers 1980.\nSur la photographie de mariage conservée par la famille, elle porte une robe blanche courte et un voile, à vingt ans environ.\nElle repose auprès de son mari à la division IV du cimetière intercommunal de Bondy, et le registre donne son année de décès, 1980."
+   "he": "נולדה באוראן ב-8 בפברואר 1906. בטבלת הלידות של העיר ובהערת הנישואין של 1926 שמה Alice Aziza BENDAHAN; באילנות יוחסין מופיע גם Dahan. לפי Geneanet הוריה הם Nehamia DAHAN ו-Cota AZERAD.\nנישאה באוראן ב-3 בפברואר 1926, חמישה ימים לפני יום הולדתה העשרים, ונפטרה בסביבות 1980.\nהיא קבורה לצד בעלה בחלקה IV של בית הקברות הבין־עירוני של Bondy, והפנקס נותן את שנת פטירתה, 1980.",
+   "en": "Born at Oran on 8 February 1906. The city’s birth table and the 1926 marriage note both give Alice Aziza BENDAHAN; family trees also give Dahan. According to Geneanet her parents were Nehamia DAHAN and Cota AZERAD.\nShe married at Oran on 3 February 1926, five days before her twentieth birthday, and died around 1980.\nShe lies beside her husband in division IV of the intercommunal cemetery of Bondy, and the registry gives her year of death, 1980.",
+   "fr": "Née à Oran le 8 février 1906. La table des naissances de la ville et la mention de mariage de 1926 donnent Alice Aziza BENDAHAN ; des arbres donnent aussi Dahan. Selon Geneanet, ses parents sont Nehamia DAHAN et Cota AZERAD.\nElle se marie à Oran le 3 février 1926, cinq jours avant ses vingt ans, et meurt vers 1980.\nElle repose auprès de son mari à la division IV du cimetière intercommunal de Bondy, et le registre donne son année de décès, 1980."
   },
   "src": [
    [
