@@ -11255,6 +11255,49 @@ const DOCS=[
    "en": "It is Jacob son of Samuel: the 2nd zouaves, the 12th company, Neuville-Saint-Vaast and the date, which the Red Cross set down as 12 May where the court would fix 11 May, all stand on his matricule card too. Frenda settles the rest. The card adds his battalion, the 3rd, and his sector, 109, which the matricule card does not give; it shows Berthe living at Frenda in 1915; and it dates the search. The negative answer went out on 2 October 1915 and the file closed in June 1918: three years and nothing, which is why the declaratory judgment of Mascara was needed in 1921. The last handwritten line is not certain. Image: the International Committee of the Red Cross.",
    "he": "זהו Jacob בנו של Samuel: גדוד הזואבים השני, הפלוגה השתים-עשרה, Neuville-Saint-Vaast והתאריך, שהצלב האדום רשם 12 במאי ובית המשפט קבע לימים 11 בו, כולם מופיעים גם בתיקו הצבאי. Frenda מכריעה את השאר. הכרטיס מוסיף את גדוד המשנה השלישי ואת גזרה 109, שאינם בתיק הצבאי; הוא מראה ש-Berthe ישבה ב-Frenda ב-1915; והוא מתארך את החיפוש. התשובה השלילית נשלחה ב-2 באוקטובר 1915 והתיק נסגר ביוני 1918: שלוש שנים ללא דבר, ומכאן הצורך בפסק הדין של Mascara ב-1921. השורה האחרונה בכתב יד אינה ודאית. צילום: הוועד הבינלאומי של הצלב האדום."
   }
+ },
+ {
+  "id": "d303",
+  "kind": "birth",
+  "conf": "documented",
+  "date": "1852-06-28",
+  "act": "acte 490",
+  "place": {
+   "fr": "Oran",
+   "en": "Oran",
+   "he": "אוראן"
+  },
+  "repo": {
+   "fr": "Archives nationales d’outre-mer, état civil d’Algérie, Oran, naissances 1852",
+   "en": "National Overseas Archives, Algerian civil registers, Oran, births 1852",
+   "he": "ארכיון צרפת שמעבר לים, מרשם האוכלוסין של אלג׳יריה, אוראן, לידות 1852"
+  },
+  "url": "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/f30160455e689fb431d31379131a2d2d",
+  "img": [
+   "scans/anom-oran-1852-490-kamir-mouha-acte.jpg",
+   "scans/anom-oran-1852-490-kamir-mouha-page.jpg"
+  ],
+  "how": {
+   "fr": "",
+   "en": "",
+   "he": ""
+  },
+  "people": [],
+  "title": {
+   "fr": "Acte de naissance : Kamir MOUHA, fille de Judas MOUHA, Oran 1852",
+   "en": "Birth record: Kamir MOUHA, daughter of Judas MOUHA, Oran 1852",
+   "he": "תעודת לידה: Kamir MOUHA, בתו של Judas MOUHA, אוראן 1852"
+  },
+  "transcript": {
+   "fr": "« L’an mil huit cent cinquante deux, le vingt huit juin, à neuf heures du matin, devant nous, Gustave Alfred Carité, adjoint au maire de la ville d’Oran (Algérie) […] assisté du sieur Maurice Polvoisin, interprète attaché à la mairie, a comparu le nommé Judas Mouha, âgé de trente cinq ans, […] domicilié et demeurant à Oran rue Philippe, lequel nous a déclaré que le vingt six juin courant, à sept heures du matin, il est né dans son habitation un enfant de sexe féminin, qu’il nous présente, de lui déclarant et de dame Bora Mouha, âgée de vingt sept ans, sans profession, son épouse demeurant avec lui, et dit vouloir donner à l’enfant le prénom de Kamir. Ces présentation et déclaration faites en présence du sieur David Amar, âgé de vingt quatre ans, propriétaire, […] et d’Isaac Sebag […]. Signé : J. Mouha et D. Amar et I. Sebag, M. Polvoisin, A. Carité. » En marge : « 490 / Kamir / Mouha / Juive ».",
+   "en": "\"In the year eighteen hundred and fifty-two, on the twenty-eighth of June, at nine in the morning, before us, Gustave Alfred Carité, deputy mayor of the town of Oran (Algeria) […] assisted by Maurice Polvoisin, the interpreter attached to the town hall, appeared the man named Judas Mouha, aged thirty-five, […] living at Oran in the rue Philippe, who declared to us that on the twenty-sixth of June instant, at seven in the morning, there was born in his house a child of the female sex, whom he presents to us, of himself the declarant and of dame Bora Mouha, aged twenty-seven, of no profession, his wife living with him, and says he wishes to give the child the forename Kamir. This presentation and declaration made in the presence of David Amar, aged twenty-four, a proprietor, […] and of Isaac Sebag […]. Signed: J. Mouha and D. Amar and I. Sebag, M. Polvoisin, A. Carité.\" In the margin: \"490 / Kamir / Mouha / Jewish\".",
+   "he": "«בשנת אלף שמונה מאות חמישים ושתיים, בעשרים ושמונה ביוני, בתשע בבוקר, לפנינו, Gustave Alfred Carité, סגן ראש העיר אוראן (אלג׳יריה) […] בסיועו של Maurice Polvoisin, המתורגמן של העירייה, הופיע האיש הנקרא Judas Mouha, בן שלושים וחמש, […] מתגורר באוראן ברחוב Philippe, והצהיר לפנינו כי בעשרים ושישה ביוני זה, בשבע בבוקר, נולדה בביתו ילדה, שהוא מציג לפנינו, ממנו המצהיר ומן הגברת Bora Mouha, בת עשרים ושבע, ללא מקצוע, אשתו המתגוררת עמו, ואמר כי ברצונו לקרוא לילדה בשם Kamir. ההצגה וההצהרה נעשו בנוכחות David Amar, בן עשרים וארבע, בעל נכסים, […] ו-Isaac Sebag […]. חתומים: J. Mouha ו-D. Amar ו-I. Sebag, M. Polvoisin, A. Carité.» בשוליים: «490 / Kamir / Mouha / יהודייה»."
+  },
+  "note": {
+   "fr": "C’est la première fois que ce père peut être mis en regard d’un acte qui le nomme, avec sa femme et sa rue. Rien pourtant ne le relie aux nôtres : Isaac BEN MOUHA, né vers 1851, est de la génération des enfants de Judas et non de la sienne, aucun acte retrouvé ne nomme les parents d’Isaac, et Judas n’entre donc pas dans l’arbre. Image : Archives nationales d’outre-mer.",
+   "en": "It is the first time that father can be set beside a record naming him, his wife and his street. Nothing, though, joins him to ours: Isaac BEN MOUHA, born about 1851, belongs to the generation of Judas’s children and not to his own, no record found names Isaac’s parents, and Judas is therefore not put in the tree. Image: National Overseas Archives.",
+   "he": "זו הפעם הראשונה שאפשר להעמיד את אותו אב מול תעודה הנוקבת בשמו, בשם אשתו וברחובו. ואולם שום דבר אינו קושר אותו אלינו: Isaac BEN MOUHA, יליד 1851 בערך, הוא בן דורם של ילדי Judas ולא בן דורו, שום תעודה שנמצאה אינה נוקבת בשמות הוריו של Isaac, ולכן Judas אינו נכנס לעץ. צילום: ארכיון צרפת שמעבר לים."
+  }
  }
 ];
 const PLACES=[
@@ -13710,7 +13753,7 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1851 בערך, Tétouan, מרוקו"
+     "בערך 1851, Tétouan שבמרוקו, לפי עצי יוחסין מקוונים בלבד: שום תעודה שנמצאה אינה נותנת את מקום לידתו"
     ],
     [
      "עיסוק",
@@ -13746,7 +13789,7 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "vers 1851, Tétouan, Maroc"
+     "vers 1851, Tétouan (Maroc), d’après des arbres en ligne seulement : aucun acte retrouvé ne donne son lieu de naissance"
     ],
     [
      "Profession",
@@ -35749,13 +35792,14 @@ const EVENTS=[
   "tetouan",
   "birth",
   {
-   "he": "לידת Isaac BEN MOUHA: 1851 בערך, Tétouan, מרוקו.",
+   "he": "לידת Isaac BEN MOUHA: בערך 1851, Tétouan שבמרוקו, לפי עצי יוחסין מקוונים בלבד: שום תעודה שנמצאה אינה נותנת את מקום לידתו.",
    "en": "Birth of Isaac BEN MOUHA: about 1851, Tétouan, Morocco.",
-   "fr": "Naissance d’Isaac BEN MOUHA : vers 1851, Tétouan, Maroc."
+   "fr": "Naissance d’Isaac BEN MOUHA : vers 1851, Tétouan (Maroc), d’après des arbres en ligne seulement : aucun acte retrouvé ne donne son lieu de naissance."
   },
   {
    "d": [],
    "w": [],
+   "q": 1,
    "b": [
     "BEN MOUHA"
    ]

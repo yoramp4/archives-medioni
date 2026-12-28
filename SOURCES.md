@@ -1,6 +1,6 @@
 # Sources
 
-280 records. This file is written by the script that builds the site.
+281 records. This file is written by the script that builds the site.
 
 | | Record | Date | People | Kept at | Certainty | Scan |
 |---|---|---|---|---|---|---|
@@ -284,3 +284,4 @@
 | d300 | L'Écho d'Oran: death notice of Rebecca TEBOUL, wife of Messaoud MEDIONI, Frenda 1955 | 1955-05-13 | Rebecca TEBOUL, Messaoud MEDIONI, Albert MEDIONI, Charles MEDIONI, Fortune MEDIONI, Étoile MEDIONI, Viviane MEDIONI, Théodore MEDIONI, Sauveur MEDIONI, Marcelle MEDIONI | [L'Écho d'Oran, 13 May 1955, death notices, through MyHeritage](<https://www.myheritage.com/research/collection-12031/france-names-stories-in-newspapers?itemId=280244122-&action=showRecord>) | corroborated |  |
 | d301 | Gravestone of Théodore MEDIONI, Har HaMenuchot cemetery, Jerusalem | 2003-01-19 | Théodore MEDIONI | [BillionGraves, headstone photographed with its GPS position, Har HaMenuchot cemetery, Givat Shaul, Jerusalem](<https://billiongraves.com/grave/%D7%9E%D7%9B%D7%9C%D7%95%D7%A3-%D7%AA%D7%90%D7%95%D7%93%D7%95%D7%A8-%D7%9E%D7%93%D7%99%D7%95%D7%A0%D7%99/22005636>) | corroborated | [1](scans/billiongraves-theodore-medioni-acte.jpg) [2](scans/billiongraves-theodore-medioni-page.jpg) |
 | d302 | Red Cross card: the search for Jacob MEDIONI, missing 12 May 1915, asked for by his wife | 1915-10-02 | Jacob MEDIONI, Farhi (Berthe) TEBOUL | [International Committee of the Red Cross, historical archives 1914-1918, French and Belgian army main file, packet MEDI](<https://grandeguerre.icrc.org/en/File/Search#/6/2/246/0/French%20or%20Belgian/Military/MEDIONI>) | Documented | [1](scans/icrc-jacob-medioni-1915-acte.jpg) [2](scans/icrc-jacob-medioni-1915-page.jpg) |
+| d303 | Birth record: Kamir MOUHA, daughter of Judas MOUHA, Oran 1852 | 1852-06-28 |  | [National Overseas Archives, Algerian civil registers, Oran, births 1852](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/f30160455e689fb431d31379131a2d2d>) | Documented | [1](scans/anom-oran-1852-490-kamir-mouha-acte.jpg) [2](scans/anom-oran-1852-490-kamir-mouha-page.jpg) |
