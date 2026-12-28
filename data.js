@@ -457,14 +457,14 @@ const DOCS=[
    "scans/anom-d10-page.jpg"
   ],
   "transcript": {
-   "he": "קריאה חלקית. BEN MOUHA Isaac, בן 49, סנדלר מ-Boukanéfis, הצהיר על הבן Messaoud, שנולד ב-Sidi-Bel-Abbès, rue Montagnac, ב-20 בדצמבר 1900 בארבע אחר הצהריים. האם: SANANES Messaouda, בת 35. ההורים נישאו ב-Tétouan ב-1885. בשוליים: נישא ב-Sidi-Bel-Abbès ב-20 באוגוסט 1930 עם Clotilde ABEKACERA; נפטר ב-Remchi ב-9 בפברואר 1957.",
-   "en": "Partial reading. BEN MOUHA Isaac, 49, shoemaker of Boukanéfis, declared his son Messaoud, born at Sidi-Bel-Abbès, rue Montagnac, on 20 December 1900 at four in the afternoon. Mother: SANANES Messaouda, 35. The parents married at Tétouan in 1885. Margin: married at Sidi-Bel-Abbès on 20 August 1930 to Clotilde ABEKACERA; died at Remchi on 9 February 1957.",
-   "fr": "Lecture partielle. BEN MOUHA Isaac, 49 ans, cordonnier à Boukanéfis, déclare son fils Messaoud, né à Sidi-Bel-Abbès, rue Montagnac, le 20 décembre 1900 à quatre heures du soir. Mère : SANANES Messaouda, 35 ans. Parents mariés à Tétouan en 1885. En marge : marié à Sidi-Bel-Abbès le 20 août 1930 avec Clotilde ABEKACERA ; décédé à Remchi le 9 février 1957."
+   "fr": "« L’An mil neuf cent et le vingt deux décembre, à deux heures et demie du soir. Devant Nous, Eugène Perry, Chevalier du Mérite agricole, premier adjoint au Maire de la Commune de Sidi-Bel-Abbès, délégué pour les fonctions d’Officier de l’État-Civil, a comparu le nommé Ben Mouha Isaac, âgé de quarante neuf ans, demeurant à Boukanéfis, profession de cordonnier. Lequel nous a présenté un enfant du sexe masculin qui a reçu le prénom de Messaoud. Ledit enfant né à Sidi-bel-Abbès, rue Montagnac, le vingt décembre courant, à quatre heures du soir, fils légitime du déclarant et de Sananes Messaouda, âgée de trente cinq ans, sans profession, demeurant à Boukanéfis (Oran), mariés à Tetuan (Maroc) en mil huit cent quatre-vingt-cinq. Témoins : Nahon Jacob, journalier, âgé de trente quatre ans, et Benaim, journalier, âgé de vingt neuf ans, tous deux demeurant à Sidi-bel-Abbès. Après lecture du présent Acte fait en double, nous avons signé avec les témoins, le père ayant dit ne savoir. » Signé : Jacob NAHON, Samuel Benaim, E. Perry. En marge : « N° 1922 / Ben Mouha Messaoud / Israél. Maroc. — 20 Xbre » ; « Marié à Sidi-Bel-Abbès le 20 août 1930 avec Clotilde Abekacera », mention du 22 août 1930 ; « Décédé à Remchi le 9 Février 1957, Le Greffier ».",
+   "en": "\"The year nineteen hundred, the twenty-second of December, at half past two in the afternoon. Before us, Eugène Perry, Chevalier du Mérite agricole, first deputy to the Mayor of the commune of Sidi-Bel-Abbès, delegated to act as officer of the civil registry, appeared the man named Ben Mouha Isaac, aged forty-nine, living at Boukanéfis, by trade a shoemaker. He presented to us a child of the male sex who received the forename Messaoud. The said child was born at Sidi-bel-Abbès, rue Montagnac, on the twentieth of December instant at four in the afternoon, legitimate son of the declarant and of Sananes Messaouda, aged thirty-five, of no profession, living at Boukanéfis (Oran), married at Tetuan (Morocco) in eighteen hundred and eighty-five. Witnesses: Nahon Jacob, day labourer, aged thirty-four, and Benaim, day labourer, aged twenty-nine, both living at Sidi-bel-Abbès. After the present act, made in duplicate, had been read out, we signed it with the witnesses, the father having said he could not write.\" Signed: Jacob NAHON, Samuel Benaim, E. Perry. In the margin: \"No. 1922 / Ben Mouha Messaoud / Jewish, Morocco — 20 December\"; \"Married at Sidi-Bel-Abbès on 20 August 1930 to Clotilde Abekacera\", noted 22 August 1930; \"Died at Remchi on 9 February 1957, the Clerk\".",
+   "he": "«שנת אלף תשע מאות, העשרים ושניים בדצמבר, בשתיים וחצי אחר הצהריים. לפנינו, Eugène Perry, אביר מסדר ההצטיינות החקלאית, סגנו הראשון של ראש העיר Sidi-Bel-Abbès, שהוסמך למלא את תפקיד פקיד מרשם האוכלוסין, הופיע האיש הנקרא Ben Mouha Isaac, בן ארבעים ותשע, המתגורר ב-Boukanéfis, סנדלר במקצועו. הוא הציג לפנינו ילד ממין זכר שקיבל את השם Messaoud. הילד האמור נולד ב-Sidi-bel-Abbès, ברחוב Montagnac, בעשרים בדצמבר זה בארבע אחר הצהריים, בנם החוקי של המצהיר ושל Sananes Messaouda, בת שלושים וחמש, ללא מקצוע, המתגוררת ב-Boukanéfis (מחוז אוראן), נשואים ב-Tetuan שבמרוקו משנת אלף שמונה מאות שמונים וחמש. עדים: Nahon Jacob, פועל יומי, בן שלושים וארבע, ו-Benaim, פועל יומי, בן עשרים ותשע, שניהם מתגוררים ב-Sidi-bel-Abbès. לאחר שהוקראה התעודה הזאת, שנערכה בשני עותקים, חתמנו עליה עם העדים, שכן האב אמר שאינו יודע לכתוב.» חתומים: Jacob NAHON, Samuel Benaim, E. Perry. בשוליים: «מס׳ 1922 / Ben Mouha Messaoud / יהודי, מרוקו — 20 בדצמבר»; «נישא ב-Sidi-Bel-Abbès ב-20 באוגוסט 1930 ל-Clotilde Abekacera», רישום מן ה-22 באוגוסט 1930; «נפטר ב-Remchi ב-9 בפברואר 1957, הרשם»."
   },
   "note": {
-   "he": "השם Raoul אינו מופיע בתעודה, אך הערות השוליים מזהות אותו בוודאות. מקום הפטירה כתוב בשוליים כ-Remchi. באתר הוא מופיע בשמו הצרפתי, Montagnac (Algérie). צילום: ANOM, ארכיון צרפת שמעבר לים.",
-   "en": "The name Raoul is not in the record, but the margin notes identify him with certainty. The margin gives the place of death as Remchi. On this site it appears under its French name, Montagnac (Algérie). Image: ANOM, the French overseas archives.",
-   "fr": "Le prénom Raoul n’y figure pas, mais les mentions marginales l’identifient avec certitude. La marge donne Remchi comme lieu du décès. Il figure sur ce site sous son nom français, Montagnac (Algérie). Image : ANOM, Archives nationales d’outre-mer."
+   "he": "השם Raoul אינו מופיע בתעודה, אך הערות השוליים מזהות אותו בוודאות. מקום הפטירה כתוב בשוליים כ-Remchi. באתר הוא מופיע בשמו הצרפתי, Montagnac (Algérie). צילום: ANOM, ארכיון צרפת שמעבר לים. ההערה בשוליים «Israél. Maroc.», כלומר יהודי מרוקאי, היא פיסת הארכיון היחידה הקושרת את המשפחה למרוקו: בתעודת הלידה של Clotilde ABEKACERA מ-1908 כתב אותו מרשם «Israél. alg.». יהודי מרוקאי לא נכלל בצו Crémieux מ-1870, ולכן Isaac היה עדיין נתין מרוקאי ב-1900.",
+   "en": "The name Raoul is not in the record, but the margin notes identify him with certainty. The margin gives the place of death as Remchi. On this site it appears under its French name, Montagnac (Algérie). Image: ANOM, the French overseas archives. The marginal note \"Israél. Maroc.\", that is a Moroccan Jew, is the one archival piece that ties the family to Morocco: on Clotilde ABEKACERA’s birth act of 1908 the same registry wrote \"Israél. alg.\" A Moroccan Jew was not covered by the Crémieux decree of 1870, so Isaac was still a Moroccan subject in 1900.",
+   "fr": "Le prénom Raoul n’y figure pas, mais les mentions marginales l’identifient avec certitude. La marge donne Remchi comme lieu du décès. Il figure sur ce site sous son nom français, Montagnac (Algérie). Image : ANOM, Archives nationales d’outre-mer. La mention « Israél. Maroc. » en marge est la seule pièce d’archive qui rattache la famille au Maroc : sur l’acte de naissance de Clotilde ABEKACERA, en 1908, le même état civil écrit « Israél. alg. ». Un juif marocain n’était pas couvert par le décret Crémieux de 1870, donc Isaac était encore sujet marocain en 1900."
   }
  },
  {
@@ -993,9 +993,9 @@ const DOCS=[
    "scans/anom-d24-page.jpg"
   ],
   "transcript": {
-   "he": "קריאה חלקית. Jacob, נולד ב-Sidi-Bel-Abbès, rue Mogador, ב-26 באוקטובר 1890 בשש בערב ל-Isaac BEN MOUHA, בן 39, סנדלר, ול-Messaouda SANANES, בת 25, שנישאו ב-Tétouan ב-5 במרץ 1885.",
-   "en": "Partial reading. Jacob, born at Sidi-Bel-Abbès, rue Mogador, on 26 October 1890 at six in the evening to Isaac BEN MOUHA, 39, shoemaker, and Messaouda SANANES, 25, married at Tétouan on 5 March 1885.",
-   "fr": "Lecture partielle. Jacob, né à Sidi-Bel-Abbès, rue Mogador, le 26 octobre 1890 à six heures du soir d’Isaac BEN MOUHA, 39 ans, cordonnier, et de Messaouda SANANES, 25 ans, mariés à Tétouan le 5 mars 1885."
+   "fr": "« Du vingt septième jour du mois d’Octobre de l’An mil huit cent quatre-vingt-dix à dix heures du matin, acte de naissance dûment constatée de Ben Mouha Jacob, né à Sidi-Bel-Abbès, Rue Mogador, hier vingt six Octobre à six heures du soir, fils légitime de Isaac Ben Mouha, cordonnier, âgé de trente neuf ans, et de Messaouda Sananès, sans profession, âgée de vingt cinq ans, tous deux domiciliés à Sidi-bel-Abbès et mariés à Cetuan, Maroc, le cinq Mars mil huit cent quatre-vingt-cinq. Il a été vérifié que l’enfant à Nous présenté est du sexe masculin. Sur la déclaration faite à Nous par le père sus nommé en présence des sieurs David Benzimra, sellier, âgé de quarante six ans, et Samuel Fimat, portefaix, âgé de quarante deux ans, tous deux domiciliés à Sidi-bel-Abbès. Nous, Charles Friess, second Adjoint délégué par le Maire pour remplir les fonctions d’Officier public de l’État-Civil dans la commune de Sidi-Bel-Abbès, Avons dressé le présent Acte en double et après lecture faite l’Avons signé avec le premier témoin, le déclarant et le second témoin ayant dit ne savoir. » En marge : « Israélite - 26 8bre ». Le premier témoin a signé en lettres hébraïques.",
+   "en": "\"On the twenty-seventh day of the month of October of the year eighteen hundred and ninety, at ten in the morning, birth record duly established of Ben Mouha Jacob, born at Sidi-Bel-Abbès, Rue Mogador, yesterday the twenty-sixth of October at six in the evening, legitimate son of Isaac Ben Mouha, shoemaker, aged thirty-nine, and of Messaouda Sananès, of no profession, aged twenty-five, both living at Sidi-bel-Abbès and married at Cetuan, Morocco, on the fifth of March eighteen hundred and eighty-five. It has been verified that the child presented to us is of the male sex. On the declaration made to us by the father named above, in the presence of David Benzimra, saddler, aged forty-six, and Samuel Fimat, porter, aged forty-two, both living at Sidi-bel-Abbès. We, Charles Friess, second deputy delegated by the Mayor to act as public officer of the civil registry in the commune of Sidi-Bel-Abbès, have drawn up the present act in duplicate and, after it was read out, have signed it with the first witness, the declarant and the second witness having said they could not write.\" In the margin: \"Jewish - 26 October\". The first witness signed in Hebrew letters.",
+   "he": "«ביום העשרים ושבעה בחודש אוקטובר בשנת אלף שמונה מאות ותשעים, בעשר בבוקר, תעודת לידה שנקבעה כדין של Ben Mouha Jacob, שנולד ב-Sidi-Bel-Abbès, ברחוב Mogador, אתמול העשרים ושישה באוקטובר בשש בערב, בנם החוקי של Isaac Ben Mouha, סנדלר, בן שלושים ותשע, ושל Messaouda Sananès, ללא מקצוע, בת עשרים וחמש, שניהם מתגוררים ב-Sidi-bel-Abbès ונשואים ב-Cetuan שבמרוקו מן החמישה במרץ אלף שמונה מאות שמונים וחמש. נבדק שהילד שהוצג לפנינו הוא ממין זכר. על פי הצהרת האב הנזכר לעיל, בנוכחות David Benzimra, אוכפן, בן ארבעים ושש, ו-Samuel Fimat, סבל, בן ארבעים ושתיים, שניהם מתגוררים ב-Sidi-bel-Abbès. אנו, Charles Friess, סגן שני שראש העיר הסמיך למלא את תפקיד פקיד מרשם האוכלוסין בקהילת Sidi-Bel-Abbès, ערכנו את התעודה הזאת בשני עותקים, ולאחר הקראתה חתמנו עליה עם העד הראשון, שכן המצהיר והעד השני אמרו שאינם יודעים לכתוב.» בשוליים: «יהודי - 26 באוקטובר». העד הראשון חתם באותיות עבריות."
   },
   "note": {
    "he": "צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -1031,9 +1031,9 @@ const DOCS=[
    "scans/anom-d25-page.jpg"
   ],
   "transcript": {
-   "he": "קריאה חלקית. Nessim, נולד ב-Sidi-Bel-Abbès, rue Lord Byron, ב-28 בדצמבר 1895 ל-Isaac BEN MOUHA, בן 44, סנדלר, ול-Messaouda SANANES, בת 30. בשוליים: נישא ב-Sidi-Bel-Abbès ב-3 במאי 1924 ל-Maria Héléna GARCIA.",
-   "en": "Partial reading. Nessim, born at Sidi-Bel-Abbès, rue Lord Byron, on 28 December 1895 to Isaac BEN MOUHA, 44, shoemaker, and Messaouda SANANES, 30. Margin: married at Sidi-Bel-Abbès on 3 May 1924 to Maria Héléna GARCIA.",
-   "fr": "Lecture partielle. Nessim, né à Sidi-Bel-Abbès, rue Lord Byron, le 28 décembre 1895 d’Isaac BEN MOUHA, 44 ans, cordonnier, et de Messaouda SANANES, 30 ans. En marge : marié à Sidi-Bel-Abbès le 3 mai 1924 avec Maria Héléna GARCIA."
+   "fr": "« Du vingt neuvième jour du mois de Décembre, de l’An mil huit cent quatre-vingt-quinze à huit heures du matin, acte de naissance dûment constatée de Ben Mouha Nessim, né à Sidi-Bel-Abbès, Rue Lord Byron, hier vingt huit Décembre à deux heures du soir, fils légitime de Isaac Ben Mouha, cordonnier, âgé de quarante quatre ans, et de Messaouda Sananès, sans profession, âgée de trente ans, tous deux domiciliés à Sidi-bel-Abbès et mariés à Cetuan (Maroc) en mil huit cent quatre-vingt-cinq. Il a été vérifié que l’enfant à Nous présenté est du sexe masculin. Sur la déclaration faite à Nous par le père sus nommé en présence des sieurs Samuel Fimat, âgé de quarante un ans, et Samuel Cohen, âgé de cinquante cinq ans, tous deux portefaix et domiciliés à Sidi-bel-Abbès. Nous, Auguste Bernard, Officier d’Académie, premier Adjoint [...] Avons dressé le présent Acte en double et après lecture faite l’Avons signé, le déclarant et les témoins ayant dit ne savoir. » En marge : « Israélite - 28 Xbre. Marié à Sidi Bel Abbès le trois Mai mil neuf cent vingt quatre avec Maria Helena Garcia. »",
+   "en": "\"On the twenty-ninth day of the month of December of the year eighteen hundred and ninety-five, at eight in the morning, birth record duly established of Ben Mouha Nessim, born at Sidi-Bel-Abbès, Rue Lord Byron, yesterday the twenty-eighth of December at two in the afternoon, legitimate son of Isaac Ben Mouha, shoemaker, aged forty-four, and of Messaouda Sananès, of no profession, aged thirty, both living at Sidi-bel-Abbès and married at Cetuan (Morocco) in eighteen hundred and eighty-five. It has been verified that the child presented to us is of the male sex. On the declaration made to us by the father named above, in the presence of Samuel Fimat, aged forty-one, and Samuel Cohen, aged fifty-five, both porters and living at Sidi-bel-Abbès. We, Auguste Bernard, Officier d’Académie, first deputy [...] have drawn up the present act in duplicate and, after it was read out, have signed it, the declarant and the witnesses having said they could not write.\" In the margin: \"Jewish - 28 December. Married at Sidi Bel Abbès on the third of May nineteen hundred and twenty-four to Maria Helena Garcia.\"",
+   "he": "«ביום העשרים ותשעה בחודש דצמבר בשנת אלף שמונה מאות תשעים וחמש, בשמונה בבוקר, תעודת לידה שנקבעה כדין של Ben Mouha Nessim, שנולד ב-Sidi-Bel-Abbès, ברחוב Lord Byron, אתמול העשרים ושמונה בדצמבר בשתיים אחר הצהריים, בנם החוקי של Isaac Ben Mouha, סנדלר, בן ארבעים וארבע, ושל Messaouda Sananès, ללא מקצוע, בת שלושים, שניהם מתגוררים ב-Sidi-bel-Abbès ונשואים ב-Cetuan שבמרוקו משנת אלף שמונה מאות שמונים וחמש. נבדק שהילד שהוצג לפנינו הוא ממין זכר. על פי הצהרת האב הנזכר לעיל, בנוכחות Samuel Fimat, בן ארבעים ואחת, ו-Samuel Cohen, בן חמישים וחמש, שניהם סבלים ומתגוררים ב-Sidi-bel-Abbès. אנו, Auguste Bernard, Officier d’Académie, סגן ראשון [...] ערכנו את התעודה הזאת בשני עותקים, ולאחר הקראתה חתמנו עליה, שכן המצהיר והעדים אמרו שאינם יודעים לכתוב.» בשוליים: «יהודי - 28 בדצמבר. נישא ב-Sidi Bel Abbès בשלושה במאי אלף תשע מאות עשרים וארבע ל-Maria Helena Garcia.»"
   },
   "note": {
    "he": "צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -1335,9 +1335,9 @@ const DOCS=[
    "scans/anom-d34-page.jpg"
   ],
   "transcript": {
-   "he": "קריאה חלקית. Salomon, נולד ב-Sidi-Bel-Abbès, rue Lord Byron, ב-1 במרץ 1894 ל-Isaac BEN MOUHA, בן 43, סנדלר, ול-Messaouda SANANES, בת 29. בשוליים: נפטר ב-Sidi-Bel-Abbès ב-16 באפריל 1894.",
-   "en": "Partial reading. Salomon, born at Sidi-Bel-Abbès, rue Lord Byron, on 1 March 1894 to Isaac BEN MOUHA, 43, shoemaker, and Messaouda SANANES, 29. Margin: died at Sidi-Bel-Abbès on 16 April 1894.",
-   "fr": "Lecture partielle. Salomon, né à Sidi-Bel-Abbès, rue Lord Byron, le 1er mars 1894 d’Isaac BEN MOUHA, 43 ans, cordonnier, et de Messaouda SANANES, 29 ans. En marge : décédé à Sidi-Bel-Abbès le 16 avril 1894."
+   "fr": "« Du deuxième jour du mois de Mars de l’An mil huit cent quatre-vingt-quatorze à huit heures du matin, acte de naissance dûment constatée de Ben Mouha Salomon, né à Sidi-Bel-Abbès, Rue Lord Byron, hier premier Mars à huit heures du soir, fils légitime de Isaac Ben Mouha, cordonnier, âgé de quarante trois ans, et de Messaouda Sananès, sans profession, âgée de vingt neuf ans, tous deux domiciliés à Sidi-bel-Abbès et mariés à Tétouan (Maroc) le cinq Mars mil huit cent quatre-vingt-cinq. Il a été vérifié que l’enfant à Nous présenté est du sexe masculin. Sur la déclaration faite à Nous par le père sus nommé en présence des sieurs Samuel Cohen, portefaix, âgé de cinquante cinq ans, et Isaac Ensalem, journalier, âgé de soixante sept ans, tous deux domiciliés à Sidi-bel-Abbès. Nous, Auguste Bernard, Officier d’Académie, premier Adjoint délégué par le Maire [...] Avons dressé le présent Acte en double et après lecture faite l’Avons signé avec le second témoin, le déclarant et le premier témoin ayant dit ne savoir. » En marge : « Israélite - 1er Mars. Décédé à Bel Abbès le 16 Avril 1894, N° 232. » Le second témoin a signé en lettres hébraïques.",
+   "en": "\"On the second day of the month of March of the year eighteen hundred and ninety-four, at eight in the morning, birth record duly established of Ben Mouha Salomon, born at Sidi-Bel-Abbès, Rue Lord Byron, yesterday the first of March at eight in the evening, legitimate son of Isaac Ben Mouha, shoemaker, aged forty-three, and of Messaouda Sananès, of no profession, aged twenty-nine, both living at Sidi-bel-Abbès and married at Tétouan (Morocco) on the fifth of March eighteen hundred and eighty-five. It has been verified that the child presented to us is of the male sex. On the declaration made to us by the father named above, in the presence of Samuel Cohen, porter, aged fifty-five, and Isaac Ensalem, day labourer, aged sixty-seven, both living at Sidi-bel-Abbès. We, Auguste Bernard, Officier d’Académie, first deputy delegated by the Mayor [...] have drawn up the present act in duplicate and, after it was read out, have signed it with the second witness, the declarant and the first witness having said they could not write.\" In the margin: \"Jewish - 1 March. Died at Bel Abbès on 16 April 1894, no. 232.\" The second witness signed in Hebrew letters.",
+   "he": "«ביום השני בחודש מרץ בשנת אלף שמונה מאות תשעים וארבע, בשמונה בבוקר, תעודת לידה שנקבעה כדין של Ben Mouha Salomon, שנולד ב-Sidi-Bel-Abbès, ברחוב Lord Byron, אתמול הראשון במרץ בשמונה בערב, בנם החוקי של Isaac Ben Mouha, סנדלר, בן ארבעים ושלוש, ושל Messaouda Sananès, ללא מקצוע, בת עשרים ותשע, שניהם מתגוררים ב-Sidi-bel-Abbès ונשואים ב-Tétouan שבמרוקו מן החמישה במרץ אלף שמונה מאות שמונים וחמש. נבדק שהילד שהוצג לפנינו הוא ממין זכר. על פי הצהרת האב הנזכר לעיל, בנוכחות Samuel Cohen, סבל, בן חמישים וחמש, ו-Isaac Ensalem, פועל יומי, בן שישים ושבע, שניהם מתגוררים ב-Sidi-bel-Abbès. אנו, Auguste Bernard, Officier d’Académie, סגן ראשון שראש העיר הסמיך [...] ערכנו את התעודה הזאת בשני עותקים, ולאחר הקראתה חתמנו עליה עם העד השני, שכן המצהיר והעד הראשון אמרו שאינם יודעים לכתוב.» בשוליים: «יהודי - 1 במרץ. נפטר ב-Bel Abbès ב-16 באפריל 1894, מס׳ 232.» העד השני חתם באותיות עבריות."
   },
   "note": {
    "he": "צילום: ANOM, ארכיון צרפת שמעבר לים.",
@@ -13753,7 +13753,15 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "בערך 1851, Tétouan שבמרוקו, לפי עצי יוחסין מקוונים בלבד: שום תעודה שנמצאה אינה נותנת את מקום לידתו"
+     "בערך 1851. Tétouan שבמרוקו לפי עצי יוחסין מקוונים בלבד: שום תעודה שנמצאה אינה נותנת את מקום לידתו, אך ב-1900 רשם אותו המרשם כ-«Israél. Maroc.», יהודי מרוקאי"
+    ],
+    [
+     "כתיבה",
+     "לא ידע לכתוב: בשלוש מתעודות ילדיו כתוב «המצהיר אמר שאינו יודע»"
+    ],
+    [
+     "אזרחות",
+     "נתין מרוקאי ב-1900: צו Crémieux מ-1870 לא חל על יהודים שנולדו במרוקו. התאזרחות, אם הייתה, מאוחרת מכך"
     ],
     [
      "עיסוק",
@@ -13774,6 +13782,14 @@ const PEOPLE=[
      "about 1851, Tétouan, Morocco"
     ],
     [
+     "Writing",
+     "He could not write: three of his children’s acts say \"the declarant having said he could not\""
+    ],
+    [
+     "Nationality",
+     "A Moroccan subject in 1900: the Crémieux decree of 1870 did not cover Jews born in Morocco. Any naturalization of his would come later"
+    ],
+    [
      "Occupation",
      "shoemaker (1886–1900)"
     ],
@@ -13789,7 +13805,15 @@ const PEOPLE=[
    "fr": [
     [
      "Naissance",
-     "vers 1851, Tétouan (Maroc), d’après des arbres en ligne seulement : aucun acte retrouvé ne donne son lieu de naissance"
+     "vers 1851. Tétouan (Maroc) d’après des arbres en ligne seulement : aucun acte retrouvé ne donne son lieu de naissance, mais en 1900 l’état civil le porte « Israél. Maroc. »"
+    ],
+    [
+     "Écriture",
+     "Il ne savait pas écrire : trois des actes de ses enfants portent « le déclarant ayant dit ne savoir »"
+    ],
+    [
+     "Nationalité",
+     "Sujet marocain en 1900 : le décret Crémieux de 1870 ne couvrait pas les juifs nés au Maroc. Une naturalisation, s’il y en a eu une, serait postérieure"
     ],
     [
      "Profession",
@@ -35792,9 +35816,9 @@ const EVENTS=[
   "tetouan",
   "birth",
   {
-   "he": "לידת Isaac BEN MOUHA: בערך 1851, Tétouan שבמרוקו, לפי עצי יוחסין מקוונים בלבד: שום תעודה שנמצאה אינה נותנת את מקום לידתו.",
+   "he": "לידת Isaac BEN MOUHA: בערך 1851. Tétouan שבמרוקו לפי עצי יוחסין מקוונים בלבד: שום תעודה שנמצאה אינה נותנת את מקום לידתו, אך ב-1900 רשם אותו המרשם כ-«Israél. Maroc.», יהודי מרוקאי.",
    "en": "Birth of Isaac BEN MOUHA: about 1851, Tétouan, Morocco.",
-   "fr": "Naissance d’Isaac BEN MOUHA : vers 1851, Tétouan (Maroc), d’après des arbres en ligne seulement : aucun acte retrouvé ne donne son lieu de naissance."
+   "fr": "Naissance d’Isaac BEN MOUHA : vers 1851. Tétouan (Maroc) d’après des arbres en ligne seulement : aucun acte retrouvé ne donne son lieu de naissance, mais en 1900 l’état civil le porte « Israél. Maroc. »."
   },
   {
    "d": [],
