@@ -13764,6 +13764,10 @@ const PEOPLE=[
      "נתין מרוקאי ב-1900: צו Crémieux מ-1870 לא חל על יהודים שנולדו במרוקו. התאזרחות, אם הייתה, מאוחרת מכך"
     ],
     [
+     "התאזרחות",
+     "אין לה זכר. באינדקס ההתאזרחויות שנערך מתוך Bulletin des lois אין אף MOUHA. חוק 1889 הקנה אזרחות צרפתית לבניו שנולדו באלג׳יריה עם בגרותם, בלי שהוא עצמו יזדקק לצו"
+    ],
+    [
      "עיסוק",
      "סנדלר (1886–1900)"
     ],
@@ -13790,6 +13794,10 @@ const PEOPLE=[
      "A Moroccan subject in 1900: the Crémieux decree of 1870 did not cover Jews born in Morocco. Any naturalization of his would come later"
     ],
     [
+     "Naturalization",
+     "No trace of one. The index of naturalizations drawn from the Bulletin des lois holds no MOUHA at all. Under the law of 1889 his sons, born in Algeria, became French at majority without any decree of his own"
+    ],
+    [
      "Occupation",
      "shoemaker (1886–1900)"
     ],
@@ -13814,6 +13822,10 @@ const PEOPLE=[
     [
      "Nationalité",
      "Sujet marocain en 1900 : le décret Crémieux de 1870 ne couvrait pas les juifs nés au Maroc. Une naturalisation, s’il y en a eu une, serait postérieure"
+    ],
+    [
+     "Naturalisation",
+     "Aucune trace. L’index des naturalisations tiré du Bulletin des lois ne porte aucun MOUHA. La loi de 1889 rendait français à leur majorité ses fils nés en Algérie, sans qu’il ait lui-même besoin d’un décret"
     ],
     [
      "Profession",
