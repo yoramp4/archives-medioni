@@ -435,7 +435,7 @@ const N=s=>'<bdi>'+esc((typeof NTR!=='undefined'&&NTR[s]&&NTR[s][L])||s)+'</bdi>
 /* Two people with the same name, or nearly: say beside the name whose child each of them is,
    so that cousins do not look like one person entered twice. SX says who is a son and who a
    daughter, as the records do; anybody not listed gets wording that fits both. */
-const SX=(()=>{const o={};'q1 smd sm2 smm pm mes mdr s76 c1a chm ch2 ch3 mbh mbz nat nm1 ico iac ibc ee2 ee0 ee3 ab1 eli el2 jsp jo7 s91 jel ja1 ja2 joc jbc sc4 sbc moi elm mt8 lib bra ich jab aem jel jo9 mm6 mg0 jo0 ch9 mkc ir9 msj cb9 nb9 rm9 dam el9 lc9 ad9 jl8 sdy ebt adr sdl pr7 jeb jj1 pie ab3 ch5 th4 sv7'.split(' ').forEach(i=>o[i]='m');
+const SX=(()=>{const o={};'dbl q1 smd sm2 smm pm mes mdr s76 c1a chm ch2 ch3 mbh mbz nat nm1 ico iac ibc ee2 ee0 ee3 ab1 eli el2 jsp jo7 s91 jel ja1 ja2 joc jbc sc4 sbc moi elm mt8 lib bra ich jab aem jel jo9 mm6 mg0 jo0 ch9 mkc ir9 msj cb9 nb9 rm9 dam el9 lc9 ad9 jl8 sdy ebt adr sdl pr7 jeb jj1 pie ab3 ch5 th4 sv7'.split(' ').forEach(i=>o[i]='m');
  'es esm ram ee1 s84 ann han zar zah s77 s79 s88 hto hte jos s93 anc abc rac rc5 mac mbc ftb fh8 c1b q2 erb zhs zbh zb2 rto for az gab nd2 sml mst sea sra far mse rgb ebo ra9 al8 gl1 dj2 re3 eh9 ra1 rn1 esc ebc fbc fb9 axl ec9 an9 ali ptr jj8 hak suc sid fsb man mrm suz mah rbt fo7 et0 vv2 mc9'.split(' ').forEach(i=>o[i]='f');return o})();
 const givenOf=s=>{const w=s.split(' '),k=w.findIndex(x=>x.length>1&&x===x.toUpperCase()&&/[A-Z]/.test(x));return k>0?w.slice(0,k).join(' '):s};
 const sameKey=s=>{const z=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,''),g=givenOf(s);if(g===s)return '';
@@ -559,21 +559,22 @@ const isHalf=(a,b)=>{const k=i=>(P[i].parents||[]).slice().sort().join();return 
 const baseLine=()=>{const i=TREE.kids[0];return i&&P[i]?[i]:KEY.filter(k=>P[k])};
 function lineModel(){
  const step=CW+GX,pos={},main=[],links=[],half={};
- const build=ids=>{
-  const row=[],at={};ids.forEach((id,j)=>{const o=OPENS[id]?sibsOf(id):[];o.forEach(z=>{if(isHalf(id,z))half[z]=1});
-   if(ids.length>1&&!j){row.push(...o,id)}else row.push(id,...o)});
-  ids.forEach(id=>{at[id]=row.indexOf(id);main.push(id)});
-  const c=ids.length>1?(at[ids[0]]+at[ids[1]])/2:at[ids[0]];
-  /* x is measured from the middle of the couple; ext holds the left and right edge of each row above */
-  const n=row.map((id,i)=>({id,x:(i-c)*step,l:0})),ext=[[(0-c)*step-CW/2,(row.length-1-c)*step+CW/2]];
-  const ups=ids.map(id=>{const q=(P[id].parents||[]).filter(i=>P[i]).sort((a,b)=>(SX[a]==='f')-(SX[b]==='f'));if(!q.length)return null;links.push({ps:q,k:id});return {u:build(q),x:(at[id]-c)*step}});
-  if(ups[0]&&ups[1]){let d=0;ups[0].u.ext.forEach((e,l)=>{const f=ups[1].u.ext[l];if(f)d=Math.max(d,(ups[0].x+e[1]+28)-(ups[1].x+f[0]))});ups[0].x-=d/2;ups[1].x+=d/2}
-  for(const w of ups)if(w){w.u.n.forEach(q=>n.push({id:q.id,x:q.x+w.x,l:q.l+1}));
-   w.u.ext.forEach((e,l)=>{const a=e[0]+w.x,b=e[1]+w.x,o=ext[l+1];ext[l+1]=o?[Math.min(o[0],a),Math.max(o[1],b)]:[a,b]})}
-  return {n,ext}};
- const T=build(baseLine()),L0=Math.min(...T.ext.map(e=>e[0])),R0=Math.max(...T.ext.map(e=>e[1]));
- for(const q of T.n)pos[q.id]={x:q.x-CW/2-L0+GROW,l:q.l};
- for(const k of links)k.cs=[k.k,...(OPENS[k.k]?sibsOf(k.k):[])];
+ /* row by row from the bottom: every couple as close above its child as its neighbours allow, so the first rows stay together on a phone */
+ let row=[{ids:baseLine(),want:0}];
+ for(let l=0;row.length;l++){
+  for(const g of row){const n=g.ids.length>1;g.row=[];
+   g.ids.forEach((id,j)=>{const o=OPENS[id]?sibsOf(id):[];o.forEach(z=>{if(isHalf(id,z))half[z]=1});if(n&&!j)g.row.push(...o,id);else g.row.push(id,...o);main.push(id)});
+   const c=g.ids.reduce((x,id)=>x+g.row.indexOf(id),0)/g.ids.length;g.lf=c*step+CW/2;g.rt=(g.row.length-1-c)*step+CW/2}
+  let off=0;const bl=[];
+  row.forEach((g,i)=>{if(i)off+=row[i-1].rt+28+g.lf;g.off=off;bl.push({v:g.want-off,n:1});
+   while(bl.length>1&&bl[bl.length-2].v>bl[bl.length-1].v){const y=bl.pop(),x=bl.pop();bl.push({v:(x.v*x.n+y.v*y.n)/(x.n+y.n),n:x.n+y.n})}});
+  let k=0;for(const z of bl)for(let i=0;i<z.n;i++,k++)row[k].x=z.v+row[k].off;
+  const up=[];
+  for(const g of row){g.row.forEach((id,i)=>pos[id]={x:g.x-g.lf+i*step,l});
+   for(const id of g.ids){const q=(P[id].parents||[]).filter(i=>P[i]).sort((a,b)=>(SX[a]==='f')-(SX[b]==='f'));
+    if(q.length){links.push({ps:q,cs:[id,...(OPENS[id]?sibsOf(id):[])]});up.push({ids:q,want:pos[id].x+CW/2})}}}
+  row=up}
+ const v=Object.values(pos),L0=Math.min(...v.map(q=>q.x)),R0=Math.max(...v.map(q=>q.x))+CW;for(const q of v)q.x+=GROW-L0;
  return {pos,links,W:R0-L0+2*GROW,line:new Set(main),half,ch:DCH};
 }
 /* redraw and keep the card that was touched under the finger */
@@ -610,7 +611,7 @@ function drawTree(){
   const bad=new Set();
   for(let j=0;j<i;j++){const jt=items[j];
    if(Math.abs(jt.py-it.py)<=150&&jt.a<it.b+40&&it.a<jt.b+40)bad.add(jt.ci);}
-  let ci=0;while(bad.has(ci))ci++;it.ci=ci;
+  let ci=M.line?i:0;while(bad.has(ci))ci++;it.ci=ci;
   FCOL[i]=FAMCOL[ci%FAMCOL.length];
   for(const v of it.ps)addl(i,'M'+mid(v)+' '+it.py+'V'+(it.py+8)+'H'+it.mx);
   addl(i,'V'+bus+'M'+it.a+' '+bus+'H'+it.b);
@@ -963,7 +964,8 @@ function drawStory(){
 /* ---------------- round 5: fan chart ---------------- */
 const FANON=0;
 const VWS=FANON?['fan','line','tree']:['line','tree'];
-let VW=(function(){try{const v=localStorage.getItem('ft_vw');return VWS.includes(v)?v:'tree'}catch(e){return 'tree'}})(), FANSEL=null, FANG=4, FZ=1;
+/* the page always opens on the direct line; the whole tree is one touch away */
+let VW='line', FANSEL=null, FANG=4, FZ=1;
 const kidsOf=id=>PEOPLE.filter(p=>(p.parents||[]).includes(id)).map(p=>p.id);
 const nmx=s=>(typeof NTR!=='undefined'&&NTR[s]&&NTR[s][L])||s;
 function fanCentre(){
@@ -1037,11 +1039,11 @@ function drawFan(){
  box.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>openPerson(b.dataset.p));
  box.querySelectorAll('[data-c],[data-p]').forEach(b=>b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();b.onclick();}});
 }
-function setVW(v){VW=v;try{localStorage.setItem('ft_vw',v)}catch(e){}drawVB();
+function setVW(v){VW=v;drawVB();
  $('fanArea').style.display=v==='fan'?'':'none';
  $('treeArea').style.display=v==='fan'?'none':'';
  $('zoom').style.display=(VIEW==='tree'&&v!=='fan')?'':'none';
- if(v==='fan')drawFan();else{if(v==='line'&&innerWidth<720&&Z<4)Z=4;drawTree();requestAnimationFrame(()=>{centred=false;lines();})}
+ if(v==='fan')drawFan();else{drawTree();requestAnimationFrame(()=>{centred=false;lines();})}
 }
 function drawVB(){
  const b=$('viewbar');if(!b)return;
