@@ -462,9 +462,9 @@ const DOCS=[
    "he": "«שנת אלף תשע מאות, העשרים ושניים בדצמבר, בשתיים וחצי אחר הצהריים. לפנינו, Eugène Perry, אביר מסדר ההצטיינות החקלאית, סגנו הראשון של ראש העיר Sidi-Bel-Abbès, שהוסמך למלא את תפקיד פקיד מרשם האוכלוסין, הופיע האיש הנקרא Ben Mouha Isaac, בן ארבעים ותשע, המתגורר ב-Boukanéfis, סנדלר במקצועו. הוא הציג לפנינו ילד ממין זכר שקיבל את השם Messaoud. הילד האמור נולד ב-Sidi-bel-Abbès, ברחוב Montagnac, בעשרים בדצמבר זה בארבע אחר הצהריים, בנם החוקי של המצהיר ושל Sananes Messaouda, בת שלושים וחמש, ללא מקצוע, המתגוררת ב-Boukanéfis (מחוז אוראן), נשואים ב-Tetuan שבמרוקו משנת אלף שמונה מאות שמונים וחמש. עדים: Nahon Jacob, פועל יומי, בן שלושים וארבע, ו-Benaim, פועל יומי, בן עשרים ותשע, שניהם מתגוררים ב-Sidi-bel-Abbès. לאחר שהוקראה התעודה הזאת, שנערכה בשני עותקים, חתמנו עליה עם העדים, שכן האב אמר שאינו יודע לכתוב.» חתומים: Jacob NAHON, Samuel Benaim, E. Perry. בשוליים: «מס׳ 1922 / Ben Mouha Messaoud / יהודי, מרוקו — 20 בדצמבר»; «נישא ב-Sidi-Bel-Abbès ב-20 באוגוסט 1930 ל-Clotilde Abekacera», רישום מן ה-22 באוגוסט 1930; «נפטר ב-Remchi ב-9 בפברואר 1957, הרשם»."
   },
   "note": {
-   "he": "השם Raoul אינו מופיע בתעודה, אך הערות השוליים מזהות אותו בוודאות. מקום הפטירה כתוב בשוליים כ-Remchi. באתר הוא מופיע בשמו הצרפתי, Montagnac (Algérie). צילום: ANOM, ארכיון צרפת שמעבר לים. ההערה בשוליים «Israél. Maroc.», כלומר יהודי מרוקאי, היא פיסת הארכיון היחידה הקושרת את המשפחה למרוקו: בתעודת הלידה של Clotilde ABEKACERA מ-1908 כתב אותו מרשם «Israél. alg.». יהודי מרוקאי לא נכלל בצו Crémieux מ-1870, ולכן Isaac היה עדיין נתין מרוקאי ב-1900.",
-   "en": "The name Raoul is not in the record, but the margin notes identify him with certainty. The margin gives the place of death as Remchi. On this site it appears under its French name, Montagnac (Algérie). Image: ANOM, the French overseas archives. The marginal note \"Israél. Maroc.\", that is a Moroccan Jew, is the one archival piece that ties the family to Morocco: on Clotilde ABEKACERA’s birth act of 1908 the same registry wrote \"Israél. alg.\" A Moroccan Jew was not covered by the Crémieux decree of 1870, so Isaac was still a Moroccan subject in 1900.",
-   "fr": "Le prénom Raoul n’y figure pas, mais les mentions marginales l’identifient avec certitude. La marge donne Remchi comme lieu du décès. Il figure sur ce site sous son nom français, Montagnac (Algérie). Image : ANOM, Archives nationales d’outre-mer. La mention « Israél. Maroc. » en marge est la seule pièce d’archive qui rattache la famille au Maroc : sur l’acte de naissance de Clotilde ABEKACERA, en 1908, le même état civil écrit « Israél. alg. ». Un juif marocain n’était pas couvert par le décret Crémieux de 1870, donc Isaac était encore sujet marocain en 1900."
+   "he": "השם Raoul אינו מופיע בתעודה, אך הערות השוליים מזהות אותו בוודאות. מקום הפטירה כתוב בשוליים כ-Remchi. באתר הוא מופיע בשמו הצרפתי, Montagnac (Algérie). צילום: ANOM, ארכיון צרפת שמעבר לים. ההערה בשוליים «Israél. Maroc.», כלומר יהודי מרוקאי, היא פיסת ארכיון נוספת הקושרת את המשפחה למרוקו, והיחידה המכנה את משק הבית מרוקאי: הנישואין ב-Tétouan כבר רשומים בתעודות מ-1890, מ-1894, מ-1895 ומ-1900. בתעודת הלידה של Clotilde ABEKACERA מ-1908 כתב אותו מרשם «Israél. alg.». מה משמעות הדבר מבחינה משפטית היא קריאה שלנו ולא של התעודה: יהודי מרוקאי לא נכלל בצו Crémieux מ-1870, ולכן Isaac היה ככל הנראה עדיין נתין מרוקאי ב-1900.",
+   "en": "The name Raoul is not in the record, but the margin notes identify him with certainty. The margin gives the place of death as Remchi. On this site it appears under its French name, Montagnac (Algérie). Image: ANOM, the French overseas archives. The marginal note \"Israél. Maroc.\", that is a Moroccan Jew, is one more archival piece tying the family to Morocco, and the only one that calls the household Moroccan: the marriage at Tétouan is already in the acts of 1890, 1894, 1895 and 1900. On Clotilde ABEKACERA’s birth act of 1908 the same registry wrote \"Israél. alg.\" What it means in law is our reading and not the act’s: a Moroccan Jew not being covered by the Crémieux decree of 1870, Isaac would still have been a Moroccan subject in 1900.",
+   "fr": "Le prénom Raoul n’y figure pas, mais les mentions marginales l’identifient avec certitude. La marge donne Remchi comme lieu du décès. Il figure sur ce site sous son nom français, Montagnac (Algérie). Image : ANOM, Archives nationales d’outre-mer. La mention « Israél. Maroc. » en marge est une pièce d’archive de plus qui rattache la famille au Maroc, et la seule qui qualifie le ménage de marocain : le mariage à Tétouan figure déjà dans les actes de 1890, 1894, 1895 et 1900. Sur l’acte de naissance de Clotilde ABEKACERA, en 1908, le même état civil écrit « Israél. alg. ». Ce que cela veut dire en droit est notre lecture et non celle de l’acte : un juif marocain n’étant pas couvert par le décret Crémieux de 1870, Isaac serait encore sujet marocain en 1900."
   }
  },
  {
@@ -13761,11 +13761,11 @@ const PEOPLE=[
     ],
     [
      "אזרחות",
-     "נתין מרוקאי ב-1900: צו Crémieux מ-1870 לא חל על יהודים שנולדו במרוקו. התאזרחות, אם הייתה, מאוחרת מכך"
+     "המרשם רושם אותו «Israél. Maroc.» ב-1900. שהיה אז עדיין נתין מרוקאי היא קריאה שלנו בחוק, שכן צו Crémieux מ-1870 לא חל על יהודים שנולדו במרוקו; שום תעודה אינה אומרת זאת"
     ],
     [
      "התאזרחות",
-     "אין לה זכר. באינדקס ההתאזרחויות שנערך מתוך Bulletin des lois אין אף MOUHA. חוק 1889 הקנה אזרחות צרפתית לבניו שנולדו באלג׳יריה עם בגרותם, בלי שהוא עצמו יזדקק לצו"
+     "אין לה זכר: באינדקס ההתאזרחויות שנערך מתוך Bulletin des lois אין אף MOUHA. שלא נזקק לה היא קריאה שלנו בחוק 1889, שהקנה אזרחות צרפתית עם הבגרות לבנים שנולדו באלג׳יריה לאב זר"
     ],
     [
      "עיסוק",
@@ -13791,11 +13791,11 @@ const PEOPLE=[
     ],
     [
      "Nationality",
-     "A Moroccan subject in 1900: the Crémieux decree of 1870 did not cover Jews born in Morocco. Any naturalization of his would come later"
+     "The registry enters him as \"Israél. Maroc.\" in 1900. That he was therefore still a Moroccan subject is our reading of the law, the Crémieux decree of 1870 not covering Jews born in Morocco; no record says it"
     ],
     [
      "Naturalization",
-     "No trace of one. The index of naturalizations drawn from the Bulletin des lois holds no MOUHA at all. Under the law of 1889 his sons, born in Algeria, became French at majority without any decree of his own"
+     "No trace of one: the index of naturalizations drawn from the Bulletin des lois holds no MOUHA at all. That he needed none is our reading of the law of 1889, under which sons born in Algeria to a foreign father became French at majority"
     ],
     [
      "Occupation",
@@ -13821,11 +13821,11 @@ const PEOPLE=[
     ],
     [
      "Nationalité",
-     "Sujet marocain en 1900 : le décret Crémieux de 1870 ne couvrait pas les juifs nés au Maroc. Une naturalisation, s’il y en a eu une, serait postérieure"
+     "L’état civil le porte « Israél. Maroc. » en 1900. Qu’il fût alors encore sujet marocain est notre lecture de la loi, le décret Crémieux de 1870 ne couvrant pas les juifs nés au Maroc ; aucun acte ne le dit"
     ],
     [
      "Naturalisation",
-     "Aucune trace. L’index des naturalisations tiré du Bulletin des lois ne porte aucun MOUHA. La loi de 1889 rendait français à leur majorité ses fils nés en Algérie, sans qu’il ait lui-même besoin d’un décret"
+     "Aucune trace : l’index des naturalisations tiré du Bulletin des lois ne porte aucun MOUHA. Qu’il n’en ait pas eu besoin est notre lecture de la loi de 1889, qui rendait français à leur majorité les fils nés en Algérie d’un père étranger"
     ],
     [
      "Profession",
