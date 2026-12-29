@@ -11298,6 +11298,104 @@ const DOCS=[
    "en": "Aged thirty-five in 1852, he was born about 1817, so he was about thirty in 1847 and his wife Bora about twenty-two: a daughter married in that year cannot be theirs. The name is so rare at Oran, where this is the only household of it in the whole indexed registry, that the two are likely of one family, but no record says how they were related. Nor does any of it reach ours: no record found names Isaac BEN MOUHA’s parents, and Judas is therefore not put in the tree. Image: National Overseas Archives.",
    "he": "בן שלושים וחמש היה ב-1852, כלומר נולד בערך ב-1817, ולכן ב-1847 היה כבן שלושים ואשתו Bora כבת עשרים ושתיים: בת שנישאה באותה שנה אינה יכולה להיות בתם. השם נדיר כל כך באוראן, ובכל המרשם המוכר זה משק הבית היחיד הנושא אותו, עד שקרוב להניח ששניהם בני משפחה אחת, אך שום תעודה אינה אומרת מה הייתה הקרבה ביניהם. גם אלינו אין מכאן דרך: שום תעודה שנמצאה אינה נוקבת בשמות הוריו של Isaac BEN MOUHA, ולכן Judas אינו נכנס לעץ. צילום: ארכיון צרפת שמעבר לים."
   }
+ },
+ {
+  "id": "d304",
+  "kind": "burial",
+  "conf": "likely",
+  "date": "1941-12-18",
+  "act": "n° 3110",
+  "place": {
+   "he": "בניו",
+   "fr": "Bagneux",
+   "en": "Bagneux"
+  },
+  "pid": "bagneux",
+  "repo": {
+   "fr": "Archives de Paris, cimetière parisien de Bagneux, registre journalier d’inhumation BAG_RJ19411942_02, vue 7, entrée 3110 ; répertoire annuel BAG_RA19411941_01, vue 18",
+   "en": "Archives de Paris, Bagneux cemetery, daily burial register BAG_RJ19411942_02, image 7, entry 3110; yearly index BAG_RA19411941_01, image 18",
+   "he": "ארכיון העיר פריז, בית הקברות בניו, פנקס הקבורה היומי BAG_RJ19411942_02, תמונה 7, רישום 3110; המפתח השנתי BAG_RA19411941_01, תמונה 18"
+  },
+  "url": "https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires",
+  "img": [
+   "scans/bagneux-journalier-1941-3110-nom.png",
+   "scans/bagneux-journalier-1941-p7-page.jpg",
+   "scans/bagneux-journalier-1941-3110-caveau-3-3-3.png",
+   "scans/bagneux-journalier-1941-3110-observation.png",
+   "scans/bagneux-repertoire-1941-benhamou-ligne.png",
+   "scans/bagneux-repertoire-1941-p18-page.jpg"
+  ],
+  "credit": "Archives de Paris.",
+  "people": [
+   "mbh"
+  ],
+  "how": {
+   "fr": "Trouvé le 29 décembre 2026 dans les registres d’inhumation des cimetières parisiens, après la réponse du bureau de Bagneux qui demandait l’année du décès.",
+   "en": "Found on 29 December 2026 in the burial registers of the Paris cemeteries, after the Bagneux office answered that it needed the year of death.",
+   "he": "נמצא ב-29 בדצמבר 2026 בפנקסי הקבורה של בתי העלמין של פריז, אחרי שמשרד בית הקברות בניו השיב שהוא זקוק לשנת הפטירה."
+  },
+  "title": {
+   "fr": "Registre d’inhumation : BEN HAMOU, Moïse, Bagneux, 18 décembre 1941",
+   "en": "Burial register: BEN HAMOU, Moïse, Bagneux, 18 December 1941",
+   "he": "פנקס קבורה: BEN HAMOU, Moïse, בניו, 18 בדצמבר 1941"
+  },
+  "transcript": {
+   "fr": "N° 3110. BEN HAMOU, Moïse. Inhumé le 18 décembre 1941. Âge : la case n’est pas remplie, elle porte un point d’interrogation. Arrondissement du décès : « ext », c’est-à-dire hors de Paris. Nature de la concession : caveau. Situation de la sépulture : division 3, ligne 3, numéro 3. Quittance 466 de 1941. Observations : « venant de Goussainville (S. et O.) », la Seine-et-Oise, dont Goussainville a relevé jusqu’en 1968. Le répertoire annuel ajoute, aux colonnes de la concession, « 78 CC 1910 ».",
+   "en": "No. 3110. BEN HAMOU, Moïse. Buried 18 December 1941. Age: the cell is not filled in, it carries a question mark. Arrondissement of death: \"ext\", that is outside Paris. Nature of the grave: vault. Position: division 3, line 3, number 3. Quittance 466 of 1941. Observations: \"venant de Goussainville (S. et O.)\", Seine-et-Oise, which Goussainville belonged to until 1968. The yearly index adds, in the concession columns, \"78 CC 1910\".",
+   "he": "מספר 3110. BEN HAMOU, Moïse. נקבר ב-18 בדצמבר 1941. גיל: המשבצת אינה מלאה ויש בה סימן שאלה. רובע הפטירה: «ext», כלומר מחוץ לפריז. סוג הקבר: מרתף. מיקום: חלקה 3, שורה 3, מספר 3. קבלה 466 משנת 1941. הערות: «venant de Goussainville (S. et O.)», כלומר מחוז Seine-et-Oise, שאליו השתייכה Goussainville עד 1968. המפתח השנתי מוסיף בטורי החלקה: «78 CC 1910»."
+  },
+  "note": {
+   "fr": "Candidat, non prouvé. Le nom s’écrit en deux mots, comme sur son acte de mariage de 1924, et la date tombe entre son rappel sous les drapeaux, le 11 septembre 1939, et octobre 1943, où Esther est recensée seule. Mais le registre ne donne ni âge ni date de naissance, et rien n’y dit que c’est le mari d’Esther. L’acte de décès de Goussainville, qui nommerait ses parents, le dirait. Que la concession de 1910 soit celle de la société Bikur Cholim de Montmartre, qui s’accorderait avec la fiche JewishGen, est une déduction et non une lecture. Image : Archives de Paris.",
+   "en": "A candidate, not proven. The name is written in two words, as on his 1924 marriage act, and the date falls between his recall to the army on 11 September 1939 and October 1943, when Esther is recorded alone. But the register gives no age and no date of birth, and nothing in it says that this is Esther’s husband. The Goussainville death record, which would name his parents, would say. That the 1910 concession is the Bikur Cholim de Montmartre society’s, which would agree with the JewishGen record, is an inference and not something read. Image: Archives de Paris.",
+   "he": "מועמד, לא מוכח. השם כתוב בשתי מילים, כמו בתעודת הנישואין שלו מ-1924, והתאריך נופל בין הגיוס מחדש ב-11 בספטמבר 1939 לבין אוקטובר 1943, שבו Esther רשומה לבדה. אבל הפנקס אינו נותן גיל ואינו נותן תאריך לידה, ואין בו דבר שאומר שזה בעלה של Esther. תעודת הפטירה מ-Goussainville, שתיתן את שמות הוריו, תאמר זאת. ההשערה שהחלקה מ-1910 היא של חברת Bikur Cholim de Montmartre, שתתיישב עם הרשומה ב-JewishGen, היא הסקה ולא קריאה. צילום: ארכיון העיר פריז."
+  }
+ },
+ {
+  "id": "d305",
+  "kind": "burial",
+  "conf": "likely",
+  "date": "1963-09-04",
+  "place": {
+   "he": "בניו",
+   "fr": "Bagneux",
+   "en": "Bagneux"
+  },
+  "pid": "bagneux",
+  "repo": {
+   "fr": "Archives de Paris, cimetière parisien de Bagneux, registre journalier d’inhumation de 1963, vue 96 ; index Filae des registres journaliers des cimetières parisiens, référence RI92007-1963-D-000173-0000001729",
+   "en": "Archives de Paris, Bagneux cemetery, daily burial register for 1963, image 96; Filae’s index to the daily burial registers of the Paris cemeteries, reference RI92007-1963-D-000173-0000001729",
+   "he": "ארכיון העיר פריז, בית הקברות בניו, פנקס הקבורה היומי של 1963, תמונה 96; מפתח Filae לפנקסי הקבורה של בתי העלמין של פריז, סימוכין RI92007-1963-D-000173-0000001729"
+  },
+  "url": "https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires",
+  "img": [
+   "scans/bagneux-journalier-1963-benhamou-ligne.png",
+   "scans/bagneux-journalier-1963-p96-page.jpg",
+   "scans/bagneux-journalier-1963-colonne-age.png"
+  ],
+  "credit": "Archives de Paris.",
+  "people": [
+   "mbh"
+  ],
+  "how": {
+   "fr": "Trouvé le 29 décembre 2026 en cherchant tous les Moïse BEN HAMOU des cimetières parisiens dans l’index Filae, après la lecture du registre de 1941.",
+   "en": "Found on 29 December 2026 while searching Filae’s index for every Moïse BEN HAMOU in the Paris cemeteries, after the 1941 register had been read.",
+   "he": "נמצא ב-29 בדצמבר 2026 בחיפוש אחר כל Moïse BEN HAMOU בבתי העלמין של פריז במפתח Filae, אחרי קריאת הפנקס של 1941."
+  },
+  "title": {
+   "fr": "Registre d’inhumation : BEN HAMOU, Moïse, Bagneux, 4 septembre 1963",
+   "en": "Burial register: BEN HAMOU, Moïse, Bagneux, 4 September 1963",
+   "he": "פנקס קבורה: BEN HAMOU, Moïse, בניו, 4 בספטמבר 1963"
+  },
+  "transcript": {
+   "fr": "BEN HAMOU, Moïse. Inhumé le 4 septembre 1963. Âge : un point d’interrogation, écrit comme à la ligne du dessus. Arrondissement du décès : « ext ». Situation de la sépulture : division 66, ligne 4, numéro 4. Quittance 1815 de 1963. Observations : Suresnes.",
+   "en": "BEN HAMOU, Moïse. Buried 4 September 1963. Age: a question mark, written as in the row above. Arrondissement of death: \"ext\". Position: division 66, line 4, number 4. Quittance 1815 of 1963. Observations: Suresnes.",
+   "he": "BEN HAMOU, Moïse. נקבר ב-4 בספטמבר 1963. גיל: סימן שאלה, כתוב כמו בשורה שמעליה. רובע הפטירה: «ext». מיקום: חלקה 66, שורה 4, מספר 4. קבלה 1815 משנת 1963. הערות: Suresnes."
+  },
+  "note": {
+   "fr": "Second candidat, non prouvé et non écarté : notre Moïse aurait eu 72 ans, et la case de l’âge ne porte qu’un point d’interrogation. La tombe n’est pas celle de 1941. L’acte de décès de Suresnes, qui nommerait ses parents, dirait lequel des deux est le sien, s’il est l’un des deux. Cette page a servi aussi à relire celle de 1941 : le même point d’interrogation y occupe la case de l’âge, et le même « ext » celle de l’arrondissement. Image : Archives de Paris.",
+   "en": "A second candidate, neither proven nor ruled out: our Moïse would have been 72, and the age cell holds only a question mark. The grave is not the 1941 one. The Suresnes death record, which would name his parents, would say which of the two is his, if either is. This page also served to read the 1941 one again: the same question mark stands in its age cell, and the same \"ext\" in its arrondissement cell. Image: Archives de Paris.",
+   "he": "מועמד שני, לא מוכח ולא נפסל: Moïse שלנו היה בן 72, ובמשבצת הגיל יש רק סימן שאלה. הקבר אינו הקבר מ-1941. תעודת הפטירה מ-Suresnes, שתיתן את שמות הוריו, תאמר איזה משני הקברים הוא שלו, אם אחד מהם שלו. הדף הזה שימש גם לקריאה חוזרת של הדף מ-1941: אותו סימן שאלה עומד שם במשבצת הגיל, ואותו «ext» במשבצת הרובע. צילום: ארכיון העיר פריז."
+  }
  }
 ];
 const PLACES=[
@@ -15515,7 +15613,7 @@ const PEOPLE=[
     ],
     [
      "קבורה, לא מוכח",
-     "בפנקס הקברים של בניו יש Moise BENHAMOU בלי תאריכים, בחלקת חברת Bikur Cholim de Montmartre, והרשומה הסמוכה לה היא של בנו Lucien, באותה חלקה"
+     "שתי קבורות בשמו בבניו, ובשתיהן אין גיל: 18 בדצמבר 1941, כשהגופה הובאה מ-Goussainville, מרתף בחלקה 3, שורה 3, מספר 3, בקרקע שנרכשה ב-1910; ו-4 בספטמבר 1963, כשנפטר ב-Suresnes, חלקה 66, שורה 4, מספר 4. הרשומה ב-JewishGen, שמציבה Moise BENHAMOU בחלקת חברת Bikur Cholim de Montmartre לצד בנו Lucien, מתיישבת עם זו מ-1910 ואינה מוכיחה דבר. תעודת הפטירה מ-Goussainville או מ-Suresnes תכריע"
     ],
     [
      "יתום מאם",
@@ -15545,7 +15643,7 @@ const PEOPLE=[
     ],
     [
      "Burial, unproven",
-     "The Bagneux register holds a Moise BENHAMOU with no dates, in the Bikur Cholim de Montmartre concession, and the neighbouring record is his son Lucien’s, in the same concession"
+     "Two burials of his name at Bagneux, neither with an age: 18 December 1941, the body brought from Goussainville, vault division 3, line 3, number 3, in a concession taken out in 1910; and 4 September 1963, died at Suresnes, division 66, line 4, number 4. The JewishGen record, which puts a Moise BENHAMOU in the Bikur Cholim de Montmartre society’s concession beside his son Lucien, agrees with the 1910 one without proving anything. The death record of Goussainville or of Suresnes will settle it"
     ],
     [
      "Motherless",
@@ -15575,7 +15673,7 @@ const PEOPLE=[
     ],
     [
      "Sépulture, non prouvée",
-     "Le registre de Bagneux porte un Moise BENHAMOU sans dates, dans la concession de la société Bikur Cholim de Montmartre, et la fiche voisine est celle de son fils Lucien, dans la même concession"
+     "Deux inhumations de son nom à Bagneux, sans âge ni l’une ni l’autre : le 18 décembre 1941, le corps venant de Goussainville, caveau division 3, ligne 3, numéro 3, dans une concession prise en 1910 ; et le 4 septembre 1963, mort à Suresnes, division 66, ligne 4, numéro 4. La fiche JewishGen, qui place un Moise BENHAMOU dans la concession de la société Bikur Cholim de Montmartre à côté de son fils Lucien, s’accorde avec celle de 1910, sans rien prouver. L’acte de décès de Goussainville ou de Suresnes tranchera"
     ],
     [
      "Orphelin de mère",
@@ -15622,6 +15720,12 @@ const PEOPLE=[
    ],
    [
     "d117"
+   ],
+   [
+    "d304"
+   ],
+   [
+    "d305"
    ]
   ],
   "ext": [
@@ -15645,7 +15749,9 @@ const PEOPLE=[
    "d128",
    "d129",
    "d250",
-   "d117"
+   "d117",
+   "d304",
+   "d305"
   ],
   "parents": [
    "bra",
