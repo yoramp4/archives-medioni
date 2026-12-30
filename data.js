@@ -4218,9 +4218,9 @@ const DOCS=[
    "fr": "La ligne d’index : « page 38 · Elmedioni · Yaakov · Tlemcen, 1805 - Oran, 1867 ». Dans le même index, sous MEDIONI, ne figure que « Medini Shmuel b’Saadia, Mostaganem (v. 1360 – v. 1430) », et le nom MEDIONI renvoie à ELMEDIONI."
   },
   "note": {
-   "he": "זה ליד, לא קשר מוכח. הרב Yaakov ELMEDIONI נושא בדיוק את שם המשפחה בכתיב שבו נכתב Chaloum עצמו בתעודת 1867, הוא נולד ב-Tlemcen כמו Chaloum, והוא נפטר באוראן באותה שנה שבה נפטרה שם Zahra SAYAC, אמם של Chaloum ו-Messaoud. גם הדור מתאים: 1805 נופל בין Messaoud, יליד 1804 בערך, לבין Chaloum, יליד 1817 בערך. אם הוא אח שלישי, תעודת הפטירה שלו באוראן ב-1867 תיתן את שמות ההורים. במפתח של ANOM אין פטירת MEDIONI באוראן ב-1867 בכלל, גם לא זו של Zahra, כך שצריך לקרוא את הפנקס עצמו. הדבר השני שהמילון מלמד: הרב Messaoch שלנו, Messaoud שנפטר ב-1851, אינו מופיע בו בין 850 רבני אלג’יריה. אפשר שהמילון חלקי, ואפשר שהוא נקרא רב בתעודה בלי שהיה רב קהילה. הספר עצמו, מלכי ישורון, יצא בירושלים ב-2000, ואפשר לקרוא בו את עמוד 38.",
-   "en": "This is a lead, not a proven link. Rabbi Yaakov ELMEDIONI carries exactly the spelling of the surname under which Chaloum himself was written in the 1867 record; he was born at Tlemcen, as Chaloum was; and he died at Oran in the same year in which Zahra SAYAC, the mother of Chaloum and Messaoud, died there. The generation fits too: 1805 falls between Messaoud, born about 1804, and Chaloum, born about 1817. If he is a third brother, his Oran death record of 1867 will give the parents’ names. ANOM’s index holds no MEDIONI death at Oran in 1867 at all, not even Zahra’s, so the register itself has to be read. The second thing the dictionary teaches: our Rabbi Messaoud, who died in 1851, is not among its 850 rabbis of Algeria. The dictionary may be incomplete, or he may have been called a rabbi in the record without leading a community. The book itself, Malkhei Yeshurun, was published at Jerusalem in 2000, and page 38 can be read in it.",
-   "fr": "C’est une piste, non un lien prouvé. Le rabbin Yaakov ELMEDIONI porte exactement l’orthographe du nom sous laquelle Chaloum lui-même est inscrit dans l’acte de 1867 ; il est né à Tlemcen comme Chaloum ; et il est mort à Oran l’année même où y mourut Zahra SAYAC, la mère de Chaloum et de Messaoud. La génération concorde aussi : 1805 se situe entre Messaoud, né vers 1804, et Chaloum, né vers 1817. S’il est un troisième frère, son acte de décès à Oran en 1867 donnera les noms des parents. L’index de l’ANOM ne contient aucun décès MEDIONI à Oran en 1867, pas même celui de Zahra : il faut donc lire le registre. Second enseignement du dictionnaire : notre rabbin Messaoud, mort en 1851, ne figure pas parmi ses 850 rabbins d’Algérie. Le dictionnaire peut être incomplet, ou il a pu être dit rabbin dans l’acte sans diriger de communauté. L’ouvrage lui-même, Malkhei Yeshurun, a paru à Jérusalem en 2000, et sa page 38 peut y être lue."
+   "he": "זה ליד, לא קשר מוכח. הרב Yaakov ELMEDIONI נושא בדיוק את שם המשפחה בכתיב שבו נכתב Chaloum עצמו בתעודת 1867, הוא נולד ב-Tlemcen כמו Chaloum, והוא נפטר באוראן באותה שנה שבה נפטרה שם Zahra SAYAC, אמם של Chaloum ו-Messaoud. גם הדור מתאים: 1805 נופל בין Messaoud, יליד 1804 בערך, לבין Chaloum, יליד 1817 בערך. אם הוא אח שלישי, תעודת הפטירה שלו באוראן ב-1867 תיתן את שמות ההורים. במפתח של ANOM אין פטירת MEDIONI באוראן ב-1867 בכלל, גם לא זו של Zahra, כך שצריך לקרוא את הפנקס עצמו. הדבר השני שהמילון מלמד: הרב Messaoch שלנו, Messaoud שנפטר ב-1851, אינו מופיע בו בין 850 רבני אלג’יריה. אפשר שהמילון חלקי, ואפשר שהוא נקרא רב בתעודה בלי שהיה רב קהילה. הספר עצמו, מלכי ישורון, יצא בירושלים ב-2000, ואפשר לקרוא בו את עמוד 38. עדכון מ-30 בדצמבר 2026: שני אילנות שאינם מעתיקים זה מזה נותנים לרב Jacob פטירה ב-26 בדצמבר 1866 באוראן, ולא ב-1867, וזה מסביר למה המפתח של 1867 ריק. אחד מהם נותן לו גם אב, Joseph EL MÉDIONI, וסב, Mardochee Titi.",
+   "en": "This is a lead, not a proven link. Rabbi Yaakov ELMEDIONI carries exactly the spelling of the surname under which Chaloum himself was written in the 1867 record; he was born at Tlemcen, as Chaloum was; and he died at Oran in the same year in which Zahra SAYAC, the mother of Chaloum and Messaoud, died there. The generation fits too: 1805 falls between Messaoud, born about 1804, and Chaloum, born about 1817. If he is a third brother, his Oran death record of 1867 will give the parents’ names. ANOM’s index holds no MEDIONI death at Oran in 1867 at all, not even Zahra’s, so the register itself has to be read. The second thing the dictionary teaches: our Rabbi Messaoud, who died in 1851, is not among its 850 rabbis of Algeria. The dictionary may be incomplete, or he may have been called a rabbi in the record without leading a community. The book itself, Malkhei Yeshurun, was published at Jerusalem in 2000, and page 38 can be read in it. Update of 30 December 2026: two trees that do not copy each other give Rabbi Jacob a death on 26 December 1866 at Oran, and not in 1867, which explains the empty index for 1867. One of them also gives him a father, Joseph EL MÉDIONI, and a grandfather, Mardochee Titi.",
+   "fr": "C’est une piste, non un lien prouvé. Le rabbin Yaakov ELMEDIONI porte exactement l’orthographe du nom sous laquelle Chaloum lui-même est inscrit dans l’acte de 1867 ; il est né à Tlemcen comme Chaloum ; et il est mort à Oran l’année même où y mourut Zahra SAYAC, la mère de Chaloum et de Messaoud. La génération concorde aussi : 1805 se situe entre Messaoud, né vers 1804, et Chaloum, né vers 1817. S’il est un troisième frère, son acte de décès à Oran en 1867 donnera les noms des parents. L’index de l’ANOM ne contient aucun décès MEDIONI à Oran en 1867, pas même celui de Zahra : il faut donc lire le registre. Second enseignement du dictionnaire : notre rabbin Messaoud, mort en 1851, ne figure pas parmi ses 850 rabbins d’Algérie. Le dictionnaire peut être incomplet, ou il a pu être dit rabbin dans l’acte sans diriger de communauté. L’ouvrage lui-même, Malkhei Yeshurun, a paru à Jérusalem en 2000, et sa page 38 peut y être lue. Mise à jour du 30 décembre 2026 : deux arbres qui ne se copient pas donnent au rabbin Jacob un décès le 26 décembre 1866 à Oran, et non en 1867, ce qui explique que l’index de 1867 soit vide. L’un d’eux lui donne aussi un père, Joseph EL MÉDIONI, et un grand-père, Mardochee Titi."
   }
  },
  {
@@ -11396,6 +11396,42 @@ const DOCS=[
    "en": "A second candidate, neither proven nor ruled out: our Moïse would have been 72, and the age cell holds only a question mark. The grave is not the 1941 one. The Suresnes death record, which would name his parents, would say which of the two is his, if either is. This page also served to read the 1941 one again: the same question mark stands in its age cell, and the same \"ext\" in its arrondissement cell. Image: Archives de Paris.",
    "he": "מועמד שני, לא מוכח ולא נפסל: Moïse שלנו היה בן 72, ובמשבצת הגיל יש רק סימן שאלה. הקבר אינו הקבר מ-1941. תעודת הפטירה מ-Suresnes, שתיתן את שמות הוריו, תאמר איזה משני הקברים הוא שלו, אם אחד מהם שלו. הדף הזה שימש גם לקריאה חוזרת של הדף מ-1941: אותו סימן שאלה עומד שם במשבצת הגיל, ואותו «ext» במשבצת הרובע. צילום: ארכיון העיר פריז."
   }
+ },
+ {
+  "id": "d306",
+  "kind": "tree",
+  "conf": "reported",
+  "date": "1866-12-26",
+  "place": {
+   "he": "Oran",
+   "fr": "Oran",
+   "en": "Oran"
+  },
+  "repo": {
+   "he": "Geneanet, האילן של Jean CARCASSONNE (ccf)",
+   "fr": "Geneanet, arbre de Jean CARCASSONNE (ccf)",
+   "en": "Geneanet, the family tree of Jean CARCASSONNE (ccf)"
+  },
+  "url": "https://gw.geneanet.org/ccf?lang=en&n=el+medioni&p=jacob",
+  "title": {
+   "he": "אילן Carcassonne: הרב Jacob EL MÉDIONI, נפטר באוראן ב-26 בדצמבר 1866",
+   "fr": "Arbre de Jean CARCASSONNE : le rabbin Jacob EL MÉDIONI, mort à Oran le 26 décembre 1866",
+   "en": "Jean CARCASSONNE’s tree: Rabbi Jacob EL MÉDIONI, died at Oran on 26 December 1866"
+  },
+  "transcript": {
+   "he": "הדף של Jacob EL MÉDIONI: נולד ב-1802 ב-Tlemcen, נפטר ב-26 בדצמבר 1866 באוראן בגיל 64, רב. הוריו: Joseph EL MÉDIONI, יליד לפני 1780 ונפטר לפני 1854 באוראן, ואם שאינה ידועה. סבו: Mardochee Titi EL MÉDIONI, יליד לפני 1760. אחיו: Mardochee EL MÉDIONI, 1798-1859, בעלה של Nounia bent DJIAN.",
+   "fr": "La page de Jacob EL MÉDIONI : né en 1802 à Tlemcen, mort le 26 décembre 1866 à Oran, à soixante-quatre ans, rabbin. Ses parents : Joseph EL MÉDIONI, né avant 1780 et mort avant 1854 à Oran, et une mère inconnue. Son grand-père : Mardochee Titi EL MÉDIONI, né avant 1760. Son frère : Mardochee EL MÉDIONI, 1798-1859, mari de Nounia bent DJIAN.",
+   "en": "The page of Jacob EL MÉDIONI: born in 1802 at Tlemcen, died on 26 December 1866 at Oran, aged sixty-four, a rabbi. His parents: Joseph EL MÉDIONI, born before 1780 and dead before 1854 at Oran, and a mother not named. His grandfather: Mardochee Titi EL MÉDIONI, born before 1760. His brother: Mardochee EL MÉDIONI, 1798-1859, husband of Nounia bent DJIAN."
+  },
+  "note": {
+   "he": "אילן של אדם אחר, ולכן רמז ולא ראיה. ערכו בשניים: הוא מאשר את התאריך שנותן מחקר אחר שנקרא באותו ערב, 26 בדצמבר 1866, ולכן יש לקרוא את סוף פנקס הפטירות של אוראן לשנת 1866 ולא של 1867; ובנו Hain SEMOUIL 1848-1849 הוא בדיוק הילד שבתעודת 1849 שבידינו. אם תעודת הפטירה תיתן את Joseph כאביו, הרב Jacob אינו אח שלישי של Chaloum ושל Messaoud, שאביהם Samuel.",
+   "fr": "C’est l’arbre d’une autre personne : une piste, non une preuve. Sa valeur est double : il confirme la date que donne une autre étude lue le même soir, le 26 décembre 1866, de sorte que c’est la fin du registre des décès d’Oran de 1866 qu’il faut lire, et non celui de 1867 ; et son fils Hain SEMOUIL 1848-1849 est exactement l’enfant de l’acte de 1849 que nous avons. Si l’acte de décès donne Joseph pour père, le rabbin Jacob n’est pas un troisième frère de Chaloum et de Messaoud, dont le père est Samuel.",
+   "en": "Another person’s tree: a lead, not a proof. Its value is twofold: it confirms the date given by another study read the same evening, 26 December 1866, so it is the end of the Oran death register of 1866 that must be read and not that of 1867; and his son Hain SEMOUIL 1848-1849 is exactly the child of the 1849 record we hold. If the death record gives Joseph as his father, the rabbi Jacob is not a third brother of Chaloum and Messaoud, whose father was Samuel."
+  },
+  "people": [
+   "c1a",
+   "mdr"
+  ]
  }
 ];
 const PLACES=[
@@ -13434,6 +13470,9 @@ const PEOPLE=[
     "d230"
    ],
    [
+    "d306"
+   ],
+   [
     "d276"
    ]
   ],
@@ -13468,6 +13507,7 @@ const PEOPLE=[
    "d213",
    "d214",
    "d230",
+   "d306",
    "d276"
   ],
   "parents": [
@@ -23591,6 +23631,7 @@ const PEOPLE=[
    "d119",
    "d94",
    "d284",
+   "d306",
    "d259"
   ],
   "src": [
@@ -23614,6 +23655,9 @@ const PEOPLE=[
    ],
    [
     "d284"
+   ],
+   [
+    "d306"
    ],
    [
     "d259"
@@ -29680,7 +29724,7 @@ const PEOPLE=[
     ],
     [
      "אילן אחר",
-     "האילן של Jean CARCASSONNE ב-Geneanet מגיע לאותן מסקנות בנפרד, ונותן 28 ביולי 1863 לפטירתו במקום 23 ביולי"
+     "האילן של Jean CARCASSONNE ב-Geneanet, שנקרא שוב ב-30 בדצמבר 2026, אינו מזהה את האב עם הרב: הוא רושם Messaoud EL MÉDIONI שמת לפני 1852, ונותן ל-Joseph אחות בכורה Malionna ילידת 1805 בערך ואח Nessim יליד 1818 בערך, שאינם יכולים להיות ילדיו של הרב יליד 1804. לפטירתו הוא נותן 28 ביולי 1863 במקום 23 ביולי"
     ],
     [
      "הגיל בתעודות",
@@ -29722,7 +29766,7 @@ const PEOPLE=[
     ],
     [
      "Another tree",
-     "Jean CARCASSONNE’s tree on Geneanet reaches the same conclusions independently, and gives 28 July 1863 for his death instead of 23 July"
+     "Jean CARCASSONNE’s tree on Geneanet, read again on 30 December 2026, does not identify the father with the rabbi: it carries \"Messaoud El Médioni, dead before 1852\", and gives Joseph an elder sister Malionna born about 1805 and a brother Nessim born about 1818, who cannot be the children of the rabbi born about 1804. It gives 28 July 1863 for his death instead of 23 July"
     ],
     [
      "His age in the acts",
@@ -29764,7 +29808,7 @@ const PEOPLE=[
     ],
     [
      "Un autre arbre",
-     "L’arbre de Jean CARCASSONNE sur Geneanet aboutit aux mêmes conclusions de son côté, et donne le 28 juillet 1863 pour son décès au lieu du 23 juillet"
+     "L’arbre de Jean CARCASSONNE sur Geneanet, relu le 30 décembre 2026, n’identifie pas le père au rabbin : il porte « Messaoud El Médioni, décédé avant 1852 », et donne à Joseph une sœur aînée Malionna née vers 1805 et un frère Nessim né vers 1818, qui ne peuvent être les enfants du rabbin né vers 1804. Il donne le 28 juillet 1863 pour son décès au lieu du 23 juillet"
     ],
     [
      "Son âge dans les actes",

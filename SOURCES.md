@@ -1,6 +1,6 @@
 # Sources
 
-283 records. This file is written by the script that builds the site.
+284 records. This file is written by the script that builds the site.
 
 | | Record | Date | People | Kept at | Certainty | Scan |
 |---|---|---|---|---|---|---|
@@ -287,3 +287,4 @@
 | d303 | Birth record: Kamir MOUHA, daughter of Judas MOUHA, Oran 1852 | 1852-06-28 |  | [National Overseas Archives, Algerian civil registers, Oran, births 1852](<https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/f30160455e689fb431d31379131a2d2d>) | Documented | [1](scans/anom-oran-1852-490-kamir-mouha-acte.jpg) [2](scans/anom-oran-1852-490-kamir-mouha-page.jpg) |
 | d304 | Burial register: BEN HAMOU, Moïse, Bagneux, 18 December 1941 | 1941-12-18 | Moïse BEN HAMOU | [Archives de Paris, Bagneux cemetery, daily burial register BAG_RJ19411942_02, image 7, entry 3110; yearly index BAG_RA19411941_01, image 18](<https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires>) | Likely | [1](scans/bagneux-journalier-1941-3110-nom.png) [2](scans/bagneux-journalier-1941-p7-page.jpg) [3](scans/bagneux-journalier-1941-3110-caveau-3-3-3.png) [4](scans/bagneux-journalier-1941-3110-observation.png) [5](scans/bagneux-repertoire-1941-benhamou-ligne.png) [6](scans/bagneux-repertoire-1941-p18-page.jpg) |
 | d305 | Burial register: BEN HAMOU, Moïse, Bagneux, 4 September 1963 | 1963-09-04 | Moïse BEN HAMOU | [Archives de Paris, Bagneux cemetery, daily burial register for 1963, image 96; Filae’s index to the daily burial registers of the Paris cemeteries, reference RI92007-1963-D-000173-0000001729](<https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires>) | Likely | [1](scans/bagneux-journalier-1963-benhamou-ligne.png) [2](scans/bagneux-journalier-1963-p96-page.jpg) [3](scans/bagneux-journalier-1963-colonne-age.png) |
+| d306 | Jean CARCASSONNE’s tree: Rabbi Jacob EL MÉDIONI, died at Oran on 26 December 1866 | 1866-12-26 | Chaloum MEDIONI, Messaoud MEDIONI | [Geneanet, the family tree of Jean CARCASSONNE (ccf)](<https://gw.geneanet.org/ccf?lang=en&n=el+medioni&p=jacob>) | reported |  |
