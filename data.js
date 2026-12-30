@@ -29601,7 +29601,7 @@ const PEOPLE=[
   "gen": "g5",
   "name": "Joseph EL MEDIONI",
   "life": "~1824–1863",
-  "conf": "likely",
+  "conf": "uncertain",
   "parents": [
    "mdr",
    "zb2"
@@ -29664,11 +29664,11 @@ const PEOPLE=[
     ],
     [
      "מה הוא עשה",
-     "הוא שהודיע על מות אביו הרב ב-2 ביוני 1851, בן עשרים ושש, ועליו חתם בלטינית ובעברית"
+     "ב-2 ביוני 1851 הודיע Joseph MEDIONI, בן עשרים ושש, על מות הרב Messaoud, וחתם בלטינית ובעברית. המעשה אינו אומר שהוא בנו, ונותן לו עיסוק ורחוב אחרים: בעל רכוש, רחוב Vienne 8"
     ],
     [
-     "למה הוא בנו של הרב, וכמה זה בטוח",
-     "אביו נקרא Messaoud EL MEDIONI ומת לפני ספטמבר 1852; הרב Messaoud מת ב-1 ביוני 1851, ו-Joseph בן העשרים ושש שהודיע על מותו הוא בן גילו. מנגד, אמו כבר מתה ב-1852 ואילו Zahra YAHYAH, אשת הרב, עוד חיה ב-1874. ההסבר המתקבל על הדעת הוא שהוא בנו מנישואין ראשונים, והוא מסקנה שלנו ולא דבר שכתוב במעשה"
+     "האם הוא בנו של הרב, וכמה זה בטוח",
+     "בעד: אביו נקרא Messaoud EL MEDIONI ומת לפני ספטמבר 1852; הרב Messaoud מת ב-1 ביוני 1851; ה-Joseph בן העשרים ושש שהודיע על מותו הוא בן גילו; ואת בנו הבכור, שנולד ב-1853, קרא Joseph בשם Messaoud. נגד: מעשה הפטירה אינו קורא לו בן; הרב נולד באוראן בערך ב-1804 עד 1807, ולכן היה כבן עשרים כש-Joseph נולד ב-Tlemcen; ואילן שפורסם ב-2026 ב-Heredis נותן ל-Joseph אב אחר, Messaoud EL MEDIONI יליד Tlemcen בערך 1784 שמת שם, בעלה של אותה Zagda bent Nessim BEDOCK, ועמו בן בכור Nessim יליד 1818. האילן ההוא אינו מביא שום מקור, ולכן אינו מכריע. הקשר נשאר באתר ומסומן כלא בטוח. מה שיכריע: מעשה פטירה של Messaoud EL MEDIONI ב-Tlemcen לפני ספטמבר 1852"
     ],
     [
      "פטירה",
@@ -29706,11 +29706,11 @@ const PEOPLE=[
     ],
     [
      "What he did",
-     "He declared his father the rabbi’s death on 2 June 1851, aged twenty-six, and signed it in Latin and Hebrew letters"
+     "On 2 June 1851 a Joseph MEDIONI aged twenty-six declared the death of the rabbi Messaoud and signed in Latin and Hebrew letters. The record does not call him a son, and gives him another trade and street: a man of property, 8 rue de Vienne"
     ],
     [
-     "Why he is the rabbi’s son, and how sure that is",
-     "His father is called Messaoud EL MEDIONI and was dead before September 1852; Messaoud the rabbi died on 1 June 1851, and the Joseph of twenty-six who declared that death is of his age. Against it, his mother was already dead in 1852 while Zahra YAHYAH, the rabbi’s wife, was still living in 1874. The reading that fits is that he is a son of a first marriage, and that is our conclusion and not something the record says"
+     "Is he the rabbi’s son, and how sure is that",
+     "For: his father is called Messaoud EL MEDIONI and was dead before September 1852; the rabbi Messaoud died on 1 June 1851; the Joseph of twenty-six who declared that death is of his age; and Joseph named his eldest son, born in 1853, Messaoud. Against: the death record does not call him a son; the rabbi was born at Oran about 1804 to 1807 and would have been around twenty when Joseph was born at Tlemcen; and a tree published on Heredis in 2026 gives Joseph another father, Messaoud EL MEDIONI, born at Tlemcen about 1784 and dead there, husband of the same Zagda bent Nessim BEDOCK, with an elder son Nessim born in 1818. That tree publishes no sources and so settles nothing. The link stays on the site and is marked uncertain. What would settle it: a death record of a Messaoud EL MEDIONI at Tlemcen before September 1852"
     ],
     [
      "Death",
@@ -29748,11 +29748,11 @@ const PEOPLE=[
     ],
     [
      "Ce qu’il a fait",
-     "C’est lui qui a déclaré le décès de son père le rabbin, le 2 juin 1851, à vingt-six ans, et qui a signé en lettres latines et hébraïques"
+     "Le 2 juin 1851, un Joseph MEDIONI de vingt-six ans déclare le décès du rabbin Messaoud et signe en lettres latines et hébraïques. L’acte ne dit pas qu’il est son fils, et lui donne un autre métier et une autre rue : propriétaire, 8 rue de Vienne"
     ],
     [
-     "Pourquoi il est le fils du rabbin, et avec quelle certitude",
-     "Son père se nomme Messaoud EL MÉDIONI et était mort avant septembre 1852 ; Messaoud le rabbin meurt le 1er juin 1851, et le Joseph de vingt-six ans qui déclare ce décès a son âge. En sens contraire, sa mère était déjà morte en 1852 alors que Zahra YAHYAH, femme du rabbin, vivait encore en 1874. La lecture qui tient est qu’il est fils d’un premier lit, et c’est notre conclusion, non ce que dit l’acte"
+     "Est-il le fils du rabbin, et avec quelle certitude",
+     "Pour : son père se nomme Messaoud EL MÉDIONI et était mort avant septembre 1852 ; le rabbin Messaoud meurt le 1er juin 1851 ; le Joseph de vingt-six ans qui déclare ce décès a son âge ; et Joseph appelle Messaoud son fils aîné, né en 1853. Contre : l’acte de décès ne le dit pas fils ; le rabbin est né à Oran vers 1804 à 1807 et aurait eu une vingtaine d’années à la naissance de Joseph à Tlemcen ; et un arbre mis en ligne sur Heredis en 2026 donne à Joseph un autre père, Messaoud EL MÉDIONI né à Tlemcen vers 1784 et mort là-bas, mari de la même Zagda bent Nessim BEDOCK, avec un fils aîné Nessim né en 1818. Cet arbre ne publie aucune source et ne tranche donc pas. Le lien reste sur le site et porte la mention « incertain ». Ce qui trancherait : un acte de décès de Messaoud EL MÉDIONI à Tlemcen avant septembre 1852"
     ],
     [
      "Décès",
@@ -29773,9 +29773,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "חייט באוראן, יליד Tlemcen בערך ב-1824. קרוב לוודאי בנו של הרב Messaoud מנישואין ראשונים, ואם כן אחיו למחצה של Samuel ואחיינו של Chaloum: הוא שהודיע על מות הרב ב-1851, בן עשרים ושש, וחתם על המעשה.",
-   "en": "A tailor at Oran, born at Tlemcen about 1824. Most likely a son of Messaoud the rabbi by a first marriage, and if so Samuel’s half-brother and Chaloum’s nephew: it was he who declared the rabbi’s death in 1851, at twenty-six, and signed the record.",
-   "fr": "Tailleur à Oran, né à Tlemcen vers 1824. Très probablement fils de Messaoud le rabbin d’un premier lit, et donc demi-frère de Samuel et neveu de Chaloum : c’est lui qui déclare le décès du rabbin en 1851, à vingt-six ans, et qui signe l’acte."
+   "he": "חייט באוראן, יליד Tlemcen בערך ב-1824. במעשה הנישואין שלו אביו הוא Messaoud EL MEDIONI, שמת לפני ספטמבר 1852, ולכן ייתכן שהוא בנו של הרב Messaoud מנישואין ראשונים, ואז אחיו למחצה של Samuel ואחיינו של Chaloum. הזיהוי הזה מוטל בספק: אילן שפורסם ב-2026 נותן לו אב אחר באותו שם, יליד Tlemcen בערך 1784.",
+   "en": "A tailor at Oran, born at Tlemcen about 1824. His marriage record names his father as Messaoud EL MEDIONI, dead before September 1852, which is what made us read him as a son of Messaoud the rabbi by a first marriage, and so Samuel’s half-brother and Chaloum’s nephew. That identification is doubtful: a tree published in 2026 gives him another father of the same name, born at Tlemcen about 1784.",
+   "fr": "Tailleur à Oran, né à Tlemcen vers 1824. Son acte de mariage donne pour père Messaoud EL MÉDIONI, mort avant septembre 1852, d’où la lecture qui en fait un fils de Messaoud le rabbin d’un premier lit, donc demi-frère de Samuel et neveu de Chaloum. Cette identification est douteuse : un arbre mis en ligne en 2026 lui donne un autre père du même prénom, né à Tlemcen vers 1784."
   },
   "res": [
    {
@@ -31686,9 +31686,9 @@ const PEOPLE=[
   ],
   "ext": [],
   "bio": {
-   "he": "נולד ב-Oran ב-16 באפריל 1900 ונרשם למחרת. נושא את שם סב-סבו, הרב Messaoud, ואת השם Georges, שכמה מבני המשפחה נשאו באותן שנים.",
-   "fr": "Né à Oran le 16 avril 1900, déclaré le lendemain. Il porte le nom de son arrière-grand-père le rabbin Messaoud et celui de Georges, que plusieurs de la famille portent à la même époque.",
-   "en": "Born at Oran on 16 April 1900 and declared the next day. He carries the name of his great-grandfather the rabbi Messaoud, and Georges, which several of the family bore in those years."
+   "he": "נולד ב-Oran ב-16 באפריל 1900 ונרשם למחרת. נושא את שם סב-סבו Messaoud, ואת השם Georges, שכמה מבני המשפחה נשאו באותן שנים.",
+   "fr": "Né à Oran le 16 avril 1900, déclaré le lendemain. Il porte le nom de son arrière-grand-père Messaoud et celui de Georges, que plusieurs de la famille portent à la même époque.",
+   "en": "Born at Oran on 16 April 1900 and declared the next day. He carries the name of his great-grandfather Messaoud, and Georges, which several of the family bore in those years."
   },
   "f": {
    "he": [
@@ -32885,9 +32885,9 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "הבן הבכור הידוע של Joseph EL MEDIONI ו-Rachel GABISSON, שנולד באוראן ב-1853 ונקרא על שם סבו הרב.",
-   "fr": "L’aîné connu de Joseph EL MEDIONI et de Rachel GABISSON, né à Oran en 1853 et prénommé comme son grand-père le rabbin.",
-   "en": "The eldest known child of Joseph EL MEDIONI and Rachel GABISSON, born at Oran in 1853 and named after his grandfather the rabbi."
+   "he": "הבן הבכור הידוע של Joseph EL MEDIONI ו-Rachel GABISSON, שנולד באוראן ב-1853 ונקרא על שם סבו Messaoud.",
+   "fr": "L’aîné connu de Joseph EL MEDIONI et de Rachel GABISSON, né à Oran en 1853 et prénommé comme son grand-père Messaoud.",
+   "en": "The eldest known child of Joseph EL MEDIONI and Rachel GABISSON, born at Oran in 1853 and named after his grandfather Messaoud."
   },
   "res": [
    {
