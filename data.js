@@ -9407,9 +9407,9 @@ const DOCS=[
    "en": "BENHAMOU, Moise. No date of birth and no date of death. Notes: \"Bikur Cholim de Montmartre\". Cemetery: Cimetière Parisien de Bagneux, Bagneux, France, cemetery no. FR-05288. No photograph of the stone on file."
   },
   "note": {
-   "he": "זו הרשומה של האיש עצמו, לצד הרשומה של Lucien BENHAMOU (1931-1996). שתיהן עוקבות זו לזו בפנקס ושתיהן באותה חלקה, של חברת Bikur Cholim de Montmartre, וזה מה שמחזק את הזיהוי: Lucien שלנו הוא בנו של Moïse. אין ברשומה תאריכים, ולכן אין היא מוכיחה שזה Moïse שלנו: הזיהוי סביר בלבד.",
-   "fr": "C’est la fiche de l’homme lui-même, à côté de celle de Lucien BENHAMOU (1931-1996). Les deux se suivent dans le registre et sont dans la même concession, celle de la société Bikur Cholim de Montmartre, et c’est ce qui renforce l’identification : notre Lucien est le fils de Moïse. La fiche ne porte pas de dates et ne prouve donc pas qu’il s’agit de notre Moïse : l’identification n’est que probable.",
-   "en": "This is the man’s own record, beside that of Lucien BENHAMOU (1931-1996). The two follow one another in the register and lie in the same concession, that of the Bikur Cholim de Montmartre society, and this is what strengthens the identification: our Lucien is Moïse’s son. The record carries no dates and so does not prove that this is our Moïse: the identification is likely, no more."
+   "he": "זו הרשומה של האיש עצמו, לצד הרשומה של Lucien BENHAMOU (1931-1996). שתיהן עוקבות זו לזו בפנקס ושתיהן באותה חלקה, של חברת Bikur Cholim de Montmartre, וזה מה שמחזק את הזיהוי: Lucien שלנו הוא בנו של Moïse. אין ברשומה תאריכים, ולכן אין היא מוכיחה שזה Moïse שלנו: הזיהוי סביר בלבד. תיקון מ-31 בדצמבר 2026: משרד בית הקברות כתב שהחלקה היא משפחתית ולא של חברה, ושם-Lucien אינו קבור באף אחד משני הקברים שמצאנו בפנקסים. אם הרשומה הזאת נכונה, היא מתארת קבר שלישי, ואז ה-Moise שבה אינו האיש של 1941 ואינו האיש של 1963. Lucien נפטר ב-1996, אחרי 1975 שבה נעצרים הפנקסים שברשת, ולכן איננו יכולים לקרוא את הקבר ההוא בעצמנו.",
+   "fr": "C’est la fiche de l’homme lui-même, à côté de celle de Lucien BENHAMOU (1931-1996). Les deux se suivent dans le registre et sont dans la même concession, celle de la société Bikur Cholim de Montmartre, et c’est ce qui renforce l’identification : notre Lucien est le fils de Moïse. La fiche ne porte pas de dates et ne prouve donc pas qu’il s’agit de notre Moïse : l’identification n’est que probable. Correction du 31 décembre 2026 : le bureau du cimetière écrit que la concession est familiale et non de société, et que Lucien n’est inhumé dans aucune des deux tombes trouvées aux registres. Si cette fiche est juste, elle décrit une troisième tombe, et son Moise n’est alors ni l’homme de 1941 ni celui de 1963. Lucien est mort en 1996, après 1975 où s’arrêtent les registres en ligne, de sorte que nous ne pouvons pas lire cette tombe nous-mêmes.",
+   "en": "This is the man’s own record, beside that of Lucien BENHAMOU (1931-1996). The two follow one another in the register and lie in the same concession, that of the Bikur Cholim de Montmartre society, and this is what strengthens the identification: our Lucien is Moïse’s son. The record carries no dates and so does not prove that this is our Moïse: the identification is likely, no more. Correction of 31 December 2026: the cemetery office writes that the concession is a family one and not a society’s, and that Lucien is buried in neither of the two graves found in the registers. If this record is right, it describes a third grave, and its Moise is then neither the man of 1941 nor the man of 1963. Lucien died in 1996, past 1975 where the online registers stop, so we cannot read that grave ourselves."
   },
   "people": [
    "mbh"
@@ -11345,9 +11345,9 @@ const DOCS=[
    "he": "מספר 3110. BEN HAMOU, Moïse. נקבר ב-18 בדצמבר 1941. גיל: המשבצת אינה מלאה ויש בה סימן שאלה. רובע הפטירה: «ext», כלומר מחוץ לפריז. סוג הקבר: מרתף. מיקום: חלקה 3, שורה 3, מספר 3. קבלה 466 משנת 1941. הערות: «venant de Goussainville (S. et O.)», כלומר מחוז Seine-et-Oise, שאליו השתייכה Goussainville עד 1968. המפתח השנתי מוסיף בטורי החלקה: «78 CC 1910»."
   },
   "note": {
-   "fr": "Candidat, non prouvé. Le nom s’écrit en deux mots, comme sur son acte de mariage de 1924, et la date tombe entre son rappel sous les drapeaux, le 11 septembre 1939, et octobre 1943, où Esther est recensée seule. Mais le registre ne donne ni âge ni date de naissance, et rien n’y dit que c’est le mari d’Esther. L’acte de décès de Goussainville, qui nommerait ses parents, le dirait. Que la concession de 1910 soit celle de la société Bikur Cholim de Montmartre, qui s’accorderait avec la fiche JewishGen, est une déduction et non une lecture. Image : Archives de Paris.",
-   "en": "A candidate, not proven. The name is written in two words, as on his 1924 marriage act, and the date falls between his recall to the army on 11 September 1939 and October 1943, when Esther is recorded alone. But the register gives no age and no date of birth, and nothing in it says that this is Esther’s husband. The Goussainville death record, which would name his parents, would say. That the 1910 concession is the Bikur Cholim de Montmartre society’s, which would agree with the JewishGen record, is an inference and not something read. Image: Archives de Paris.",
-   "he": "מועמד, לא מוכח. השם כתוב בשתי מילים, כמו בתעודת הנישואין שלו מ-1924, והתאריך נופל בין הגיוס מחדש ב-11 בספטמבר 1939 לבין אוקטובר 1943, שבו Esther רשומה לבדה. אבל הפנקס אינו נותן גיל ואינו נותן תאריך לידה, ואין בו דבר שאומר שזה בעלה של Esther. תעודת הפטירה מ-Goussainville, שתיתן את שמות הוריו, תאמר זאת. ההשערה שהחלקה מ-1910 היא של חברת Bikur Cholim de Montmartre, שתתיישב עם הרשומה ב-JewishGen, היא הסקה ולא קריאה. צילום: ארכיון העיר פריז."
+   "fr": "Candidat, non prouvé. Le nom s’écrit en deux mots, comme sur son acte de mariage de 1924, et la date tombe entre son rappel sous les drapeaux, le 11 septembre 1939, et octobre 1943, où Esther est recensée seule. Mais le registre ne donne ni âge ni date de naissance, et rien n’y dit que c’est le mari d’Esther. L’acte de décès de Goussainville, qui nommerait ses parents, le dirait. Que la concession de 1910 soit celle de la société Bikur Cholim de Montmartre, qui s’accorderait avec la fiche JewishGen, est une déduction et non une lecture. Image : Archives de Paris. La supposition que la concession de 1910 soit celle de la société Bikur Cholim de Montmartre est tombée le 31 décembre : le bureau écrit que c’est une concession familiale.",
+   "en": "A candidate, not proven. The name is written in two words, as on his 1924 marriage act, and the date falls between his recall to the army on 11 September 1939 and October 1943, when Esther is recorded alone. But the register gives no age and no date of birth, and nothing in it says that this is Esther’s husband. The Goussainville death record, which would name his parents, would say. That the 1910 concession is the Bikur Cholim de Montmartre society’s, which would agree with the JewishGen record, is an inference and not something read. Image: Archives de Paris. The guess that the 1910 concession was the Bikur Cholim de Montmartre society’s fell on 31 December: the office writes that it is a family concession.",
+   "he": "מועמד, לא מוכח. השם כתוב בשתי מילים, כמו בתעודת הנישואין שלו מ-1924, והתאריך נופל בין הגיוס מחדש ב-11 בספטמבר 1939 לבין אוקטובר 1943, שבו Esther רשומה לבדה. אבל הפנקס אינו נותן גיל ואינו נותן תאריך לידה, ואין בו דבר שאומר שזה בעלה של Esther. תעודת הפטירה מ-Goussainville, שתיתן את שמות הוריו, תאמר זאת. ההשערה שהחלקה מ-1910 היא של חברת Bikur Cholim de Montmartre, שתתיישב עם הרשומה ב-JewishGen, היא הסקה ולא קריאה. צילום: ארכיון העיר פריז. ההנחה שהחלקה מ-1910 היא של חברת Bikur Cholim de Montmartre נפלה ב-31 בדצמבר: המשרד כתב שהיא חלקה משפחתית."
   }
  },
  {
@@ -11431,6 +11431,45 @@ const DOCS=[
   "people": [
    "c1a",
    "mdr"
+  ]
+ },
+ {
+  "id": "d307",
+  "kind": "official",
+  "conf": "documented",
+  "date": "2026-12-31",
+  "place": {
+   "he": "Bagneux",
+   "fr": "Bagneux",
+   "en": "Bagneux"
+  },
+  "repo": {
+   "he": "תשובת משרד בית הקברות של באניו",
+   "fr": "Réponse du bureau du cimetière parisien de Bagneux",
+   "en": "Answer from the office of the cimetière parisien de Bagneux"
+  },
+  "how": {
+   "he": "זו תשובה בדואר אלקטרוני ממשרד בית הקברות, ואין לה דף באתר. הפנקסים עצמם פתוחים באתר ארכיון העיר פריז.",
+   "fr": "C’est une réponse reçue par courrier électronique du bureau du cimetière : elle n’a de page sur aucun site. Les registres eux-mêmes sont consultables sur le site des Archives de Paris.",
+   "en": "This is an answer received by e-mail from the cemetery office, so no site has a page for it. The registers themselves are open on the Archives de Paris site."
+  },
+  "title": {
+   "he": "תשובת בית הקברות בבאניו על שתי הקבורות בשם BEN HAMOU, 31 בדצמבר 2026",
+   "fr": "Réponse du cimetière de Bagneux sur les deux inhumations au nom de BEN HAMOU, 31 décembre 2026",
+   "en": "The Bagneux cemetery’s answer on the two burials of the name BEN HAMOU, 31 December 2026"
+  },
+  "transcript": {
+   "he": "E. Rolland, סגנית הממונה, 31 בדצמבר 2026: \"אין בידי שום אחד מן הפרטים שביקשת על שני הנפטרים\". על עיר המוצא שבפנקס: \"ככלל, כשהפנקסים שלנו מציינים עיר מוצא, זו עיר מקום הפטירה (יש מקרים יוצאים מן הכלל שבהם זו העיר שדרכה עבר הארון)\". על החלקה: \"מדובר בחלקה משפחתית ולא במרתף משותף או של חברה\". ועל Lucien Samuel, שנפטר ב-25 בנובמבר 1996: \"לא\", אין הוא קבור שם. היא מפנה לעיריות Goussainville ו-Suresnes לקבלת תעודות הפטירה.",
+   "fr": "E. Rolland, conservatrice adjointe, le 31 décembre 2026 : « Je n’ai aucun des renseignements demandés sur les 2 défunts. » Sur la ville de provenance portée au registre : « En règle générale, quand nos registres indiquent une ville de provenance, c’est la ville du lieu de décès (il y a quelques exceptions ou il s’agit de la ville par où à transiter le cercueil). » Sur la concession : « il s’agit d’une concession familiale et nom [non] d’un caveau collectif ou de société ». Et sur Lucien Samuel, mort le 25 novembre 1996 : « non », il n’y est pas inhumé. Elle renvoie aux mairies de Goussainville et de Suresnes pour les actes de décès.",
+   "en": "E. Rolland, deputy curator, on 31 December 2026: \"I have none of the information asked for on the 2 deceased.\" On the town of provenance in the register: \"As a rule, when our registers give a town of provenance, it is the town where the death took place (there are a few exceptions where it is the town the coffin passed through).\" On the concession: \"it is a family concession and not a collective or society vault\". And on Lucien Samuel, who died on 25 November 1996: \"no\", he is not buried there. She points to the town halls of Goussainville and Suresnes for the death records."
+  },
+  "note": {
+   "he": "שתי מסקנות. הראשונה לטובתנו: עיר המוצא שבפנקס היא בדרך כלל מקום הפטירה, ולכן Goussainville ב-1941 ו-Suresnes ב-1963 הן ערי הפטירה, וזה מה שהמכתבים לשתי העיריות מניחים. השנייה נגד: החלקה היא משפחתית ולא של חברת Bikur Cholim de Montmartre, ו-Lucien אינו קבור באף אחד משני הקברים. המשרד לא אמר באיזה משניהם מדובר, ורק זה של 1941 נושא מספר חלקה.",
+   "fr": "Deux conséquences. L’une pour nous : la ville de provenance est en général celle du décès, de sorte que Goussainville en 1941 et Suresnes en 1963 sont des lieux de décès, ce que supposent les lettres aux deux mairies. L’autre contre : la concession est familiale et non celle de la société Bikur Cholim de Montmartre, et Lucien n’est inhumé dans aucune des deux tombes. Le bureau n’a pas dit de laquelle il parlait, et seule celle de 1941 porte un numéro de concession.",
+   "en": "Two consequences. One for us: a town of provenance is usually the place of death, so Goussainville in 1941 and Suresnes in 1963 are places of death, which is what the letters to the two town halls assume. One against: the concession is a family one and not the Bikur Cholim de Montmartre society’s, and Lucien lies in neither grave. The office did not say which grave it meant, and only the 1941 one carries a concession number."
+  },
+  "people": [
+   "mbh"
   ]
  }
 ];
@@ -15653,7 +15692,7 @@ const PEOPLE=[
     ],
     [
      "קבורה, לא מוכח",
-     "שתי קבורות בשמו בבניו, ובשתיהן אין גיל: 18 בדצמבר 1941, כשהגופה הובאה מ-Goussainville, מרתף בחלקה 3, שורה 3, מספר 3, בקרקע שנרכשה ב-1910; ו-4 בספטמבר 1963, כשנפטר ב-Suresnes, חלקה 66, שורה 4, מספר 4. הרשומה ב-JewishGen, שמציבה Moise BENHAMOU בחלקת חברת Bikur Cholim de Montmartre לצד בנו Lucien, מתיישבת עם זו מ-1910 ואינה מוכיחה דבר. תעודת הפטירה מ-Goussainville או מ-Suresnes תכריע"
+     "שתי קבורות בשמו בבניו, ובשתיהן אין גיל: 18 בדצמבר 1941, כשהגופה הובאה מ-Goussainville, מרתף בחלקה 3, שורה 3, מספר 3, בקרקע שנרכשה ב-1910; ו-4 בספטמבר 1963, כשהגופה הובאה מ-Suresnes, חלקה 66, שורה 4, מספר 4. משרד בית הקברות כתב ב-31 בדצמבר 2026 שאין לו גיל, תאריך לידה או מקום לידה לאיש משני הנפטרים, שעיר המוצא שבפנקס היא בדרך כלל מקום הפטירה, שהחלקה משפחתית ולא של חברה, ושבנו Lucien אינו קבור שם. תעודת הפטירה מ-Goussainville או מ-Suresnes תכריע"
     ],
     [
      "יתום מאם",
@@ -15683,7 +15722,7 @@ const PEOPLE=[
     ],
     [
      "Burial, unproven",
-     "Two burials of his name at Bagneux, neither with an age: 18 December 1941, the body brought from Goussainville, vault division 3, line 3, number 3, in a concession taken out in 1910; and 4 September 1963, died at Suresnes, division 66, line 4, number 4. The JewishGen record, which puts a Moise BENHAMOU in the Bikur Cholim de Montmartre society’s concession beside his son Lucien, agrees with the 1910 one without proving anything. The death record of Goussainville or of Suresnes will settle it"
+     "Two burials of his name at Bagneux, neither with an age: 18 December 1941, the body brought from Goussainville, vault division 3, line 3, number 3, in a concession taken out in 1910; and 4 September 1963, the body brought from Suresnes, division 66, line 4, number 4. The cemetery office wrote on 31 December 2026 that it has no age, date or place of birth for either man, that a town of provenance in the register is usually the place of death, that the concession is a family one and not a society’s, and that his son Lucien is not buried there. The death record of Goussainville or of Suresnes will settle it"
     ],
     [
      "Motherless",
@@ -15713,7 +15752,7 @@ const PEOPLE=[
     ],
     [
      "Sépulture, non prouvée",
-     "Deux inhumations de son nom à Bagneux, sans âge ni l’une ni l’autre : le 18 décembre 1941, le corps venant de Goussainville, caveau division 3, ligne 3, numéro 3, dans une concession prise en 1910 ; et le 4 septembre 1963, mort à Suresnes, division 66, ligne 4, numéro 4. La fiche JewishGen, qui place un Moise BENHAMOU dans la concession de la société Bikur Cholim de Montmartre à côté de son fils Lucien, s’accorde avec celle de 1910, sans rien prouver. L’acte de décès de Goussainville ou de Suresnes tranchera"
+     "Deux inhumations de son nom à Bagneux, sans âge ni l’une ni l’autre : le 18 décembre 1941, le corps venant de Goussainville, caveau division 3, ligne 3, numéro 3, dans une concession prise en 1910 ; et le 4 septembre 1963, le corps venant de Suresnes, division 66, ligne 4, numéro 4. Le bureau du cimetière a écrit le 31 décembre 2026 qu’il n’a ni âge, ni date, ni lieu de naissance pour aucun des deux défunts, qu’une ville de provenance au registre est en général le lieu du décès, que la concession est familiale et non de société, et que son fils Lucien n’y est pas inhumé. L’acte de décès de Goussainville ou de Suresnes tranchera"
     ],
     [
      "Orphelin de mère",
@@ -15766,6 +15805,9 @@ const PEOPLE=[
    ],
    [
     "d305"
+   ],
+   [
+    "d307"
    ]
   ],
   "ext": [
@@ -15791,7 +15833,8 @@ const PEOPLE=[
    "d250",
    "d117",
    "d304",
-   "d305"
+   "d305",
+   "d307"
   ],
   "parents": [
    "bra",
