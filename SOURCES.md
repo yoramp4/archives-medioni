@@ -1,6 +1,6 @@
 # Sources
 
-285 records. This file is written by the script that builds the site.
+286 records. This file is written by the script that builds the site.
 
 | | Record | Date | People | Kept at | Certainty | Scan |
 |---|---|---|---|---|---|---|
@@ -289,3 +289,4 @@
 | d305 | Burial register: BEN HAMOU, Moïse, Bagneux, 4 September 1963 | 1963-09-04 | Moïse BEN HAMOU | [Archives de Paris, Bagneux cemetery, daily burial register for 1963, image 96; Filae’s index to the daily burial registers of the Paris cemeteries, reference RI92007-1963-D-000173-0000001729](<https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires>) | Likely | [1](scans/bagneux-journalier-1963-benhamou-ligne.png) [2](scans/bagneux-journalier-1963-p96-page.jpg) [3](scans/bagneux-journalier-1963-colonne-age.png) |
 | d306 | Jean CARCASSONNE’s tree: Rabbi Jacob EL MÉDIONI, died at Oran on 26 December 1866 | 1866-12-26 | Chaloum MEDIONI, Messaoud MEDIONI | [Geneanet, the family tree of Jean CARCASSONNE (ccf)](<https://gw.geneanet.org/ccf?lang=en&n=el+medioni&p=jacob>) | reported |  |
 | d307 | The Bagneux cemetery’s answer on the two burials of the name BEN HAMOU, 31 December 2026 | 2026-12-31 | Moïse BEN HAMOU | Answer from the office of the cimetière parisien de Bagneux | Documented |  |
+| d308 | The Bagneux cemetery’s answer on Lucien’s grave, and on the Moïse buried in it in 1971 | 2026-12-31 | Moïse BEN HAMOU, Lucien BENHAMOU | Answer from the office of the cimetière parisien de Bagneux | Documented |  |
