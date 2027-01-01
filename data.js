@@ -11511,6 +11511,414 @@ const DOCS=[
    "mbh",
    "lbh"
   ]
+ },
+ {
+  "id": "d309",
+  "kind": "tree",
+  "conf": "reported",
+  "date": "2027-01-01",
+  "act": "",
+  "place": {
+   "he": "",
+   "en": "",
+   "fr": ""
+  },
+  "repo": {
+   "he": "MyHeritage: התאמות לעצים של Filae, של Geni ושל משתמשים",
+   "en": "MyHeritage: matches to trees on Filae, on Geni and of users",
+   "fr": "MyHeritage : correspondances avec des arbres de Filae, de Geni et d’utilisateurs"
+  },
+  "url": "",
+  "how": {
+   "he": "ההתאמות נקראו בתוך החשבון, בתפריט התגליות, ב-1 בינואר 2027, ואין להן קישור קבוע.",
+   "en": "The matches were read inside the account, in the discoveries menu, on 1 January 2027, and have no fixed address.",
+   "fr": "Les correspondances ont été lues dans le compte, menu des découvertes, le 1er janvier 2027 ; elles n’ont pas d’adresse fixe."
+  },
+  "people": [
+   "q2",
+   "pm",
+   "ge",
+   "jdm",
+   "jab",
+   "sal",
+   "sdl",
+   "isl",
+   "dvl",
+   "nib",
+   "mhg",
+   "ico",
+   "ee2",
+   "esc",
+   "elc",
+   "jsl",
+   "nd2",
+   "s76",
+   "sac",
+   "mrs",
+   "mpb",
+   "ebh",
+   "tac",
+   "jla",
+   "mc3",
+   "mc2",
+   "rm8",
+   "mr9",
+   "sa9",
+   "jqm",
+   "ldm",
+   "jel",
+   "rgb",
+   "nj2",
+   "nl2",
+   "er1",
+   "eg1"
+  ],
+  "title": {
+   "he": "ההתאמות ב-MyHeritage, 1 בינואר 2027",
+   "en": "The matches on MyHeritage, 1 January 2027",
+   "fr": "Les correspondances de MyHeritage, 1er janvier 2027"
+  },
+  "transcript": {
+   "he": "נבדקו 241 התאמות לרשומות ולעצים של Filae, Geni ו-FamilySearch, שאפשר לקרוא בהן את כל הפרטים, וכותרות של 40 אנשים מתוך 961 התאמות לעצים של משתמשים, שבהן רק השמות והשנים גלויים.",
+   "en": "241 matches to records and to trees on Filae, Geni and FamilySearch, whose details are all readable, and the headings for 40 people among 961 matches to users’ trees, where only names and years show.",
+   "fr": "241 correspondances avec des actes et avec des arbres de Filae, Geni et FamilySearch, lisibles en entier, et les en-têtes de 40 personnes parmi 961 correspondances avec des arbres d’utilisateurs, où seuls les noms et les années apparaissent."
+  },
+  "note": {
+   "he": "אלה עצים של אחרים ולא תעודות, ורבים מהם מעתיקים זה מזה. כל פרט שבא מהם מסומן כך בדף של האדם. העצים של Filae כותבים לפעמים \"Amassakra, Maroc\" במקום Mascara, טעות של זיהוי מקומות אוטומטי.",
+   "en": "These are other people’s trees and not records, and many copy one another. Each detail taken from them is marked so on the person’s page. The Filae trees sometimes write \"Amassakra, Maroc\" for Mascara, an error of automatic place matching.",
+   "fr": "Ce sont des arbres tenus par d’autres, non des actes, et beaucoup se recopient. Chaque détail qui en vient est signalé comme tel sur la fiche. Les arbres de Filae écrivent parfois « Amassakra, Maroc » pour Mascara, une erreur de localisation automatique."
+  }
+ },
+ {
+  "id": "d310",
+  "kind": "press",
+  "conf": "documented",
+  "date": "1920-06-20",
+  "act": "",
+  "place": {
+   "he": "אוראן ו-Sidi-Bel-Abbès",
+   "en": "Oran and Sidi-Bel-Abbès",
+   "fr": "Oran et Sidi-Bel-Abbès"
+  },
+  "repo": {
+   "he": "עיתונות אלג׳יריה, דרך MyHeritage",
+   "en": "The press of Algeria, through MyHeritage",
+   "fr": "Presse d’Algérie, par MyHeritage"
+  },
+  "url": "",
+  "how": {
+   "he": "הקטעים נקראו בהתאמות שבחשבון MyHeritage, ב-1 בינואר 2027. העמודים עצמם עוד לא נשמרו כאן.",
+   "en": "The passages were read in the matches of a MyHeritage account, 1 January 2027. The pages themselves are not saved here yet.",
+   "fr": "Les passages ont été lus dans les correspondances d’un compte MyHeritage, le 1er janvier 2027. Les pages elles-mêmes ne sont pas encore conservées ici."
+  },
+  "people": [
+   "al9",
+   "mo9",
+   "ebd"
+  ],
+  "title": {
+   "he": "הודעות אוכלוסין בעיתוני אוראן ו-Sidi-Bel-Abbès, 1889–1920",
+   "en": "Civil notices in the newspapers of Oran and Sidi-Bel-Abbès, 1889–1920",
+   "fr": "Avis d’état civil dans les journaux d’Oran et de Sidi-Bel-Abbès, 1889-1920"
+  },
+  "transcript": {
+   "he": "L’Avenir de Bel-Abbès, 30.1.1889, לידות: \"Alia Abecassera\". שם, 3.9.1890, פטירות: \"Alia Abecassera 19 mois\". שם, 31.1.1891, לידות: \"Moïse Abecassera\". L’Écho d’Oran, 20.6.1920: \"Elie Benhamou, commerçant et Esther Beddoh\".",
+   "en": "L’Avenir de Bel-Abbès, 30 Jan. 1889, births: \"Alia Abecassera\". The same, 3 Sept. 1890, deaths: \"Alia Abecassera 19 mois\". The same, 31 Jan. 1891, births: \"Moïse Abecassera\". L’Écho d’Oran, 20 June 1920: \"Elie Benhamou, commerçant et Esther Beddoh\".",
+   "fr": "L’Avenir de Bel-Abbès, 30 janvier 1889, naissances : « Alia Abecassera ». Le même, 3 septembre 1890, décès : « Alia Abecassera 19 mois ». Le même, 31 janvier 1891, naissances : « Moïse Abecassera ». L’Écho d’Oran, 20 juin 1920 : « Elie Benhamou, commerçant et Esther Beddoh »."
+  },
+  "note": {
+   "he": "כל אחת מההודעות מתאימה לתאריך שבתעודה.",
+   "en": "Each notice agrees with the date in the record.",
+   "fr": "Chaque avis concorde avec la date de l’acte."
+  }
+ },
+ {
+  "id": "d311",
+  "kind": "tree",
+  "conf": "reported",
+  "date": "",
+  "act": "",
+  "place": {
+   "he": "אוראן",
+   "en": "Oran",
+   "fr": "Oran"
+  },
+  "repo": {
+   "he": "Geneanet",
+   "en": "Geneanet",
+   "fr": "Geneanet"
+  },
+  "url": "https://gw.geneanet.org/adolphetordjman?lang=en&p=eliaou&n=medioni",
+  "how": {
+   "he": "עמוד פתוח ב-Geneanet; קרדיט לבעל העץ",
+   "en": "An open page on Geneanet; credit to the tree’s owner",
+   "fr": "Page ouverte sur Geneanet ; crédit au propriétaire de l’arbre"
+  },
+  "people": [
+   "elm",
+   "rto"
+  ],
+  "title": {
+   "he": "עץ המשפחה של Adolphe TORDJMAN: ‏Eliaou MEDIONI",
+   "en": "Adolphe TORDJMAN’s tree: Eliaou MEDIONI",
+   "fr": "Arbre d’Adolphe TORDJMAN : Eliaou MEDIONI"
+  },
+  "transcript": {
+   "he": "Eliaou MEDIONI, פועל יומי, נולד באוראן ב-20 באוגוסט 1851 ונפטר באוראן ב-1919, בגיל 68; נשוי ל-Rachel TOUBOUL.",
+   "en": "Eliaou MEDIONI, day labourer, born at Oran on 20 August 1851, died at Oran in 1919, aged 68; married to Rachel TOUBOUL.",
+   "fr": "Eliaou MEDIONI, journalier, né à Oran le 20 août 1851, mort à Oran en 1919, à 68 ans ; marié à Rachel TOUBOUL."
+  },
+  "note": {
+   "he": "זה הפרט ש-MyHeritage מציג חלקית ומסתיר את שאריתו. העץ של David GORDON נותן ל-Eliaou \"לפני 1920\", ול-Rachel פטירה ב-1920. תעודת הפטירה, באוראן 1919, תכריע.",
+   "en": "This is the detail that MyHeritage shows in part and hides the rest of. David GORDON’s tree gives Eliaou \"before 1920\" and has Rachel dying in 1920. The death record, Oran 1919, would settle it.",
+   "fr": "C’est le détail que MyHeritage ne montre qu’en partie. L’arbre de David GORDON donne « avant 1920 » pour Eliaou et fait mourir Rachel en 1920. L’acte de décès, Oran 1919, trancherait."
+  }
+ },
+ {
+  "id": "d312",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1994-12-18",
+  "act": "2070",
+  "place": {
+   "he": "פריז, רובע 18",
+   "en": "Paris, 18th arrondissement",
+   "fr": "Paris 18e"
+  },
+  "repo": {
+   "he": "קובץ הפטירות של INSEE, דרך matchID",
+   "en": "The INSEE death file, read through matchID",
+   "fr": "Fichier des décès de l’INSEE, consulté par matchID"
+  },
+  "url": "https://deces.matchid.io/id/9C3C88m7ev5w",
+  "how": {
+   "he": "הרשומה נקראה באתר matchID ב-1 בינואר 2027. זו רשומת מפתח בלי צילום של התעודה.",
+   "en": "The entry read on matchID, 1 January 2027. It is an index record with no picture of an act.",
+   "fr": "Fiche lue sur matchID le 1er janvier 2027. C’est une notice d’index, sans image d’acte."
+  },
+  "people": [
+   "ebh"
+  ],
+  "title": {
+   "he": "קובץ הפטירות: ‏Élise BEN HAMMOU, ‏1894-1994",
+   "en": "The death file: Élise BEN HAMMOU, 1894-1994",
+   "fr": "Fichier des décès : Élise BEN HAMMOU, 1894-1994"
+  },
+  "transcript": {
+   "he": "המרשם רושם: BEN HAMMOU Elise, לידה: 05.08.1894, Oran. פטירה: 18.12.1994, Paris.",
+   "en": "The file records: BEN HAMMOU Elise, born 05.08.1894, Oran; died 18.12.1994, Paris.",
+   "fr": "Le fichier porte : BEN HAMMOU Elise, naissance 05.08.1894, Oran ; décès 18.12.1994, Paris."
+  },
+  "note": {
+   "he": "יום הלידה ועיר הלידה זהים לאלה שבתעודת הלידה שלה, והשם נדיר. הקובץ אינו נוקב בשם בעלה.",
+   "en": "The day and town of birth are those of her own birth record, and the name is rare. The file does not name her husband.",
+   "fr": "Le jour et la ville de naissance sont ceux de son acte de naissance, et le nom est rare. Le fichier ne nomme pas son mari."
+  }
+ },
+ {
+  "id": "d313",
+  "kind": "death",
+  "conf": "likely",
+  "date": "2002-02-01",
+  "act": "40",
+  "place": {
+   "he": "Quincy-sous-Sénart",
+   "en": "Quincy-sous-Sénart",
+   "fr": "Quincy-sous-Sénart"
+  },
+  "repo": {
+   "he": "קובץ הפטירות של INSEE, דרך matchID",
+   "en": "The INSEE death file, read through matchID",
+   "fr": "Fichier des décès de l’INSEE, consulté par matchID"
+  },
+  "url": "https://deces.matchid.io/id/QRFLYUi-WEd-",
+  "how": {
+   "he": "הרשומה נקראה באתר matchID ב-1 בינואר 2027. זו רשומת מפתח בלי צילום של התעודה.",
+   "en": "The entry read on matchID, 1 January 2027. It is an index record with no picture of an act.",
+   "fr": "Fiche lue sur matchID le 1er janvier 2027. C’est une notice d’index, sans image d’acte."
+  },
+  "people": [
+   "er1"
+  ],
+  "title": {
+   "he": "קובץ הפטירות: ‏Rachelle Georgette MEDIONI, ‏1913-2002",
+   "en": "The death file: Rachelle Georgette MEDIONI, 1913-2002",
+   "fr": "Fichier des décès : Rachelle Georgette MEDIONI, 1913-2002"
+  },
+  "transcript": {
+   "he": "המרשם רושם: MEDIONI Rachelle Georgette, לידה: 10.10.1913, Oran. פטירה: 01.02.2002, Quincy-sous-Sénart.",
+   "en": "The file records: MEDIONI Rachelle Georgette, born 10.10.1913, Oran; died 01.02.2002, Quincy-sous-Sénart.",
+   "fr": "Le fichier porte : MEDIONI Rachelle Georgette, naissance 10.10.1913, Oran ; décès 01.02.2002, Quincy-sous-Sénart."
+  },
+  "note": {
+   "he": "העץ של Geni נותן ל-Eliaou Isaac ול-Élise בת בשם הזה בדיוק. בקובץ יש רק אחת, והיא נולדה באוראן תשעה חודשים אחרי נישואיהם. תעודת הלידה, אוראן 1913, תכריע.",
+   "en": "The Geni tree gives Eliaou Isaac and Élise a daughter of exactly this name. The file holds only one, born at Oran nine months after they married. Her birth record, Oran 1913, would settle it.",
+   "fr": "L’arbre de Geni donne à Eliaou Isaac et Élise une fille portant exactement ce nom. Le fichier n’en porte qu’une, née à Oran neuf mois après leur mariage. L’acte de naissance, Oran 1913, trancherait."
+  }
+ },
+ {
+  "id": "d314",
+  "kind": "death",
+  "conf": "likely",
+  "date": "2017-12-07",
+  "act": "323",
+  "place": {
+   "he": "Fontenay-sous-Bois",
+   "en": "Fontenay-sous-Bois",
+   "fr": "Fontenay-sous-Bois"
+  },
+  "repo": {
+   "he": "קובץ הפטירות של INSEE, דרך matchID",
+   "en": "The INSEE death file, read through matchID",
+   "fr": "Fichier des décès de l’INSEE, consulté par matchID"
+  },
+  "url": "https://deces.matchid.io/id/9qGBRK-QhGRu",
+  "how": {
+   "he": "הרשומה נקראה באתר matchID ב-1 בינואר 2027. זו רשומת מפתח בלי צילום של התעודה.",
+   "en": "The entry read on matchID, 1 January 2027. It is an index record with no picture of an act.",
+   "fr": "Fiche lue sur matchID le 1er janvier 2027. C’est une notice d’index, sans image d’acte."
+  },
+  "people": [
+   "eg1"
+  ],
+  "title": {
+   "he": "קובץ הפטירות: ‏Germaine MEDIONI, ‏1915-2017",
+   "en": "The death file: Germaine MEDIONI, 1915-2017",
+   "fr": "Fichier des décès : Germaine MEDIONI, 1915-2017"
+  },
+  "transcript": {
+   "he": "המרשם רושם: MEDIONI Germaine, לידה: 16.08.1915, Oran. פטירה: 07.12.2017, Fontenay-sous-Bois.",
+   "en": "The file records: MEDIONI Germaine, born 16.08.1915, Oran; died 07.12.2017, Fontenay-sous-Bois.",
+   "fr": "Le fichier porte : MEDIONI Germaine, naissance 16.08.1915, Oran ; décès 07.12.2017, Fontenay-sous-Bois."
+  },
+  "note": {
+   "he": "העץ של Geni נותן ל-Eliaou Isaac ול-Élise בת בשם Germaine, בלי תאריכים. זו ה-Germaine MEDIONI היחידה בקובץ שנולדה באוראן אחרי נישואיהם ב-1913; אחרת נולדה ב-Tlemcen ב-1913. השם נפוץ, ולכן הזיהוי סביר ואינו ודאי.",
+   "en": "The Geni tree gives Eliaou Isaac and Élise a daughter Germaine, with no dates. This is the only Germaine MEDIONI in the file born at Oran after they married in 1913; another was born at Tlemcen in 1913. The name is common, so the match is likely and not certain.",
+   "fr": "L’arbre de Geni donne à Eliaou Isaac et Élise une fille Germaine, sans dates. C’est la seule Germaine MEDIONI du fichier née à Oran après leur mariage de 1913 ; une autre est née à Tlemcen en 1913. Le nom est courant : l’identification est probable, non certaine."
+  }
+ },
+ {
+  "id": "d315",
+  "kind": "death",
+  "conf": "documented",
+  "date": "1990-01-25",
+  "act": "581",
+  "place": {
+   "he": "Nice",
+   "en": "Nice",
+   "fr": "Nice"
+  },
+  "repo": {
+   "he": "קובץ הפטירות של INSEE, דרך matchID",
+   "en": "The INSEE death file, read through matchID",
+   "fr": "Fichier des décès de l’INSEE, consulté par matchID"
+  },
+  "url": "https://deces.matchid.io/id/i93TEABkMv6w",
+  "how": {
+   "he": "הרשומה נקראה באתר matchID ב-1 בינואר 2027. זו רשומת מפתח בלי צילום של התעודה.",
+   "en": "The entry read on matchID, 1 January 2027. It is an index record with no picture of an act.",
+   "fr": "Fiche lue sur matchID le 1er janvier 2027. C’est une notice d’index, sans image d’acte."
+  },
+  "people": [
+   "jsl"
+  ],
+  "title": {
+   "he": "קובץ הפטירות: ‏Jacques SCHELOUCH, ‏1910-1990",
+   "en": "The death file: Jacques SCHELOUCH, 1910-1990",
+   "fr": "Fichier des décès : Jacques SCHELOUCH, 1910-1990"
+  },
+  "transcript": {
+   "he": "המרשם רושם: SCHELOUCH Jacques, לידה: 14.01.1910, Oran. פטירה: 25.01.1990, Nice.",
+   "en": "The file records: SCHELOUCH Jacques, born 14.01.1910, Oran; died 25.01.1990, Nice.",
+   "fr": "Le fichier porte : SCHELOUCH Jacques, naissance 14.01.1910, Oran ; décès 25.01.1990, Nice."
+  },
+  "note": {
+   "he": "הוא היחיד בשם הזה בקובץ, והשנים זהות לאלה שעץ ב-MyHeritage נותן לבעלה של Léa COHEN.",
+   "en": "He is the only one of that name in the file, and the years are those that a tree on MyHeritage gives Léa COHEN’s husband.",
+   "fr": "Il est le seul de ce nom dans le fichier, et les années sont celles qu’un arbre de MyHeritage donne au mari de Léa COHEN."
+  }
+ },
+ {
+  "id": "d316",
+  "kind": "death",
+  "conf": "likely",
+  "date": "2012-07-13",
+  "act": "421",
+  "place": {
+   "he": "פריז",
+   "en": "Paris",
+   "fr": "Paris"
+  },
+  "repo": {
+   "he": "קובץ הפטירות של INSEE, דרך matchID",
+   "en": "The INSEE death file, read through matchID",
+   "fr": "Fichier des décès de l’INSEE, consulté par matchID"
+  },
+  "url": "https://deces.matchid.io/id/a73MkO9YKy0a",
+  "how": {
+   "he": "הרשומה נקראה באתר matchID ב-1 בינואר 2027. זו רשומת מפתח בלי צילום של התעודה.",
+   "en": "The entry read on matchID, 1 January 2027. It is an index record with no picture of an act.",
+   "fr": "Fiche lue sur matchID le 1er janvier 2027. C’est une notice d’index, sans image d’acte."
+  },
+  "people": [
+   "nj2"
+  ],
+  "title": {
+   "he": "קובץ הפטירות: ‏Jacques Lucien MOUHA, ‏1924-2012",
+   "en": "The death file: Jacques Lucien MOUHA, 1924-2012",
+   "fr": "Fichier des décès : Jacques Lucien MOUHA, 1924-2012"
+  },
+  "transcript": {
+   "he": "המרשם רושם: MOUHA Jacques Lucien, לידה: 07.07.1924, Sidi Bel Abbes. פטירה: 13.07.2012, Paris.",
+   "en": "The file records: MOUHA Jacques Lucien, born 07.07.1924, Sidi Bel Abbes; died 13.07.2012, Paris.",
+   "fr": "Le fichier porte : MOUHA Jacques Lucien, naissance 07.07.1924, Sidi Bel Abbes ; décès 13.07.2012, Paris."
+  },
+  "note": {
+   "he": "שם המשפחה כתוב כאן בלי BEN. שני השמות הפרטיים, העיר והשנה מתאימים לבנם של Nessim ושל Maria Héléna, שנישאו ב-Sidi-Bel-Abbès ב-3 במאי 1924. תעודת הלידה תכריע.",
+   "en": "The surname is written here without BEN. Both first names, the town and the year fit the son of Nessim and Maria Héléna, who married at Sidi-Bel-Abbès on 3 May 1924. His birth record would settle it.",
+   "fr": "Le nom est écrit ici sans BEN. Les deux prénoms, la ville et l’année conviennent au fils de Nessim et de Maria Héléna, mariés à Sidi-Bel-Abbès le 3 mai 1924. L’acte de naissance trancherait."
+  }
+ },
+ {
+  "id": "d317",
+  "kind": "death",
+  "conf": "corroborated",
+  "date": "2019-10-05",
+  "act": "45",
+  "place": {
+   "he": "Carantec",
+   "en": "Carantec",
+   "fr": "Carantec"
+  },
+  "repo": {
+   "he": "קובץ הפטירות של INSEE, דרך matchID",
+   "en": "The INSEE death file, read through matchID",
+   "fr": "Fichier des décès de l’INSEE, consulté par matchID"
+  },
+  "url": "https://deces.matchid.io/id/2-HCgqr_8zAt",
+  "how": {
+   "he": "הרשומה נקראה באתר matchID ב-1 בינואר 2027. זו רשומת מפתח בלי צילום של התעודה.",
+   "en": "The entry read on matchID, 1 January 2027. It is an index record with no picture of an act.",
+   "fr": "Fiche lue sur matchID le 1er janvier 2027. C’est une notice d’index, sans image d’acte."
+  },
+  "people": [
+   "nl2"
+  ],
+  "title": {
+   "he": "קובץ הפטירות: ‏Lucienne Gabrielle BEN MOUHA, ‏1931-2019",
+   "en": "The death file: Lucienne Gabrielle BEN MOUHA, 1931-2019",
+   "fr": "Fichier des décès : Lucienne Gabrielle BEN MOUHA, 1931-2019"
+  },
+  "transcript": {
+   "he": "המרשם רושם: BEN MOUHA Lucienne Gabrielle, לידה: 17.02.1931, Oujda. פטירה: 05.10.2019, Carantec.",
+   "en": "The file records: BEN MOUHA Lucienne Gabrielle, born 17.02.1931, Oujda; died 05.10.2019, Carantec.",
+   "fr": "Le fichier porte : BEN MOUHA Lucienne Gabrielle, naissance 17.02.1931, Oujda ; décès 05.10.2019, Carantec."
+  },
+  "note": {
+   "he": "שלושה דברים נפגשים כאן: עץ של Filae נותן ל-Nessim בת בשם הזה, התיק הצבאי שלו אומר שגר ב-Oujda מ-1930, והוא נרשם בו כאב לשלושה בפברואר 1931, החודש שבו נולדה.",
+   "en": "Three things meet here: a Filae tree gives Nessim a daughter of this name, his army file says that he lived at Oujda from 1930, and it enters him as a father of three in February 1931, the month she was born.",
+   "fr": "Trois éléments se rejoignent : un arbre de Filae donne à Nessim une fille de ce nom, son dossier militaire le dit à Oujda depuis 1930, et il y est porté père de trois enfants en février 1931, le mois de cette naissance."
+  }
  }
 ];
 const PLACES=[
@@ -12439,6 +12847,9 @@ const PEOPLE=[
     "d282"
    ],
    [
+    "d309"
+   ],
+   [
     "d109"
    ],
    [
@@ -12477,7 +12888,8 @@ const PEOPLE=[
    "d143",
    "d151",
    "d230",
-   "d282"
+   "d282",
+   "d309"
   ],
   "res": [
    {
@@ -12504,7 +12916,7 @@ const PEOPLE=[
   "row": "g5",
   "gen": "g5",
   "name": "Eliaou MEDIONI",
-  "life": "1851–?",
+  "life": "1851–1919",
   "conf": "documented",
   "children": [
    "for",
@@ -12534,6 +12946,10 @@ const PEOPLE=[
     [
      "קשר",
      "אחיו של Samuel; הוא שרשם את Messaoud בעירייה"
+    ],
+    [
+     "פטירה",
+     "1919, אוראן, בגיל 68, לפי העץ של Adolphe TORDJMAN; עץ אחר נותן \"לפני 1920\". התעודה עוד לא נמצאה"
     ]
    ],
    "en": [
@@ -12548,6 +12964,10 @@ const PEOPLE=[
     [
      "Relation",
      "brother of Samuel; he registered Messaoud at the town hall"
+    ],
+    [
+     "Died",
+     "1919, Oran, aged 68, by Adolphe TORDJMAN’s tree; another gives \"before 1920\". The record has not been found yet"
     ]
    ],
    "fr": [
@@ -12562,6 +12982,10 @@ const PEOPLE=[
     [
      "Lien",
      "frère de Samuel ; c’est lui qui déclare Messaoud à la mairie"
+    ],
+    [
+     "Décès",
+     "1919, Oran, à 68 ans, d’après l’arbre d’Adolphe TORDJMAN ; un autre donne « avant 1920 ». L’acte n’a pas encore été trouvé"
     ]
    ]
   },
@@ -12618,6 +13042,9 @@ const PEOPLE=[
    ],
    [
     "d73"
+   ],
+   [
+    "d311"
    ],
    [
     "d114"
@@ -12697,7 +13124,8 @@ const PEOPLE=[
    "d219",
    "d231",
    "d232",
-   "d233"
+   "d233",
+   "d311"
   ],
   "res": [
    {
@@ -13013,6 +13441,9 @@ const PEOPLE=[
     "d235"
    ],
    [
+    "d309"
+   ],
+   [
     "d236"
    ],
    [
@@ -13045,7 +13476,8 @@ const PEOPLE=[
    "d280",
    "d281",
    "d285",
-   "d287"
+   "d287",
+   "d309"
   ],
   "ext": [
    [
@@ -15157,6 +15589,9 @@ const PEOPLE=[
     "d235"
    ],
    [
+    "d309"
+   ],
+   [
     "d131"
    ],
    [
@@ -15176,7 +15611,8 @@ const PEOPLE=[
    "d79",
    "d131",
    "d235",
-   "d285"
+   "d285",
+   "d309"
   ],
   "photo": "photos/georges-nehamia-portrait.jpg",
   "res": [
@@ -16734,30 +17170,55 @@ const PEOPLE=[
   "conf": "documented",
   "id": "jdm",
   "name": "Judas DARMON",
-  "life": "",
+  "life": "1876–?",
   "spouse": [
    "smh"
   ],
   "docs": [
-   "d49"
+   "d49",
+   "d309"
   ],
   "f": {
    "he": [
     [
+     "לידה",
+     "1876, לפי ארבעה עצים ב-MyHeritage; היום, המקום והוריו חסומים שם בתשלום"
+    ],
+    [
      "נישואין",
      "1 באפריל 1925, אוראן, עם Semha MEDIONI"
+    ],
+    [
+     "אחים ואחיות",
+     "Zara (Sarah) BIBAS, לבית DARMON, לפי אותם עצים"
     ]
    ],
    "en": [
     [
+     "Born",
+     "1876, by four trees on MyHeritage; the day, the place and his parents are behind its paywall"
+    ],
+    [
      "Married",
      "1 April 1925, Oran, to Semha MEDIONI"
+    ],
+    [
+     "Siblings",
+     "Zara (Sarah) BIBAS, née DARMON, by the same trees"
     ]
    ],
    "fr": [
     [
+     "Naissance",
+     "1876, d’après quatre arbres de MyHeritage ; le jour, le lieu et ses parents y sont payants"
+    ],
+    [
      "Mariage",
      "1er avril 1925, Oran, avec Semha MEDIONI"
+    ],
+    [
+     "Frères et sœurs",
+     "Zara (Sarah) BIBAS, née DARMON, d’après les mêmes arbres"
     ]
    ]
   },
@@ -16770,6 +17231,9 @@ const PEOPLE=[
    [
     "d49",
     ""
+   ],
+   [
+    "d309"
    ]
   ]
  },
@@ -16954,10 +17418,15 @@ const PEOPLE=[
    "d238",
    "d239",
    "d240",
-   "d242"
+   "d242",
+   "d309"
   ],
   "f": {
    "he": [
+    [
+     "לידה",
+     "3 בנובמבר 1889, Orihuela, ספרד, לפי תעודת הפטירה"
+    ],
     [
      "נישואין",
      "15 בינואר 1913, אוראן, עם Sultana MEDIONI"
@@ -16969,9 +17438,17 @@ const PEOPLE=[
     [
      "מקצוע",
      "שומר שדות ב-Valmy (1918)"
+    ],
+    [
+     "הורים",
+     "Francisco Javier BENYAYA ו-Trinidad SANTOS: תעודת הפטירה כותבת Francisco ו-Trinidad SANTOS, ועץ של Filae מוסיף את השם השני Javier"
     ]
    ],
    "en": [
+    [
+     "Born",
+     "3 November 1889, Orihuela, Spain, by his death record"
+    ],
     [
      "Married",
      "15 January 1913, Oran, to Sultana MEDIONI"
@@ -16983,9 +17460,17 @@ const PEOPLE=[
     [
      "Trade",
      "A rural policeman at Valmy (1918)"
+    ],
+    [
+     "Parents",
+     "Francisco Javier BENYAYA and Trinidad SANTOS: the death record writes Francisco and Trinidad SANTOS, and a Filae tree adds the second name Javier"
     ]
    ],
    "fr": [
+    [
+     "Naissance",
+     "3 novembre 1889, Orihuela, Espagne, d’après son acte de décès"
+    ],
     [
      "Mariage",
      "15 janvier 1913, Oran, avec Sultana MEDIONI"
@@ -16997,6 +17482,10 @@ const PEOPLE=[
     [
      "Métier",
      "Garde champêtre à Valmy (1918)"
+    ],
+    [
+     "Parents",
+     "Francisco Javier BENYAYA et Trinidad SANTOS : l’acte de décès écrit Francisco et Trinidad SANTOS, un arbre de Filae ajoute le second prénom Javier"
     ]
    ]
   },
@@ -17012,6 +17501,9 @@ const PEOPLE=[
    ],
    [
     "d238"
+   ],
+   [
+    "d309"
    ],
    [
     "d220"
@@ -18407,13 +18899,14 @@ const PEOPLE=[
   "conf": "documented",
   "id": "sal",
   "name": "Saada LASRY",
-  "life": "1877–?",
+  "life": "1877–1882",
   "parents": [
    "mkl",
    "zah"
   ],
   "docs": [
-   "d53"
+   "d53",
+   "d309"
   ],
   "f": {
    "he": [
@@ -18423,7 +18916,7 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "1882, לפי עץ של Adolphe TORDJMAN בלבד, באותה שנה שבה נפטרה אחותה Sadia"
+     "1882, לפי Geni ולפי העץ של Adolphe TORDJMAN, באותה שנה שבה נפטר אחיה Sadia"
     ]
    ],
    "en": [
@@ -18432,8 +18925,8 @@ const PEOPLE=[
      "30 November 1877, Misserghin"
     ],
     [
-     "Death",
-     "1882, by Adolphe TORDJMAN’s tree alone, the same year her sister Sadia died"
+     "Died",
+     "1882, by Geni and by Adolphe TORDJMAN’s tree, the same year as her brother Sadia"
     ]
    ],
    "fr": [
@@ -18443,7 +18936,7 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "1882, d’après le seul arbre d’Adolphe TORDJMAN, l’année même où mourut sa sœur Sadia"
+     "1882, d’après Geni et l’arbre d’Adolphe TORDJMAN, la même année que son frère Sadia"
     ]
    ]
   },
@@ -18456,6 +18949,9 @@ const PEOPLE=[
    [
     "d53",
     ""
+   ],
+   [
+    "d309"
    ]
   ],
   "spouse": []
@@ -18466,13 +18962,14 @@ const PEOPLE=[
   "conf": "documented",
   "id": "sdl",
   "name": "Sadia LASRY",
-  "life": "1880–?",
+  "life": "1880–1882",
   "parents": [
    "mkl",
    "zah"
   ],
   "docs": [
-   "d54"
+   "d54",
+   "d309"
   ],
   "f": {
    "he": [
@@ -18482,7 +18979,7 @@ const PEOPLE=[
     ],
     [
      "פטירה",
-     "1882, לפי עץ של pierrebenoliel בלבד"
+     "22 ביוני 1882, אוראן, בגיל שנתיים, לפי עץ של Filae; Geni ועץ נוסף נותנים את השנה"
     ]
    ],
    "en": [
@@ -18491,8 +18988,8 @@ const PEOPLE=[
      "11 March 1880, Misserghin"
     ],
     [
-     "Death",
-     "1882, by pierrebenoliel’s tree alone"
+     "Died",
+     "22 June 1882, Oran, aged two, by a Filae tree; Geni and another tree give the year"
     ]
    ],
    "fr": [
@@ -18502,7 +18999,7 @@ const PEOPLE=[
     ],
     [
      "Décès",
-     "1882, d’après le seul arbre de pierrebenoliel"
+     "22 juin 1882, Oran, à deux ans, d’après un arbre de Filae ; Geni et un autre arbre donnent l’année"
     ]
    ]
   },
@@ -18515,6 +19012,9 @@ const PEOPLE=[
    [
     "d54",
     ""
+   ],
+   [
+    "d309"
    ]
   ],
   "spouse": []
@@ -18531,7 +19031,8 @@ const PEOPLE=[
    "zah"
   ],
   "docs": [
-   "d54"
+   "d54",
+   "d309"
   ],
   "f": {
    "he": [
@@ -18546,6 +19047,10 @@ const PEOPLE=[
     [
      "נישואין",
      "עם Esther ATTIA, לפי עץ של pierrebenoliel"
+    ],
+    [
+     "גרסה אחרת",
+     "Geni נותן לו אישה בשם Marie ובן בשם David LASSERI, ואינו מזכיר את Esther ATTIA"
     ]
    ],
    "en": [
@@ -18560,6 +19065,10 @@ const PEOPLE=[
     [
      "Marriage",
      "to Esther ATTIA, by pierrebenoliel’s tree"
+    ],
+    [
+     "Another version",
+     "Geni gives him a wife named Marie and a son, David LASSERI, and does not mention Esther ATTIA"
     ]
    ],
    "fr": [
@@ -18574,6 +19083,10 @@ const PEOPLE=[
     [
      "Mariage",
      "avec Esther ATTIA, d’après l’arbre de pierrebenoliel"
+    ],
+    [
+     "Autre version",
+     "Geni lui donne une épouse nommée Marie et un fils, David LASSERI, sans mentionner Esther ATTIA"
     ]
    ]
   },
@@ -18586,6 +19099,9 @@ const PEOPLE=[
    [
     "d54",
     ""
+   ],
+   [
+    "d309"
    ]
   ],
   "spouse": []
@@ -18690,41 +19206,43 @@ const PEOPLE=[
   "conf": "documented",
   "id": "dvl",
   "name": "David LASRY",
-  "life": "1890–?",
+  "life": "1890–1891",
   "parents": [
    "mkl",
    "zah"
   ],
-  "docs": [],
+  "docs": [
+   "d309"
+  ],
   "f": {
    "he": [
     [
      "לידה",
-     "אוגוסט 1890, Misserghin"
+     "15 באוגוסט 1890, Misserghin; היום לפי Filae ו-Geni"
     ],
     [
      "פטירה",
-     "1891, לפי עץ של pierrebenoliel בלבד"
+     "25 באוגוסט 1891, אוראן, בגיל שנה, לפי העצים של Filae ושל Geni; עץ שלישי נותן רק את השנה"
     ]
    ],
    "en": [
     [
      "Born",
-     "August 1890, Misserghin"
+     "15 August 1890, Misserghin; the day by Filae and Geni"
     ],
     [
-     "Death",
-     "1891, by pierrebenoliel’s tree alone"
+     "Died",
+     "25 August 1891, Oran, aged one, by the trees on Filae and Geni; a third tree gives the year only"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "août 1890, Misserghin"
+     "15 août 1890, Misserghin ; le jour d’après Filae et Geni"
     ],
     [
      "Décès",
-     "1891, d’après le seul arbre de pierrebenoliel"
+     "25 août 1891, Oran, à un an, d’après les arbres de Filae et de Geni ; un troisième ne donne que l’année"
     ]
    ]
   },
@@ -18739,7 +19257,11 @@ const PEOPLE=[
     "https://recherche-bases-anom.culture.gouv.fr/rediffusion/search/view/ark:/61561/2f9c1802fcf7971943a29138e10657de"
    ]
   ],
-  "src": [],
+  "src": [
+   [
+    "d309"
+   ]
+  ],
   "spouse": []
  },
  {
@@ -19252,7 +19774,7 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Nessim BEN MOUHA",
-  "life": "1895–?",
+  "life": "1895–1977",
   "conf": "documented",
   "parents": [
    "ib",
@@ -19271,6 +19793,10 @@ const PEOPLE=[
     [
      "עיסוק",
      "עובד חנות, מנהל חשבונות (לפי תיקו הצבאי, 1917–1944)"
+    ],
+    [
+     "פטירה",
+     "15 ביוני 1977, Versailles, לפי שני עצים, ב-Geneanet וב-Filae. בקובץ הפטירות הצרפתי הוא לא נמצא"
     ]
    ],
    "en": [
@@ -19285,6 +19811,10 @@ const PEOPLE=[
     [
      "Occupation",
      "shop employee, accountant (by his army file, 1917–1944)"
+    ],
+    [
+     "Died",
+     "15 June 1977, Versailles, by two trees, on Geneanet and on Filae. He was not found in the French death file"
     ]
    ],
    "fr": [
@@ -19299,13 +19829,17 @@ const PEOPLE=[
     [
      "Profession",
      "employé de commerce, comptable (d’après son dossier militaire, 1917–1944)"
+    ],
+    [
+     "Décès",
+     "15 juin 1977, Versailles, d’après deux arbres, sur Geneanet et sur Filae. Il n’a pas été trouvé dans le fichier des décès"
     ]
    ]
   },
   "bio": {
-   "he": "אחיהם של Jacob ו-Raoul. ב-1917, שנה אחרי מותו של Jacob, התנדב לצבא עד תום המלחמה ושירת בארטילריה הכבדה. ב-1924 נישא ב-Sidi-Bel-Abbès ל-Maria Héléna GARCIA.\nמ-1930 גר ב-Oujda שבמרוקו, ובפברואר 1931 היה אב לשלושה. שמות הילדים עדיין לא ידועים.",
-   "en": "Brother of Jacob and Raoul. In 1917, a year after Jacob’s death, he volunteered for the length of the war and served in the heavy artillery. In 1924 he married Maria Héléna GARCIA at Sidi-Bel-Abbès.\nFrom 1930 he lived at Oujda in Morocco, and in February 1931 he was a father of three. The children’s names are not yet known.",
-   "fr": "Frère de Jacob et de Raoul. En 1917, un an après la mort de Jacob, il s’engage pour la durée de la guerre et sert dans l’artillerie lourde. En 1924, il épouse Maria Héléna GARCIA à Sidi-Bel-Abbès.\nÀ partir de 1930, il vit à Oujda, au Maroc ; en février 1931, il est père de trois enfants, dont les prénoms ne sont pas encore connus."
+   "he": "אחיהם של Jacob ו-Raoul. ב-1917, שנה אחרי מותו של Jacob, התנדב לצבא עד תום המלחמה ושירת בארטילריה הכבדה. ב-1924 נישא ב-Sidi-Bel-Abbès ל-Maria Héléna GARCIA.\nמ-1930 גר ב-Oujda שבמרוקו, ובפברואר 1931 היה אב לשלושה. הצעירה, Lucienne Gabrielle, נולדה שם ב-17 באותו חודש, והאח Jacques Lucien נולד ב-1924.",
+   "en": "Brother of Jacob and Raoul. In 1917, a year after Jacob’s death, he volunteered for the length of the war and served in the heavy artillery. In 1924 he married Maria Héléna GARCIA at Sidi-Bel-Abbès.\nFrom 1930 he lived at Oujda in Morocco, and in February 1931 he was a father of three. The youngest, Lucienne Gabrielle, was born there on the 17th of that month; her brother Jacques Lucien was born in 1924.",
+   "fr": "Frère de Jacob et de Raoul. En 1917, un an après la mort de Jacob, il s’engage pour la durée de la guerre et sert dans l’artillerie lourde. En 1924, il épouse Maria Héléna GARCIA à Sidi-Bel-Abbès.\nÀ partir de 1930, il vit à Oujda, au Maroc ; en février 1931, il est père de trois enfants. La plus jeune, Lucienne Gabrielle, y est née le 17 de ce mois ; son frère Jacques Lucien est né en 1924."
   },
   "src": [
    [
@@ -19314,6 +19848,9 @@ const PEOPLE=[
    [
     "d59",
     ""
+   ],
+   [
+    "d309"
    ]
   ],
   "ext": [
@@ -19324,7 +19861,8 @@ const PEOPLE=[
   ],
   "docs": [
    "d25",
-   "d59"
+   "d59",
+   "d309"
   ],
   "spouse": [
    "mhg"
@@ -19357,6 +19895,11 @@ const PEOPLE=[
      "fr": "Oujda"
     }
    }
+  ],
+  "children": [
+   "nj2",
+   "nl2",
+   "nsa"
   ]
  },
  {
@@ -19365,43 +19908,100 @@ const PEOPLE=[
   "conf": "documented",
   "id": "mhg",
   "name": "Maria Héléna GARCIA",
-  "life": "",
+  "life": "1901–1981",
   "spouse": [
    "nib"
   ],
   "docs": [
-   "d25"
+   "d25",
+   "d309"
   ],
   "f": {
    "he": [
     [
+     "לידה",
+     "4 בדצמבר 1901, Boukanéfis"
+    ],
+    [
      "נישואין",
      "3 במאי 1924, Sidi-Bel-Abbès, עם Nessim BEN MOUHA"
+    ],
+    [
+     "פטירה",
+     "7 ביולי 1981, La Verrière שב-Yvelines"
+    ],
+    [
+     "הורים",
+     "Ismaël Antonio GARCIA ו-Maria Antonia GONZALES"
+    ],
+    [
+     "מניין זה",
+     "התאריכים וההורים: עץ של Filae, שנקרא דרך MyHeritage; אין עדיין תעודה. בקובץ הפטירות הצרפתי היא לא נמצאה"
     ]
    ],
    "en": [
     [
+     "Born",
+     "4 December 1901, Boukanéfis"
+    ],
+    [
      "Married",
      "3 May 1924, Sidi-Bel-Abbès, to Nessim BEN MOUHA"
+    ],
+    [
+     "Died",
+     "7 July 1981, La Verrière (Yvelines)"
+    ],
+    [
+     "Parents",
+     "Ismaël Antonio GARCIA and Maria Antonia GONZALES"
+    ],
+    [
+     "Where this comes from",
+     "The dates and the parents: a Filae tree, read through MyHeritage; no record yet. She was not found in the French death file"
     ]
    ],
    "fr": [
     [
+     "Naissance",
+     "4 décembre 1901, Boukanéfis"
+    ],
+    [
      "Mariage",
      "3 mai 1924, Sidi-Bel-Abbès, avec Nessim BEN MOUHA"
+    ],
+    [
+     "Décès",
+     "7 juillet 1981, La Verrière (Yvelines)"
+    ],
+    [
+     "Parents",
+     "Ismaël Antonio GARCIA et Maria Antonia GONZALES"
+    ],
+    [
+     "D’où cela vient",
+     "Les dates et les parents : un arbre de Filae, lu par MyHeritage ; pas encore d’acte. Elle n’a pas été trouvée dans le fichier des décès"
     ]
    ]
   },
   "bio": {
-   "he": "ידועה מהערת הנישואין בשולי תעודת הלידה של Nessim. לפי תיקו הצבאי היו לו שלושה ילדים ב-1931.",
-   "en": "Known from the marriage note in the margin of Nessim’s birth record. According to his military file he had three children in 1931.",
-   "fr": "Connue par la mention de mariage en marge de l’acte de naissance de Nessim. D’après son registre matricule, il avait trois enfants en 1931."
+   "he": "ידועה מהערת הנישואין בשולי תעודת הלידה של Nessim. לפי עץ של Filae נולדה ב-Boukanéfis, הכפר שבו גרו אז הוריו של Nessim. נולדו להם שלושה ילדים, כפי שכתוב גם בתיקו הצבאי.",
+   "en": "Known from the marriage note in the margin of Nessim’s birth record. By a Filae tree she was born at Boukanéfis, the village where Nessim’s parents were living. They had three children, as his military file also says.",
+   "fr": "Connue par la mention de mariage en marge de l’acte de naissance de Nessim. D’après un arbre de Filae, elle est née à Boukanéfis, le village où vivaient les parents de Nessim. Ils ont eu trois enfants, comme le dit aussi son dossier militaire."
   },
   "src": [
    [
     "d25",
     ""
+   ],
+   [
+    "d309"
    ]
+  ],
+  "children": [
+   "nj2",
+   "nl2",
+   "nsa"
   ]
  },
  {
@@ -19623,6 +20223,9 @@ const PEOPLE=[
     "d36"
    ],
    [
+    "d309"
+   ],
+   [
     "d158"
    ],
    [
@@ -19718,6 +20321,7 @@ const PEOPLE=[
    "d157",
    "d158",
    "d223",
+   "d309",
    "d282",
    "d13"
   ],
@@ -20070,6 +20674,9 @@ const PEOPLE=[
     "d233"
    ],
    [
+    "d311"
+   ],
+   [
     "d114"
    ],
    [
@@ -20127,18 +20734,30 @@ const PEOPLE=[
     [
      "הערה",
      "נכחה בנישואי בתה ב-1898"
+    ],
+    [
+     "פטירה",
+     "1920, לפי העץ של David GORDON בלבד"
     ]
    ],
    "en": [
     [
      "Note",
      "attended her daughter’s marriage in 1898"
+    ],
+    [
+     "Died",
+     "1920, by David GORDON’s tree alone"
     ]
    ],
    "fr": [
     [
      "Note",
      "présente au mariage de sa fille en 1898"
+    ],
+    [
+     "Décès",
+     "1920, d’après le seul arbre de David GORDON"
     ]
    ]
   },
@@ -20170,7 +20789,8 @@ const PEOPLE=[
    "d219",
    "d231",
    "d232",
-   "d233"
+   "d233",
+   "d311"
   ],
   "res": [
    {
@@ -20622,6 +21242,9 @@ const PEOPLE=[
     "d182"
    ],
    [
+    "d309"
+   ],
+   [
     "d143"
    ],
    [
@@ -20678,19 +21301,24 @@ const PEOPLE=[
    ]
   },
   "bio": {
-   "he": "בנם של Eliaou ו-Rachel. נישא באוראן לאישה ממשפחת BENHAMOU.",
-   "en": "Son of Eliaou and Rachel. He married a woman of the BENHAMOU family at Oran.",
-   "fr": "Fils d’Eliaou et de Rachel. Il épouse à Oran une femme de la famille BENHAMOU."
+   "he": "בנם של Eliaou ו-Rachel. נישא באוראן ל-Élise BEN HAMMOU, ונולדו להם לפחות שתי בנות, Rachelle Georgette ו-Germaine.",
+   "en": "Son of Eliaou and Rachel. He married Élise BEN HAMMOU at Oran, and they had at least two daughters, Rachelle Georgette and Germaine.",
+   "fr": "Fils d’Eliaou et de Rachel. Il épouse à Oran Élise BEN HAMMOU, dont il a au moins deux filles, Rachelle Georgette et Germaine."
   },
   "docs": [
    "d21",
    "d67",
    "d143",
    "d182",
-   "d219"
+   "d219",
+   "d309"
   ],
   "spouse": [
    "ebh"
+  ],
+  "children": [
+   "er1",
+   "eg1"
   ]
  },
  {
@@ -20768,6 +21396,13 @@ const PEOPLE=[
   ],
   "spouse": [
    "tac"
+  ],
+  "children": [
+   "ta1",
+   "ta2",
+   "ta3",
+   "ta4",
+   "ta5"
   ]
  },
  {
@@ -22339,15 +22974,19 @@ const PEOPLE=[
   "row": "gp",
   "gen": "gp",
   "name": "Esther COHEN",
-  "life": "1910–?",
+  "life": "1910–1911",
   "conf": "documented",
   "src": [
    [
     "d43"
+   ],
+   [
+    "d309"
    ]
   ],
   "docs": [
-   "d43"
+   "d43",
+   "d309"
   ],
   "ext": [],
   "f": {
@@ -22355,18 +22994,30 @@ const PEOPLE=[
     [
      "לידה",
      "15 במאי 1910, Misserghin"
+    ],
+    [
+     "פטירה",
+     "1911, לפי עץ אחד ב-MyHeritage; לא נמצאה עדיין תעודה"
     ]
    ],
    "en": [
     [
      "Born",
      "15 May 1910, Misserghin"
+    ],
+    [
+     "Died",
+     "1911, by one tree on MyHeritage; no record found yet"
     ]
    ],
    "fr": [
     [
      "Naissance",
      "15 mai 1910, Misserghin"
+    ],
+    [
+     "Décès",
+     "1911, d’après un seul arbre de MyHeritage ; pas encore d’acte"
     ]
    ]
   },
@@ -22386,15 +23037,19 @@ const PEOPLE=[
   "row": "gp",
   "gen": "gp",
   "name": "Elie COHEN",
-  "life": "1911–?",
+  "life": "1911",
   "conf": "documented",
   "src": [
    [
     "d44"
+   ],
+   [
+    "d309"
    ]
   ],
   "docs": [
-   "d44"
+   "d44",
+   "d309"
   ],
   "ext": [],
   "f": {
@@ -22402,18 +23057,30 @@ const PEOPLE=[
     [
      "לידה",
      "23 באוקטובר 1911, Misserghin"
+    ],
+    [
+     "פטירה",
+     "1911, שנת לידתו, לפי עץ אחד ב-MyHeritage; לא נמצאה עדיין תעודה"
     ]
    ],
    "en": [
     [
      "Born",
      "23 October 1911, Misserghin"
+    ],
+    [
+     "Died",
+     "1911, the year of his birth, by one tree on MyHeritage; no record found yet"
     ]
    ],
    "fr": [
     [
      "Naissance",
      "23 octobre 1911, Misserghin"
+    ],
+    [
+     "Décès",
+     "1911, l’année de sa naissance, d’après un seul arbre de MyHeritage ; pas encore d’acte"
     ]
    ]
   },
@@ -22494,21 +23161,68 @@ const PEOPLE=[
   "row": "gp",
   "gen": "gp",
   "name": "Jacques SCHELOUCH",
-  "life": "",
+  "life": "1910–1990",
   "conf": "documented",
   "src": [
    [
     "d45"
+   ],
+   [
+    "d315"
+   ],
+   [
+    "d309"
    ]
   ],
   "docs": [
-   "d45"
+   "d45",
+   "d315",
+   "d309"
   ],
   "ext": [],
   "f": {
-   "he": [],
-   "en": [],
-   "fr": []
+   "he": [
+    [
+     "לידה",
+     "14 בינואר 1910, אוראן"
+    ],
+    [
+     "פטירה",
+     "25 בינואר 1990, Nice, תעודה 581"
+    ],
+    [
+     "מניין זה",
+     "קובץ הפטירות, שבו הוא היחיד בשם הזה, ועץ ב-MyHeritage שנותן את אותן שנים לבעלה של Léa COHEN"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "14 January 1910, Oran"
+    ],
+    [
+     "Died",
+     "25 January 1990, Nice, act 581"
+    ],
+    [
+     "Where this comes from",
+     "The death file, where he is the only one of that name, and a tree on MyHeritage that gives the same years to Léa COHEN’s husband"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "14 janvier 1910, Oran"
+    ],
+    [
+     "Décès",
+     "25 janvier 1990, Nice, acte 581"
+    ],
+    [
+     "D’où cela vient",
+     "Le fichier des décès, où il est le seul de ce nom, et un arbre de MyHeritage qui donne les mêmes années au mari de Léa COHEN"
+    ]
+   ]
   },
   "bio": {
    "he": "נישא ל-Léa COHEN ב-Misserghin ב-1934.",
@@ -24339,7 +25053,8 @@ const PEOPLE=[
    "d194",
    "d195",
    "d196",
-   "d197"
+   "d197",
+   "d309"
   ],
   "src": [
    [
@@ -24385,6 +25100,9 @@ const PEOPLE=[
     "d197"
    ],
    [
+    "d309"
+   ],
+   [
     "d106"
    ],
    [
@@ -24409,6 +25127,10 @@ const PEOPLE=[
     [
      "אחיה",
      "Moïse BEN SAÏD, סוחר, בן 34 ב-1874, שהיה עד בחתונתה"
+    ],
+    [
+     "אחים ואחיות",
+     "Dona ו-Aaron BEN SAÏD, לפי עץ של Filae"
     ]
    ],
    "en": [
@@ -24427,6 +25149,10 @@ const PEOPLE=[
     [
      "Her brother",
      "Moïse BEN SAÏD, a merchant, 34 in 1874, who was a witness at her wedding"
+    ],
+    [
+     "Siblings",
+     "Dona and Aaron BEN SAÏD, by a Filae tree"
     ]
    ],
    "fr": [
@@ -24445,6 +25171,10 @@ const PEOPLE=[
     [
      "Son frère",
      "Moïse BEN SAÏD, commerçant, 34 ans en 1874, témoin à son mariage"
+    ],
+    [
+     "Frères et sœurs",
+     "Dona et Aaron BEN SAÏD, d’après un arbre de Filae"
     ]
    ]
   },
@@ -24972,7 +25702,8 @@ const PEOPLE=[
    "d107",
    "d186",
    "d289",
-   "d300"
+   "d300",
+   "d309"
   ],
   "src": [
    [
@@ -24980,6 +25711,9 @@ const PEOPLE=[
    ],
    [
     "d186"
+   ],
+   [
+    "d309"
    ],
    [
     "d289"
@@ -24998,6 +25732,14 @@ const PEOPLE=[
     [
      "פטירה",
      "5 ביולי 1959, Frenda, לפי שולי תעודת הלידה"
+    ],
+    [
+     "שם נוסף",
+     "Jules, לפי Geni ולפי כמה עצים ב-MyHeritage"
+    ],
+    [
+     "גרסה אחרת",
+     "Geni מוסיף בן תשיעי, Alfred; אין לו עדיין מקור אחר"
     ]
    ],
    "en": [
@@ -25008,6 +25750,14 @@ const PEOPLE=[
     [
      "Died",
      "5 July 1959, Frenda, by the margin of his birth record"
+    ],
+    [
+     "Another first name",
+     "Jules, by Geni and several trees on MyHeritage"
+    ],
+    [
+     "Another version",
+     "Geni adds a ninth child, Alfred, for whom there is no other source yet"
     ]
    ],
    "fr": [
@@ -25018,6 +25768,14 @@ const PEOPLE=[
     [
      "Décès",
      "5 juillet 1959, Frenda, d’après la marge de son acte de naissance"
+    ],
+    [
+     "Autre prénom",
+     "Jules, d’après Geni et plusieurs arbres de MyHeritage"
+    ],
+    [
+     "Autre version",
+     "Geni ajoute un neuvième enfant, Alfred, sans autre source à ce jour"
     ]
    ]
   },
@@ -26433,6 +27191,9 @@ const PEOPLE=[
     "d143"
    ],
    [
+    "d310"
+   ],
+   [
     "d173"
    ]
   ],
@@ -26455,6 +27216,10 @@ const PEOPLE=[
     [
      "נישואין",
      "30 ביוני 1920 באוראן, ל-Elie BENHAMOU, לפי שולי תעודת הלידה"
+    ],
+    [
+     "בעיתון",
+     "ב-L’Écho d’Oran מ-20 ביוני 1920, עשרה ימים לפני החתונה: \"Elie Benhamou, commerçant et Esther Beddoh\""
     ]
    ],
    "en": [
@@ -26469,6 +27234,10 @@ const PEOPLE=[
     [
      "Married",
      "30 June 1920 at Oran, to Elie BENHAMOU, by the margin of her birth record"
+    ],
+    [
+     "In the newspaper",
+     "In L’Écho d’Oran of 20 June 1920, ten days before the wedding: \"Elie Benhamou, commerçant et Esther Beddoh\""
     ]
    ],
    "fr": [
@@ -26483,6 +27252,10 @@ const PEOPLE=[
     [
      "Mariage",
      "30 juin 1920 à Oran, avec Elie BENHAMOU, d’après la marge de son acte de naissance"
+    ],
+    [
+     "Dans la presse",
+     "Dans L’Écho d’Oran du 20 juin 1920, dix jours avant le mariage : « Elie Benhamou, commerçant et Esther Beddoh »"
     ]
    ]
   },
@@ -26492,7 +27265,8 @@ const PEOPLE=[
    "fr": "Fille de Hanna MEDIONI et de Salomon BEDDOH. Son acte de naissance à Oran nomme ses parents, et la marge porte son mariage avec Elie BENHAMOU en 1920."
   },
   "docs": [
-   "d173"
+   "d173",
+   "d310"
   ],
   "res": [
    {
@@ -26563,11 +27337,14 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Sultana ACHACH",
-  "life": "",
+  "life": "1898–?",
   "conf": "likely",
   "src": [
    [
     "d143"
+   ],
+   [
+    "d309"
    ]
   ],
   "ext": [],
@@ -26578,20 +27355,44 @@ const PEOPLE=[
   "f": {
    "he": [
     [
+     "לידה",
+     "1898, לפי שני עצים ב-MyHeritage; היום, המקום והוריה חסומים שם בתשלום"
+    ],
+    [
      "נישואין",
      "אשתו של Israël MEDIONI"
+    ],
+    [
+     "אחים ואחיות",
+     "Salomon ACHACH"
     ]
    ],
    "en": [
     [
+     "Born",
+     "1898, by two trees on MyHeritage; the day, the place and her parents are behind its paywall"
+    ],
+    [
      "Married",
      "Wife of Israël MEDIONI"
+    ],
+    [
+     "Siblings",
+     "Salomon ACHACH"
     ]
    ],
    "fr": [
     [
+     "Naissance",
+     "1898, d’après deux arbres de MyHeritage ; le jour, le lieu et ses parents y sont payants"
+    ],
+    [
      "Mariage",
      "Épouse d’Israël MEDIONI"
+    ],
+    [
+     "Frères et sœurs",
+     "Salomon ACHACH"
     ]
    ]
   },
@@ -26601,18 +27402,23 @@ const PEOPLE=[
    "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
   },
   "children": [],
-  "docs": []
+  "docs": [
+   "d309"
+  ]
  },
  {
   "id": "mrs",
   "row": "gg",
   "gen": "gg",
   "name": "Maria Remedios SANCHEZ",
-  "life": "",
+  "life": "1905–?",
   "conf": "likely",
   "src": [
    [
     "d143"
+   ],
+   [
+    "d309"
    ]
   ],
   "ext": [],
@@ -26623,17 +27429,29 @@ const PEOPLE=[
   "f": {
    "he": [
     [
+     "לידה",
+     "1905, לפי עץ אחד ב-MyHeritage; היום והמקום חסומים שם בתשלום"
+    ],
+    [
      "נישואין",
      "אשתו של Joseph MEDIONI"
     ]
    ],
    "en": [
     [
+     "Born",
+     "1905, by one tree on MyHeritage; the day and the place are behind its paywall"
+    ],
+    [
      "Married",
      "Wife of Joseph MEDIONI"
     ]
    ],
    "fr": [
+    [
+     "Naissance",
+     "1905, d’après un arbre de MyHeritage ; le jour et le lieu y sont payants"
+    ],
     [
      "Mariage",
      "Épouse de Joseph MEDIONI"
@@ -26646,27 +27464,110 @@ const PEOPLE=[
    "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
   },
   "children": [],
-  "docs": []
+  "docs": [
+   "d309"
+  ]
  },
  {
   "id": "mpb",
   "row": "gg",
   "gen": "gg",
   "name": "Messaoud Prosper BEDOUCK",
-  "life": "",
+  "life": "1881–1927",
   "conf": "likely",
   "f": {
-   "he": [],
-   "en": [],
-   "fr": []
+   "he": [
+    [
+     "לידה",
+     "6 ביוני 1881, אוראן"
+    ],
+    [
+     "פטירה",
+     "20 בפברואר 1927, אוראן"
+    ],
+    [
+     "הורים",
+     "Moïse BEDOUCK ו-Zora SAYAC"
+    ],
+    [
+     "אחים ואחיות",
+     "Fredj, Kamra ו-Meriem"
+    ],
+    [
+     "אישה נוספת",
+     "Zara AYACHE, לפי Geni בלבד"
+    ],
+    [
+     "מניין זה",
+     "העצים של Geni ושל Filae, שנקראו דרך MyHeritage ומסכימים על הלידה ועל ההורים; אין עדיין תעודה"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "6 June 1881, Oran"
+    ],
+    [
+     "Died",
+     "20 February 1927, Oran"
+    ],
+    [
+     "Parents",
+     "Moïse BEDOUCK and Zora SAYAC"
+    ],
+    [
+     "Siblings",
+     "Fredj, Kamra and Meriem"
+    ],
+    [
+     "Another wife",
+     "Zara AYACHE, by Geni alone"
+    ],
+    [
+     "Where this comes from",
+     "The trees on Geni and on Filae, read through MyHeritage, which agree on the birth and the parents; no record yet"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "6 juin 1881, Oran"
+    ],
+    [
+     "Décès",
+     "20 février 1927, Oran"
+    ],
+    [
+     "Parents",
+     "Moïse BEDOUCK et Zora SAYAC"
+    ],
+    [
+     "Frères et sœurs",
+     "Fredj, Kamra et Meriem"
+    ],
+    [
+     "Autre épouse",
+     "Zara AYACHE, d’après Geni seul"
+    ],
+    [
+     "D’où cela vient",
+     "Les arbres de Geni et de Filae, lus par MyHeritage, qui s’accordent sur la naissance et les parents ; pas encore d’acte"
+    ]
+   ]
   },
   "bio": {
-   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
-   "en": "Details of people who may be alive are not shown.",
-   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+   "he": "בעלה של Esther MEDIONI, ילידת 1881. שם אמו, SAYAC, הוא גם שם הנעורים של סבתה של Esther, אבל שום מקור אינו קושר בין השתיים.",
+   "en": "The husband of Esther MEDIONI, born 1881. His mother’s name, SAYAC, is also the maiden name of Esther’s grandmother, but no source ties the two women together.",
+   "fr": "Mari d’Esther MEDIONI, née en 1881. Le nom de sa mère, SAYAC, est aussi le nom de jeune fille de la grand-mère d’Esther, mais aucune source ne relie les deux femmes."
   },
-  "docs": [],
-  "src": [],
+  "docs": [
+   "d309"
+  ],
+  "src": [
+   [
+    "d309"
+   ]
+  ],
   "parents": [],
   "spouse": [
    "ee1"
@@ -26677,7 +27578,7 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Élise BEN HAMMOU",
-  "life": "1894–?",
+  "life": "1894–1994",
   "conf": "documented",
   "src": [
    [
@@ -26685,6 +27586,12 @@ const PEOPLE=[
    ],
    [
     "d219"
+   ],
+   [
+    "d312"
+   ],
+   [
+    "d309"
    ]
   ],
   "ext": [],
@@ -26704,6 +27611,14 @@ const PEOPLE=[
     [
      "נישואין",
      "אשתו של Eliaou Isaac MEDIONI"
+    ],
+    [
+     "פטירה",
+     "18 בדצמבר 1994, פריז, רובע 18, בגיל מאה, תעודה 2070"
+    ],
+    [
+     "אחים ואחיות",
+     "Zarhi, Jacob ו-Julie, לפי העץ של Geni"
     ]
    ],
    "en": [
@@ -26714,6 +27629,14 @@ const PEOPLE=[
     [
      "Married",
      "Wife of Eliaou Isaac MEDIONI"
+    ],
+    [
+     "Died",
+     "18 December 1994, Paris 18th, aged one hundred, act 2070"
+    ],
+    [
+     "Siblings",
+     "Zarhi, Jacob and Julie, by the Geni tree"
     ]
    ],
    "fr": [
@@ -26724,16 +27647,30 @@ const PEOPLE=[
     [
      "Mariage",
      "Épouse d’Eliaou Isaac MEDIONI"
+    ],
+    [
+     "Décès",
+     "18 décembre 1994, Paris 18e, à cent ans, acte 2070"
+    ],
+    [
+     "Frères et sœurs",
+     "Zarhi, Jacob et Julie, d’après l’arbre de Geni"
     ]
    ]
   },
   "bio": {
-   "he": "אשתו של Eliaou Isaac MEDIONI. הם נישאו באוראן ב-8 בינואר 1913, והוריה היו נוכחים.",
-   "en": "The wife of Eliaou Isaac MEDIONI. They married at Oran on 8 January 1913, with her parents present.",
-   "fr": "Épouse d’Eliaou Isaac MEDIONI. Ils se sont mariés à Oran le 8 janvier 1913, en présence de ses parents à elle."
+   "he": "אשתו של Eliaou Isaac MEDIONI. הם נישאו באוראן ב-8 בינואר 1913, והוריה נכחו. היא חיה אחריו חמישים ושש שנים ונפטרה בפריז בגיל מאה.",
+   "en": "The wife of Eliaou Isaac MEDIONI. They married at Oran on 8 January 1913, with her parents present. She outlived him by fifty-six years and died in Paris aged one hundred.",
+   "fr": "Épouse d’Eliaou Isaac MEDIONI. Ils se marient à Oran le 8 janvier 1913, en présence de ses parents. Elle lui survit cinquante-six ans et meurt à Paris à cent ans."
   },
   "docs": [
-   "d219"
+   "d219",
+   "d312",
+   "d309"
+  ],
+  "children": [
+   "er1",
+   "eg1"
   ]
  },
  {
@@ -26741,11 +27678,14 @@ const PEOPLE=[
   "row": "gg",
   "gen": "gg",
   "name": "Thamar ACHOUR",
-  "life": "",
+  "life": "1899–?",
   "conf": "likely",
   "src": [
    [
     "d143"
+   ],
+   [
+    "d309"
    ]
   ],
   "ext": [],
@@ -26756,29 +27696,86 @@ const PEOPLE=[
   "f": {
    "he": [
     [
+     "לידה",
+     "5 בספטמבר 1899, אוראן"
+    ],
+    [
      "נישואין",
      "אשתו של Abraham MEDIONI, יליד 1894"
+    ],
+    [
+     "הורים",
+     "Moïse ACHOUR ו-Esther ROUIMI"
+    ],
+    [
+     "אחים ואחיות",
+     "Émilie, Édouard, Semha, René Maklouf ו-Joseph"
+    ],
+    [
+     "מניין זה",
+     "העץ של Geni, שנקרא דרך MyHeritage; אין עדיין תעודה"
     ]
    ],
    "en": [
     [
+     "Born",
+     "5 September 1899, Oran"
+    ],
+    [
      "Married",
      "Wife of Abraham MEDIONI, born 1894"
+    ],
+    [
+     "Parents",
+     "Moïse ACHOUR and Esther ROUIMI"
+    ],
+    [
+     "Siblings",
+     "Émilie, Édouard, Semha, René Maklouf and Joseph"
+    ],
+    [
+     "Where this comes from",
+     "the Geni tree, read through MyHeritage; no record yet"
     ]
    ],
    "fr": [
     [
+     "Naissance",
+     "5 septembre 1899, Oran"
+    ],
+    [
      "Mariage",
      "Épouse d’Abraham MEDIONI, né en 1894"
+    ],
+    [
+     "Parents",
+     "Moïse ACHOUR et Esther ROUIMI"
+    ],
+    [
+     "Frères et sœurs",
+     "Émilie, Édouard, Semha, René Maklouf et Joseph"
+    ],
+    [
+     "D’où cela vient",
+     "l’arbre de Geni, lu par MyHeritage ; pas encore d’acte"
     ]
    ]
   },
   "bio": {
-   "he": "הפרטים כאן באים מעצים של אחרים, דרך ההתאמות ב-MyHeritage, ועוד לא נבדקו מול תעודה.",
-   "en": "What is known comes from other people’s trees, through the matches on MyHeritage, and has not yet been checked against a record.",
-   "fr": "Ce que l’on sait vient d’arbres tenus par d’autres, via les correspondances de MyHeritage, et n’a pas encore été vérifié sur un acte."
+   "he": "אשתו של Abraham MEDIONI, בת למשפחת ACHOUR מאוראן. לפי העץ של Geni נולדו להם שישה ילדים.",
+   "en": "The wife of Abraham MEDIONI, from an ACHOUR family of Oran. By the Geni tree they had six children.",
+   "fr": "Épouse d’Abraham MEDIONI, d’une famille ACHOUR d’Oran. D’après l’arbre de Geni, ils ont eu six enfants."
   },
-  "docs": []
+  "docs": [
+   "d309"
+  ],
+  "children": [
+   "ta1",
+   "ta2",
+   "ta3",
+   "ta4",
+   "ta5"
+  ]
  },
  {
   "id": "emm",
@@ -26931,6 +27928,9 @@ const PEOPLE=[
   "src": [
    [
     "d145"
+   ],
+   [
+    "d309"
    ]
   ],
   "ext": [],
@@ -26943,7 +27943,7 @@ const PEOPLE=[
    "he": [
     [
      "לידה",
-     "1882"
+     "14 בספטמבר 1882, אוראן, לפי עץ של Filae; העיר שונה מזו שרשמנו קודם, Misserghin"
     ],
     [
      "נישואין",
@@ -26956,12 +27956,16 @@ const PEOPLE=[
     [
      "נישואין שני",
      "1914, עם Kamra ISRAËL, לפי שלושה עצים; עץ אחר נותן אישה ראשונה בשם Mouna או Sultana LASRY ב-1907"
+    ],
+    [
+     "גרסה אחרת",
+     "Filae ו-Geni כותבים את שם האישה הראשונה Nouna LASSERI"
     ]
    ],
    "en": [
     [
      "Born",
-     "1882"
+     "14 September 1882, Oran, by a Filae tree; the town differs from Misserghin, which stood here before"
     ],
     [
      "Married",
@@ -26974,12 +27978,16 @@ const PEOPLE=[
     [
      "Second marriage",
      "1914, to Kamra ISRAËL, by three trees; another tree gives a first wife, Mouna or Sultana LASRY, in 1907"
+    ],
+    [
+     "Another version",
+     "Filae and Geni write the first wife’s name Nouna LASSERI"
     ]
    ],
    "fr": [
     [
      "Naissance",
-     "1882"
+     "14 septembre 1882, Oran, d’après un arbre de Filae ; la ville diffère de Misserghin, donnée jusqu’ici"
     ],
     [
      "Mariage",
@@ -26992,15 +28000,21 @@ const PEOPLE=[
     [
      "Second mariage",
      "1914, avec Kamra ISRAËL, d’après trois arbres ; un autre arbre donne une première épouse, Mouna ou Sultana LASRY, en 1907"
+    ],
+    [
+     "Autre version",
+     "Filae et Geni écrivent le nom de la première épouse Nouna LASSERI"
     ]
    ]
   },
   "bio": {
-   "he": "בנם של Zahra MEDIONI ו-Makhlouf LASRY, ונכדו של Chaloum. נולד ב-1882 ב-Misserghin, ונישא בספטמבר 1907 כששני הוריו נכחו. כל השאר בא מעצים של אחרים.",
-   "en": "The son of Zahra MEDIONI and Makhlouf LASRY, and a grandson of Chaloum. Born in 1882 at Misserghin, he married in September 1907 with both his parents there. The rest comes from other people’s trees.",
-   "fr": "Fils de Zahra MÉDIONI et de Makhlouf LASRY, petit-fils de Chaloum. Né en 1882 à Misserghin, il se maria en septembre 1907, ses deux parents présents. Le reste vient d’arbres d’autres familles."
+   "he": "בנם של Zahra MEDIONI ו-Makhlouf LASRY, ונכדו של Chaloum. נולד ב-1882 ונישא בספטמבר 1907 כששני הוריו נכחו. כל השאר בא מעצים של אחרים.",
+   "en": "The son of Zahra MEDIONI and Makhlouf LASRY, and a grandson of Chaloum. Born in 1882, he married in September 1907 with both his parents there. The rest comes from other people’s trees.",
+   "fr": "Fils de Zahra MÉDIONI et de Makhlouf LASRY, petit-fils de Chaloum. Né en 1882, il se maria en septembre 1907, ses deux parents présents. Le reste vient d’arbres d’autres familles."
   },
-  "docs": []
+  "docs": [
+   "d309"
+  ]
  },
  {
   "id": "lib",
@@ -27276,6 +28290,9 @@ const PEOPLE=[
   "src": [
    [
     "d155"
+   ],
+   [
+    "d309"
    ]
   ],
   "ext": [],
@@ -27301,6 +28318,10 @@ const PEOPLE=[
     [
      "הורים",
      "Isaac COHEN ו-Hanna TOUBOUL, לפי שטר הנישואין של 1889"
+    ],
+    [
+     "ילדים",
+     "Charles COHEN, לפי עץ של Filae"
     ]
    ],
    "en": [
@@ -27319,6 +28340,10 @@ const PEOPLE=[
     [
      "Parents",
      "Isaac COHEN and Hanna TOUBOUL, named in his marriage record of 1889"
+    ],
+    [
+     "Children",
+     "Charles COHEN, by a Filae tree"
     ]
    ],
    "fr": [
@@ -27337,6 +28362,10 @@ const PEOPLE=[
     [
      "Parents",
      "Isaac COHEN et Hanna TOUBOUL, nommés dans son acte de mariage de 1889"
+    ],
+    [
+     "Enfants",
+     "Charles COHEN, d’après un arbre de Filae"
     ]
    ]
   },
@@ -27346,7 +28375,8 @@ const PEOPLE=[
    "fr": "Un frère de Zaharah, autant qu’on puisse le voir. Son acte de naissance n’est pas en ligne, le registre des naissances d’Oran s’arrêtant au 30 juillet 1864, mais son acte de mariage donne les mêmes parents et la bonne date de décès du père."
   },
   "docs": [
-   "d155"
+   "d155",
+   "d309"
   ]
  },
  {
@@ -27449,11 +28479,14 @@ const PEOPLE=[
   "row": "g5",
   "gen": "g5",
   "name": "Messaouda COHEN",
-  "life": "1862–?",
+  "life": "1862–1932",
   "conf": "likely",
   "src": [
    [
     "d158"
+   ],
+   [
+    "d309"
    ]
   ],
   "ext": [],
@@ -27475,6 +28508,14 @@ const PEOPLE=[
     [
      "ילדים",
      "שישה, שנולדו לפני הנישואין והוכשרו בהם: Joseph, Isaac, Rachel, Maklouf, Anna ו-Meriem"
+    ],
+    [
+     "פטירה",
+     "1932, לפי שבעה עצים ב-MyHeritage; היום והמקום חסומים שם בתשלום"
+    ],
+    [
+     "גרסה אחרת",
+     "העץ של Geni מוסיף שתי בנות בשם Farhi, כלומר שמונה ילדים"
     ]
    ],
    "en": [
@@ -27489,6 +28530,14 @@ const PEOPLE=[
     [
      "Children",
      "six, born before the marriage and legitimated by it: Joseph, Isaac, Rachel, Maklouf, Anna and Meriem"
+    ],
+    [
+     "Died",
+     "1932, by seven trees on MyHeritage; the day and the place are behind its paywall"
+    ],
+    [
+     "Another version",
+     "The Geni tree adds two daughters named Farhi, which makes eight children"
     ]
    ],
    "fr": [
@@ -27503,6 +28552,14 @@ const PEOPLE=[
     [
      "Enfants",
      "six, nés avant le mariage et légitimés par lui : Joseph, Isaac, Rachel, Maklouf, Anna et Meriem"
+    ],
+    [
+     "Décès",
+     "1932, d’après sept arbres de MyHeritage ; le jour et le lieu y sont payants"
+    ],
+    [
+     "Autre version",
+     "L’arbre de Geni ajoute deux filles nommées Farhi, soit huit enfants"
     ]
    ]
   },
@@ -27512,7 +28569,8 @@ const PEOPLE=[
    "fr": "Une sœur de Zaharah, autant qu’on puisse le voir : son acte de mariage donne les mêmes parents et le même témoin, Nathan DAHAN, présent aussi au mariage de Samuel en 1901. Son mari Chaloum AKNINE est né à Tétouan, comme Isaac BEN MOUHA de l’autre côté de la famille."
   },
   "docs": [
-   "d158"
+   "d158",
+   "d309"
   ]
  },
  {
@@ -28114,6 +29172,9 @@ const PEOPLE=[
   "src": [
    [
     "d198"
+   ],
+   [
+    "d309"
    ]
   ],
   "ext": [],
@@ -28131,6 +29192,10 @@ const PEOPLE=[
     [
      "הערה",
      "בתם של Chaloum MEDIONI ושל Messaouda TEBOUL, שנולדה ב-Bou-Tlélis. לפי מרשם הפטירות הצרפתי נפטרה ב-1990 ב-Saintry-sur-Seine."
+    ],
+    [
+     "פטירה",
+     "3 בדצמבר 1990, Saintry-sur-Seine"
     ]
    ],
    "en": [
@@ -28141,6 +29206,10 @@ const PEOPLE=[
     [
      "Note",
      "A daughter of Chaloum MEDIONI and Messaouda TEBOUL, born at Bou-Tlélis. By the French death file she died in 1990 at Saintry-sur-Seine."
+    ],
+    [
+     "Died",
+     "3 December 1990, Saintry-sur-Seine"
     ]
    ],
    "fr": [
@@ -28151,6 +29220,10 @@ const PEOPLE=[
     [
      "Note",
      "Fille de Chaloum MÉDIONI et de Messaouda TEBOUL, née à Bou-Tlélis. D’après le fichier des décès elle est morte en 1990 à Saintry-sur-Seine."
+    ],
+    [
+     "Décès",
+     "3 décembre 1990, Saintry-sur-Seine"
     ]
    ]
   },
@@ -28160,7 +29233,8 @@ const PEOPLE=[
    "fr": "La fille de Chaloum MÉDIONI et de Messaouda TEBOUL, née à Bou-Tlélis. Le fichier des décès la fait mourir en 1990, à quatre-vingt-un ans."
   },
   "docs": [
-   "d198"
+   "d198",
+   "d309"
   ]
  },
  {
@@ -28232,6 +29306,9 @@ const PEOPLE=[
   "src": [
    [
     "d202"
+   ],
+   [
+    "d309"
    ]
   ],
   "ext": [],
@@ -28249,6 +29326,10 @@ const PEOPLE=[
     [
      "הערה",
      "בתם של Salomon BEDDOK ושל Hanna MEDIONI. לפי מרשם הפטירות הצרפתי נפטרה ב-1995 ב-Épinay-sur-Seine."
+    ],
+    [
+     "פטירה",
+     "2 במרץ 1995, Épinay-sur-Seine"
     ]
    ],
    "en": [
@@ -28259,6 +29340,10 @@ const PEOPLE=[
     [
      "Note",
      "A daughter of Salomon BEDDOK and Hanna MEDIONI. By the French death file she died in 1995 at Épinay-sur-Seine."
+    ],
+    [
+     "Died",
+     "2 March 1995, Épinay-sur-Seine"
     ]
    ],
    "fr": [
@@ -28269,6 +29354,10 @@ const PEOPLE=[
     [
      "Note",
      "Fille de Salomon BEDDOK et de Hanna MÉDIONI. D’après le fichier des décès elle est morte en 1995 à Épinay-sur-Seine."
+    ],
+    [
+     "Décès",
+     "2 mars 1995, Épinay-sur-Seine"
     ]
    ]
   },
@@ -28278,7 +29367,8 @@ const PEOPLE=[
    "fr": "La fille de Salomon BEDDOK et de Hanna MÉDIONI, née à Bou-Tlélis. Le fichier des décès la fait mourir en 1995 en France, à quatre-vingt-neuf ans."
   },
   "docs": [
-   "d202"
+   "d202",
+   "d309"
   ]
  },
  {
@@ -28496,6 +29586,9 @@ const PEOPLE=[
   "src": [
    [
     "d206"
+   ],
+   [
+    "d310"
    ]
   ],
   "ext": [],
@@ -28517,6 +29610,10 @@ const PEOPLE=[
     [
      "פטירה",
      "1 בספטמבר 1890, לפי שולי תעודת הלידה"
+    ],
+    [
+     "בעיתון",
+     "פטירתה, בגיל 19 חודשים, נדפסה ב-L’Avenir de Bel-Abbès ב-3 בספטמבר 1890; לידתה ב-30 בינואר 1889"
     ]
    ],
    "en": [
@@ -28531,6 +29628,10 @@ const PEOPLE=[
     [
      "Died",
      "1 September 1890, by the margin of her birth record"
+    ],
+    [
+     "In the newspaper",
+     "Her death, at 19 months, was printed in L’Avenir de Bel-Abbès on 3 September 1890; her birth on 30 January 1889"
     ]
    ],
    "fr": [
@@ -28545,6 +29646,10 @@ const PEOPLE=[
     [
      "Décès",
      "1er septembre 1890, d’après la marge de son acte de naissance"
+    ],
+    [
+     "Dans la presse",
+     "Son décès, à 19 mois, paraît dans L’Avenir de Bel-Abbès du 3 septembre 1890 ; sa naissance, le 30 janvier 1889"
     ]
    ]
   },
@@ -28554,7 +29659,8 @@ const PEOPLE=[
    "fr": "La sœur aînée de Nessim ABEKACERA. Née au faubourg Bugeaud de Sidi-Bel-Abbès, elle y meurt à un an et demi."
   },
   "docs": [
-   "d206"
+   "d206",
+   "d310"
   ]
  },
  {
@@ -28567,6 +29673,9 @@ const PEOPLE=[
   "src": [
    [
     "d207"
+   ],
+   [
+    "d310"
    ]
   ],
   "ext": [],
@@ -28588,6 +29697,10 @@ const PEOPLE=[
     [
      "פטירה",
      "6 בדצמבר 1945, Fès, מרוקו, לפי שולי תעודת הלידה"
+    ],
+    [
+     "בעיתון",
+     "לידתו נדפסה ב-L’Avenir de Bel-Abbès ב-31 בינואר 1891 וב-Le Bel-Abbésien ביום שאחריו"
     ]
    ],
    "en": [
@@ -28602,6 +29715,10 @@ const PEOPLE=[
     [
      "Died",
      "6 December 1945, Fès, Morocco, by the margin of his birth record"
+    ],
+    [
+     "In the newspaper",
+     "His birth was printed in L’Avenir de Bel-Abbès on 31 January 1891 and in Le Bel-Abbésien the next day"
     ]
    ],
    "fr": [
@@ -28616,6 +29733,10 @@ const PEOPLE=[
     [
      "Décès",
      "6 décembre 1945, Fès, Maroc, d’après la marge de son acte de naissance"
+    ],
+    [
+     "Dans la presse",
+     "Sa naissance paraît dans L’Avenir de Bel-Abbès du 31 janvier 1891 et dans Le Bel-Abbésien du lendemain"
     ]
    ]
   },
@@ -28625,7 +29746,8 @@ const PEOPLE=[
    "fr": "Le frère de Nessim ABEKACERA. Né à Sidi-Bel-Abbès, il meurt à Fès au Maroc en 1945, à cinquante-quatre ans."
   },
   "docs": [
-   "d207"
+   "d207",
+   "d310"
   ]
  },
  {
@@ -28709,6 +29831,9 @@ const PEOPLE=[
   "src": [
    [
     "d209"
+   ],
+   [
+    "d309"
    ]
   ],
   "ext": [],
@@ -28726,6 +29851,10 @@ const PEOPLE=[
     [
      "הערה",
      "אח או אחות של Nessim, לפי תעודת לידתו ב-Sidi-Bel-Abbès או ב-Tenira. כל התעודות של הילדים נותנות את אותו זוג הורים ואת אותה חתונה ב-Marrakech ב-1881 או 1882."
+    ],
+    [
+     "כיוון לבדיקה",
+     "כמה עצים ב-MyHeritage נותנים לו נישואין, וחלקם שתי נשים ובת, Cécile, נשואה MARTINOT; השמות האחרים חסומים בתשלום. בקובץ הפטירות יש Cécile Esther ABECASSERA אחת, ילידת Tlemcen, 6 בנובמבר 1918, שנפטרה ב-Montfermeil ב-25 במאי 2000. ייתכן שזו היא, ואין עדיין הוכחה"
     ]
    ],
    "en": [
@@ -28736,6 +29865,10 @@ const PEOPLE=[
     [
      "Note",
      "A brother or sister of Nessim, by a birth record at Sidi-Bel-Abbès or at Tenira. All the children’s records give the same parents and the same marriage at Marrakech in 1881 or 1882."
+    ],
+    [
+     "A lead",
+     "Several trees on MyHeritage give him a marriage, some of them two wives and a daughter, Cécile, married name MARTINOT; the other names are behind the paywall. The death file holds one Cécile Esther ABECASSERA, born at Tlemcen on 6 November 1918, who died at Montfermeil on 25 May 2000. She may be this daughter; nothing proves it yet"
     ]
    ],
    "fr": [
@@ -28746,6 +29879,10 @@ const PEOPLE=[
     [
      "Note",
      "Un frère ou une sœur de Nessim, d’après un acte de naissance à Sidi-Bel-Abbès ou à Tenira. Tous les actes des enfants donnent les mêmes parents et le même mariage à Marrakech en 1881 ou 1882."
+    ],
+    [
+     "Une piste",
+     "Plusieurs arbres de MyHeritage lui donnent un mariage, certains deux épouses et une fille, Cécile, épouse MARTINOT ; les autres noms y sont payants. Le fichier des décès porte une seule Cécile Esther ABECASSERA, née à Tlemcen le 6 novembre 1918 et morte à Montfermeil le 25 mai 2000. C’est peut-être cette fille, rien ne le prouve encore"
     ]
    ]
   },
@@ -28755,7 +29892,8 @@ const PEOPLE=[
    "fr": "Le frère cadet de Nessim ABEKACERA, le seul d’entre eux né à Tenira et non à Sidi-Bel-Abbès. On ignore ce qu’il est devenu."
   },
   "docs": [
-   "d209"
+   "d209",
+   "d309"
   ]
  },
  {
@@ -29346,10 +30484,14 @@ const PEOPLE=[
    ],
    [
     "d236"
+   ],
+   [
+    "d309"
    ]
   ],
   "docs": [
    "d236",
+   "d309",
    "d235"
   ],
   "children": [],
@@ -29441,10 +30583,14 @@ const PEOPLE=[
    ],
    [
     "d237"
+   ],
+   [
+    "d309"
    ]
   ],
   "docs": [
    "d237",
+   "d309",
    "d235"
   ],
   "res": [
@@ -29756,7 +30902,8 @@ const PEOPLE=[
    "d257",
    "d258",
    "d259",
-   "d283"
+   "d283",
+   "d309"
   ],
   "src": [
    [
@@ -29764,6 +30911,9 @@ const PEOPLE=[
    ],
    [
     "d100"
+   ],
+   [
+    "d309"
    ],
    [
     "d257"
@@ -29820,6 +30970,10 @@ const PEOPLE=[
     [
      "הגיל בתעודות",
      "בן עשרים ושמונה בספטמבר 1852 ושוב בן עשרים ושמונה באוקטובר 1853, ולכן נולד בערך ב-1824 או 1825"
+    ],
+    [
+     "ילדים",
+     "עץ של Filae מוסיף את Maklouf ואת Messaouda, ואח בשם Nessim"
     ]
    ],
    "en": [
@@ -29862,6 +31016,10 @@ const PEOPLE=[
     [
      "His age in the acts",
      "twenty-eight in September 1852 and twenty-eight again in October 1853, so born about 1824 or 1825"
+    ],
+    [
+     "Children",
+     "a Filae tree adds Maklouf and Messaouda, and a brother named Nessim"
     ]
    ],
    "fr": [
@@ -29904,6 +31062,10 @@ const PEOPLE=[
     [
      "Son âge dans les actes",
      "vingt-huit ans en septembre 1852 et de nouveau vingt-huit en octobre 1853, d’où une naissance vers 1824 ou 1825"
+    ],
+    [
+     "Enfants",
+     "un arbre de Filae ajoute Maklouf et Messaouda, et un frère nommé Nessim"
     ]
    ]
   },
@@ -29991,11 +31153,15 @@ const PEOPLE=[
    "d94",
    "d257",
    "d259",
-   "d283"
+   "d283",
+   "d309"
   ],
   "src": [
    [
     "d94"
+   ],
+   [
+    "d309"
    ],
    [
     "d257"
@@ -30025,6 +31191,14 @@ const PEOPLE=[
     [
      "ב-1888",
      "בחיים ב-Oran, נוכחת בנישואי בנה Abraham ונותנת את הסכמתה; אמרה שאינה יודעת לחתום"
+    ],
+    [
+     "ילדים",
+     "עץ של Filae מוסיף את Maklouf ואת Messaouda"
+    ],
+    [
+     "פטירה",
+     "אחרי 1893, לפי Filae. עץ אחד ב-MyHeritage נותן 1925, והתאריך המלא בו חסום בתשלום"
     ]
    ],
    "en": [
@@ -30043,6 +31217,14 @@ const PEOPLE=[
     [
      "In 1888",
      "alive at Oran, present at her son Abraham’s marriage and consenting; she said she could not sign"
+    ],
+    [
+     "Children",
+     "a Filae tree adds Maklouf and Messaouda"
+    ],
+    [
+     "Died",
+     "after 1893, by Filae. One tree on MyHeritage gives 1925, and its full date is behind a paywall"
     ]
    ],
    "fr": [
@@ -30061,6 +31243,14 @@ const PEOPLE=[
     [
      "En 1888",
      "vivante à Oran, présente au mariage de son fils Abraham et consentante ; elle a dit ne savoir signer"
+    ],
+    [
+     "Enfants",
+     "un arbre de Filae ajoute Maklouf et Messaouda"
+    ],
+    [
+     "Décès",
+     "après 1893, d’après Filae. Un arbre de MyHeritage donne 1925 ; la date complète y est payante"
     ]
    ]
   },
@@ -35186,6 +36376,476 @@ const PEOPLE=[
   ]
  },
  {
+  "id": "nj2",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Jacques Lucien BEN MOUHA",
+  "life": "1924–2012",
+  "conf": "likely",
+  "parents": [
+   "nib",
+   "mhg"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [
+   "d316",
+   "d309"
+  ],
+  "src": [
+   [
+    "d316"
+   ],
+   [
+    "d309"
+   ]
+  ],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "7 ביולי 1924, Sidi-Bel-Abbès"
+    ],
+    [
+     "פטירה",
+     "13 ביולי 2012, פריז, תעודה 421"
+    ],
+    [
+     "מניין זה",
+     "שם הוריו מעץ של Filae; התאריכים מקובץ הפטירות. השמות הפרטיים, עיר הלידה ומועד נישואי ההורים מתאימים"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "7 July 1924, Sidi-Bel-Abbès"
+    ],
+    [
+     "Died",
+     "13 July 2012, Paris, act 421"
+    ],
+    [
+     "Where this comes from",
+     "His parents’ names come from a Filae tree, the dates from the death file. The first names, the town of birth and the date of the parents’ marriage agree"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "7 juillet 1924, Sidi-Bel-Abbès"
+    ],
+    [
+     "Décès",
+     "13 juillet 2012, Paris, acte 421"
+    ],
+    [
+     "D’où cela vient",
+     "Le nom de ses parents vient d’un arbre de Filae, les dates du fichier des décès. Les prénoms, la ville de naissance et la date du mariage des parents concordent"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בנם של Nessim BEN MOUHA ושל Maria Héléna GARCIA. נולד ב-Sidi-Bel-Abbès חודשיים אחרי נישואי הוריו באותה עיר. בקובץ הפטירות הצרפתי הוא רשום בשם MOUHA.",
+   "en": "The son of Nessim BEN MOUHA and Maria Héléna GARCIA, born at Sidi-Bel-Abbès two months after his parents married there. The French death file has him under the name MOUHA.",
+   "fr": "Fils de Nessim BEN MOUHA et de Maria Héléna GARCIA, né à Sidi-Bel-Abbès deux mois après le mariage de ses parents dans cette ville. Le fichier des décès le porte sous le nom de MOUHA."
+  }
+ },
+ {
+  "id": "nl2",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Lucienne Gabrielle BEN MOUHA",
+  "life": "1931–2019",
+  "conf": "corroborated",
+  "parents": [
+   "nib",
+   "mhg"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [
+   "d317",
+   "d309",
+   "d59"
+  ],
+  "src": [
+   [
+    "d317"
+   ],
+   [
+    "d309"
+   ],
+   [
+    "d59"
+   ]
+  ],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "17 בפברואר 1931, Oujda, מרוקו"
+    ],
+    [
+     "פטירה",
+     "5 באוקטובר 2019, Carantec שב-Finistère, תעודה 45"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "17 February 1931, Oujda, Morocco"
+    ],
+    [
+     "Died",
+     "5 October 2019, Carantec (Finistère), act 45"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "17 février 1931, Oujda, Maroc"
+    ],
+    [
+     "Décès",
+     "5 octobre 2019, Carantec (Finistère), acte 45"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בתם של Nessim BEN MOUHA ושל Maria Héléna GARCIA. נולדה ב-Oujda שבמרוקו בפברואר 1931, החודש שבו רשם התיק הצבאי של אביה שהוא אב לשלושה.",
+   "en": "The daughter of Nessim BEN MOUHA and Maria Héléna GARCIA. She was born at Oujda in Morocco in February 1931, the month in which her father’s army file records him as a father of three.",
+   "fr": "Fille de Nessim BEN MOUHA et de Maria Héléna GARCIA. Elle est née à Oujda, au Maroc, en février 1931, le mois où le dossier militaire de son père le dit père de trois enfants."
+  }
+ },
+ {
+  "id": "nsa",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Simone Antoinette BEN MOUHA",
+  "life": "",
+  "conf": "reported",
+  "parents": [
+   "nib",
+   "mhg"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  }
+ },
+ {
+  "id": "ta1",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Mireille MEDIONI",
+  "life": "",
+  "conf": "reported",
+  "parents": [
+   "ee3",
+   "tac"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  }
+ },
+ {
+  "id": "ta2",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Rachel MEDIONI",
+  "life": "",
+  "conf": "reported",
+  "parents": [
+   "ee3",
+   "tac"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  }
+ },
+ {
+  "id": "ta3",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Sylviane MEDIONI",
+  "life": "",
+  "conf": "reported",
+  "parents": [
+   "ee3",
+   "tac"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  }
+ },
+ {
+  "id": "ta4",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Maurice MEDIONI",
+  "life": "",
+  "conf": "reported",
+  "parents": [
+   "ee3",
+   "tac"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  }
+ },
+ {
+  "id": "ta5",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Rolande MEDIONI",
+  "life": "",
+  "conf": "reported",
+  "parents": [
+   "ee3",
+   "tac"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [],
+  "src": [],
+  "ext": [],
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  }
+ },
+ {
+  "id": "er1",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Rachelle Georgette MEDIONI",
+  "life": "1913–2002",
+  "conf": "likely",
+  "parents": [
+   "ee2",
+   "ebh"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [
+   "d313",
+   "d309"
+  ],
+  "src": [
+   [
+    "d313"
+   ],
+   [
+    "d309"
+   ]
+  ],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "10 באוקטובר 1913, אוראן"
+    ],
+    [
+     "פטירה",
+     "1 בפברואר 2002, Quincy-sous-Sénart, תעודה 40"
+    ],
+    [
+     "שם נישואין",
+     "CORTIAL, לפי העץ של Geni"
+    ],
+    [
+     "מניין זה",
+     "ההורים מהעץ של Geni, התאריכים מקובץ הפטירות, שבו היא היחידה בשם הזה"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "10 October 1913, Oran"
+    ],
+    [
+     "Died",
+     "1 February 2002, Quincy-sous-Sénart, act 40"
+    ],
+    [
+     "Married name",
+     "CORTIAL, by the Geni tree"
+    ],
+    [
+     "Where this comes from",
+     "Her parents come from the Geni tree, the dates from the death file, where she is the only one of that name"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "10 octobre 1913, Oran"
+    ],
+    [
+     "Décès",
+     "1er février 2002, Quincy-sous-Sénart, acte 40"
+    ],
+    [
+     "Nom d’épouse",
+     "CORTIAL, d’après l’arbre de Geni"
+    ],
+    [
+     "D’où cela vient",
+     "Ses parents viennent de l’arbre de Geni, les dates du fichier des décès, où elle est la seule de ce nom"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בתם הבכורה הידועה של Eliaou Isaac MEDIONI ושל Élise BEN HAMMOU, שנולדה תשעה חודשים אחרי נישואיהם.",
+   "en": "The eldest known daughter of Eliaou Isaac MEDIONI and Élise BEN HAMMOU, born nine months after they married.",
+   "fr": "L’aînée connue des filles d’Eliaou Isaac MEDIONI et d’Élise BEN HAMMOU, née neuf mois après leur mariage."
+  }
+ },
+ {
+  "id": "eg1",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Germaine MEDIONI",
+  "life": "1915–2017",
+  "conf": "likely",
+  "parents": [
+   "ee2",
+   "ebh"
+  ],
+  "spouse": [],
+  "children": [],
+  "docs": [
+   "d314",
+   "d309"
+  ],
+  "src": [
+   [
+    "d314"
+   ],
+   [
+    "d309"
+   ]
+  ],
+  "ext": [],
+  "f": {
+   "he": [
+    [
+     "לידה",
+     "16 באוגוסט 1915, אוראן (סביר)"
+    ],
+    [
+     "פטירה",
+     "7 בדצמבר 2017, Fontenay-sous-Bois, תעודה 323 (סביר)"
+    ],
+    [
+     "שם נישואין",
+     "MOUBRON, לפי העץ של Geni"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "16 August 1915, Oran (likely)"
+    ],
+    [
+     "Died",
+     "7 December 2017, Fontenay-sous-Bois, act 323 (likely)"
+    ],
+    [
+     "Married name",
+     "MOUBRON, by the Geni tree"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "16 août 1915, Oran (probable)"
+    ],
+    [
+     "Décès",
+     "7 décembre 2017, Fontenay-sous-Bois, acte 323 (probable)"
+    ],
+    [
+     "Nom d’épouse",
+     "MOUBRON, d’après l’arbre de Geni"
+    ]
+   ]
+  },
+  "bio": {
+   "he": "בתם של Eliaou Isaac MEDIONI ושל Élise BEN HAMMOU לפי העץ של Geni. בקובץ הפטירות יש Germaine MEDIONI אחת שנולדה באוראן אחרי נישואיהם, וכנראה זו היא. כמו אמה, עברה את גיל המאה.",
+   "en": "A daughter of Eliaou Isaac MEDIONI and Élise BEN HAMMOU by the Geni tree. The death file holds one Germaine MEDIONI born at Oran after they married, and she is probably this one. Like her mother, she lived past a hundred.",
+   "fr": "Fille d’Eliaou Isaac MEDIONI et d’Élise BEN HAMMOU d’après l’arbre de Geni. Le fichier des décès porte une seule Germaine MEDIONI née à Oran après leur mariage ; c’est probablement elle. Comme sa mère, elle a dépassé cent ans."
+  }
+ },
+ {
   "id": "mfb",
   "row": "gp",
   "gen": "gp",
@@ -35214,17 +36874,68 @@ const PEOPLE=[
   "row": "gp",
   "gen": "gp",
   "name": "Jean SONIGO",
-  "life": "",
+  "life": "1937–1987",
   "conf": "likely",
   "f": {
-   "he": [],
-   "en": [],
-   "fr": []
+   "he": [
+    [
+     "לידה",
+     "1937, לפי חמישה עצים ב-MyHeritage; עץ אחד נותן 1939"
+    ],
+    [
+     "פטירה",
+     "1987, לפי שישה עצים ב-MyHeritage; היום והמקום חסומים שם בתשלום, ובקובץ הפטירות הוא לא נמצא"
+    ],
+    [
+     "הורים",
+     "Armand SONIGO ו-Nadine OUKRATE, לפי עץ של Filae"
+    ],
+    [
+     "כיוון לבדיקה",
+     "בקובץ הפטירות: Fortunée Nadine OUKRATE, נולדה באלג׳יר ב-14 בנובמבר 1911 ונפטרה ב-Marseille ב-12 באוגוסט 2004. כנראה אמו"
+    ]
+   ],
+   "en": [
+    [
+     "Born",
+     "1937, by five trees on MyHeritage; one gives 1939"
+    ],
+    [
+     "Died",
+     "1987, by six trees on MyHeritage; the day and the place are behind its paywall, and he was not found in the death file"
+    ],
+    [
+     "Parents",
+     "Armand SONIGO and Nadine OUKRATE, by a Filae tree"
+    ],
+    [
+     "A lead",
+     "In the death file: Fortunée Nadine OUKRATE, born at Algiers on 14 November 1911, died at Marseille on 12 August 2004. Probably his mother"
+    ]
+   ],
+   "fr": [
+    [
+     "Naissance",
+     "1937, d’après cinq arbres de MyHeritage ; un seul donne 1939"
+    ],
+    [
+     "Décès",
+     "1987, d’après six arbres de MyHeritage ; le jour et le lieu y sont payants, et il n’a pas été trouvé dans le fichier des décès"
+    ],
+    [
+     "Parents",
+     "Armand SONIGO et Nadine OUKRATE, d’après un arbre de Filae"
+    ],
+    [
+     "Une piste",
+     "Dans le fichier des décès : Fortunée Nadine OUKRATE, née à Alger le 14 novembre 1911, morte à Marseille le 12 août 2004. Probablement sa mère"
+    ]
+   ]
   },
   "bio": {
-   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
-   "en": "Details of people who may be alive are not shown.",
-   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+   "he": "בעלה של Simone BEN MOUHA. נפטר כבן חמישים.",
+   "en": "The husband of Simone BEN MOUHA. He died at about fifty.",
+   "fr": "Mari de Simone BEN MOUHA. Il est mort vers cinquante ans."
   },
   "docs": [],
   "src": [],
@@ -35263,7 +36974,7 @@ const PEOPLE=[
   "gen": "pa",
   "name": "Josephine BEDOUCK",
   "life": "",
-  "conf": "documented",
+  "conf": "likely",
   "f": {
    "he": [],
    "en": [],
@@ -35726,6 +37437,31 @@ const PEOPLE=[
   "spouse": [
    "pie"
   ]
+ },
+ {
+  "id": "ta6",
+  "row": "gp",
+  "gen": "gp",
+  "name": "Colette MEDIONI",
+  "life": "",
+  "conf": "reported",
+  "f": {
+   "he": [],
+   "en": [],
+   "fr": []
+  },
+  "bio": {
+   "he": "פרטים על אנשים שאולי חיים אינם מוצגים.",
+   "en": "Details of people who may be alive are not shown.",
+   "fr": "Les informations sur les personnes peut-être vivantes ne sont pas affichées."
+  },
+  "docs": [],
+  "src": [],
+  "parents": [
+   "ee3",
+   "tac"
+  ],
+  "spouse": []
  }
 ];
 const EVENTS=[
@@ -37766,6 +39502,27 @@ const EVENTS=[
  ],
  [
   1876,
+  "1876",
+  "jdm",
+  null,
+  "birth",
+  {
+   "he": "לידת Judas DARMON: 1876, לפי ארבעה עצים ב-MyHeritage; היום, המקום והוריו חסומים שם בתשלום.",
+   "en": "Birth of Judas DARMON: 1876, by four trees on MyHeritage; the day, the place and his parents are behind its paywall.",
+   "fr": "Naissance de Judas DARMON : 1876, d’après quatre arbres de MyHeritage ; le jour, le lieu et ses parents y sont payants."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1876,
   "~1876",
   "caz",
   null,
@@ -38335,6 +40092,26 @@ const EVENTS=[
  ],
  [
   1881,
+  "06.06.1881",
+  "mpb",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Messaoud Prosper BEDOUCK.",
+   "en": "Birth of Messaoud Prosper BEDOUCK.",
+   "fr": "Naissance de Messaoud Prosper BEDOUCK."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1881,
   "30.06.1881",
   "ee1",
   "misserghin",
@@ -38399,47 +40176,6 @@ const EVENTS=[
  [
   1882,
   "1882",
-  "sdl",
-  null,
-  "death",
-  {
-   "he": "פטירת Sadia LASRY: 1882, לפי עץ של pierrebenoliel בלבד.",
-   "en": "Death of Sadia LASRY: 1882, by pierrebenoliel’s tree alone.",
-   "fr": "Décès de Sadia LASRY : 1882, d’après le seul arbre de pierrebenoliel."
-  },
-  {
-   "d": [],
-   "w": [],
-   "a": 1,
-   "q": 1,
-   "b": [
-    "MEDIONI"
-   ]
-  }
- ],
- [
-  1882,
-  "1882",
-  "jla",
-  null,
-  "birth",
-  {
-   "he": "לידת Jacob LASRY.",
-   "en": "Birth of Jacob LASRY.",
-   "fr": "Naissance de Jacob LASRY."
-  },
-  {
-   "d": [],
-   "w": [],
-   "a": 1,
-   "b": [
-    "MEDIONI"
-   ]
-  }
- ],
- [
-  1882,
-  "1882",
   "sid",
   null,
   "death",
@@ -38481,6 +40217,27 @@ const EVENTS=[
  ],
  [
   1882,
+  "22.06.1882",
+  "sdl",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Sadia LASRY: 22 ביוני 1882, אוראן, בגיל שנתיים, לפי עץ של Filae; Geni ועץ נוסף נותנים את השנה.",
+   "en": "Death of Sadia LASRY: 22 June 1882, Oran, aged two, by a Filae tree; Geni and another tree give the year.",
+   "fr": "Décès de Sadia LASRY : 22 juin 1882, Oran, à deux ans, d’après un arbre de Filae ; Geni et un autre arbre donnent l’année."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1882,
   "10.08.1882",
   "mc2",
   null,
@@ -38498,6 +40255,27 @@ const EVENTS=[
    "a": 1,
    "b": [
     "COHEN"
+   ]
+  }
+ ],
+ [
+  1882,
+  "14.09.1882",
+  "jla",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Jacob LASRY: 14 בספטמבר 1882, אוראן, לפי עץ של Filae; העיר שונה מזו שרשמנו קודם, Misserghin.",
+   "en": "Birth of Jacob LASRY: 14 September 1882, Oran, by a Filae tree; the town differs from Misserghin, which stood here before.",
+   "fr": "Naissance de Jacob LASRY : 14 septembre 1882, Oran, d’après un arbre de Filae ; la ville diffère de Misserghin, donnée jusqu’ici."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -39535,6 +41313,28 @@ const EVENTS=[
  ],
  [
   1889,
+  "03.11.1889",
+  "jab",
+  null,
+  "birth",
+  {
+   "he": "לידת José Antonio BENYAYA ב-Orihuela.",
+   "en": "Birth of José Antonio BENYAYA at Orihuela.",
+   "fr": "Naissance de José Antonio BENYAYA à Orihuela."
+  },
+  {
+   "d": [
+    "d220"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1889,
   "18.12.1889",
   "mc3",
   "oran",
@@ -39742,7 +41542,7 @@ const EVENTS=[
  ],
  [
   1890,
-  "08.1890",
+  "15.08.1890",
   "dvl",
   "misserghin",
   "birth",
@@ -39800,27 +41600,6 @@ const EVENTS=[
    "w": [],
    "b": [
     "BEN MOUHA"
-   ]
-  }
- ],
- [
-  1891,
-  "1891",
-  "dvl",
-  null,
-  "death",
-  {
-   "he": "פטירת David LASRY: 1891, לפי עץ של pierrebenoliel בלבד.",
-   "en": "Death of David LASRY: 1891, by pierrebenoliel’s tree alone.",
-   "fr": "Décès de David LASRY : 1891, d’après le seul arbre de pierrebenoliel."
-  },
-  {
-   "d": [],
-   "w": [],
-   "a": 1,
-   "q": 1,
-   "b": [
-    "MEDIONI"
    ]
   }
  ],
@@ -40030,6 +41809,27 @@ const EVENTS=[
  ],
  [
   1891,
+  "25.08.1891",
+  "dvl",
+  "oran",
+  "death",
+  {
+   "he": "פטירת David LASRY: 25 באוגוסט 1891, אוראן, בגיל שנה, לפי העצים של Filae ושל Geni; עץ שלישי נותן רק את השנה.",
+   "en": "Death of David LASRY: 25 August 1891, Oran, aged one, by the trees on Filae and Geni; a third tree gives the year only.",
+   "fr": "Décès de David LASRY : 25 août 1891, Oran, à un an, d’après les arbres de Filae et de Geni ; un troisième ne donne que l’année."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1891,
   "25.10.1891",
   "ab1",
   "oran",
@@ -40222,6 +42022,27 @@ const EVENTS=[
    ],
    "w": [],
    "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1893,
+  "1893",
+  "rgb",
+  null,
+  "death",
+  {
+   "he": "פטירת Rachel GABISSON: אחרי 1893, לפי Filae. עץ אחד ב-MyHeritage נותן 1925, והתאריך המלא בו חסום בתשלום.",
+   "en": "Death of Rachel GABISSON: after 1893, by Filae. One tree on MyHeritage gives 1925, and its full date is behind a paywall.",
+   "fr": "Décès de Rachel GABISSON : après 1893, d’après Filae. Un arbre de MyHeritage donne 1925 ; la date complète y est payante."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
    "b": [
     "MEDIONI"
    ]
@@ -41166,6 +42987,27 @@ const EVENTS=[
  [
   1898,
   "1898",
+  "sac",
+  null,
+  "birth",
+  {
+   "he": "לידת Sultana ACHACH: 1898, לפי שני עצים ב-MyHeritage; היום, המקום והוריה חסומים שם בתשלום.",
+   "en": "Birth of Sultana ACHACH: 1898, by two trees on MyHeritage; the day, the place and her parents are behind its paywall.",
+   "fr": "Naissance de Sultana ACHACH : 1898, d’après deux arbres de MyHeritage ; le jour, le lieu et ses parents y sont payants."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1898,
+  "1898",
   "mes",
   "misserghin",
   "move",
@@ -41406,6 +43248,26 @@ const EVENTS=[
     "d167"
    ],
    "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1899,
+  "05.09.1899",
+  "tac",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Thamar ACHOUR.",
+   "en": "Birth of Thamar ACHOUR.",
+   "fr": "Naissance de Thamar ACHOUR."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
    "b": [
     "MEDIONI"
    ]
@@ -41886,6 +43748,26 @@ const EVENTS=[
   }
  ],
  [
+  1901,
+  "04.12.1901",
+  "mhg",
+  "boukanefis",
+  "birth",
+  {
+   "he": "לידת Maria Héléna GARCIA.",
+   "en": "Birth of Maria Héléna GARCIA.",
+   "fr": "Naissance de Maria Héléna GARCIA."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
   1902,
   "26.10.1902",
   "el2",
@@ -42234,6 +44116,27 @@ const EVENTS=[
    "a": 1,
    "b": [
     "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1905,
+  "1905",
+  "mrs",
+  null,
+  "birth",
+  {
+   "he": "לידת Maria Remedios SANCHEZ: 1905, לפי עץ אחד ב-MyHeritage; היום והמקום חסומים שם בתשלום.",
+   "en": "Birth of Maria Remedios SANCHEZ: 1905, by one tree on MyHeritage; the day and the place are behind its paywall.",
+   "fr": "Naissance de Maria Remedios SANCHEZ : 1905, d’après un arbre de MyHeritage ; le jour et le lieu y sont payants."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -43067,6 +44970,26 @@ const EVENTS=[
  ],
  [
   1910,
+  "14.01.1910",
+  "jsl",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Jacques SCHELOUCH.",
+   "en": "Birth of Jacques SCHELOUCH.",
+   "fr": "Naissance de Jacques SCHELOUCH."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
+   ]
+  }
+ ],
+ [
+  1910,
   "10.02.1910",
   "dbl",
   "oran",
@@ -43190,6 +45113,52 @@ const EVENTS=[
    "a": 1,
    "b": [
     "BEN HAMOU"
+   ]
+  }
+ ],
+ [
+  1911,
+  "1911",
+  "esc",
+  null,
+  "death",
+  {
+   "he": "פטירת Esther COHEN: 1911, לפי עץ אחד ב-MyHeritage; לא נמצאה עדיין תעודה.",
+   "en": "Death of Esther COHEN: 1911, by one tree on MyHeritage; no record found yet.",
+   "fr": "Décès d’Esther COHEN : 1911, d’après un seul arbre de MyHeritage ; pas encore d’acte."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "COHEN",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1911,
+  "1911",
+  "elc",
+  null,
+  "death",
+  {
+   "he": "פטירת Elie COHEN: 1911, שנת לידתו, לפי עץ אחד ב-MyHeritage; לא נמצאה עדיין תעודה.",
+   "en": "Death of Elie COHEN: 1911, the year of his birth, by one tree on MyHeritage; no record found yet.",
+   "fr": "Décès d’Elie COHEN : 1911, l’année de sa naissance, d’après un seul arbre de MyHeritage ; pas encore d’acte."
+  },
+  {
+   "d": [
+    "d44"
+   ],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "COHEN",
+    "MEDIONI"
    ]
   }
  ],
@@ -43608,6 +45577,26 @@ const EVENTS=[
   }
  ],
  [
+  1913,
+  "10.10.1913",
+  "er1",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Rachelle Georgette MEDIONI.",
+   "en": "Birth of Rachelle Georgette MEDIONI.",
+   "fr": "Naissance de Rachelle Georgette MEDIONI."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
   1914,
   "1914",
   "jla",
@@ -43916,6 +45905,27 @@ const EVENTS=[
    ],
    "w": [],
    "k": "death",
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1915,
+  "16.08.1915",
+  "eg1",
+  "oran",
+  "birth",
+  {
+   "he": "לידת Germaine MEDIONI: 16 באוגוסט 1915, אוראן (סביר).",
+   "en": "Birth of Germaine MEDIONI: 16 August 1915, Oran (likely).",
+   "fr": "Naissance de Germaine MEDIONI : 16 août 1915, Oran (probable)."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
    "b": [
     "MEDIONI"
    ]
@@ -44422,6 +46432,27 @@ const EVENTS=[
     "d238"
    ],
    "w": [],
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  1919,
+  "1919",
+  "elm",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Eliaou MEDIONI: 1919, אוראן, בגיל 68, לפי העץ של Adolphe TORDJMAN; עץ אחר נותן \"לפני 1920\". התעודה עוד לא נמצאה.",
+   "en": "Death of Eliaou MEDIONI: 1919, Oran, aged 68, by Adolphe TORDJMAN’s tree; another gives \"before 1920\". The record has not been found yet.",
+   "fr": "Décès d’Eliaou MEDIONI : 1919, Oran, à 68 ans, d’après l’arbre d’Adolphe TORDJMAN ; un autre donne « avant 1920 ». L’acte n’a pas encore été trouvé."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
    "b": [
     "MEDIONI"
    ]
@@ -45129,6 +47160,26 @@ const EVENTS=[
  ],
  [
   1924,
+  "07.07.1924",
+  "nj2",
+  "sba",
+  "birth",
+  {
+   "he": "לידת Jacques Lucien BEN MOUHA.",
+   "en": "Birth of Jacques Lucien BEN MOUHA.",
+   "fr": "Naissance de Jacques Lucien BEN MOUHA."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1924,
   "04.11.1924",
   "nb9",
   "oran",
@@ -45441,6 +47492,26 @@ const EVENTS=[
   }
  ],
  [
+  1927,
+  "20.02.1927",
+  "mpb",
+  "oran",
+  "death",
+  {
+   "he": "פטירת Messaoud Prosper BEDOUCK.",
+   "en": "Death of Messaoud Prosper BEDOUCK.",
+   "fr": "Décès de Messaoud Prosper BEDOUCK."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
   1928,
   "1928",
   "lc9",
@@ -45690,6 +47761,26 @@ const EVENTS=[
  ],
  [
   1931,
+  "17.02.1931",
+  "nl2",
+  "oujda",
+  "birth",
+  {
+   "he": "לידת Lucienne Gabrielle BEN MOUHA.",
+   "en": "Birth of Lucienne Gabrielle BEN MOUHA.",
+   "fr": "Naissance de Lucienne Gabrielle BEN MOUHA."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1931,
   "17.11.1931",
   "pm",
   "oran",
@@ -45727,6 +47818,27 @@ const EVENTS=[
    "b": [
     "MEDIONI",
     "BENDAHAN"
+   ]
+  }
+ ],
+ [
+  1932,
+  "1932",
+  "mc2",
+  null,
+  "death",
+  {
+   "he": "פטירת Messaouda COHEN: 1932, לפי שבעה עצים ב-MyHeritage; היום והמקום חסומים שם בתשלום.",
+   "en": "Death of Messaouda COHEN: 1932, by seven trees on MyHeritage; the day and the place are behind its paywall.",
+   "fr": "Décès de Messaouda COHEN : 1932, d’après sept arbres de MyHeritage ; le jour et le lieu y sont payants."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "COHEN"
    ]
   }
  ],
@@ -47129,6 +49241,27 @@ const EVENTS=[
   }
  ],
  [
+  1977,
+  "15.06.1977",
+  "nib",
+  null,
+  "death",
+  {
+   "he": "פטירת Nessim BEN MOUHA: 15 ביוני 1977, Versailles, לפי שני עצים, ב-Geneanet וב-Filae. בקובץ הפטירות הצרפתי הוא לא נמצא.",
+   "en": "Death of Nessim BEN MOUHA: 15 June 1977, Versailles, by two trees, on Geneanet and on Filae. He was not found in the French death file.",
+   "fr": "Décès de Nessim BEN MOUHA : 15 juin 1977, Versailles, d’après deux arbres, sur Geneanet et sur Filae. Il n’a pas été trouvé dans le fichier des décès."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
   1978,
   "1978",
   "jj8",
@@ -47190,22 +49323,44 @@ const EVENTS=[
   }
  ],
  [
-  1990,
-  "1990",
-  "rm8",
+  1981,
+  "07.07.1981",
+  "mhg",
   null,
   "death",
   {
-   "he": "פטירת Rachel Marcelle MEDIONI ב-Saintry-sur-Seine.",
-   "en": "Death of Rachel Marcelle MEDIONI at Saintry-sur-Seine.",
-   "fr": "Décès de Rachel Marcelle MEDIONI à Saintry-sur-Seine."
+   "he": "פטירת Maria Héléna GARCIA ב-La Verrière.",
+   "en": "Death of Maria Héléna GARCIA at La Verrière.",
+   "fr": "Décès de Maria Héléna GARCIA à La Verrière."
   },
   {
    "d": [],
    "w": [],
    "a": 1,
    "b": [
-    "MEDIONI"
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
+  1990,
+  "25.01.1990",
+  "jsl",
+  null,
+  "death",
+  {
+   "he": "פטירת Jacques SCHELOUCH ב-Nice.",
+   "en": "Death of Jacques SCHELOUCH at Nice.",
+   "fr": "Décès de Jacques SCHELOUCH à Nice."
+  },
+  {
+   "d": [
+    "d315"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "COHEN"
    ]
   }
  ],
@@ -47249,6 +49404,26 @@ const EVENTS=[
    "w": [],
    "b": [
     "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  1990,
+  "03.12.1990",
+  "rm8",
+  null,
+  "death",
+  {
+   "he": "פטירת Rachel Marcelle MEDIONI ב-Saintry-sur-Seine.",
+   "en": "Death of Rachel Marcelle MEDIONI at Saintry-sur-Seine.",
+   "fr": "Décès de Rachel Marcelle MEDIONI à Saintry-sur-Seine."
+  },
+  {
+   "d": [],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
    ]
   }
  ],
@@ -47344,8 +49519,30 @@ const EVENTS=[
   }
  ],
  [
+  1994,
+  "18.12.1994",
+  "ebh",
+  "paris",
+  "death",
+  {
+   "he": "פטירת Élise BEN HAMMOU.",
+   "en": "Death of Élise BEN HAMMOU.",
+   "fr": "Décès d’Élise BEN HAMMOU."
+  },
+  {
+   "d": [
+    "d312"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
   1995,
-  "1995",
+  "02.03.1995",
   "mr9",
   null,
   "death",
@@ -47404,6 +49601,28 @@ const EVENTS=[
    "w": [],
    "b": [
     "BEN HAMOU",
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  2002,
+  "01.02.2002",
+  "er1",
+  null,
+  "death",
+  {
+   "he": "פטירת Rachelle Georgette MEDIONI ב-Quincy-sous-Sénart.",
+   "en": "Death of Rachelle Georgette MEDIONI at Quincy-sous-Sénart.",
+   "fr": "Décès de Rachelle Georgette MEDIONI à Quincy-sous-Sénart."
+  },
+  {
+   "d": [
+    "d313"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
     "MEDIONI"
    ]
   }
@@ -47644,6 +49863,28 @@ const EVENTS=[
   }
  ],
  [
+  2012,
+  "13.07.2012",
+  "nj2",
+  "paris",
+  "death",
+  {
+   "he": "פטירת Jacques Lucien BEN MOUHA.",
+   "en": "Death of Jacques Lucien BEN MOUHA.",
+   "fr": "Décès de Jacques Lucien BEN MOUHA."
+  },
+  {
+   "d": [
+    "d316"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA"
+   ]
+  }
+ ],
+ [
   2016,
   "2016",
   "ad9",
@@ -47682,6 +49923,51 @@ const EVENTS=[
    "w": [],
    "b": [
     "ABEKACERA"
+   ]
+  }
+ ],
+ [
+  2017,
+  "07.12.2017",
+  "eg1",
+  null,
+  "death",
+  {
+   "he": "פטירת Germaine MEDIONI: 7 בדצמבר 2017, Fontenay-sous-Bois, תעודה 323 (סביר).",
+   "en": "Death of Germaine MEDIONI: 7 December 2017, Fontenay-sous-Bois, act 323 (likely).",
+   "fr": "Décès de Germaine MEDIONI : 7 décembre 2017, Fontenay-sous-Bois, acte 323 (probable)."
+  },
+  {
+   "d": [
+    "d314"
+   ],
+   "w": [],
+   "a": 1,
+   "q": 1,
+   "b": [
+    "MEDIONI"
+   ]
+  }
+ ],
+ [
+  2019,
+  "05.10.2019",
+  "nl2",
+  null,
+  "death",
+  {
+   "he": "פטירת Lucienne Gabrielle BEN MOUHA ב-Carantec.",
+   "en": "Death of Lucienne Gabrielle BEN MOUHA at Carantec.",
+   "fr": "Décès de Lucienne Gabrielle BEN MOUHA à Carantec."
+  },
+  {
+   "d": [
+    "d317"
+   ],
+   "w": [],
+   "a": 1,
+   "b": [
+    "BEN MOUHA"
    ]
   }
  ],
@@ -48480,6 +50766,28 @@ const LOG={
     "he": "סגור",
     "en": "Closed",
     "fr": "Clos"
+   }
+  },
+  {
+   "src": {
+    "he": "MyHeritage, כל ההתאמות של העץ",
+    "en": "MyHeritage, all the matches of the tree",
+    "fr": "MyHeritage, toutes les correspondances de l’arbre"
+   },
+   "q": {
+    "he": "241 התאמות לרשומות, ו-961 התאמות לעצים של משתמשים",
+    "en": "241 record matches, and 961 matches to users’ trees",
+    "fr": "241 correspondances avec des documents, 961 avec des arbres d’utilisateurs"
+   },
+   "res": {
+    "he": "הורים, תאריכים וילדים לכ-40 אנשים; שש פטירות אושרו בקובץ הפטירות הצרפתי. נשללו: Yamina CHOUKROUN שנפטרה ב-1886, Joseph COHEN מניו יורק ומקליפורניה, Anna COHEN ממונטריאול",
+    "en": "Parents, dates and children for about 40 people; six deaths found again in the French death file. Ruled out: a Yamina CHOUKROUN who died in 1886, Joseph COHENs of New York and California, an Anna COHEN of Montreal",
+    "fr": "Parents, dates et enfants pour une quarantaine de personnes ; six décès retrouvés dans le fichier français. Écartés : une Yamina CHOUKROUN morte en 1886, des Joseph COHEN de New York et de Californie, une Anna COHEN de Montréal"
+   },
+   "st": {
+    "he": "פתוח: בעצים של משתמשים התאריכים המלאים חסומים בתשלום (נבדק ב-1 בינואר 2027)",
+    "en": "Open: in the users’ trees the full dates are behind a paywall (checked 1 January 2027)",
+    "fr": "Ouvert : dans les arbres d’utilisateurs, les dates complètes sont payantes (vérifié le 1er janvier 2027)"
    }
   }
  ]

@@ -1,6 +1,6 @@
 # Sources
 
-286 records. This file is written by the script that builds the site.
+295 records. This file is written by the script that builds the site.
 
 | | Record | Date | People | Kept at | Certainty | Scan |
 |---|---|---|---|---|---|---|
@@ -290,3 +290,12 @@
 | d306 | Jean CARCASSONNE’s tree: Rabbi Jacob EL MÉDIONI, died at Oran on 26 December 1866 | 1866-12-26 | Chaloum MEDIONI, Messaoud MEDIONI | [Geneanet, the family tree of Jean CARCASSONNE (ccf)](<https://gw.geneanet.org/ccf?lang=en&n=el+medioni&p=jacob>) | reported |  |
 | d307 | The Bagneux cemetery’s answer on the two burials of the name BEN HAMOU, 31 December 2026 | 2026-12-31 | Moïse BEN HAMOU | Answer from the office of the cimetière parisien de Bagneux | Documented |  |
 | d308 | The Bagneux cemetery’s answer on Lucien’s grave, and on the Moïse buried in it in 1971 | 2026-12-31 | Moïse BEN HAMOU, Lucien BENHAMOU | Answer from the office of the cimetière parisien de Bagneux | Documented |  |
+| d309 | The matches on MyHeritage, 1 January 2027 | 2027-01-01 | Zaharah COHEN, Messaoud MEDIONI, Nehamia Georges MEDIONI, Judas DARMON, José Antonio BENYAYA, Saada LASRY, Sadia LASRY, Isaac LASRY, David LASRY, Nessim BEN MOUHA, Maria Héléna GARCIA, Isaac COHEN, Eliaou Isaac MEDIONI, Esther COHEN, Elie COHEN, Jacques SCHELOUCH, Nedjma BEN SAÏD, Messaoud MEDIONI, Sultana ACHACH, Maria Remedios SANCHEZ, Messaoud Prosper BEDOUCK, Élise BEN HAMMOU, Thamar ACHOUR, Jacob LASRY, Messaoud COHEN, Messaouda COHEN, Rachel Marcelle MEDIONI, Marie BEDDOK, Salomon ABECASSERA, Jacques Isaac MEDIONI, Zahrie Lydie MEDIONI, Joseph EL MEDIONI, Rachel GABISSON, Jacques Lucien BEN MOUHA, Lucienne Gabrielle BEN MOUHA, Rachelle Georgette MEDIONI, Germaine MEDIONI | MyHeritage: matches to trees on Filae, on Geni and of users | reported |  |
+| d310 | Civil notices in the newspapers of Oran and Sidi-Bel-Abbès, 1889–1920 | 1920-06-20 | Alia ABECASSERA, Moïse ABECASSERA, Esther BEDDOH | The press of Algeria, through MyHeritage | Documented |  |
+| d311 | Adolphe TORDJMAN’s tree: Eliaou MEDIONI |  | Eliaou MEDIONI, Rachel TOUBOUL | [Geneanet](<https://gw.geneanet.org/adolphetordjman?lang=en&p=eliaou&n=medioni>) | reported |  |
+| d312 | The death file: Élise BEN HAMMOU, 1894-1994 | 1994-12-18 | Élise BEN HAMMOU | [The INSEE death file, read through matchID](<https://deces.matchid.io/id/9C3C88m7ev5w>) | Documented |  |
+| d313 | The death file: Rachelle Georgette MEDIONI, 1913-2002 | 2002-02-01 | Rachelle Georgette MEDIONI | [The INSEE death file, read through matchID](<https://deces.matchid.io/id/QRFLYUi-WEd->) | Likely |  |
+| d314 | The death file: Germaine MEDIONI, 1915-2017 | 2017-12-07 | Germaine MEDIONI | [The INSEE death file, read through matchID](<https://deces.matchid.io/id/9qGBRK-QhGRu>) | Likely |  |
+| d315 | The death file: Jacques SCHELOUCH, 1910-1990 | 1990-01-25 | Jacques SCHELOUCH | [The INSEE death file, read through matchID](<https://deces.matchid.io/id/i93TEABkMv6w>) | Documented |  |
+| d316 | The death file: Jacques Lucien MOUHA, 1924-2012 | 2012-07-13 | Jacques Lucien BEN MOUHA | [The INSEE death file, read through matchID](<https://deces.matchid.io/id/a73MkO9YKy0a>) | Likely |  |
+| d317 | The death file: Lucienne Gabrielle BEN MOUHA, 1931-2019 | 2019-10-05 | Lucienne Gabrielle BEN MOUHA | [The INSEE death file, read through matchID](<https://deces.matchid.io/id/2-HCgqr_8zAt>) | corroborated |  |
